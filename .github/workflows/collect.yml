@@ -46,10 +46,13 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: 001-acervo-cvm
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Prepare data branch
+        run: python .github/scripts/collect.py prepare
       - name: Install tools
         run: |
           set -euo pipefail

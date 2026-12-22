@@ -5,6 +5,7 @@ import io
 import json
 import os
 import subprocess
+import sys
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
@@ -33,7 +34,7 @@ class WorkflowTests(unittest.TestCase):
             root = Path(temporary)
             for code in (2, 3):
                 with self.subTest(code=code), patch.dict(os.environ, self.environment(root), clear=True), \
-                        patch.object(WORKFLOW, "git", return_value=SimpleNamespace(stdout="001-acervo-cvm\n")), \
+                        patch.object(WORKFLOW, "git", return_value=SimpleNamespace(stdout="data/coleta\n")), \
                         patch.object(WORKFLOW.subprocess, "run", return_value=SimpleNamespace(returncode=code, stdout='{"changed": true}\n', stderr="blocked")):
                     self.assertEqual(self.call("run"), code)
                     self.assertFalse((root / "outputs").exists())
@@ -107,7 +108,7 @@ class WorkflowTests(unittest.TestCase):
                 self.assertIn("2026-10-30", commit.args[2])
                 self.assertEqual(commit.kwargs["env"]["GIT_AUTHOR_NAME"], "github-actions[bot]")
                 self.assertEqual(commit.kwargs["env"]["GIT_COMMITTER_EMAIL"], WORKFLOW.BOT["GIT_COMMITTER_EMAIL"])
-                self.assertEqual(calls.call_args_list[-1].args, ("push", "origin", "HEAD:001-acervo-cvm"))
+                self.assertEqual(calls.call_args_list[-1].args, ("push", "origin", "HEAD:refs/heads/data/coleta"))
 
     def test_workflow_wiring_does_not_collect_on_push(self):
         source = (ROOT / ".github/workflows/collect.yml").read_text(encoding="utf-8")
@@ -115,10 +116,122 @@ class WorkflowTests(unittest.TestCase):
         self.assertNotIn("  pull_request:", source)
         self.assertIn("cancel-in-progress: false", source)
         self.assertIn("runs-on: ubuntu-24.04", source)
-        self.assertIn("ref: 001-acervo-cvm", source)
+        self.assertIn("ref: main", source)
+        self.assertIn("fetch-depth: 0", source)
+        self.assertLess(source.index("collect.py prepare"), source.index("python -m pip install"))
+        self.assertLess(source.index("collect.py prepare"), source.index("collect.py run"))
         self.assertIn("CVM_COLLECT_LIMIT:", source)
         self.assertIn("python .github/scripts/collect.py run", source)
         self.assertIn("python .github/scripts/collect.py commit", source)
+
+    def test_main_pushes_run_the_suite(self):
+        source = (ROOT / ".github/workflows/test.yml").read_text(encoding="utf-8")
+        self.assertIn("branches: [main, 't/**']", source)
+        self.assertIn("  pull_request:", source)
+
+
+class DataBranchTests(unittest.TestCase):
+    """Exercise the script against real Git repositories, without the network."""
+
+    def setUp(self):
+        temporary = TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.environment = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1",
+                            "RUNNER_TEMP": str(self.root)}
+        for role in ("AUTHOR", "COMMITTER"):
+            self.environment[f"GIT_{role}_NAME"] = "Maintainer"
+            self.environment[f"GIT_{role}_EMAIL"] = "maintainer@example.invalid"
+        self.remote = self.root / "remote.git"
+        self.seed = self.root / "seed"
+        self.git(self.root, "init", "-q", "--bare", "-b", "main", str(self.remote))
+        self.git(self.root, "init", "-q", "-b", "main", str(self.seed))
+        self.git(self.seed, "remote", "add", "origin", str(self.remote))
+        self.publish("main", {"cobertura/report.json": "base\n", "code.py": "old\n"})
+
+    def git(self, cwd, *arguments):
+        return subprocess.run(["git", *arguments], cwd=cwd, env=self.environment, text=True,
+                              capture_output=True, check=True).stdout.strip()
+
+    def publish(self, branch, files):
+        for name, content in files.items():
+            path = self.seed / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content, encoding="utf-8", newline="\n")
+        self.git(self.seed, "add", "--all")
+        self.git(self.seed, "commit", "-q", "-m", "seed")
+        self.git(self.seed, "push", "-q", "origin", branch)
+
+    def pending_data(self):
+        self.git(self.seed, "switch", "-q", "-c", "data/coleta")
+        self.publish("data/coleta", {"cobertura/report.json": "collected\n"})
+        self.git(self.seed, "switch", "-q", "main")
+
+    def checkout(self):
+        work = self.root / "work"
+        self.git(self.root, "clone", "-q", str(self.remote), str(work))
+        return work
+
+    def script(self, work, action):
+        return subprocess.run([sys.executable, str(ROOT / ".github/scripts/collect.py"), action], cwd=work,
+                              env=self.environment, text=True, capture_output=True)
+
+    def refs(self):
+        return self.git(self.remote, "for-each-ref", "--format=%(refname) %(objectname)")
+
+    def test_absent_branch_starts_from_main_without_pushing(self):
+        work, before = self.checkout(), self.refs()
+        result = self.script(work, "prepare")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.git(work, "branch", "--show-current"), "data/coleta")
+        self.assertEqual(self.git(work, "rev-parse", "HEAD"), self.git(work, "rev-parse", "origin/main"))
+        self.assertEqual(self.refs(), before)
+
+    def test_pending_data_is_kept_with_new_code_and_push_reaches_only_the_data_branch(self):
+        self.pending_data()
+        self.publish("main", {"code.py": "new\n"})
+        work = self.checkout()
+        main, data = (self.git(work, "rev-parse", f"origin/{name}") for name in ("main", "data/coleta"))
+        result = self.script(work, "prepare")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual((work / "code.py").read_text(encoding="utf-8"), "new\n")
+        self.assertEqual((work / "cobertura/report.json").read_text(encoding="utf-8"), "collected\n")
+        self.assertEqual(self.git(work, "log", "-1", "--format=%cn"), "github-actions[bot]")
+
+        (work / "cobertura/report.json").write_text("collected again\n", encoding="utf-8", newline="\n")
+        (self.root / "cvm-collection-result.json").write_text(
+            json.dumps({"summary": {"changed": True}, "label": "resolucoes batch 0", "date": "2026-12-22"}), encoding="utf-8")
+        result = self.script(work, "commit")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        head = self.git(work, "rev-parse", "HEAD")
+        self.assertEqual(self.refs().splitlines(), [f"refs/heads/data/coleta {head}", f"refs/heads/main {main}"])
+        self.git(work, "merge-base", "--is-ancestor", data, head)
+        self.assertEqual(self.git(work, "log", "-1", "--format=%an"), "github-actions[bot]")
+
+    def test_conflict_fails_without_a_merge_in_progress_or_a_push(self):
+        self.pending_data()
+        self.publish("main", {"cobertura/report.json": "edited on main\n"})
+        work, before = self.checkout(), self.refs()
+        result = self.script(work, "prepare")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("CONFLICT", result.stderr)
+        self.assertFalse((work / ".git/MERGE_HEAD").exists())
+        self.assertEqual(self.git(work, "status", "--porcelain"), "")
+        self.assertEqual(self.refs(), before)
+
+    def test_unreachable_remote_is_not_an_absent_branch(self):
+        work = self.checkout()
+        self.git(work, "remote", "set-url", "origin", str(self.root / "missing.git"))
+        self.assertNotEqual(self.script(work, "prepare").returncode, 0)
+        self.assertEqual(self.git(work, "branch", "--show-current"), "main")
+
+    def test_preparation_requires_main(self):
+        work = self.checkout()
+        self.git(work, "switch", "-q", "-c", "t/other")
+        self.assertEqual(self.script(work, "prepare").returncode, 2)
+        self.git(work, "switch", "-q", "--detach", "origin/main")
+        self.assertEqual(self.script(work, "prepare").returncode, 2)
+        self.assertNotIn("data/coleta", self.git(work, "branch", "--list"))
 
 
 if __name__ == "__main__":
