@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-10-30T02:30:53.252115Z. Schema 2.0.
+Gerado em 2026-12-22T23:53:34.707408Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -8,9 +8,9 @@ Gerado em 2026-10-30T02:30:53.252115Z. Schema 2.0.
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
+| cvm-resolucao-1-2020 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html |  |
 | cvm-resolucao-175-2022 | pendente | consolidada: anexo-revisao-manual; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html |  |
 | cvm-resolucao-249-2026 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html | reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol003.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol004.html |  |
@@ -260,7 +260,7 @@ Gerado em 2026-10-30T02:30:53.252115Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: documento. Requisições: 4. Falhas HTTP: 0.
+Modo: completa. Requisições: 4. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -270,9 +270,9 @@ Nenhuma divergência registrada neste relatório.
 
 | Identidade / página | Verificado em | URLs alternativas | Fontes e SHA-256 |
 |---|---|---|---|
+| cvm-resolucao-1-2020 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html : 47a3cbaea19a188eb8eac31efc66abdd8643357643de217581442a19169e54eb |
 | cvm-resolucao-175-2022 | 2026-10-30 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html : 551f4059dc6369c239a3668d78bf571fd22beaee6690ef6e0f2b56a8e4f95e29 |
 | cvm-resolucao-249-2026 | 2026-10-30 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm : 409fccb29e8c06dccbbafef304d4b06ceca5f7889d827c8db59efcf06964194e ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html : 392a3b9c531774bad79cacdff8046b7a34756804f2b49d61b9c390fe7578db41 |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol003.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol004.html | não consultado |  |  |
