@@ -2,7 +2,7 @@ name: test
 
 on:
   push:
-    branches: [001-acervo-cvm, 't/**']
+    branches: [main, 't/**']
   pull_request:
   workflow_dispatch:
 

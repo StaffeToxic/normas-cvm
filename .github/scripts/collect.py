@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-BRANCH = "001-acervo-cvm"
+BRANCH = "data/coleta"
 DATA_PATHS = ("reguladores", "cobertura", "catalogo")
 BOT = {"GIT_AUTHOR_NAME": "github-actions[bot]", "GIT_COMMITTER_NAME": "github-actions[bot]",
        "GIT_AUTHOR_EMAIL": "41898282+github-actions[bot]@users.noreply.github.com",
@@ -24,6 +24,24 @@ def git(*arguments, **kwargs):
 def guard_branch():
     if git("branch", "--show-current").stdout.strip() != BRANCH:
         raise ValueError("unexpected branch; refusing collection or push")
+
+
+def prepare():
+    """Check out the data branch with the code from main; collected data awaits a reviewed merge."""
+    if git("branch", "--show-current").stdout.strip() != "main":
+        raise ValueError("preparation must start from main")
+    # An unreachable remote raises here; only an empty answer means the branch is absent.
+    if not git("ls-remote", "origin", f"refs/heads/{BRANCH}").stdout.strip():
+        git("switch", "--no-track", "-c", BRANCH, "origin/main")
+        return 0
+    git("switch", "--no-track", "-c", BRANCH, f"origin/{BRANCH}")
+    try:
+        git("merge", "--no-edit", "origin/main", env={**os.environ, **BOT})
+    except subprocess.CalledProcessError as exc:
+        print(exc.stdout, file=sys.stderr)
+        subprocess.run(["git", "merge", "--abort"], capture_output=True)
+        raise
+    return 0
 
 
 def parameters():
@@ -94,18 +112,20 @@ def commit():
         return 0
     environment = {**os.environ, **BOT}
     git("commit", "-m", f'data: collect {result["label"]} {result["date"]}', env=environment)
-    git("push", "origin", "HEAD:001-acervo-cvm")
+    git("push", "origin", f"HEAD:refs/heads/{BRANCH}")
     return 0
 
 
 def main(arguments=None):
     try:
         arguments = sys.argv[1:] if arguments is None else arguments
+        if arguments == ["prepare"]:
+            return prepare()
         if arguments == ["run"]:
             return collect()
         if arguments == ["commit"]:
             return commit()
-        raise ValueError("expected run or commit")
+        raise ValueError("expected prepare, run or commit")
     except subprocess.CalledProcessError as exc:
         print(exc.stderr, file=sys.stderr)
         return exc.returncode

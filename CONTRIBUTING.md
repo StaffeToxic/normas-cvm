@@ -13,6 +13,16 @@ Obrigado pelo interesse. O jeito mais útil de ajudar agora é apontar problemas
 - Não preencha `revogada` ou relações `alterada_por`/`revogada_por` sem evidência na fonte oficial.
 - Não edite à mão os `.md` gerados pelo coletor: corrija o conversor ou abra uma issue, para que a correção valha nas próximas coletas.
 
+## Integração dos dados coletados
+
+A coleta agendada grava somente na branch `data/coleta`. Para publicar o resultado, o mantenedor:
+
+1. abre um PR de `data/coleta` para a `main`;
+2. revisa os textos e a [cobertura](cobertura/COBERTURA.md), com os testes aprovados;
+3. integra com **merge commit**. Squash e rebase descartam a ancestralidade e podem causar conflito na coleta seguinte.
+
+A branch pode ser apagada depois do merge: a próxima coleta a recria a partir da `main`. Se a preparação falhar por conflito, resolva-o em `data/coleta` antes de repetir a coleta.
+
 ## Commits
 
 Use [Conventional Commits](https://www.conventionalcommits.org/pt-br/) (`feat:`, `fix:`, `docs:`...), em inglês.
