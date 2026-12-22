@@ -1,5 +1,9 @@
 # Contrato: workflow de coleta agendada (GitHub Actions)
 
+> **Atualização de 22/12/2026:** o checkout e o destino do push descritos aqui foram substituídos
+> pelo [plano da feature 002](../../002-reparo-coleta/plan.md). O bot grava em `data/coleta`; a
+> branch `001-acervo-cvm` não existe mais. As demais regras continuam válidas.
+
 Implementado em `.github/workflows/test.yml`, `.github/workflows/collect.yml` e
 `.github/scripts/collect.py`. A orquestração usa Python, lista de argumentos e parse de JSON;
 preserva os códigos 2/3 da CLI sem pipe de shell. O esqueleto abaixo fica como registro da

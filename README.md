@@ -4,7 +4,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação e ofícios circulares da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 231 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
+> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 270 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
 
 ---
 
@@ -37,7 +37,7 @@ Contagens do catálogo oficial da CVM consultado em 21/10/2026 comparadas ao ace
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes.
 
-O detalhamento completo por norma, motivos de pendência (ex.: tabelas complexas, PDF/OCR, anexos) e integridade de fontes é atualizado a cada coleta em [cobertura/COBERTURA.md](cobertura/COBERTURA.md) e [cobertura/cobertura.json](cobertura/cobertura.json).
+O detalhamento completo por norma, motivos de pendência (ex.: tabelas complexas, PDF/OCR, anexos) e integridade de fontes é atualizado quando uma coleta é integrada à `main`, em [cobertura/COBERTURA.md](cobertura/COBERTURA.md) e [cobertura/cobertura.json](cobertura/cobertura.json).
 
 ## Formato
 
@@ -88,7 +88,7 @@ O exemplo acima ilustra o formato. O esquema definitivo será documentado antes 
 - RSS de legislação da CVM: <https://conteudo.cvm.gov.br/feed/legislacao.xml>
 - Diário Oficial da União, para a publicação original: <https://www.in.gov.br/>
 
-A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos.
+A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos. O resultado fica na branch `data/coleta` até o mantenedor revisá-lo e integrá-lo à `main`.
 
 ## Limites
 
