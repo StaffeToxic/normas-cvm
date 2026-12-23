@@ -23,6 +23,8 @@ Corpus: 92 PDFs oficiais distintos da CVM, já baixados na pesquisa da feature 0
 
 **Cobertura após os lotes 0 e 1:** 63 atos com original só em PDF, 31 com original e consolidada em PDF, 6 republicações, 1 com anexo separado e original em PDF, 1 publicado, 147 não processados.
 
+**Conexão, depois do PR A:** a execução 51208419926 ficou 3 minutos sem resposta, com as duas repetições, desde o primeiro pedido; a seguinte (51209459671) processou os 50 atos sem falha. O endereço do runner muda a cada execução, o que é compatível com recusa por endereço, mas não prova. Repetir em série até obter um endereço aceito não é permitido.
+
 **Conexão:** execuções 51203252774 e 51206547488 falharam com `transport-error` cerca de 30 s após o início da coleta, igual ao timeout do cliente. A repetição do lote 1 funcionou. A causa no servidor é desconhecida.
 
 ## R-1 Referência independente do portão
@@ -45,7 +47,7 @@ Corpus: 92 PDFs oficiais distintos da CVM, já baixados na pesquisa da feature 0
 
 ## R-4 Tabelas e imagens
 
-- **Decision**: em dúvida, pendente. Duas ou mais linhas seguidas alinhadas em duas ou mais colunas contam como tabela suspeita. `pdfimages -list` identifica imagens; só o brasão ou logotipo no topo da página 1, ou repetido na mesma posição, é aceito.
+- **Decision**: em dúvida, pendente. Qualquer linha com vão de coluna (três espaços ou mais no meio, fora o marcador do dispositivo) conta como tabela suspeita. `pdftohtml -xml` dá a posição das imagens, que o `pdfimages -list` não informa; só é aceita imagem inteiramente nos 16% do topo da página.
 - **Rationale**: o detector atual exige quatro linhas com três colunas e deixa passar tabela pequena. Falso positivo só mantém a pendência.
 
 ## R-5 Reavaliação
@@ -57,6 +59,32 @@ Corpus: 92 PDFs oficiais distintos da CVM, já baixados na pesquisa da feature 0
 
 - **Decision**: até duas repetições, com 30 e 60 s, só quando não há resposta HTTP.
 - **Rationale**: não contorna bloqueio, porque 401, 403, 429 e 5xx continuam parando. Mantém o Princípio III.
+
+## R-7 Hífen no fim da linha
+
+- **Decision**: nunca remover. A junção de linhas só omite o espaço.
+- **Rationale**: há 56 hífens no fim de linha em 19 dos 92 PDFs. Os casos listados são palavras compostas, ênclises (`incorporá-lo`), códigos ou artefato de tabela; nenhum é separação silábica clara. Remover trocaria `incorporá-lo` por `incorporálo`.
+- **Alternatives**: remover por lista de prefixos, como antes (alterava texto legal).
+
+## Medição após a implementação (T006)
+
+Mesmo corpus e mesmo Poppler 26.09.0, com conversor e portão novos:
+
+| Resultado | PDFs |
+|---|---:|
+| Aprovados | 39 |
+| `tabela-nao-reproduzida` | 34 |
+| Recusados pelos portões | 16 |
+| `imagem-nao-verificada` | 2 |
+| `ocr-pendente` | 1 |
+
+O PDF da Resolução 249 gera os mesmos 5.034 tokens do HTML oficial, nos mesmos 175 blocos. A diferença de formatação encontrada foi o itálico, que o PDF não informa.
+
+SC-002 é imposto pelo portão: `pdf-cabecalho-no-corpo` recusou documentos com cabeçalho não reconhecido. Um cabeçalho que apareça só na minoria das páginas não seria detectado por essa regra.
+
+Sabotagem (T007): 19 proteções desligadas uma a uma em cópia temporária. Na primeira rodada, 18 foram detectadas; a chamada do portão em `render_document` não tinha teste. O teste foi criado e a sabotagem passou a ser detectada. O controle sem alteração passou.
+
+**Não feito:** a revisão por agente diferente do autor, prevista em T007. A revisão humana de T009 continua obrigatória.
 
 ## UNVERIFIED
 

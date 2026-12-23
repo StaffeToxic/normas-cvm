@@ -11,15 +11,20 @@ from __future__ import annotations
 import hashlib
 import json
 import pathlib
+import os
 import unittest
+from unittest.mock import patch
 
-from cvm_archive.convert.pdf import convert_pdf, extract_pdf_pages, find_pdftotext
+from cvm_archive.convert.pdf import convert_pdf, find_pdftotext
+from cvm_archive.gates.fidelity import _markdown_parts, _tokens, read_html_text
 from cvm_archive.normalize.text import (
     clean_page_zones,
     format_pdf_blocks,
     join_pdf_lines,
     reconstruct_pdf_paragraphs,
+    strip_page_furniture,
 )
+from cvm_archive.poppler import PopplerError, find_tool
 
 FIXTURES = pathlib.Path(__file__).resolve().parents[1] / "fixtures" / "pdf"
 
@@ -105,15 +110,12 @@ class PageZoneNormalizationTests(unittest.TestCase):
 class HyphenationAndUrlTests(unittest.TestCase):
     """Line-break hyphens and split URLs are resolved correctly."""
 
-    def test_soft_hyphen_is_joined(self):
-        lines = ["Criptoativos são ativos com regu-", "lação específica."]
-        joined = join_pdf_lines(lines)
-        self.assertEqual(joined, "Criptoativos são ativos com regulação específica.")
+    def test_line_end_hyphen_is_never_dropped(self):
+        self.assertEqual(join_pdf_lines(["para incorporá-", "lo ao fundo"]), "para incorporá-lo ao fundo")
+        self.assertEqual(join_pdf_lines(["regra econômico-", "financeira"]), "regra econômico-financeira")
 
-    def test_lexical_hyphen_prefix_is_kept(self):
-        lines = ["Aplicam-se as regras de sub-", "item e anti-", "fraude."]
-        joined = join_pdf_lines(lines)
-        self.assertEqual(joined, "Aplicam-se as regras de sub-item e anti-fraude.")
+    def test_dash_after_a_space_stays_apart(self):
+        self.assertEqual(join_pdf_lines(["Seção I -", "Regras"]), "Seção I - Regras")
 
     def test_broken_url_across_lines_is_preserved_without_space(self):
         lines = [
@@ -146,7 +148,7 @@ class LegalBlockFormattingTests(unittest.TestCase):
         ]
         paras = reconstruct_pdf_paragraphs(pages)
         md = format_pdf_blocks(paras)
-        self.assertIn("# PARECER DE ORIENTAÇÃO CVM Nº 40, DE 11 DE OUTUBRO DE 2022", md)
+        self.assertTrue(md.startswith("PARECER DE ORIENTAÇÃO CVM Nº 40, DE 11 DE OUTUBRO DE 2022\n\n"))
         self.assertIn("## 1. Objeto deste Parecer de Orientação", md)
         self.assertIn("**Art. 1º** O Colegiado aprova as regras.", md)
         self.assertIn("I - primeiro inciso;", md)
@@ -165,8 +167,8 @@ class PdfConversionIntegrationTests(unittest.TestCase):
         conv = convert_pdf(self.pdf_bytes, "https://conteudo.cvm.gov.br/pare040.pdf")
         self.assertIsNone(conv.pending_reason)
         md = conv.markdown
-        # Act title heading
-        self.assertIn("# PARECER DE ORIENTAÇÃO CVM Nº 40, DE 11 DE OUTUBRO DE 2022", md)
+        # The publisher writes the document heading, so the body has no other one
+        self.assertTrue(md.startswith("PARECER DE ORIENTAÇÃO CVM Nº 40, DE 11 DE OUTUBRO DE 2022\n\n"))
         # Topics
         self.assertIn("## 1. Objeto deste Parecer de Orientação", md)
         self.assertIn("## 2. Mercado de Valores Mobiliários e Criptoativos", md)
@@ -205,13 +207,73 @@ class PdfPendingReasonTests(unittest.TestCase):
         conv = convert_pdf(table_pdf, "https://example.com/table.pdf")
         self.assertEqual(conv.pending_reason, "tabela-nao-reproduzida")
 
-    def test_missing_poppler_binary_triggers_pending(self):
-        conv = convert_pdf(
-            read_fixture_bytes("pare040-sample.pdf"),
-            "https://example.com/doc.pdf",
-            poppler_bin="caminho_inexistente_para_pdftotext",
-        )
-        self.assertIn("pdf-conversor", conv.pending_reason)
+    def test_missing_poppler_is_an_environment_error(self):
+        with patch.dict(os.environ, {"PATH": "", "POPPLER_PATH": ""}), self.assertRaises(PopplerError):
+            convert_pdf(read_fixture_bytes("pare040-sample.pdf"), "https://example.com/doc.pdf")
+
+    def test_program_that_is_not_poppler_is_refused(self):
+        with patch("cvm_archive.poppler._is_poppler", return_value=False):
+            self.assertIsNone(find_tool("pdftotext"))
+
+    def test_corrupt_file_is_pending(self):
+        self.assertEqual(convert_pdf(b"not a pdf", "https://example.com/doc.pdf").pending_reason, "pdf-conversor-falha")
+
+    def test_image_below_the_letterhead_is_pending(self):
+        with patch("cvm_archive.convert.pdf.image_boxes", return_value=[(1, 0.02, 0.1), (1, 0.4, 0.6)]):
+            conv = convert_pdf(read_fixture_bytes("resol015.pdf"), "https://example.com/doc.pdf")
+        self.assertEqual(conv.pending_reason, "imagem-nao-verificada")
+
+    def test_one_textless_page_stops_the_whole_document(self):
+        pages = ["RESOLUÇÃO CVM Nº 1, DE 1º DE JANEIRO DE 2021\nArt. 1º Texto.\n", "\n"]
+        with patch("cvm_archive.convert.pdf.page_texts", return_value=pages):
+            conv = convert_pdf(read_fixture_bytes("resol015.pdf"), "https://example.com/doc.pdf")
+        self.assertEqual(conv.pending_reason, "ocr-pendente")
+
+
+class OfficialResolutionTests(unittest.TestCase):
+    """Real CVM files, not files produced for these tests."""
+
+    def test_pdf_has_the_same_words_as_the_official_html(self):
+        conv = convert_pdf(read_fixture_bytes("resol249.pdf"), "https://example.com/doc.pdf")
+        html = (FIXTURES.parent / "html" / "resol249.htm").read_text(encoding="utf-8")
+        self.assertIsNone(conv.pending_reason)
+        self.assertEqual(_tokens(_markdown_parts(conv.markdown)[0]), _tokens(read_html_text(html)))
+        self.assertIn("\n\n## ANEXO A\n\n", conv.markdown)
+
+    def test_short_resolution(self):
+        conv = convert_pdf(read_fixture_bytes("resol015.pdf"), "https://example.com/doc.pdf")
+        self.assertIsNone(conv.pending_reason)
+        self.assertNotIn("Rua Sete de Setembro", conv.markdown)
+        self.assertIn("\n\n**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.\n\n", conv.markdown)
+        self.assertTrue(conv.markdown.endswith("\n\nGUSTAVO MACHADO GONZALEZ\n\nPresidente em exercício\n"))
+
+    def test_table_is_pending(self):
+        conv = convert_pdf(read_fixture_bytes("resol200.pdf"), "https://example.com/doc.pdf")
+        self.assertEqual((conv.pending_reason, conv.markdown), ("tabela-nao-reproduzida", ""))
+
+
+class PageFurnitureTests(unittest.TestCase):
+    TITLE = "RESOLUÇÃO CVM Nº 1, DE 1º DE JANEIRO DE 2021"
+
+    def test_removed_lines_are_reported_and_the_first_title_stays(self):
+        pages = [f"www.cvm.gov.br\n{self.TITLE}\nArt. 1º Texto\n", f"www.cvm.gov.br\n{self.TITLE}   2\ncontinua.\n2\n"]
+        cleaned, edits = strip_page_furniture(pages)
+        self.assertEqual(cleaned[0].splitlines(), [self.TITLE, "Art. 1º Texto"])
+        self.assertEqual(cleaned[1].splitlines(), ["continua."])
+        self.assertEqual([(e.page, e.kind) for e in edits],
+                         [(1, "letterhead"), (2, "letterhead"), (2, "running-title"), (2, "page-number")])
+
+    def test_unknown_repeated_line_is_kept(self):
+        cleaned, edits = strip_page_furniture(["Minuta\nTexto um.", "Minuta\nTexto dois."])
+        self.assertEqual((cleaned[1], edits), ("Minuta\nTexto dois.", ()))
+
+    def test_reference_at_the_start_of_a_line_does_not_open_a_paragraph(self):
+        page = "Art. 1º Aplica-se o disposto nos arts. 2º e\n3º, na forma do\n§ 2º do art. 4º."
+        self.assertEqual(len(reconstruct_pdf_paragraphs([page])), 1)
+
+    def test_masked_digits_survive_markdown(self):
+        text = "Fulano, CPF nº ***.976.807-**, foi_intimado."
+        self.assertEqual(_tokens(_markdown_parts(format_pdf_blocks([text]))[0]), _tokens(text))
 
 
 if __name__ == "__main__":

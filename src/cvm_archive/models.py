@@ -60,6 +60,15 @@ class CatalogEntry:
 
 
 @dataclass(frozen=True, slots=True)
+class Edit:
+    """One source line left out of a PDF conversion, for independent review."""
+
+    page: int
+    kind: str
+    text: str
+
+
+@dataclass(frozen=True, slots=True)
 class Conversion:
     """Candidate output, never a publication approval by itself."""
 
@@ -67,3 +76,4 @@ class Conversion:
     markdown: str
     warnings: tuple[str, ...] = ()
     pending_reason: str | None = None
+    edits: tuple[Edit, ...] = ()

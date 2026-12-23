@@ -114,11 +114,14 @@ Pré-condições e ordem (obrigatórias):
 
 Comportamento por documento (FR-006 para o MVP):
 
-- **Somente íntegra HTML oficial** entra em conversão/publicação no MVP. Documento cujo corpo
-  exista apenas em PDF fica **pendente**, não ignorado: entra no relatório com motivo
-  `pdf-conversor-pendente` (US3/FR-011 não abertos nesta fase). Registre também anexos em PDF como
-  pendências do próprio documento quando forem a única forma do conteúdo (nunca omitir do
-  catálogo).
+- **HTML oficial tem preferência.** Publicação original que exista só em PDF é convertida e passa
+  pelo portão de `gates/pdf.py`, que relê o arquivo por conta própria (feature 003). Sai com
+  `formato_fonte: "pdf"`. O que não puder ser provado fica **pendente** com o motivo no relatório:
+  `tabela-nao-reproduzida`, `imagem-nao-verificada`, `ocr-pendente`, `pdf-conversor-falha` ou
+  `portao-fidelidade: …`. Consolidada só em PDF fica `tachado-nao-verificavel`, sem download.
+- `collect` exige Poppler (`pdftotext` e `pdftohtml`) no PATH ou em `POPPLER_PATH`. Sem ele, sai
+  com 2 antes de qualquer requisição. O Xpdf, que tem programas de mesmo nome, é recusado.
+- Pendência antiga `pdf-conversor-pendente` é reavaliada mesmo com a fonte inalterada.
 - Bytes baixados → cache → recomputação de SHA-256 → portões de fidelidade (FR-014, tokens +
   contagens) → só então publicação; falha de portão = `pendente` com motivo `portao-fidelidade`
   (nunca publicar silenciosamente; constituição II).
@@ -238,8 +241,8 @@ remoção/permutação/duplicação de dispositivo, hash inalterado, alteração
 4. `collect --batch 0` resolve dez pendentes na fatia e `--batch 1` na sequência **não pula**
    documentos que o lote 0 já publicou (partição estável do catálogo completo).
 5. `collect` com bloqueio 403 → exit 3 e nada publicou/alterou; falha registrada no log.
-6. `collect` documento cujo único corpo é PDF → exit 0 e pendência `pdf-conversor-pendente` no
-   relatório (nunca sumido do catálogo).
+6. `collect` documento cujo único corpo é PDF → exit 0; publicado com `formato_fonte: "pdf"` ou
+   pendente com o motivo no relatório (nunca sumido do catálogo).
 7. Coleta repetida sem mudança semântica → `changed: false`, bytes de `reguladores/` e
    `cobertura/` preservados (inclusive datas; contadores só no log local; SC-005/FR-023).
 8. Ato pendente por consolidado com original aprovado: `verify` sai 0 com `arquivos` listando só

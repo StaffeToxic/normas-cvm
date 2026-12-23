@@ -64,7 +64,7 @@ Dois dos cinco disparos manuais de 22/12 caíram com `transport-error` cerca de 
 ## Requirements
 
 - **FR-001**: A CLI MUST converter o PDF da publicação original quando não houver HTML oficial da mesma versão.
-- **FR-002**: O conversor MUST registrar toda linha removida e toda junção de hífen, com página, texto e tipo.
+- **FR-002**: O conversor MUST registrar toda linha removida, com página, texto e tipo, e MUST NOT remover hífen.
 - **FR-003**: O portão MUST extrair o texto do PDF por conta própria, a partir dos bytes do artefato, sem usar o texto do conversor como referência.
 - **FR-004**: O portão MUST recusar diferença não explicada pelo registro e remoção que não atenda ao critério do seu tipo.
 - **FR-005**: Página sem texto, tabela suspeita e imagem não identificada MUST deixar o documento pendente.
