@@ -22,7 +22,7 @@ sha256_fonte: "144168f36e3b181a059c2cb97a8aa7f826492dd93467ecd77c1d240287cefe4a"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: [{"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 8, DE 14 DE OUTUBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol008.pdf", "sha256": "144168f36e3b181a059c2cb97a8aa7f826492dd93467ecd77c1d240287cefe4a", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 8, DE 14 DE OUTUBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol008.pdf", "sha256": "144168f36e3b181a059c2cb97a8aa7f826492dd93467ecd77c1d240287cefe4a", "formato": "pdf"}]
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 8, DE 14 DE OUTUBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol008.pdf", "sha256": "144168f36e3b181a059c2cb97a8aa7f826492dd93467ecd77c1d240287cefe4a", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 8, DE 14 DE OUTUBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol008.pdf", "sha256": "144168f36e3b181a059c2cb97a8aa7f826492dd93467ecd77c1d240287cefe4a", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 8, DE 14 DE OUTUBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol008.pdf", "sha256": "144168f36e3b181a059c2cb97a8aa7f826492dd93467ecd77c1d240287cefe4a", "formato": "pdf"}]
 ---
 # Resolução CVM 8
 
@@ -224,7 +224,9 @@ Assinado eletronicamente por
 
 MARCELO BARBOSA
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 8, DE 14 DE OUTUBRO DE 2020
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 8, DE 14 DE OUTUBRO DE 2020
 
 Dispõe sobre o Documento de Informações Essenciais do Certificado de Operações Estruturadas – DIE-COE, referido nos arts. 3º, inciso I, e 7º.
 

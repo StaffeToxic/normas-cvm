@@ -144,4 +144,6 @@ IV – o prazo máximo para o pagamento ao vendedor e para a transferência das 
 
 Assinado eletronicamente por
 
-Marcelo Barbosa Presidente
+Marcelo Barbosa
+
+Presidente

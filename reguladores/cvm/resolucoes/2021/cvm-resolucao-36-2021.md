@@ -22,7 +22,7 @@ sha256_fonte: "4fddeeca094d5cb91d0f9f045ea5f90b09e9072cfaae1fecce455be0d5f0824c"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: []
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 36, DE 26 DE MAIO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol036.pdf", "sha256": "4fddeeca094d5cb91d0f9f045ea5f90b09e9072cfaae1fecce455be0d5f0824c", "formato": "pdf"}]
 ---
 # Resolução CVM 36
 
@@ -208,7 +208,9 @@ Assinado eletronicamente por
 
 MARCELO BARBOSA
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 36, DE 26 DE MAIO DE 2021
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 36, DE 26 DE MAIO DE 2021
 
 Documentos a serem apresentados para o cadastro das corretoras de mercadorias
 

@@ -22,7 +22,7 @@ sha256_fonte: "cfc7af1104cfc028ddce867133aa62e341179f04b8104eb045129f981dc31e91"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: [{"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 50, DE 31 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol050.pdf", "sha256": "cfc7af1104cfc028ddce867133aa62e341179f04b8104eb045129f981dc31e91", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 50, DE 31 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol050.pdf", "sha256": "cfc7af1104cfc028ddce867133aa62e341179f04b8104eb045129f981dc31e91", "formato": "pdf"}]
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 50, DE 31 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol050.pdf", "sha256": "cfc7af1104cfc028ddce867133aa62e341179f04b8104eb045129f981dc31e91", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 50, DE 31 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol050.pdf", "sha256": "cfc7af1104cfc028ddce867133aa62e341179f04b8104eb045129f981dc31e91", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 50, DE 31 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol050.pdf", "sha256": "cfc7af1104cfc028ddce867133aa62e341179f04b8104eb045129f981dc31e91", "formato": "pdf"}]
 ---
 # Resolução CVM 50
 
@@ -618,11 +618,15 @@ I – a Instrução CVM nº 617, de 5 de dezembro de 2019; e
 
 II – a Nota Explicativa à Instrução CVM nº 617, de 5 de dezembro de 2019.
 
-**Art. 31.** Esta Resolução entra em vigor em 1º dia de outubro de 2021. Assinado eletronicamente por
+**Art. 31.** Esta Resolução entra em vigor em 1º dia de outubro de 2021.
+
+Assinado eletronicamente por
 
 MARCELO BARBOSA
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 50, DE 31 DE AGOSTO DE 2021
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 50, DE 31 DE AGOSTO DE 2021
 
 Dispõe sobre as Pessoas Expostas Politicamente de que trata o art. 5, inciso I
 

@@ -22,7 +22,7 @@ sha256_fonte: "1edd148124dfc338dbea739f86356ad1e1a55e7850bb7b92525fffeacd6bb441"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: [{"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 13, DE 18 DE NOVEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol013.pdf", "sha256": "1edd148124dfc338dbea739f86356ad1e1a55e7850bb7b92525fffeacd6bb441", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 13, DE 18 DE NOVEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol013.pdf", "sha256": "1edd148124dfc338dbea739f86356ad1e1a55e7850bb7b92525fffeacd6bb441", "formato": "pdf"}]
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 13, DE 18 DE NOVEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol013.pdf", "sha256": "1edd148124dfc338dbea739f86356ad1e1a55e7850bb7b92525fffeacd6bb441", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 13, DE 18 DE NOVEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol013.pdf", "sha256": "1edd148124dfc338dbea739f86356ad1e1a55e7850bb7b92525fffeacd6bb441", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 13, DE 18 DE NOVEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol013.pdf", "sha256": "1edd148124dfc338dbea739f86356ad1e1a55e7850bb7b92525fffeacd6bb441", "formato": "pdf"}]
 ---
 # Resolução CVM 13
 
@@ -198,7 +198,11 @@ II – demais operações societárias que não resultem na modificação dos ti
 
 Assinado eletronicamente por
 
-MARCELO BARBOSA PRESIDENTE ANEXO A À RESOLUÇÃO CVM Nº 13, DE 18 DE NOVEMBRO DE 2020
+MARCELO BARBOSA
+
+PRESIDENTE
+
+## ANEXO A À RESOLUÇÃO CVM Nº 13, DE 18 DE NOVEMBRO DE 2020
 
 Informações requeridas para a instrução do pedido de registro de investidor não residente a que se refere o art. 2º.
 

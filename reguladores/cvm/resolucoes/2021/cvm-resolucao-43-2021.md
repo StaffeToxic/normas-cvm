@@ -22,7 +22,7 @@ sha256_fonte: "97fd166e356ee9c48f903f99507cebaac3c73edf6a24c3d857c03b3f0afd30ae"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: []
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 43, DE 17 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol043.pdf", "sha256": "97fd166e356ee9c48f903f99507cebaac3c73edf6a24c3d857c03b3f0afd30ae", "formato": "pdf"}]
 ---
 # Resolução CVM 43
 
@@ -212,7 +212,9 @@ Assinado eletronicamente por
 
 MARCELO BARBOSA
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 43, DE 17 DE AGOSTO DE 2021
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 43, DE 17 DE AGOSTO DE 2021
 
 Conteúdo do Relatório Semestral
 

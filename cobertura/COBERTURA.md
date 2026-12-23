@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-23T06:29:45.330117Z. Schema 2.0.
+Gerado em 2026-12-23T06:52:46.054172Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Resolução | 249 | 29 | 220 | 0 | 0 | 0 |
+| Resolução | 249 | 33 | 216 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -108,7 +108,7 @@ Gerado em 2026-12-23T06:29:45.330117Z. Schema 2.0.
 | cvm-resolucao-187-2023 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol187.docx: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187_Justificativa_DispensaAIR.pdf: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html |  |
 | cvm-resolucao-188-2023 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html |  |
 | cvm-resolucao-189-2023 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html |  |
-| cvm-resolucao-19-2021 | pendente | consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html |  |
+| cvm-resolucao-19-2021 | pendente | consolidada: tachado-nao-verificavel; publicação original: portao-fidelidade: pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html |  |
 | cvm-resolucao-190-2023 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol190.html |  |
 | cvm-resolucao-191-2023 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol191.html |  |
 | cvm-resolucao-192-2023 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol192.html |  |
@@ -119,7 +119,7 @@ Gerado em 2026-12-23T06:29:45.330117Z. Schema 2.0.
 | cvm-resolucao-197-2023 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html |  |
 | cvm-resolucao-198-2024 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html |  |
 | cvm-resolucao-199-2024 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html |  |
-| cvm-resolucao-2-2020 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html |  |
+| cvm-resolucao-2-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html | reguladores/cvm/resolucoes/2020/cvm-resolucao-2-2020.md |
 | cvm-resolucao-20-2021 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol020.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-20-2021.md |
 | cvm-resolucao-200-2024 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html |  |
 | cvm-resolucao-201-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol201.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-201-2024.md |
@@ -177,28 +177,28 @@ Gerado em 2026-12-23T06:29:45.330117Z. Schema 2.0.
 | cvm-resolucao-249-2026 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html | reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md |
 | cvm-resolucao-25-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol025.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-25-2021.md |
 | cvm-resolucao-26-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol026.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-26-2021.md |
-| cvm-resolucao-27-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol027.html |  |
+| cvm-resolucao-27-2021 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol027.html |  |
 | cvm-resolucao-28-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol028.html |  |
-| cvm-resolucao-29-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol029.html |  |
+| cvm-resolucao-29-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol029.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-29-2021.md |
 | cvm-resolucao-3-2020 | pendente | portao-fidelidade: device-format | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol003.html |  |
 | cvm-resolucao-30-2021 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol030.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-30-2021.md |
 | cvm-resolucao-31-2021 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol031.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-31-2021.md |
 | cvm-resolucao-32-2021 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol032.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-32-2021.md |
 | cvm-resolucao-33-2021 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol033.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol033.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol033.html |  |
 | cvm-resolucao-34-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol034.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-34-2021.md |
-| cvm-resolucao-35-2021 | pendente | consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol035.html |  |
+| cvm-resolucao-35-2021 | pendente | consolidada: tachado-nao-verificavel; publicação original: portao-fidelidade: device-format, pdf-anexo-no-paragrafo | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol035.html |  |
 | cvm-resolucao-36-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol036.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-36-2021.md |
 | cvm-resolucao-37-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol037.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-37-2021.md |
-| cvm-resolucao-38-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol038.html |  |
-| cvm-resolucao-39-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol039.html |  |
-| cvm-resolucao-4-2020 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol004.html |  |
+| cvm-resolucao-38-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol038.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-38-2021.md |
+| cvm-resolucao-39-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol039.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-39-2021.md |
+| cvm-resolucao-4-2020 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol004.html |  |
 | cvm-resolucao-40-2021 | pendente | portao-fidelidade: device-format | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol040.html |  |
-| cvm-resolucao-41-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol041.html |  |
+| cvm-resolucao-41-2021 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol041.html |  |
 | cvm-resolucao-42-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol042.html |  |
 | cvm-resolucao-43-2021 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol043.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-43-2021.md |
 | cvm-resolucao-44-2021 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol044.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-44-2021.md |
 | cvm-resolucao-45-2021 | pendente | consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol045.html |  |
-| cvm-resolucao-46-2021 | pendente | consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol046.html |  |
+| cvm-resolucao-46-2021 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol046.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-46-2021.md |
 | cvm-resolucao-47-2021 | pendente | consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol047.html |  |
 | cvm-resolucao-48-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol048.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-48-2021.md |
 | cvm-resolucao-49-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol049.html |  |
@@ -213,7 +213,7 @@ Gerado em 2026-12-23T06:29:45.330117Z. Schema 2.0.
 | cvm-resolucao-57-2021 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol057.html |  |
 | cvm-resolucao-58-2021 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol058.html |  |
 | cvm-resolucao-59-2021 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol059.html |  |
-| cvm-resolucao-6-2020 | pendente | consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol006.html |  |
+| cvm-resolucao-6-2020 | pendente | consolidada: tachado-nao-verificavel; publicação original: portao-fidelidade: heading-format | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol006.html |  |
 | cvm-resolucao-60-2021 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol060.html |  |
 | cvm-resolucao-61-2021 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol061.html |  |
 | cvm-resolucao-62-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol062.html |  |
@@ -246,7 +246,7 @@ Gerado em 2026-12-23T06:29:45.330117Z. Schema 2.0.
 | cvm-resolucao-87-2022 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol087.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol087.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol087.html |  |
 | cvm-resolucao-88-2022 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol088.html |  |
 | cvm-resolucao-89-2022 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol089.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol089.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol089.html |  |
-| cvm-resolucao-9-2020 | pendente | consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol009.html |  |
+| cvm-resolucao-9-2020 | pendente | consolidada: tachado-nao-verificavel | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol009.html | reguladores/cvm/resolucoes/2020/cvm-resolucao-9-2020.md |
 | cvm-resolucao-90-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol090.html |  |
 | cvm-resolucao-91-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol091.html |  |
 | cvm-resolucao-92-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol092.html |  |

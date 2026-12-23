@@ -22,7 +22,7 @@ sha256_fonte: "8d540375deae27f393b90fe6eb67b9b95e693ef6d37eb41cce507d3793c311c1"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: []
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol030.pdf", "sha256": "8d540375deae27f393b90fe6eb67b9b95e693ef6d37eb41cce507d3793c311c1", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol030.pdf", "sha256": "8d540375deae27f393b90fe6eb67b9b95e693ef6d37eb41cce507d3793c311c1", "formato": "pdf"}]
 ---
 # Resolução CVM 30
 
@@ -218,7 +218,9 @@ Assinado eletronicamente por
 
 MARCELO BARBOSA
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021
 
 Declaração da condição de Investidor Profissional
 
@@ -230,7 +232,9 @@ Declaro, sob as penas da lei, que possuo investimentos financeiros em valor supe
 
 Data e local,
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ [Inserir nome] ANEXO B À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ [Inserir nome]
+
+## ANEXO B À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021
 
 Declaração da condição de Investidor Qualificado
 

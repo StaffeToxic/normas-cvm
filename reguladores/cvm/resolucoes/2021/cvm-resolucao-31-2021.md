@@ -22,7 +22,7 @@ sha256_fonte: "7ed0428da68c004001a4f16a4c370008af34a5a5e74a1a40ae021d258de788db"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: []
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 31, DE 19 DE MAIO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol031.pdf", "sha256": "7ed0428da68c004001a4f16a4c370008af34a5a5e74a1a40ae021d258de788db", "formato": "pdf"}]
 ---
 # Resolução CVM 31
 
@@ -640,7 +640,9 @@ Assinado eletronicamente por
 
 MARCELO BARBOSA
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 31, DE 19 DE MAIO DE 2021
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 31, DE 19 DE MAIO DE 2021
 
 Pedido de Autorização para o Serviço de Depósito Centralizado de Valores Mobiliários
 

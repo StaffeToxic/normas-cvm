@@ -22,7 +22,7 @@ sha256_fonte: "27edaffb395be314cb417e8e36aecfa0f290ab6000bad5a64a96ab29b50d05a1"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: []
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 20, DE 25 DE FEVEREIRO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol020.pdf", "sha256": "27edaffb395be314cb417e8e36aecfa0f290ab6000bad5a64a96ab29b50d05a1", "formato": "pdf"}]
 ---
 # Resolução CVM 20
 
@@ -394,7 +394,11 @@ II – a Deliberação CVM nº 633, de 6 de julho de 2010.
 
 Assinado eletronicamente por
 
-Marcelo Barbosa Presidente ANEXO A À RESOLUÇÃO CVM Nº 20, DE 25 DE FEVEREIRO DE 2021
+Marcelo Barbosa
+
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 20, DE 25 DE FEVEREIRO DE 2021
 
 Exames para a comprovação de qualificação técnica no processo de credenciamento de analistas de valores mobiliários.
 

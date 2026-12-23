@@ -22,7 +22,7 @@ sha256_fonte: "76c5ce3e7f3e4fa70dfb2638604d0acae4e8ec2400a32e50846abc6786df72a4"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: []
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 32, DE 19 DE MAIO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol032.pdf", "sha256": "76c5ce3e7f3e4fa70dfb2638604d0acae4e8ec2400a32e50846abc6786df72a4", "formato": "pdf"}]
 ---
 # Resolução CVM 32
 
@@ -346,7 +346,9 @@ Assinado eletronicamente por
 
 MARCELO BARBOSA
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 32, DE 19 DE MAIO DE 2021
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 32, DE 19 DE MAIO DE 2021
 
 Pedido de Autorização para o Serviço de Custódia de Valores Mobiliários
 
