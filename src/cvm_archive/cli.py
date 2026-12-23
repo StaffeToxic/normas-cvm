@@ -400,6 +400,27 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     return record, files
 
 
+def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: Path) -> bool:
+    """Tell whether today's converter gives another result for the same PDF bytes."""
+    if not old:
+        return False
+    # Records left by releases that could not convert PDF.
+    if "pdf-conversor-pendente" in str(old["motivo"]):
+        return True
+    for name in old["arquivos"]:
+        fields, body = parse_document(safe_target(root, name).read_bytes())
+        if fields["formato_fonte"] == "pdf" and fields["fonte"] in fetched:
+            conversion = convert_pdf(fetched[fields["fonte"]].bytes, fields["fonte"])
+            if conversion.markdown.strip() != body.strip():
+                return True
+    waiting = [reason for reason in ("tabela-nao-reproduzida", "imagem-nao-verificada", "ocr-pendente") if reason in str(old["motivo"])]
+    if waiting:
+        for url in old["sha256_fontes"]:
+            if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
+                return convert_pdf(fetched[url].bytes, url).pending_reason not in waiting
+    return False
+
+
 def _collect(args, client, stamp: str) -> dict:
     root = Path(args.output)
     catalog_path = safe_target(root, CATALOG_PATH)
@@ -483,14 +504,14 @@ def _collect(args, client, stamp: str) -> dict:
                     if exc.status not in (404, 410):
                         raise
                     unchanged = False
-        needs_reconciliation = old and (old["estado"] == "divergente" or str(old["motivo"]).startswith("reconciliacao-de-metadados")
-                                        # Records left by releases that could not convert PDF.
-                                        or "pdf-conversor-pendente" in str(old["motivo"]))
+        needs_reconciliation = old and (old["estado"] == "divergente" or str(old["motivo"]).startswith("reconciliacao-de-metadados"))
+        if unchanged and not needs_reconciliation:
+            needs_reconciliation = _pdf_needs_conversion(old, fetched, root)
         if unchanged and not args.document and not needs_reconciliation:
             handled_urls.update(url for url, record in old_records.items() if record is old)
             continue
         # A normal unchanged published document is not reconverted, including document mode.
-        if unchanged and old["estado"] == "publicado":
+        if unchanged and old["estado"] == "publicado" and not needs_reconciliation:
             handled_urls.update(url for url, record in old_records.items() if record is old)
             continue
         findings = [finding for finding in findings if entry.url not in finding["evidencias"]

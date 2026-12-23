@@ -100,6 +100,11 @@ class PdfGateTests(unittest.TestCase):
         pages = {mode: [texts[0] + "o\n", *texts[1:]] for mode, texts in self.pages.items()}
         self.assertIn("pdf-sobrescrito-isolado", self.check(self.good, pages))
 
+    def test_annex_title_inside_a_paragraph(self):
+        self.assertIn("\n\n## ANEXO A\n\n", self.good.markdown)
+        glued = self.good.markdown.replace("\n\n## ANEXO A\n\n", " ANEXO A\n\n")
+        self.assertIn("pdf-anexo-no-paragrafo", self.check(dataclasses.replace(self.good, markdown=glued)))
+
     def test_document_that_does_not_start_with_the_act_title(self):
         pages = {mode: ["Justificativa de dispensa\n" + texts[0], *texts[1:]] for mode, texts in self.pages.items()}
         self.assertIn("pdf-inicio-inesperado", self.check(self.good, pages))

@@ -15,7 +15,7 @@ import os
 import unittest
 from unittest.mock import patch
 
-from cvm_archive.convert.pdf import convert_pdf, find_pdftotext
+from cvm_archive.convert.pdf import _has_complex_table, convert_pdf, find_pdftotext
 from cvm_archive.gates.fidelity import _markdown_parts, _tokens, read_html_text
 from cvm_archive.normalize.text import (
     clean_page_zones,
@@ -270,6 +270,22 @@ class PageFurnitureTests(unittest.TestCase):
     def test_reference_at_the_start_of_a_line_does_not_open_a_paragraph(self):
         page = "Art. 1º Aplica-se o disposto nos arts. 2º e\n3º, na forma do\n§ 2º do art. 4º."
         self.assertEqual(len(reconstruct_pdf_paragraphs([page])), 1)
+
+    def test_annex_after_a_page_break_opens_a_block(self):
+        pages = ["RESOLUÇÃO CVM Nº 20, DE 1º DE JANEIRO DE 2021\nArt. 1º Vale em 2021.\nAssinado eletronicamente por\nMarcelo Barbosa\nPresidente",
+                 "ANEXO A À RESOLUÇÃO CVM Nº 20, DE 1º DE JANEIRO DE 2021\nDispõe sobre."]
+        self.assertEqual(reconstruct_pdf_paragraphs(pages)[1:6],
+                         ["Art. 1º Vale em 2021.", "Assinado eletronicamente por", "Marcelo Barbosa", "Presidente",
+                          "ANEXO A À RESOLUÇÃO CVM Nº 20, DE 1º DE JANEIRO DE 2021 Dispõe sobre."])
+
+    def test_justified_summary_is_not_a_table_but_the_same_gap_later_is(self):
+        head = "RESOLUÇÃO CVM Nº 1, DE 1º DE JANEIRO DE 2021\n"
+        gap = "Dispõe    sobre    a    emissão\n"
+        clause = "O PRESIDENTE DA COMISSÃO torna público\n"
+        self.assertFalse(_has_complex_table([head + gap + clause]))
+        self.assertTrue(_has_complex_table([head + clause + gap]))
+        self.assertTrue(_has_complex_table([head + gap]))
+        self.assertTrue(_has_complex_table([head + clause, gap]))
 
     def test_masked_digits_survive_markdown(self):
         text = "Fulano, CPF nº ***.976.807-**, foi_intimado."
