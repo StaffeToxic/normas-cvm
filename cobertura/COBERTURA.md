@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-23T00:12:46.634066Z. Schema 2.0.
+Gerado em 2026-12-23T00:34:23.738026Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -11,11 +11,61 @@ Gerado em 2026-12-23T00:12:46.634066Z. Schema 2.0.
 | cvm-resolucao-1-2020 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html |  |
 | cvm-resolucao-10-2020 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol010.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol010.doc: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol010.html |  |
 | cvm-resolucao-100-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol100.html |  |
+| cvm-resolucao-101-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol101.html |  |
+| cvm-resolucao-102-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol102.html |  |
+| cvm-resolucao-103-2022 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol103.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol103.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol103.html |  |
+| cvm-resolucao-104-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol104.html |  |
+| cvm-resolucao-105-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol105.html |  |
+| cvm-resolucao-106-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol106.html |  |
+| cvm-resolucao-107-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol107.html |  |
+| cvm-resolucao-108-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol108.html |  |
+| cvm-resolucao-109-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol109.html |  |
 | cvm-resolucao-11-2020 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol011.html |  |
+| cvm-resolucao-110-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol110.html |  |
+| cvm-resolucao-111-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html |  |
+| cvm-resolucao-112-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html |  |
+| cvm-resolucao-113-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol113.html |  |
+| cvm-resolucao-114-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol114.html |  |
+| cvm-resolucao-115-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol115.html |  |
+| cvm-resolucao-116-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol116.html |  |
+| cvm-resolucao-117-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html |  |
+| cvm-resolucao-118-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol118.html |  |
+| cvm-resolucao-119-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol119.html |  |
 | cvm-resolucao-12-2020 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol012.html |  |
+| cvm-resolucao-120-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol120.html |  |
+| cvm-resolucao-121-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html |  |
+| cvm-resolucao-122-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol122.html |  |
+| cvm-resolucao-123-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol123.html |  |
+| cvm-resolucao-124-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol124.html |  |
+| cvm-resolucao-125-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol125.html |  |
+| cvm-resolucao-126-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html |  |
+| cvm-resolucao-127-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol127.html |  |
+| cvm-resolucao-128-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol128.html |  |
+| cvm-resolucao-129-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol129.html |  |
 | cvm-resolucao-13-2020 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol013.html |  |
+| cvm-resolucao-130-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol130.html |  |
+| cvm-resolucao-131-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol131.html |  |
+| cvm-resolucao-132-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol132.html |  |
+| cvm-resolucao-133-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol133.html |  |
+| cvm-resolucao-134-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol134.html |  |
+| cvm-resolucao-135-2022 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol135.html |  |
+| cvm-resolucao-136-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol136.html |  |
+| cvm-resolucao-137-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol137.html |  |
+| cvm-resolucao-138-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol138.html |  |
+| cvm-resolucao-139-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol139.html |  |
 | cvm-resolucao-14-2020 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol014.html |  |
+| cvm-resolucao-140-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol140.html |  |
+| cvm-resolucao-141-2022 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol141.html |  |
+| cvm-resolucao-142-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol142.html |  |
+| cvm-resolucao-143-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol143.html |  |
+| cvm-resolucao-144-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol144.html |  |
+| cvm-resolucao-145-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol145.html |  |
+| cvm-resolucao-146-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol146.html |  |
+| cvm-resolucao-147-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol147.html |  |
+| cvm-resolucao-148-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol148.html |  |
+| cvm-resolucao-149-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol149.html |  |
 | cvm-resolucao-15-2021 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol015.html |  |
+| cvm-resolucao-150-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol150.html |  |
 | cvm-resolucao-16-2021 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol016.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol016.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol016.html |  |
 | cvm-resolucao-17-2021 | pendente | consolidada: pdf-conversor-pendente; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol017.html |  |
 | cvm-resolucao-175-2022 | pendente | consolidada: anexo-revisao-manual; publicação original: pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html |  |
@@ -110,56 +160,6 @@ Gerado em 2026-12-23T00:12:46.634066Z. Schema 2.0.
 | cvm-resolucao-97-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol097.html |  |
 | cvm-resolucao-98-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol098.html |  |
 | cvm-resolucao-99-2022 | pendente | pdf-conversor-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol099.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol101.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol102.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol103.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol104.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol105.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol106.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol107.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol108.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol109.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol110.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol113.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol114.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol115.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol116.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol118.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol119.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol120.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol122.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol123.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol124.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol125.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol127.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol128.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol129.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol130.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol131.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol132.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol133.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol134.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol135.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol136.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol137.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol138.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol139.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol140.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol141.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol142.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol143.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol144.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol145.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol146.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol147.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol148.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol149.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol150.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol151.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol152.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol153.html |  |
@@ -273,11 +273,61 @@ Nenhuma divergência registrada neste relatório.
 | cvm-resolucao-1-2020 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html : 47a3cbaea19a188eb8eac31efc66abdd8643357643de217581442a19169e54eb |
 | cvm-resolucao-10-2020 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol010.html : 5f23bde6db8282159e1bbe4bbea0c1663eee6cd94515d454e6cf3fbfc9468287 |
 | cvm-resolucao-100-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol100.html : e967fa0284ac14455fbeaf47649b3353a09239c1b6e3c0450b1bcb6e68c6569e |
+| cvm-resolucao-101-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol101.html : 079a4c0cfc86617c4509c55d4ba3e1b9de9df7c4c719070852dcbce4a1f513a5 |
+| cvm-resolucao-102-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol102.html : 81b2f8ccf885aae499b335d015982f31bed1d8daaeee24142926ccdc2a564ee4 |
+| cvm-resolucao-103-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol103.html : 7c17db60267b32ed063c7b75e1a4d7b8904e40f5d1b4bc5ca24a18f88c1c7c1b |
+| cvm-resolucao-104-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol104.html : 939d8b9216ed94fba47d607b8465e24cc6b2a734b5bd2ce33349988bdd50d807 |
+| cvm-resolucao-105-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol105.html : 48361479bfaa5336ca7cd6aeb0e753a4fc8925707cf5df17d71c8fad4790cd0d |
+| cvm-resolucao-106-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol106.html : 68bc859730addca4414dd35c7924d19a32cb47b449b8ebcb7d718e8ea50903d0 |
+| cvm-resolucao-107-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol107.html : 379419d11e59b7f669da3483602711475b9c9660f938c8376a47b2d99e6deeca |
+| cvm-resolucao-108-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol108.html : ad2e7f750bc16b607196e814357bc2a1096327b7c704cf20239ddbed299853e1 |
+| cvm-resolucao-109-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol109.html : 48eab1b3c8d928b0fce5752c83e6b4f2d735efa8bc8afbdd8591cf6168fab91f |
 | cvm-resolucao-11-2020 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol011.html : 4218ba6af0fea0eddd7145558914ffc9e70958ec1347fe69d4d0e2b7209a7a0d |
+| cvm-resolucao-110-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol110.html : baeef95a3cdb7666f971a7344bb1adf19f7a73b177e2d39658604419608294a4 |
+| cvm-resolucao-111-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html : 02e390e7b5eea9bebfdc710c871c50d04f0744531c02a3e766e2e3078f8b691e |
+| cvm-resolucao-112-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html : fd17145163e25a5931cc8d02838c8de7c94c80ec7559267b047b9e0425f88458 |
+| cvm-resolucao-113-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol113.html : 8a63163d6eada12f1e2957d9bc49578edd0fda2bcd471ed321921e78dd985cc5 |
+| cvm-resolucao-114-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol114.html : aa88b2153a5e2e868549549e4edbb356cf6c07a20ab45893a395ce1e9d5709ea |
+| cvm-resolucao-115-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol115.html : 95a8a26ac17c6aa038dcde87adb39b76c2c6670644e2120353ef402c50c1965f |
+| cvm-resolucao-116-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol116.html : 9e519a322680ec214d034271e0475c453762fd3336ccf94dd306f08b4bc4563e |
+| cvm-resolucao-117-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html : 8726d8dfb49700b0007637bd8136a045b4cb215690f4ac5228c864888850723f |
+| cvm-resolucao-118-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol118.html : aebc48db30d72b7c8baff02f71c1894bfc4af9f0c5459b5b3bf2bb1e6001946a |
+| cvm-resolucao-119-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol119.html : 59683a59a3f82234dc2a6836409928e80bf9bd249cae1e7309eaa5a9c77646a1 |
 | cvm-resolucao-12-2020 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol012.html : a32dd4cea4439d0445ba8c89968188fc9516824bdc4b1211dd7086bc8b47a485 |
+| cvm-resolucao-120-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol120.html : 6e48dce121444a7546fd69d303079b327b7e7be4f24fcf5b55a469cbe103ce27 |
+| cvm-resolucao-121-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html : 32dfb589f0c1892dc42905bcb86e142df9d2406ac2a99bb68c9ee89b467855bb |
+| cvm-resolucao-122-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol122.html : dca03966d67030da9f4509ef522928c397520435c1181bc484014c35745fb694 |
+| cvm-resolucao-123-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol123.html : af890c596536f22651cd83ebea625a7094c94cb2cf4d1ad83b70bbba323bd280 |
+| cvm-resolucao-124-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol124.html : e5d2603df08be9f1c06a4f3ff7537d7a5a6ee2dee8437e4f07114065858eb2b6 |
+| cvm-resolucao-125-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol125.html : e56768d918300ea5105d1a51d63daa5b18d7373c0cc95d4233dda97a5261f9d3 |
+| cvm-resolucao-126-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html : ee1dbd870ca85057c86dbc2a38fd2c9808d47d5fd1c1eba0a13e93628f8ba843 |
+| cvm-resolucao-127-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol127.html : e4fe12a5223a5725d52a6c3122a65e36538cf1808948620d760cc3bf319cf237 |
+| cvm-resolucao-128-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol128.html : 8b32a5b8de2f013d2f45443445fd02e762a392779b06db29092514be2194d14d |
+| cvm-resolucao-129-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol129.html : 7ed45e8e09b4d22db2f72f967116988ba32e0f71d7d2f247d61a39fb408e4218 |
 | cvm-resolucao-13-2020 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol013.html : 4d536a7818731cb68966bb380e5436bec3dfbdd714177d5bef414979b7032c1b |
+| cvm-resolucao-130-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol130.html : 75a50b73f9ace6615d7e68e2df584ac0aacf8701422d9e78bf527b355967fd63 |
+| cvm-resolucao-131-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol131.html : 5d4661c56e7f670c26ac78ee7c68b330beb68d666e31b1c5893088fae6d8f431 |
+| cvm-resolucao-132-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol132.html : 9899625857804c9d0cfb6e2dd9db4eb82a0336093ccd05c04a7e86b8d1270252 |
+| cvm-resolucao-133-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol133.html : 75a94c145e4b8b9c3b13b2bfd2d139c4c9cbc5424085da74d907773cacf05694 |
+| cvm-resolucao-134-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol134.html : 6054029263ec398540deb01eef5903b796935c52f2129af41613d68838701d52 |
+| cvm-resolucao-135-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol135.html : afc0c250e354eaf45a5fbc48d6ac52eac1572505ed57a0e9efa466d4bd8e4bff |
+| cvm-resolucao-136-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol136.html : 8df725351a87f795d6898a30518871b080577bfe7d21be113508c088d1db0fe1 |
+| cvm-resolucao-137-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol137.html : 08530b1f5b524d40d050897687075a26cd4d361032ff0e71ff16146f78fa5761 |
+| cvm-resolucao-138-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol138.html : ccbed743e55084864a013960b1e04ccdf1e64ec8b46d5047891f5e2d977a41ab |
+| cvm-resolucao-139-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol139.html : aec7fabd5d21fa0caedc862d8a4464c1ee2dddb9ee6c4011a1555ed2551bb17e |
 | cvm-resolucao-14-2020 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol014.html : c5ca8f18876b79d06657cc3f8ae0558b3f8dd7ce0872601a66d3310789e9014c |
+| cvm-resolucao-140-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol140.html : bbc63b78031ab3f4000bc8cefd843ae08fa3607548e5e8be7dad8f0daa07b854 |
+| cvm-resolucao-141-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol141.html : d7cef992bf0c56f7e7478623e822800042ddc11ad6235e8d0e1b18f3136275f8 |
+| cvm-resolucao-142-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol142.html : 3feacdf107a6762e02ce858abaca00f0e50b0a6f0f74bbb03ba9833656b427f7 |
+| cvm-resolucao-143-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol143.html : 4e3a7756dfcc2fa19a1c6693baf386cc2e3f7e1db84b699859b2d93e5b80e7de |
+| cvm-resolucao-144-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol144.html : e1f84e72b09f43d0a4570de09dc6150b7f225f72308139f0ae2dc4b6e756d422 |
+| cvm-resolucao-145-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol145.html : fb07e9f097b8d1efb2b5594485085484804f2d90df6cd10572a9d0c419aa9af0 |
+| cvm-resolucao-146-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol146.html : 9ddc7782dd20bfccaba38bd84db2bf9dda07498cb32ca5b096756656e6340fbe |
+| cvm-resolucao-147-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol147.html : e4d5cc4bc43dd481c3b40e19d7fe851fd75e6b3778445b32853d0c4a3af1e5a9 |
+| cvm-resolucao-148-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol148.html : b0f5576571aeeb9da29a5ff430ad4028f688b8c31e67685617bac4f0557724b2 |
+| cvm-resolucao-149-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol149.html : e675c8e6f96270a448d748bdf23c81966d0c1fe16f22e32e9b348df63c1566d5 |
 | cvm-resolucao-15-2021 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol015.html : 36c5e0981e03613e6360825a61d76ba30175af6d26982080f3d228fa4c661c51 |
+| cvm-resolucao-150-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol150.html : 9479a077b316a533428e01ed0ac186ec4aa17a14e1b89e0e58af1f5c8913899b |
 | cvm-resolucao-16-2021 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol016.html : c6ceec898cb79aa7f1e27ebc5a90e88245163fa520afe125c374952cf815d15e |
 | cvm-resolucao-17-2021 | 2026-12-22 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol017.html : 0ce27c653c2be89c7db0fc7dcd337057613cf22d3be6bb65afe983bda67544b5 |
 | cvm-resolucao-175-2022 | 2026-10-30 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html : 551f4059dc6369c239a3668d78bf571fd22beaee6690ef6e0f2b56a8e4f95e29 |
@@ -372,56 +422,6 @@ Nenhuma divergência registrada neste relatório.
 | cvm-resolucao-97-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol097.html : 07d6932bc2fada8b2a559aa035c831f43331558001422a4a00a0fd3db3301fd5 |
 | cvm-resolucao-98-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol098.html : 1260c214884a3d4ae36adc3d8061eec93db078e7abd35406b4a231d3b9cbfde6 |
 | cvm-resolucao-99-2022 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol099.html : f81095febf1056c79ce0bb81b69d23cdafd2b24ecca6068f470d00e3a263f7f1 |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol101.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol102.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol103.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol104.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol105.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol106.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol107.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol108.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol109.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol110.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol113.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol114.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol115.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol116.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol118.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol119.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol120.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol122.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol123.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol124.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol125.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol127.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol128.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol129.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol130.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol131.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol132.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol133.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol134.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol135.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol136.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol137.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol138.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol139.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol140.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol141.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol142.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol143.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol144.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol145.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol146.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol147.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol148.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol149.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/resolucoes/resol150.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol151.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol152.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol153.html | não consultado |  |  |
