@@ -12,7 +12,7 @@
 
 ## Problema
 
-Nos lotes 0 e 1, 95 das 100 resoluções examinadas têm a publicação original apenas em PDF. O conversor existe desde T010, mas a CLI não o chama. Ligá-lo como está não resolve, porque a medição em arquivos oficiais mostrou quatro defeitos ([research.md](research.md)):
+Nos lotes 0 e 1, 94 das 100 resoluções examinadas têm a publicação original apenas em PDF; as outras 6 são republicações. O conversor existe desde T010, mas a CLI não o chama. Ligá-lo como está não resolve, porque a medição em arquivos oficiais mostrou quatro defeitos ([research.md](research.md)):
 
 1. O cabeçalho corrido com o título do ato entra no meio do texto.
 2. O portão de fidelidade compara o conversor com a própria saída, então não percebe texto perdido ou intruso.
