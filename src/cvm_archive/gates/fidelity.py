@@ -193,9 +193,10 @@ def _markdown_parts(markdown: str):
         i += 1
     text = "\n".join(output)
     text = _LINK.sub(lambda m: f'<a href="{escape(m[2], quote=True)}">{m[1]}</a>', text)
-    text = re.sub(r"~~([^\n]+?)~~", r"<del>\1</del>", text)
+    text = re.sub(r"(?<!\\)~~([^\n]+?)(?<!\\)~~", r"<del>\1</del>", text)
     for marker in (r"\*\*", r"\*", "_"):
-        text = re.sub(marker + r"([^\n]+?)" + marker, r"\1", text)
+        # An escaped marker is literal text, not emphasis.
+        text = re.sub(r"(?<!\\)" + marker + r"([^\n]+?)(?<!\\)" + marker, r"\1", text)
     text = re.sub(r"\\([\\`*{}_\[\]()#+.!|>~-])", r"\1", text)
     reader = _read_html(text)
     return reader.text, reader.tables, reader.links, reader.strikes, reader.errors

@@ -9,7 +9,7 @@ Corrigir o conversor, criar um portão que relê o PDF por conta própria e só 
 ## Technical Context
 
 **Language/Version**: Python 3.12, biblioteca padrão
-**Dependencies**: Poppler (`pdftotext`, `pdfimages`), já instalado no runner
+**Dependencies**: Poppler (`pdftotext`, `pdftohtml`), já instalado no runner
 **Testing**: `unittest`, com PDFs oficiais versionados e corrupções propositais
 **Constraints**: sem dependência nova; sem rede nos testes; intervalo mínimo de 5 s na coleta
 
@@ -32,15 +32,16 @@ Corrigir o conversor, criar um portão que relê o PDF por conta própria e só 
 @dataclass(frozen=True, slots=True)
 class Edit:
     page: int   # 1-based
-    kind: str   # "running-header" | "running-footer" | "page-number" | "hyphen-join"
-    text: str   # exact source line; for a join, the two fragments separated by "\n"
+    kind: str   # "letterhead" | "running-title" | "page-number"
+    text: str   # the source line, with runs of spaces collapsed
 ```
 
 `Conversion` recebe `edits: tuple[Edit, ...] = ()`. Conversores existentes não mudam.
 
 ### Conversor (`convert/pdf.py`, `normalize/text.py`)
 
-- `source_text` passa a ser o texto de `-layout` com as linhas do registro removidas, antes de juntar parágrafos.
+- Só saem linhas reconhecidas: papel timbrado da CVM, título repetido no topo e número de página. Linha repetida desconhecida fica no texto, e o portão recusa.
+- Nenhum hífen é removido (R-7).
 - Página sem texto: `ocr-pendente` para o documento inteiro.
 - Título do ato: conforme R-2. O corpo não recebe título `#`; `render_document` já o escreve.
 - Tabela suspeita: `tabela-nao-reproduzida`. Imagem não identificada: `imagem-nao-verificada`.
@@ -52,9 +53,12 @@ class Edit:
 
 1. Extrai `-layout` e `-raw`; conjuntos diferentes de caracteres não brancos: `pdf-extracao-divergente`.
 2. Página sem texto: `pdf-pagina-sem-texto`.
-3. Cada edição precisa existir literalmente na página indicada. Cabeçalho e rodapé exigem zona correta e repetição em mais da metade das páginas; número de página exige linha isolada no rodapé; junção exige hífen no fim da linha. Caso contrário: `pdf-edicao-nao-justificada`.
-4. Sequência de caracteres não brancos de `-layout`, com as edições aplicadas, igual à do Markdown sem marcação. Diferença: `pdf-sequencia`.
-5. Fora das junções registradas, as palavras coincidem com as de `-layout`: `pdf-palavras`.
+3. Cada edição precisa ser a linha da borda da página indicada e atender ao tipo: texto do papel timbrado, título igual ao da página 1 (nunca na própria página 1) ou número da página. Caso contrário: `pdf-edicao-nao-justificada`.
+4. Palavras e pontuação de `-layout`, sem as edições, iguais e na mesma ordem do Markdown sem marcação: `pdf-sequencia`. Cobre também palavra colada ou partida.
+5. Mesma ordem de caracteres entre `-layout` e `-raw`, página a página: `pdf-ordem-divergente`.
+6. Linha igual no topo ou no fim de mais da metade das páginas: `pdf-cabecalho-no-corpo`.
+7. Linha só com ordinal ou número solto: `pdf-sobrescrito-isolado`.
+8. Primeira linha que não seja o título do ato: `pdf-inicio-inesperado`.
 
 `render_document` chama o portão quando `formato_fonte == "pdf"` e também confere os anexos incorporados. `check_fidelity` e `check_identity` continuam ativos.
 

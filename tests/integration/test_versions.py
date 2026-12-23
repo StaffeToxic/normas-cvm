@@ -1,10 +1,12 @@
 """Version uncertainty belongs to the artifact, not to every version of an act."""
 
 import json
+import re
 import hashlib
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import urljoin
 
 from cvm_archive.sources.document import parse_document_page
 from cvm_archive.gates.metadata import confirmed_id
@@ -88,6 +90,10 @@ class VersionTests(unittest.TestCase):
                 rows.append({"url": url, "title": f"Resolução CVM {number}", "category": "resolucoes", "number": str(number), "date": None})
             catalog["registros"] = rows
             path.write_text(json.dumps(catalog), encoding="utf-8")
+            unreadable = (root.parent / "pdf/sem-texto.pdf").read_bytes()
+            for page in list(client.replies.values()):
+                for link in re.findall(rb'href="([^"]+\.pdf)"', page):
+                    client.replies.setdefault(urljoin("https://conteudo.cvm.gov.br/legislacao/resolucoes/", link.decode()), unreadable)
             code, result, error = command(["collect", "--category", "resolucoes", "--output", str(output)], client)
             self.assertEqual((code, error), (0, ""))
             self.assertEqual((result["publicados"], result["pendentes"]), (0, 3))

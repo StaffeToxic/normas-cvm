@@ -16,6 +16,8 @@ import re
 import unicodedata
 from enum import Enum
 
+from cvm_archive.models import Edit
+
 __all__ = [
     "BlockKind",
     "LEXICAL_HYPHEN_PREFIXES",
@@ -32,6 +34,7 @@ __all__ = [
     "normalize_heading",
     "normalize_paragraph",
     "reconstruct_pdf_paragraphs",
+    "strip_page_furniture",
 ]
 
 
@@ -96,7 +99,6 @@ LEXICAL_HYPHEN_PREFIXES: frozenset[str] = frozenset(
         "ultra",
     }
 )
-
 _WHITESPACE_RE = re.compile(r"\s+")
 _NON_BREAKING_SPACE = "\u00a0"
 
@@ -107,8 +109,8 @@ _UNIQUE_PARAGRAPH_MARKER_RE = re.compile(
 )
 _DEVICE_MARKER_RE = re.compile(
     r"^(?:"
-    r"Art\.\s*(?:\d+[º°]?|[IVXLCDM]+)\.?"
-    r"|§\s*(?:\d+[º°]?)?\.?"
+    r"Art\.\s*(?:\d+(?:[º°]|o\b)?(?:-[A-Z]\b)?|[IVXLCDM]+)\.?"
+    r"|§\s*(?:\d+(?:[º°]|o\b)?(?:-[A-Z]\b)?)?\.?"
     r"|Par[áa]grafo\s+[úu]nico[.:]?"
     r")"
 )
@@ -279,16 +281,29 @@ _PAGE_NUMBER_RE = re.compile(
 
 _PDF_BLOCK_START_RE = re.compile(
     r"^(?:"
-    r"Art\.\s*(?:\d+[º°]?|[IVXLCDM]+)\.?"
-    r"|§\s*(?:\d+[º°]?)?\.?"
-    r"|Par[áa]grafo\s+[úu]nico[.:]?"
-    r"|(?:[IVXLCDM]+)\s*[-–—]\s"
+    r"Art\.\s*\d"
+    r"|§\s*\d"
+    r"|Par[áa]grafo\s+[úu]nico\b"
+    r"|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]\s"
     r"|[a-z]\)\s"
-    r"|T[ÍI]TULO\b|CAP[ÍI]TULO\b|SE[ÇC][ÃA]O\b|SUBSE[ÇC][ÃA]O\b|LIVRO\b|ANEXO\b"
-    r"|PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O\b|RESOLU[ÇC][ÃA]O\b|INSTRU[ÇC][ÃA]O\b|DELIBERA[ÇC][ÃA]O\b"
+    r"|(?:T[ÍI]TULO|T[íi]tulo|CAP[ÍI]TULO|Cap[íi]tulo|SE[ÇC][ÃA]O|Se[çc][ãa]o"
+    r"|SUBSE[ÇC][ÃA]O|Subse[çc][ãa]o|ANEXO|Anexo)\s+(?:[IVXLCDM\d]|[A-Z]\b)"
     r"|\d+\.\s+[A-ZÀ-Ú]"
-    r"|\d+\s+[A-ZÀ-Ú“\"][a-zà-ú]"
-    r")",
+    r")"
+)
+
+#: A line ending like this closes a device, so the next marker opens another.
+_SENTENCE_END_RE = re.compile(r"(?:[.:;!?”\"’)…]|[;,]\s*(?:e|ou|e/ou))$")
+
+#: Institutional letterhead used in CVM files; matched only at the top of a page.
+_LETTERHEAD_RE = re.compile(
+    r"^(?:COMISS[ÃA]O DE VALORES MOBILI[ÁA]RIOS"
+    r"|Rua Sete de Setembro, 111\b.*"
+    r"|Rua Cincinato Braga, 340\b.*"
+    r"|SCN Q\. ?02\b.*"
+    r"|2030/2031"
+    r"|Tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br"
+    r"|(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?)$",
     re.IGNORECASE,
 )
 
@@ -369,103 +384,140 @@ def clean_page_zones(pages: list[str]) -> list[str]:
 
 
 def join_pdf_lines(lines: list[str]) -> str:
-    """Join physical lines of a paragraph, preserving soft hyphens, lexical hyphens and URLs."""
-    if not lines:
-        return ""
-    result: list[str] = []
+    """Join the physical lines of a paragraph without ever dropping a hyphen.
+
+    CVM files break lines at lexical hyphens (``incorporá-lo``), so removing one
+    would change the legal text. A URL broken at a slash is not rejoined.
+    """
+    result = ""
     for line in lines:
         stripped = line.strip()
         if not stripped:
             continue
-        if not result:
-            result.append(stripped)
-            continue
-        prev = result[-1]
-        if (
-            ("http://" in prev or "https://" in prev)
-            and prev.endswith("-")
-            and not stripped.startswith("http")
-            and " " not in stripped.split("/")[0]
-        ):
-            result[-1] = prev + stripped
-        elif prev.endswith("-") and stripped[:1].islower():
-            fragment = prev[:-1]
-            word = fragment.rsplit(" ", 1)[-1]
-            if word.lower() in LEXICAL_HYPHEN_PREFIXES:
-                result[-1] = prev + stripped
-            elif word.isalpha():
-                result[-1] = prev[:-1] + stripped
+        glue = "" if not result or re.search(r"\w-$", result) else " "
+        result += glue + stripped
+    return result
+
+
+def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]:
+    """Remove letterheads, running titles and page numbers, reporting each line.
+
+    The act title is kept on the first page. Anything not recognized stays in
+    the text, where the publication gate can refuse it.
+    """
+    title = None
+    cleaned: list[str] = []
+    edits: list[Edit] = []
+    for number, page in enumerate(pages, 1):
+        lines = page.split("\n")
+        start = 0
+        for index, line in enumerate(lines):
+            collapsed = collapse_whitespace(line)
+            if not collapsed:
+                continue
+            if _LETTERHEAD_RE.match(collapsed):
+                kind = "letterhead"
+            elif number > 1 and title is not None and _compact(collapsed) in (title, f"{title}{number}"):
+                kind = "running-title"
+            elif number > 1 and collapsed == str(number):
+                kind = "page-number"
             else:
-                result[-1] = prev + " " + stripped
-        else:
-            result[-1] = prev + " " + stripped
-    return result[0] if result else ""
+                if number == 1 and _ACT_TITLE_RE.match(collapsed):
+                    title = _compact(collapsed)
+                break
+            edits.append(Edit(number, kind, collapsed))
+            start = index + 1
+        end = len(lines)
+        while end > start and not lines[end - 1].strip():
+            end -= 1
+        if end > start:
+            last = collapse_whitespace(lines[end - 1])
+            if re.fullmatch(rf"(?:P[áa]gina\s+)?{number}(?:\s*(?:/|de)\s*{len(pages)})?", last, re.I):
+                edits.append(Edit(number, "page-number", last))
+                end -= 1
+        cleaned.append("\n".join(lines[start:end]))
+    return cleaned, tuple(edits)
+
+
+def _compact(text: str) -> str:
+    return "".join(text.split())
+
+
+def _starts_block(line: str, current: list[str]) -> bool:
+    """Tell a new device from a reference that merely begins a physical line."""
+    previous = current[-1]
+    if re.fullmatch(r"Assinado (?:eletronicamente|digitalmente) por", previous):
+        return True
+    if previous.isupper() and re.match(r"(?:Presidente|Diretora?|Superintendente)\b", line) and len(line) < 60:
+        return True
+    if not _PDF_BLOCK_START_RE.match(line):
+        return False
+    if line.isupper() and heading_level(line) is not None:
+        return True
+    return bool(
+        _SENTENCE_END_RE.search(previous)
+        or heading_level(join_pdf_lines(current)) is not None
+        or (line.startswith("Art.") and not previous.endswith(","))
+    )
 
 
 def reconstruct_pdf_paragraphs(pages: list[str]) -> list[str]:
     """Reconstruct legal paragraphs from cleaned PDF pages."""
-    raw_lines: list[str] = []
-    for p in pages:
-        raw_lines.extend(p.split("\n"))
-        raw_lines.append("")
-
     paragraphs: list[str] = []
-    current_lines: list[str] = []
+    current: list[str] = []
 
-    for ln in raw_lines:
-        stripped = ln.strip()
-        if not stripped:
-            if current_lines:
-                para = join_pdf_lines(current_lines)
-                if para:
-                    paragraphs.append(para)
-                current_lines = []
-            continue
+    def flush() -> None:
+        if current:
+            paragraphs.append(join_pdf_lines(current))
+            current.clear()
 
-        if current_lines and _PDF_BLOCK_START_RE.match(stripped):
-            para = join_pdf_lines(current_lines)
-            if para:
-                paragraphs.append(para)
-            current_lines = []
-
-        current_lines.append(stripped)
-
-    if current_lines:
-        para = join_pdf_lines(current_lines)
-        if para:
-            paragraphs.append(para)
-
+    for page in pages:
+        # A page break alone does not end a sentence.
+        blank = bool(current) and bool(
+            _SENTENCE_END_RE.search(current[-1]) or heading_level(join_pdf_lines(current)) is not None
+        )
+        leading = True
+        for line in page.split("\n"):
+            stripped = line.strip()
+            if not stripped:
+                blank = blank or not leading
+                continue
+            leading = False
+            if current:
+                unfinished = not _SENTENCE_END_RE.search(current[-1])
+                continues = unfinished and (
+                    (stripped[0].islower() and not re.match(r"[a-z]\)\s", stripped))
+                    or (current[-1].endswith(",") and stripped[0] in "§0123456789")
+                )
+                if (blank and not continues) or _starts_block(stripped, current):
+                    flush()
+            current.append(stripped)
+            blank = False
+    flush()
     return paragraphs
 
 
 def format_pdf_blocks(paragraphs: list[str]) -> str:
     """Format reconstructed paragraphs for Markdown."""
     formatted: list[str] = []
-    first_heading = True
+    # Only guidance opinions use numbered topics as section headings.
+    topics = any(re.match(r"PARECER\b", collapse_whitespace(para), re.I) for para in paragraphs[:1])
 
     for para in paragraphs:
         collapsed = collapse_whitespace(para)
         if not collapsed:
             continue
-
-        if _ACT_TITLE_RE.match(collapsed):
-            if first_heading:
-                formatted.append(f"# {collapsed}")
-                first_heading = False
-                continue
-            formatted.append(f"## {collapsed}")
-            continue
-
         lvl = heading_level(collapsed)
         if lvl is not None and len(collapsed) < 200:
-            formatted.append(f"{'#' * lvl} {collapsed}")
-            continue
-
-        if _TOPIC_HEADING_RE.match(collapsed) and len(collapsed) < 150:
-            formatted.append(f"## {collapsed}")
-            continue
-
-        formatted.append(normalize_paragraph(collapsed))
+            formatted.append(f"{'#' * lvl} {_escape_inline(collapsed)}")
+        elif topics and _TOPIC_HEADING_RE.match(collapsed) and len(collapsed) < 150:
+            formatted.append(f"## {_escape_inline(collapsed)}")
+        else:
+            formatted.append(normalize_paragraph(_escape_inline(collapsed)))
 
     return "\n\n".join(formatted) + "\n"
 
+
+def _escape_inline(text: str) -> str:
+    """Keep characters that Markdown would consume, such as masked digits."""
+    return re.sub(r"([\\`*_~])", r"\\\1", text)
