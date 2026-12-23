@@ -308,6 +308,9 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         findings.append({"id": record["id"], "descricao": "Declarações oficiais incompatíveis na mesma página: " + " / ".join(exc.claims),
                          "evidencias": [exc.source_url]})
         return record, {}
+    except PublicationError as exc:
+        record["motivo"] = str(exc)
+        return record, {}
     except DocumentParseError as exc:
         record["motivo"] = "revisao-manual: " + str(exc)
         return record, {}
@@ -360,7 +363,11 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
             pending.append((version, "fonte-externa-revisao-manual"))
             continue
         if source_format == "html":
-            source = decode_html(artifact)
+            try:
+                source = decode_html(artifact)
+            except PublicationError as exc:
+                pending.append((version, str(exc)))
+                continue
             if _linked_annexes(source, artifact.url):
                 pending.append((version, "anexo-revisao-manual"))
                 continue

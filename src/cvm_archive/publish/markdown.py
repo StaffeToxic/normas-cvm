@@ -25,7 +25,12 @@ def decode_html(artifact: Artifact) -> str:
 
 
 def decode_html_bytes(data: bytes, content_type: str = "text/html") -> str:
-    """Honor a declared charset; never replace undecodable normative bytes."""
+    """Honor a byte order mark, then a declared charset; never replace undecodable normative bytes."""
+    if data.startswith((b"\xff\xfe", b"\xfe\xff")):
+        try:
+            return data.decode("utf-16")
+        except UnicodeError as exc:
+            raise PublicationError("source-encoding") from exc
     if data.startswith(b"\xef\xbb\xbf"):
         return data.decode("utf-8-sig")
     header = re.search(r"charset\s*=\s*[\"']?([\w.-]+)", content_type, re.I)

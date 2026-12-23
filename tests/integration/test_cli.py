@@ -177,6 +177,28 @@ class CliTests(unittest.TestCase):
             with patch("cvm_archive.cli.convert_html", side_effect=AssertionError("cached source reconverted")):
                 self.assertEqual(command(args, real_client())[0], 0)
 
+    def test_utf16_mark_wins_over_the_declared_charset(self):
+        # Resolution 204 is served as UTF-8 but its bytes are UTF-16 with a mark.
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client, _ = synthetic(root)
+            html = next(url for url in client.replies if url.endswith(".htm"))
+            client.replies[html] = b"\xff\xfe" + client.replies[html].decode().encode("utf-16-le")
+            code, output, error = command(["collect", "--category", "resolucoes", "--output", str(root)], client)
+            self.assertEqual((code, error, output["publicados"]), (0, "", 1))
+            self.assertIn("Regra 1.", next((root / "reguladores").rglob("*.md")).read_text(encoding="utf-8"))
+
+    def test_undecodable_file_does_not_stop_the_batch(self):
+        for suffix in ("resol001.htm", "resol001.html"):
+            with self.subTest(suffix), TemporaryDirectory() as temporary:
+                root = Path(temporary)
+                client, _ = synthetic(root, count=2)
+                url = next(url for url in client.replies if url.endswith(suffix))
+                client.replies[url] = b'<meta charset="utf-8">\xff\xe9'
+                code, output, error = command(["collect", "--category", "resolucoes", "--output", str(root)], client)
+                self.assertEqual((code, error, output["publicados"], output["pendentes"]), (0, "", 1, 1))
+                self.assertIn("source-encoding", [row["motivo"] for row in self.coverage(root)["documentos"]])
+
     def collect_pdf(self, root, client, *extra):
         return command(["collect", "--category", "resolucoes", "--output", str(root), "--cache-dir", str(root / "cache"), *extra], client)
 
