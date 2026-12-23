@@ -47,6 +47,8 @@ class FakeOpener:
         url = request.full_url
         self.requests.append({"url": url, "user_agent": request.headers["User-agent"]})
         route = self.routes.get(url)
+        if isinstance(route, list):
+            route = route.pop(0)
         if isinstance(route, BaseException):
             raise route
         if route is None:
@@ -290,6 +292,59 @@ class BlockAndErrorTests(FetchTestCase):
         with self.assertRaises(FetchError) as caught:
             client.fetch("https://a.test/doc")
         self.assertEqual(caught.exception.status, 404)
+
+
+class TransportRetryTests(FetchTestCase):
+    """Only a missing HTTP answer is retried; every answer keeps its meaning."""
+
+    ROBOTS = "https://a.test/robots.txt"
+    PAGE = "https://a.test/doc"
+
+    def routes(self, page, robots=(404, {}, "", "Not Found")):
+        return {self.ROBOTS: robots, self.PAGE: page}
+
+    def test_silence_is_retried_after_thirty_and_sixty_seconds(self):
+        answer = (200, {"Content-Type": "text/plain"}, b"doc", "OK")
+        client, opener, clock = self.client(self.routes(
+            [TimeoutError("timed out"), urllib.error.URLError(ConnectionResetError("reset")), answer]))
+        self.assertEqual(client.fetch(self.PAGE).bytes, b"doc")
+        self.assertEqual(opener.sent_urls(), [self.ROBOTS] + [self.PAGE] * 3)
+        self.assertEqual(clock.sleeps, [5.0, 30.0, 60.0])
+        self.assertEqual(client.stats["a.test"], {"requests": 4, "robots_checks": 1, "failures": 2})
+        self.assertEqual([event["seconds"] for event in client.events if event["event"] == "retry"], [30.0, 60.0])
+
+    def test_robots_silence_is_retried(self):
+        client, opener, _ = self.client(self.routes(
+            (200, {"Content-Type": "text/plain"}, b"doc", "OK"),
+            robots=[TimeoutError("timed out"), (404, {}, "", "Not Found")]))
+        self.assertEqual(client.fetch(self.PAGE).bytes, b"doc")
+        self.assertEqual(opener.sent_urls(), [self.ROBOTS, self.ROBOTS, self.PAGE])
+
+    def test_third_silence_fails_with_its_cause(self):
+        client, opener, _ = self.client(self.routes(TimeoutError("timed out")))
+        with self.assertRaisesRegex(FetchError, "^transport-error: timed out$") as caught:
+            client.fetch(self.PAGE)
+        self.assertNotIsInstance(caught.exception, BlockedError)
+        self.assertIsNone(caught.exception.status)
+        self.assertEqual(opener.sent_urls().count(self.PAGE), 3)
+
+    def test_http_answers_are_never_retried(self):
+        for status in (401, 403, 404, 429, 500, 503):
+            for raised in (False, True):
+                with self.subTest(status=status, raised=raised):
+                    page = (urllib.error.HTTPError(self.PAGE, status, "refused", {}, io.BytesIO(b"")) if raised
+                            else (status, {}, b"", "refused"))
+                    client, opener, clock = self.client(self.routes(page))
+                    with self.assertRaises(FetchError):
+                        client.fetch(self.PAGE)
+                    self.assertEqual(opener.sent_urls().count(self.PAGE), 1)
+                    self.assertEqual(clock.sleeps, [5.0])
+
+    def test_minimum_interval_still_applies_when_longer_than_the_backoff(self):
+        client, _, clock = self.client(self.routes(
+            [TimeoutError("timed out"), (200, {"Content-Type": "text/plain"}, b"doc", "OK")]), min_interval=45.0)
+        client.fetch(self.PAGE)
+        self.assertEqual(sum(clock.sleeps[1:]), 45.0)
 
 
 class IntervalTests(FetchTestCase):

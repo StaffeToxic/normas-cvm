@@ -39,6 +39,10 @@ _EXT_BY_MEDIA_TYPE = {
     "text/xml": "xml",
 }
 
+#: Waits before repeating a request that got no HTTP answer. Any answer,
+#: including 401/403/429/5xx, is final: a refusal is never retried.
+_TRANSPORT_BACKOFF = (30.0, 60.0)
+
 _ROBOTS_UNSET = object()
 _ROBOTS_ALLOW_ALL = object()
 
@@ -50,6 +54,10 @@ class FetchError(Exception):
         super().__init__(f"HTTP {status}: {reason}" if status is not None else reason)
         self.reason = reason
         self.status = status
+
+
+class _TransportError(FetchError):
+    """The host never answered, so there is no status to respect."""
 
 
 class BlockedError(FetchError):
@@ -296,6 +304,15 @@ class PoliteClient:
         }
 
     def _send(self, kind: str, url: str) -> _ResponseView:
+        for seconds in _TRANSPORT_BACKOFF:
+            try:
+                return self._send_once(kind, url)
+            except _TransportError:
+                self._record({"event": "retry", "kind": kind, "url": url, "seconds": seconds})
+                self._sleep(seconds)
+        return self._send_once(kind, url)
+
+    def _send_once(self, kind: str, url: str) -> _ResponseView:
         self._assert_api_allowed(url)
         netloc = _host_key(_url_parts(url))
         state = self._host(netloc)
@@ -314,7 +331,7 @@ class PoliteClient:
             detail = getattr(error, "reason", error)
             state.failures += 1
             self._record({"event": "transport-failure", "kind": kind, "url": url, "reason": str(detail)})
-            raise FetchError("transport-error") from error
+            raise _TransportError(f"transport-error: {detail}") from error
         try:
             payload = raw.read()
             return _response_view(raw, url, payload)
