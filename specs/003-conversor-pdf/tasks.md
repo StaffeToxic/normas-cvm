@@ -6,7 +6,7 @@ Testes primeiro em toda tarefa, com a falha mostrada antes da implementação. `
 
 ## PR A
 
-- [ ] T001 [US3] Nova tentativa em `src/cvm_archive/fetch/client.py` e `tests/unit/test_fetch.py`; blockedBy=[]; conflictKeys=[fetch]; risco=alto. Relógio falso: falha e sucesso; três falhas; nenhuma repetição em 401/403/429/5xx ou robots; intervalo mínimo mantido; causa na mensagem. Atualizar o contrato da CLI.
+- [x] T001 [US3] Nova tentativa em `src/cvm_archive/fetch/client.py` e `tests/unit/test_fetch.py`; blockedBy=[]; conflictKeys=[fetch]; risco=alto. Relógio falso: falha e sucesso; três falhas; nenhuma repetição em 401/403/429/5xx ou robots; intervalo mínimo mantido; causa na mensagem. Atualizar o contrato da CLI.
 
 ## PR B
 
