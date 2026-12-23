@@ -22,7 +22,7 @@ sha256_fonte: "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3"
 formato_fonte: "pdf"
 ocr: false
 baixado_em: "2026-12-23"
-anexos: [{"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf", "sha256": "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf", "sha256": "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3", "formato": "pdf"}, {"rotulo": "ANEXO D À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf", "sha256": "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3", "formato": "pdf"}]
+anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf", "sha256": "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf", "sha256": "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3", "formato": "pdf"}, {"rotulo": "ANEXO C À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf", "sha256": "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3", "formato": "pdf"}, {"rotulo": "ANEXO D À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf", "sha256": "e33c93481cbdfc88f2c1cf055d8dfda1a03a373ff3950609c5c3d63b960a04b3", "formato": "pdf"}]
 ---
 # Resolução CVM 215
 
@@ -1278,7 +1278,9 @@ Assinado eletronicamente por
 
 JOÃO PEDRO BARROSO DO NASCIMENTO
 
-Presidente ANEXO A À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024
+Presidente
+
+## ANEXO A À RESOLUÇÃO CVM Nº 215, DE 29 DE OUTUBRO DE 2024
 
 Requisitos do Requerimento de Registro de OPA no Rito de Registro Ordinário
 
