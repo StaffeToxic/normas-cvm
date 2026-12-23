@@ -5,15 +5,17 @@ import hashlib
 import json
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from cvm_archive.cli import main, verify_tree
+from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import BlockedError, FetchError
 from cvm_archive.models import Artifact, CatalogEntry
+from cvm_archive.publish.coverage import coverage_files
 from cvm_archive.sources.catalog import catalog_url
 
 
@@ -70,6 +72,8 @@ def synthetic(root, count=1, pdf=False, consolidated=False):
             links += f'<a href="{html[:-4]}consolid.pdf">Texto consolidado</a>'
         replies[page] = (f'<article class="contentTextoGeral"><h2>Resolução CVM {number}</h2><section class="contentArticle">'
                          f'<p>Tue Oct 13 18:00:00 BRT 2026</p><p>Regra de teste.</p><p>{links}</p></section></article>').encode()
+        if pdf:
+            replies[html[:-4] + ".pdf"] = (FIXTURES / "pdf/tabela-complexa.pdf").read_bytes()
         replies[html] = (f'<html><body><div><p>RESOLUÇÃO CVM Nº {number}, DE 13 DE OUTUBRO DE 2026</p>'
                          f'<p>Art. 1º Regra {number}.</p></div></body></html>').encode()
     catalog = {"schema_versao": "1.0", "gerado_em": STAMP, "metodo": "enumeracao", "contador_divulgado": count,
@@ -77,6 +81,25 @@ def synthetic(root, count=1, pdf=False, consolidated=False):
     (root / "catalogo").mkdir(parents=True)
     (root / "catalogo/resolucoes.json").write_text(json.dumps(catalog), encoding="utf-8")
     return Client(replies), entries
+
+
+PDF = "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/resol015.pdf"
+
+
+def pdf_client(root, consolidated=False):
+    """Catalog with one act, published only as the official PDF of Resolution 15."""
+    page = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol015.html"
+    links = f'<a href="{PDF}">[PDF]</a>'
+    if consolidated:
+        links += f'<a href="{PDF[:-4]}consolid.pdf">Texto consolidado</a>'
+    replies = {PDF: (FIXTURES / "pdf/resol015.pdf").read_bytes(), page: (
+        '<article class="contentTextoGeral"><h2>Resolução CVM 15</h2><section class="contentArticle">'
+        f'<p>Tue Jan 19 18:00:00 BRT 2021</p><p>Regra de teste.</p><p>{links}</p></section></article>').encode()}
+    catalog = {"schema_versao": "1.0", "gerado_em": STAMP, "metodo": "enumeracao", "contador_divulgado": 1, "total": 1,
+               "registros": [asdict(CatalogEntry(page, "Resolução CVM 15", "resolucoes", "15", "2021-01-19"))]}
+    (root / "catalogo").mkdir(parents=True)
+    (root / "catalogo/resolucoes.json").write_text(json.dumps(catalog), encoding="utf-8")
+    return Client(replies)
 
 
 class CliTests(unittest.TestCase):
@@ -154,17 +177,127 @@ class CliTests(unittest.TestCase):
             with patch("cvm_archive.cli.convert_html", side_effect=AssertionError("cached source reconverted")):
                 self.assertEqual(command(args, real_client())[0], 0)
 
-    def test_pdf_only_is_pending_and_stays_in_denominator(self):
+    def test_utf16_mark_wins_over_the_declared_charset(self):
+        # Resolution 204 is served as UTF-8 but its bytes are UTF-16 with a mark.
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
-            client, _ = synthetic(root, pdf=True)
+            client, _ = synthetic(root)
+            html = next(url for url in client.replies if url.endswith(".htm"))
+            client.replies[html] = b"\xff\xfe" + client.replies[html].decode().encode("utf-16-le")
             code, output, error = command(["collect", "--category", "resolucoes", "--output", str(root)], client)
-            self.assertEqual((code, error), (0, ""))
-            self.assertEqual(output["pendentes"], 1)
-            report = json.loads((root / "cobertura/cobertura.json").read_bytes())
-            self.assertEqual(report["documentos"][0]["motivo"], "pdf-conversor-pendente")
+            self.assertEqual((code, error, output["publicados"]), (0, "", 1))
+            self.assertIn("Regra 1.", next((root / "reguladores").rglob("*.md")).read_text(encoding="utf-8"))
+
+    def test_undecodable_file_does_not_stop_the_batch(self):
+        for suffix in ("resol001.htm", "resol001.html"):
+            with self.subTest(suffix), TemporaryDirectory() as temporary:
+                root = Path(temporary)
+                client, _ = synthetic(root, count=2)
+                url = next(url for url in client.replies if url.endswith(suffix))
+                client.replies[url] = b'<meta charset="utf-8">\xff\xe9'
+                code, output, error = command(["collect", "--category", "resolucoes", "--output", str(root)], client)
+                self.assertEqual((code, error, output["publicados"], output["pendentes"]), (0, "", 1, 1))
+                self.assertIn("source-encoding", [row["motivo"] for row in self.coverage(root)["documentos"]])
+
+    def collect_pdf(self, root, client, *extra):
+        return command(["collect", "--category", "resolucoes", "--output", str(root), "--cache-dir", str(root / "cache"), *extra], client)
+
+    def coverage(self, root):
+        return json.loads((root / "cobertura/cobertura.json").read_bytes())
+
+    def test_pdf_only_resolution_is_published_and_verified_against_the_cached_file(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            code, output, error = self.collect_pdf(root, client)
+            self.assertEqual((code, error, output["publicados"]), (0, "", 1))
+            document = next((root / "reguladores").rglob("*.md"))
+            text = document.read_text(encoding="utf-8")
+            self.assertIn('formato_fonte: "pdf"', text)
+            self.assertIn("ocr: false", text)
+            self.assertIn("**Art. 2º** Esta Resolução entra em vigor", text)
+            self.assertTrue(any("source bytes" in item for item in verify_tree(root)["UNVERIFIED"]))
+            cache = root / "cache"
+            cache.mkdir(exist_ok=True)
+            raw = client.replies[PDF]
+            (cache / (hashlib.sha256(raw).hexdigest() + ".pdf")).write_bytes(raw)
+            self.assertEqual(verify_tree(root, cache_dir=cache)["violacoes"], [])
+            document.write_text(text.replace("passa a vigorar", "deixa de vigorar"), encoding="utf-8", newline="\n")
+            self.assertTrue(any("pdf-sequencia" in item for item in verify_tree(root, cache_dir=cache)["violacoes"]))
+            with patch("cvm_archive.cli._poppler_ready", return_value=False):
+                self.assertTrue(any("Poppler" in item for item in verify_tree(root, cache_dir=cache)["UNVERIFIED"]))
+
+    def test_unconverted_pdf_is_pending_and_stays_in_denominator(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            client.replies[PDF] = (FIXTURES / "pdf/tabela-complexa.pdf").read_bytes()
+            code, output, error = self.collect_pdf(root, client)
+            self.assertEqual((code, error, output["pendentes"]), (0, "", 1))
+            report = self.coverage(root)
+            self.assertEqual(report["documentos"][0]["motivo"], "tabela-nao-reproduzida")
             self.assertEqual(report["categorias"][0]["catalogo_total"], 1)
             self.assertFalse((root / "reguladores").exists())
+
+    def test_pdf_of_another_act_is_refused(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            client.replies[PDF] = (FIXTURES / "pdf/resol249.pdf").read_bytes()
+            self.assertEqual(self.collect_pdf(root, client)[0], 0)
+            self.assertIn("artifact-identity", self.coverage(root)["documentos"][0]["motivo"])
+
+    def test_converter_that_loses_text_cannot_publish(self):
+        def lossy(data, url):
+            good = convert_pdf(data, url)
+            return replace(good, markdown=good.markdown.replace("na data de ", ""), source_text=good.source_text.replace("na data de ", ""))
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            with patch("cvm_archive.cli.convert_pdf", side_effect=lossy):
+                self.assertEqual(self.collect_pdf(root, pdf_client(root))[0], 0)
+            self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "portao-fidelidade: pdf-sequencia")
+
+    def test_old_pdf_pending_is_reevaluated_once_with_unchanged_sources(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            client.replies[PDF] = (FIXTURES / "pdf/tabela-complexa.pdf").read_bytes()
+            self.assertEqual(self.collect_pdf(root, client)[0], 0)
+            with patch("cvm_archive.cli.convert_pdf", side_effect=AssertionError("unchanged source was reconverted")):
+                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+            report = self.coverage(root)
+            report["documentos"][0]["motivo"] = "pdf-conversor-pendente"
+            for name, data in coverage_files(report).items():
+                (root / name).write_bytes(data)
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
+            self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "tabela-nao-reproduzida")
+
+    def test_consolidated_pdf_is_not_downloaded(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root, consolidated=True)
+            self.assertEqual(self.collect_pdf(root, client)[0], 0)
+            record = self.coverage(root)["documentos"][0]
+            self.assertEqual((len(record["arquivos"]), record["motivo"]), (1, "consolidada: tachado-nao-verificavel"))
+            self.assertFalse([url for url in client.calls if "consolid" in url])
+
+    def test_two_pdf_files_for_one_version_are_ambiguous(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            page = next(url for url in client.replies if url.endswith(".html"))
+            client.replies[page] = client.replies[page].replace(b"[PDF]</a>", b'[PDF]</a> <a href="' + PDF.replace(".pdf", "b.pdf").encode() + b'">[PDF]</a>')
+            self.assertEqual(self.collect_pdf(root, client)[0], 0)
+            self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "integra-ambigua")
+
+    def test_missing_poppler_stops_before_any_request(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            with patch("cvm_archive.cli.find_tool", return_value=None):
+                code, _, error = self.collect_pdf(root, client)
+            self.assertEqual((code, client.calls), (2, []))
+            self.assertIn("Poppler", error)
 
     def test_stable_batches_do_not_partition_the_mutable_pending_set(self):
         with TemporaryDirectory() as temporary:

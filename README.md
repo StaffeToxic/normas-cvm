@@ -4,7 +4,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação e ofícios circulares da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 275 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
+> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 311 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
 
 ---
 
@@ -92,7 +92,7 @@ A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, ide
 
 ## Limites
 
-- **Este acervo não substitui o Diário Oficial da União nem o portal da CVM.** Conversões de PDF podem conter erros. Na dúvida, prevalece a fonte oficial indicada em `fonte`.
+- **Este acervo não substitui o Diário Oficial da União nem o portal da CVM.** Conversões de PDF podem conter erros; `formato_fonte: "pdf"` identifica esses textos. Na dúvida, prevalece a fonte oficial indicada em `fonte`.
 - Um texto consolidado reflete o que a CVM publicava na data de `baixado_em`; ele não prova qual redação vigorava em data passada.
 - Vigência por dispositivo não é informada.
 

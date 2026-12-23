@@ -16,10 +16,13 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 from cvm_archive.convert.html import convert_html
+from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, FetchError, PoliteClient
 from cvm_archive.gates.fidelity import check_html_structure, read_html_text
 from cvm_archive.gates.metadata import TYPES, confirmed_id, valid_date, valid_url, validate_metadata
-from cvm_archive.models import Artifact, CatalogEntry
+from cvm_archive.gates.pdf import check_pdf
+from cvm_archive.models import Artifact, CatalogEntry, Conversion
+from cvm_archive.poppler import PopplerError, find_tool
 from cvm_archive.publish.coverage import aggregate_aliases, build_coverage, coverage_files, pending_entry, validate_coverage
 from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, render_document
 from cvm_archive.publish.transaction import promote, safe_target
@@ -117,6 +120,10 @@ def _cached_bytes(cache_dir: Path, digest: str) -> bytes | None:
     return found
 
 
+def _poppler_ready() -> bool:
+    return all(find_tool(name) for name in ("pdftotext", "pdftohtml"))
+
+
 def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str, bytes | None] | None = None) -> dict:
     """Inspect proposed or existing files without modifying them or using HTTP."""
     updates = updates or {}
@@ -164,9 +171,18 @@ def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str,
                     errors.extend(f"{name}: {error}" for error in check_html_structure(source, body, fields["fonte"]))
                     errors.extend(f"{name}: {error}" for error in check_identity(read_html_text(source), fields))
                     errors.extend(f"{name}: {error}" for error in check_embedded_annexes(read_html_text(source), fields))
+                elif fields["formato_fonte"] == "pdf":
+                    if not _poppler_ready():
+                        unverified.append(f"PDF text (Poppler not found): {fields['fonte']}")
+                    else:
+                        converted = convert_pdf(raw, fields["fonte"])
+                        published = Conversion(converted.source_text, body, edits=converted.edits)
+                        errors.extend(f"{name}: {error}" for error in check_pdf(raw, published))
+                        errors.extend(f"{name}: {error}" for error in check_identity(converted.source_text, fields))
+                        errors.extend(f"{name}: {error}" for error in check_embedded_annexes(converted.source_text, fields))
                 if fields["revogada"] is not None:
                     unverified.append(f"current revocation evidence (offline): {record['fonte_cvm']}")
-            except (OSError, ValueError, TypeError, KeyError) as exc:
+            except (OSError, ValueError, TypeError, KeyError, PopplerError) as exc:
                 errors.append(f"{name}: {exc}")
         if cache_dir:
             for url, digest in record["sha256_fontes"].items():
@@ -199,7 +215,7 @@ def _relation(row: dict) -> dict:
     return {"id": None, "titulo": row["title"], "url": row["url"], "contexto": row["context"]}
 
 
-def _metadata(page: dict, artifact: Artifact, source_page: str, version: str) -> dict:
+def _metadata(page: dict, artifact: Artifact, source_page: str, version: str, source_format: str) -> dict:
     kind = next((label for label, value in TYPES.items() if value[1] == page["type"]), None)
     if kind is None:
         raise ValueError("unconfirmed official type")
@@ -215,7 +231,7 @@ def _metadata(page: dict, artifact: Artifact, source_page: str, version: str) ->
         "data_publicacao": details["data_publication"], "edicao": details["edition"],
         "ementa": details["ementa"], "fonte": artifact.url,
         "fonte_cvm": source_page if source_page != artifact.url else None,
-        "sha256_fonte": artifact.sha256, "formato_fonte": "html", "ocr": False,
+        "sha256_fonte": artifact.sha256, "formato_fonte": source_format, "ocr": False,
         "baixado_em": artifact.fetched_at[:10], "anexos": [],
     }
 
@@ -292,6 +308,9 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         findings.append({"id": record["id"], "descricao": "Declarações oficiais incompatíveis na mesma página: " + " / ".join(exc.claims),
                          "evidencias": [exc.source_url]})
         return record, {}
+    except PublicationError as exc:
+        record["motivo"] = str(exc)
+        return record, {}
     except DocumentParseError as exc:
         record["motivo"] = "revisao-manual: " + str(exc)
         return record, {}
@@ -318,18 +337,23 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         if any(_annex_candidate(item) for item in variants):
             pending.append((version, "anexo-revisao-manual"))
             continue
-        html_variants = [item for item in variants if item["format"] == "html"]
-        if not html_variants:
-            pending.append((version, "pdf-conversor-pendente" if any(item["format"] == "pdf" for item in variants) else "conversor-pendente"))
+        source_format = next((name for name in ("html", "pdf") if any(item["format"] == name for item in variants)), None)
+        if source_format is None:
+            pending.append((version, "conversor-pendente"))
             continue
-        if len(html_variants) != 1:
+        if source_format == "pdf" and version != "publicação original":
+            # Consolidated files strike revoked text, which PDF extraction does not show.
+            pending.append((version, "tachado-nao-verificavel"))
+            continue
+        candidates = [item for item in variants if item["format"] == source_format]
+        if len(candidates) != 1:
             pending.append((version, "integra-ambigua"))
             continue
-        if urlsplit(html_variants[0]["url"]).hostname != "conteudo.cvm.gov.br":
+        if urlsplit(candidates[0]["url"]).hostname != "conteudo.cvm.gov.br":
             pending.append((version, "fonte-externa-revisao-manual"))
             continue
         try:
-            artifact = fetch(html_variants[0]["url"])
+            artifact = fetch(candidates[0]["url"])
         except FetchError as exc:
             if exc.status not in (404, 410):
                 raise
@@ -338,16 +362,25 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         if urlsplit(artifact.url).hostname != "conteudo.cvm.gov.br":
             pending.append((version, "fonte-externa-revisao-manual"))
             continue
-        source = decode_html(artifact)
-        if _linked_annexes(source, artifact.url):
-            pending.append((version, "anexo-revisao-manual"))
-            continue
-        conversion = convert_html(source, artifact.url)
+        if source_format == "html":
+            try:
+                source = decode_html(artifact)
+            except PublicationError as exc:
+                pending.append((version, str(exc)))
+                continue
+            if _linked_annexes(source, artifact.url):
+                pending.append((version, "anexo-revisao-manual"))
+                continue
+            conversion = convert_html(source, artifact.url)
+            source_text = read_html_text(source)
+        else:
+            conversion = convert_pdf(artifact.bytes, artifact.url)
+            source_text = conversion.source_text
         if conversion.pending_reason:
             pending.append((version, conversion.pending_reason))
             continue
-        fields = _metadata(page, artifact, page_artifact.url, version)
-        fields["anexos"] = embedded_annexes(read_html_text(source), artifact.url, artifact.sha256, "html")
+        fields = _metadata(page, artifact, page_artifact.url, version, source_format)
+        fields["anexos"] = embedded_annexes(source_text, artifact.url, artifact.sha256, source_format)
         try:
             data = render_document(fields, artifact, conversion, discovered_annex_urls=tuple(annex["url"] for annex in fields["anexos"]),
                                    revocation_evidence=page["revocation_evidence"])
@@ -450,7 +483,9 @@ def _collect(args, client, stamp: str) -> dict:
                     if exc.status not in (404, 410):
                         raise
                     unchanged = False
-        needs_reconciliation = old and (old["estado"] == "divergente" or str(old["motivo"]).startswith("reconciliacao-de-metadados"))
+        needs_reconciliation = old and (old["estado"] == "divergente" or str(old["motivo"]).startswith("reconciliacao-de-metadados")
+                                        # Records left by releases that could not convert PDF.
+                                        or "pdf-conversor-pendente" in str(old["motivo"]))
         if unchanged and not args.document and not needs_reconciliation:
             handled_urls.update(url for url, record in old_records.items() if record is old)
             continue
@@ -548,6 +583,8 @@ def main(argv=None, *, client=None, now=None) -> int:
             raise ValueError("minimum interval must be finite and at least five seconds")
         if "https://github.com/StaffeToxic/normas-cvm" not in args.user_agent:
             raise ValueError("User-Agent must identify this repository")
+        if args.command == "collect" and not _poppler_ready():
+            raise ValueError("Poppler (pdftotext, pdftohtml) not found; install poppler-utils or set POPPLER_PATH")
         clock = now or (lambda: datetime.now(timezone.utc))
         stamp = clock().astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
         if client is None:
@@ -575,7 +612,7 @@ def main(argv=None, *, client=None, now=None) -> int:
     except BlockedError as exc:
         print(f"blocked: {exc}", file=sys.stderr)
         return 3
-    except (FetchError, OSError, ValueError, TypeError, KeyError) as exc:
+    except (FetchError, OSError, ValueError, TypeError, KeyError, PopplerError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 

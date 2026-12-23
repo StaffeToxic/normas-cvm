@@ -28,6 +28,33 @@
       "sha256_origem": null,
       "capturado_em": "2026-10-30",
       "notas": "Fixture com matriz tabular complexa para exercitar deteccao de tabela-nao-reproduzida."
+    },
+    {
+      "arquivo": "resol015.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol015.pdf",
+      "sha256": "e8c97e0d5e2bcc96dc17a81f049d9d23c42a3ef93a75386f40e99e213be0c5d6",
+      "sha256_origem": "e8c97e0d5e2bcc96dc17a81f049d9d23c42a3ef93a75386f40e99e213be0c5d6",
+      "capturado_em": "2026-10-22",
+      "notas": "PDF oficial curto, de uma pagina."
+    },
+    {
+      "arquivo": "resol200.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol200.pdf",
+      "sha256": "0c389c9fd81824620028211dd0e7d71d6ab76beff6a5d78edd41c51c815c331f",
+      "sha256_origem": "0c389c9fd81824620028211dd0e7d71d6ab76beff6a5d78edd41c51c815c331f",
+      "capturado_em": "2026-10-22",
+      "notas": "PDF oficial com tabela no texto alterado."
+    },
+    {
+      "arquivo": "resol249.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol249.pdf",
+      "sha256": "24eb8b5a0808c547b8ca78c80b6c79d95509a8dbef63334715e08a642d3f71ef",
+      "sha256_origem": "24eb8b5a0808c547b8ca78c80b6c79d95509a8dbef63334715e08a642d3f71ef",
+      "capturado_em": "2026-10-21",
+      "notas": "PDF oficial com anexo incorporado; a mesma norma tem HTML oficial em ../html/resol249.htm."
     }
   ]
 }

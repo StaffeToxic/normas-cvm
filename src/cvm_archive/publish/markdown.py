@@ -8,7 +8,9 @@ from pathlib import PurePosixPath
 
 from cvm_archive.gates.fidelity import check_fidelity, check_html_structure, read_html_text
 from cvm_archive.gates.metadata import FIELDS, TYPES, slug, validate_metadata
+from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, Conversion
+from cvm_archive.poppler import PopplerError
 
 
 OCR_NOTICE = "> Texto obtido por OCR a partir de PDF sem camada de texto; pode conter erros de reconhecimento."
@@ -23,7 +25,12 @@ def decode_html(artifact: Artifact) -> str:
 
 
 def decode_html_bytes(data: bytes, content_type: str = "text/html") -> str:
-    """Honor a declared charset; never replace undecodable normative bytes."""
+    """Honor a byte order mark, then a declared charset; never replace undecodable normative bytes."""
+    if data.startswith((b"\xff\xfe", b"\xfe\xff")):
+        try:
+            return data.decode("utf-16")
+        except UnicodeError as exc:
+            raise PublicationError("source-encoding") from exc
     if data.startswith(b"\xef\xbb\xbf"):
         return data.decode("utf-8-sig")
     header = re.search(r"charset\s*=\s*[\"']?([\w.-]+)", content_type, re.I)
@@ -103,6 +110,12 @@ def render_document(metadata: dict, artifact: Artifact, conversion: Conversion, 
             errors.append("source-text-does-not-match-artifact")
         errors.extend(check_html_structure(exact_source, body, artifact.url))
         errors.extend(check_embedded_annexes(read_html_text(exact_source), metadata))
+    elif metadata.get("formato_fonte") == "pdf":
+        try:
+            errors.extend(check_pdf(artifact.bytes, conversion))
+        except PopplerError:
+            errors.append("pdf-conversor-falha")
+        errors.extend(check_embedded_annexes(conversion.source_text, metadata))
     errors.extend(check_identity(conversion.source_text, metadata))
     if discovered_annex_urls is None:
         errors.append("annex-discovery-unverified")

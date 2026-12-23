@@ -18,6 +18,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from cvm_archive.convert.ocr import (
     OCR_NOTICE_BANNER,
@@ -70,11 +71,8 @@ class OcrIntegrationTests(unittest.TestCase):
     def test_missing_poppler_returns_pdf_conversor_pendente(self) -> None:
         """If Poppler is unavailable, pending reason must indicate missing converter."""
         fixture = (FIXTURES_DIR / "scanned-act.pdf").read_bytes()
-        conv = convert_pdf_ocr(
-            fixture,
-            "https://example.com/doc.pdf",
-            poppler_bin="caminho_inexistente_para_pdftotext",
-        )
+        with patch("cvm_archive.convert.ocr.find_pdftotext", return_value=None):
+            conv = convert_pdf_ocr(fixture, "https://example.com/doc.pdf")
         self.assertIn("pdf-conversor", conv.pending_reason)
 
     def test_sparse_signature_page_keeps_text_layer_without_ocr(self) -> None:

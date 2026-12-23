@@ -35,6 +35,7 @@ from cvm_archive.normalize.text import (
     format_pdf_blocks,
     reconstruct_pdf_paragraphs,
 )
+from cvm_archive.poppler import PopplerError, find_tool
 
 __all__ = [
     "OCR_NOTICE_BANNER",
@@ -58,13 +59,6 @@ _KNOWN_TESSERACT_PATHS: tuple[Path, ...] = (
     Path.home() / ".local" / "bin" / ("tesseract.exe" if os.name == "nt" else "tesseract"),
 )
 
-_KNOWN_PDFTOPPM_PATHS: tuple[Path, ...] = (
-    Path(
-        r"C:\Users\User\Documents\normas-cvm\.scratch\benchmark\tools\poppler\poppler-26.09.0\Library\bin\pdftoppm.exe"
-    ),
-    Path.home() / ".local" / "bin" / ("pdftoppm.exe" if os.name == "nt" else "pdftoppm"),
-)
-
 
 def find_tesseract() -> str | None:
     """Locate the tesseract executable from PATH, environment or standard directories."""
@@ -86,29 +80,8 @@ def find_tesseract() -> str | None:
 
 
 def find_pdftoppm() -> str | None:
-    """Locate the pdftoppm executable from PATH, environment or beside pdftotext."""
-    found = shutil.which("pdftoppm")
-    if found:
-        return found
-    env_path = os.environ.get("POPPLER_PATH") or os.environ.get("CVM_PDFTOPPM_BIN")
-    if env_path:
-        exe = Path(env_path)
-        if exe.is_file():
-            return str(exe)
-        exe = Path(env_path) / ("pdftoppm.exe" if os.name == "nt" else "pdftoppm")
-        if exe.is_file():
-            return str(exe)
-    ptotext = find_pdftotext()
-    if ptotext:
-        ppm_candidate = Path(ptotext).parent / (
-            "pdftoppm.exe" if os.name == "nt" else "pdftoppm"
-        )
-        if ppm_candidate.is_file():
-            return str(ppm_candidate)
-    for candidate in _KNOWN_PDFTOPPM_PATHS:
-        if candidate.is_file():
-            return str(candidate)
-    return None
+    """Locate Poppler's pdftoppm."""
+    return find_tool("pdftoppm")
 
 
 def is_ppm_blank(ppm_bytes: bytes, threshold: float = 0.998) -> bool:
@@ -225,15 +198,13 @@ def convert_pdf_ocr(
     source_url: str,
     *,
     tesseract_bin: str | None = None,
-    poppler_bin: str | None = None,
     pdftoppm_bin: str | None = None,
 ) -> Conversion:
     """Convert a PDF document, running OCR strictly and only on textless pages."""
     if not pdf_bytes or not pdf_bytes.strip():
         return Conversion(source_text="", markdown="", pending_reason="arquivo-vazio")
 
-    ptotext_exe = poppler_bin or find_pdftotext()
-    if not ptotext_exe:
+    if not find_pdftotext():
         return Conversion(
             source_text="",
             markdown="",
@@ -241,8 +212,8 @@ def convert_pdf_ocr(
         )
 
     try:
-        raw_pages = extract_pdf_pages_raw(pdf_bytes, poppler_bin=ptotext_exe)
-    except (subprocess.SubprocessError, OSError) as exc:
+        raw_pages = extract_pdf_pages_raw(pdf_bytes)
+    except PopplerError as exc:
         return Conversion(
             source_text="",
             markdown="",
