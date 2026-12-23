@@ -289,11 +289,15 @@ _PDF_BLOCK_START_RE = re.compile(
     r"|(?:T[ÍI]TULO|T[íi]tulo|CAP[ÍI]TULO|Cap[íi]tulo|SE[ÇC][ÃA]O|Se[çc][ãa]o"
     r"|SUBSE[ÇC][ÃA]O|Subse[çc][ãa]o|ANEXO|Anexo)\s+(?:[IVXLCDM\d]|[A-Z]\b)"
     r"|\d+\.\s+[A-ZÀ-Ú]"
+    r"|\d+(?:\.\d+)+\.\s"
+    r"|•\s"
     r")"
 )
 
 #: A line ending like this closes a device, so the next marker opens another.
 _SENTENCE_END_RE = re.compile(r"(?:[.:;!?”\"’)…]|[;,]\s*(?:e|ou|e/ou))$")
+
+_SIGNATURE_RE = re.compile(r"Assinado (?:eletronicamente|digitalmente) por")
 
 #: Institutional letterhead used in CVM files; matched only at the top of a page.
 _LETTERHEAD_RE = re.compile(
@@ -446,13 +450,14 @@ def _compact(text: str) -> str:
 def _starts_block(line: str, current: list[str]) -> bool:
     """Tell a new device from a reference that merely begins a physical line."""
     previous = current[-1]
-    if re.fullmatch(r"Assinado (?:eletronicamente|digitalmente) por", previous):
+    if any(_SIGNATURE_RE.fullmatch(text) for text in (previous, line)):
         return True
     if previous.isupper() and re.match(r"(?:Presidente|Diretora?|Superintendente)\b", line) and len(line) < 60:
         return True
     if not _PDF_BLOCK_START_RE.match(line):
         return False
-    if line.isupper() and heading_level(line) is not None:
+    # The ordinal sign counts as lowercase, as in "ANEXO A À RESOLUÇÃO CVM Nº 20".
+    if re.sub(r"[ºª]", "", line).isupper() and heading_level(line) is not None:
         return True
     return bool(
         _SENTENCE_END_RE.search(previous)
@@ -489,7 +494,8 @@ def reconstruct_pdf_paragraphs(pages: list[str]) -> list[str]:
                     (stripped[0].islower() and not re.match(r"[a-z]\)\s", stripped))
                     or (current[-1].endswith(",") and stripped[0] in "§0123456789")
                 )
-                if (blank and not continues) or _starts_block(stripped, current):
+                signer = bool(paragraphs) and _SIGNATURE_RE.fullmatch(paragraphs[-1])
+                if signer or (blank and not continues) or _starts_block(stripped, current):
                     flush()
             current.append(stripped)
             blank = False

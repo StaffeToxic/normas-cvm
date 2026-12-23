@@ -30,7 +30,7 @@ __all__ = ["convert_pdf", "extract_pdf_pages_raw", "find_pdftotext"]
 _LETTERHEAD_BOTTOM = 0.16
 
 _MARKER_GAP_RE = re.compile(
-    r"^\s*[“\"]?(?:Art\.\s*\S+|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|\d+[.)])\s+"
+    r"^\s*[“\"]?(?:Art\.\s*\S+|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|•|\d+(?:\.\d+)*[.)])\s+"
 )
 _COLUMN_GAP_RE = re.compile(r"\S\s{3,}\S")
 
@@ -45,8 +45,21 @@ def extract_pdf_pages_raw(data: bytes) -> list[str]:
     return page_texts(data, "layout")
 
 
+def _without_summary(page: str) -> str:
+    """Leave out the summary between the act title and the enacting clause.
+
+    It is justified in a narrow column, so its word gaps look like table columns.
+    """
+    lines = page.split("\n")
+    for index, line in enumerate(lines[:30]):
+        if re.match(r"\s*[OA] (?:PRESIDENTE|SUPERINTENDENTE|COLEGIADO|COMISSÃO DE VALORES)\b", line):
+            return "\n".join(lines[index:])
+    return page
+
+
 def _has_complex_table(pages: list[str]) -> bool:
     """Suspect a table wherever a line has a column gap; doubts stay pending."""
+    pages = [_without_summary(pages[0]), *pages[1:]] if pages else pages
     return any(
         "|" in line or _COLUMN_GAP_RE.search(_MARKER_GAP_RE.sub("", line, count=1).strip())
         for page in pages

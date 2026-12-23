@@ -263,14 +263,33 @@ class CliTests(unittest.TestCase):
             client = pdf_client(root)
             client.replies[PDF] = (FIXTURES / "pdf/tabela-complexa.pdf").read_bytes()
             self.assertEqual(self.collect_pdf(root, client)[0], 0)
-            with patch("cvm_archive.cli.convert_pdf", side_effect=AssertionError("unchanged source was reconverted")):
-                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+            before = snapshot(root)
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+            self.assertEqual({k: v for k, v in snapshot(root).items() if "logs" not in k}, {k: v for k, v in before.items() if "logs" not in k})
             report = self.coverage(root)
             report["documentos"][0]["motivo"] = "pdf-conversor-pendente"
             for name, data in coverage_files(report).items():
                 (root / name).write_bytes(data)
             self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
             self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "tabela-nao-reproduzida")
+
+    def test_improved_converter_replaces_its_own_old_output_once(self):
+        def older(data, url):
+            good = convert_pdf(data, url)
+            return replace(good, markdown=good.markdown.replace("\n\nPresidente", " Presidente"))
+        def blind(data, url):
+            return replace(convert_pdf(data, url), markdown="", pending_reason="tabela-nao-reproduzida")
+        for name, converter, files in (("format", older, 1), ("pending", blind, 0)):
+            with self.subTest(name), TemporaryDirectory() as temporary:
+                root = Path(temporary)
+                client = pdf_client(root)
+                with patch("cvm_archive.cli.convert_pdf", side_effect=converter):
+                    self.assertEqual(self.collect_pdf(root, client)[0], 0)
+                self.assertEqual(len(self.coverage(root)["documentos"][0]["arquivos"]), files)
+                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
+                text = next((root / "reguladores").rglob("*.md")).read_text(encoding="utf-8")
+                self.assertIn("\n\nPresidente em exercício\n", text)
+                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
 
     def test_consolidated_pdf_is_not_downloaded(self):
         with TemporaryDirectory() as temporary:

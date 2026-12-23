@@ -121,7 +121,8 @@ Comportamento por documento (FR-006 para o MVP):
   `portao-fidelidade: …`. Consolidada só em PDF fica `tachado-nao-verificavel`, sem download.
 - `collect` exige Poppler (`pdftotext` e `pdftohtml`) no PATH ou em `POPPLER_PATH`. Sem ele, sai
   com 2 antes de qualquer requisição. O Xpdf, que tem programas de mesmo nome, é recusado.
-- Pendência antiga `pdf-conversor-pendente` é reavaliada mesmo com a fonte inalterada.
+- PDF inalterado é refeito quando o conversor atual dá outro resultado; se der o mesmo, nada muda.
+  Pendência antiga `pdf-conversor-pendente` é sempre reavaliada.
 - Bytes baixados → cache → recomputação de SHA-256 → portões de fidelidade (FR-014, tokens +
   contagens) → só então publicação; falha de portão = `pendente` com motivo `portao-fidelidade`
   (nunca publicar silenciosamente; constituição II).
