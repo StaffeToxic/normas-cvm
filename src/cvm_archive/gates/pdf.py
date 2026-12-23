@@ -26,6 +26,7 @@ _LETTERHEAD = (
     r"(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?",
 )
 _ACT_TITLE = re.compile(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM\b", re.I)
+_ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?(?:[A-Z]|[IVXLCDM]+|\d+)(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
 _EDGE = 3
 #: Superscripts extracted as a line of their own lost their place in the text.
 _DETACHED = re.compile(r"(?:[ºª°oa]s?|\d{1,3})(?:\s+(?:[ºª°oa]s?|\d{1,3}))*")
@@ -130,4 +131,9 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     plain = _markdown_parts(conversion.markdown)[0]
     if _tokens(source) != _tokens(plain):
         failures.append("pdf-sequencia")
+    # An annex title inside a paragraph would also be missing from the metadata.
+    starts = {_compact(line) for line in plain.splitlines()}
+    titles = [line for line in source.splitlines() if _ANNEX_TITLE.match(line)]
+    if any(not any(start.startswith(_compact(title)) for start in starts) for title in titles):
+        failures.append("pdf-anexo-no-paragrafo")
     return tuple(failures)

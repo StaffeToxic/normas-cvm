@@ -86,6 +86,20 @@ Sabotagem (T007): 19 proteções desligadas uma a uma em cópia temporária. Na 
 
 **Não feito:** a revisão por agente diferente do autor, prevista em T007. A revisão humana de T009 continua obrigatória.
 
+## Primeira carga com PDF (T008, 23/12/2026)
+
+Lotes 4 e 0: execuções 51264708794 e 51266255636, sem falha HTTP. Nenhuma das 249 ficou `nao-processado`. `data/coleta` ficou em `8a5b464`, com 23 textos publicados a partir de PDF.
+
+**Comparação com o Word oficial.** É uma fonte independente da camada de texto do PDF. Das publicações, 8 tinham `.docx`; todas coincidiram palavra por palavra, ignorando maiúsculas, que o Word guarda como formatação. As demais só têm `.doc` ou nenhum arquivo Word na página.
+
+**Defeito encontrado.** Em 3 de 10 textos sorteados, o título do anexo iniciado em página nova ficou no fim do parágrafo da assinatura e, por isso, faltou em `anexos`. As palavras estavam corretas. Correção no conversor, e nova recusa no portão: `pdf-anexo-no-paragrafo`.
+
+**Falsa tabela.** Dos 25 PDFs do lote 0 parados por tabela, 10 só tinham vãos na ementa, justificada em coluna estreita. A ementa, entre o título e "O PRESIDENTE…", saiu do detector; o resto do documento continua sujeito a ele. Marcadores `•` e `2.1.` também deixaram de contar como coluna.
+
+**Reavaliação.** PDF inalterado é refeito quando o conversor atual dá outro resultado, seja texto publicado ou pendência do conversor. Se o resultado é igual, nada muda.
+
+Nos 48 PDFs desta carga, a correção leva a 29 aprovados, 13 por tabela e 6 recusados pelos portões. Os 11 aprovados com `.docx` coincidem com o Word.
+
 ## UNVERIFIED
 
 1. Quantas das 249 serão publicadas.

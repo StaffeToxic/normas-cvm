@@ -59,6 +59,7 @@ class Edit:
 6. Linha igual no topo ou no fim de mais da metade das páginas: `pdf-cabecalho-no-corpo`.
 7. Linha só com ordinal ou número solto: `pdf-sobrescrito-isolado`.
 8. Primeira linha que não seja o título do ato: `pdf-inicio-inesperado`.
+9. Título de anexo que não abra um bloco do Markdown: `pdf-anexo-no-paragrafo`.
 
 `render_document` chama o portão quando `formato_fonte == "pdf"` e também confere os anexos incorporados. `check_fidelity` e `check_identity` continuam ativos.
 
