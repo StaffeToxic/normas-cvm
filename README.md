@@ -1,5 +1,8 @@
 # normas-cvm
 
+[![Tests](https://github.com/StaffeToxic/normas-cvm/actions/workflows/test.yml/badge.svg)](https://github.com/StaffeToxic/normas-cvm/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **As normas da Comissão de Valores Mobiliários (CVM) em Markdown versionado.**
 
 Resoluções, instruções, deliberações, pareceres de orientação e ofícios circulares da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
@@ -79,7 +82,7 @@ Princípios do formato:
 - Campos adicionais: `sha256_fonte`, `alterada_por`, `revogada_por`, `anexos` e `unidade` (para ofícios de cada superintendência).
 - **Commits com a data real da coleta.** O histórico do Git registra quando cada texto foi observado; as datas da norma ficam no cabeçalho.
 
-O exemplo acima ilustra o formato. O esquema definitivo será documentado antes da primeira publicação de normas.
+O exemplo acima é o cabeçalho da [primeira norma publicada](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md).
 
 ## Fontes
 
@@ -107,3 +110,7 @@ O arquivo [LICENSE](LICENSE) cobre apenas o código. Avisos de código de tercei
 ## Contribuindo
 
 Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://github.com/StaffeToxic/normas-cvm/issues/new/choose).
+
+## English
+
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is an early release: 249 resolutions are catalogued and 1 is published. See the [coverage report](cobertura/COBERTURA.md).
