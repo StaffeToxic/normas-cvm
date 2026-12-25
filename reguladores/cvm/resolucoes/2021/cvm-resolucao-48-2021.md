@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol048.html"
 sha256_fonte: "b7dcfaca8ab61bf091712cd05b2edaf4d3c597640332c11c1facdc98977c381a"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-23"
+baixado_em: "2026-12-25"
 anexos: []
 ---
 # Resolução CVM 48
@@ -74,9 +74,9 @@ II – de servidor titular de cargo efetivo de nível superior que integre o com
 
 **Art. 8º** No caso de negativa parcial ou total de acesso à informação ou de não fornecimento das razões da negativa do acesso, o requerente pode interpor recurso, no prazo de 10 (dez) dias, contado da ciência da decisão, ao Superintendente Geral, que deve apreciá-lo no prazo de 5 (cinco) dias, contado da sua apresentação.
 
-**§** 1o Desprovido o recurso de que trata o caput, pode o requerente interpor recurso no prazo de 10 (dez) dias, contado da ciência da decisão, ao Presidente da CVM, que deve se manifestar em 5 (cinco) dias contados do recebimento do recurso.
+**§ 1o** Desprovido o recurso de que trata o caput, pode o requerente interpor recurso no prazo de 10 (dez) dias, contado da ciência da decisão, ao Presidente da CVM, que deve se manifestar em 5 (cinco) dias contados do recebimento do recurso.
 
-**§** 2o Nos casos em que a decisão de que trata o caput for proferida por órgão vinculado diretamente à presidência ou por membro do Colegiado, cabe recurso ao Presidente da CVM.
+**§ 2o** Nos casos em que a decisão de que trata o caput for proferida por órgão vinculado diretamente à presidência ou por membro do Colegiado, cabe recurso ao Presidente da CVM.
 
 **Art. 9º** No caso de omissão de resposta ao pedido de acesso à informação, o requerente pode apresentar reclamação, no prazo de 10 (dez) dias, ao Superintendente Geral, que deve se manifestar no prazo de 5 (cinco) dias, contado do recebimento da reclamação.
 

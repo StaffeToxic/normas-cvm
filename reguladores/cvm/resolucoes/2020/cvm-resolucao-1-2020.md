@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html"
 sha256_fonte: "7aba709dac2f03c0b9583a198e5b2b0395789d3e37f3ebded6a2019ab5b43452"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-23"
+baixado_em: "2026-12-25"
 anexos: []
 ---
 # Resolução CVM 1
@@ -50,7 +50,7 @@ b) de delegação de competências internas; e
 
 c) outros, editados no exercício de competência específica, nos termos do Regimento Interno;
 
-II – Parecer de Orientação: para consubstanciar os atos por meio dos quais o Colegiado da CVM, nos termos do disposto no art. 13 da Lei nº 6.385, de 1976, dá orientação sobre matéria que cabe à CVM RESOLUÇÃO CVM Nº 1, DE 6 DE AGOSTO DE 2020 regular, servindo, também, para veicular as opiniões da CVM sobre interpretação da Lei nº 6.385, de 1976, e da Lei nº 6.404, de 1976, no interesse do mercado de capitais;
+II – Parecer de Orientação: para consubstanciar os atos por meio dos quais o Colegiado da CVM, nos termos do disposto no art. 13 da Lei nº 6.385, de 1976, dá orientação sobre matéria que cabe à CVM regular, servindo, também, para veicular as opiniões da CVM sobre interpretação da Lei nº 6.385, de 1976, e da Lei nº 6.404, de 1976, no interesse do mercado de capitais;
 
 III – Nota Explicativa: para consubstanciar os atos:
 
