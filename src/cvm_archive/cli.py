@@ -18,7 +18,7 @@ from urllib.parse import urljoin, urlsplit
 from cvm_archive.convert.html import convert_html
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, FetchError, PoliteClient
-from cvm_archive.gates.fidelity import check_html_structure, read_html_text
+from cvm_archive.gates.fidelity import check_fidelity, check_html_structure, read_html_text
 from cvm_archive.gates.metadata import TYPES, confirmed_id, valid_date, valid_url, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, CatalogEntry, Conversion
@@ -121,7 +121,7 @@ def _cached_bytes(cache_dir: Path, digest: str) -> bytes | None:
 
 
 def _poppler_ready() -> bool:
-    return all(find_tool(name) for name in ("pdftotext", "pdftohtml"))
+    return all(find_tool(name) for name in ("pdftotext", "pdftohtml", "pdftocairo"))
 
 
 def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str, bytes | None] | None = None) -> dict:
@@ -176,7 +176,7 @@ def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str,
                         unverified.append(f"PDF text (Poppler not found): {fields['fonte']}")
                     else:
                         converted = convert_pdf(raw, fields["fonte"])
-                        published = Conversion(converted.source_text, body, edits=converted.edits)
+                        published = Conversion(converted.source_text, body, edits=converted.edits, tables=converted.tables)
                         errors.extend(f"{name}: {error}" for error in check_pdf(raw, published))
                         errors.extend(f"{name}: {error}" for error in check_identity(converted.source_text, fields))
                         errors.extend(f"{name}: {error}" for error in check_embedded_annexes(converted.source_text, fields))
@@ -239,6 +239,18 @@ def _metadata(page: dict, artifact: Artifact, source_page: str, version: str, so
 def _annex_candidate(artifact: dict) -> bool:
     return bool(re.search(r"(?:_anexo|_suplement|_partegeral)|^(?:Anexo|Suplementos|Parte Geral)\b",
                           artifact["url"] + "\n" + artifact["label"], re.I | re.M))
+
+
+def _is_supporting(artifact: dict) -> bool:
+    """Recognize the note that waives the regulatory impact analysis; it is not the text of the act."""
+    return bool(re.match(r"\s*Justificativa\b.*\b(?:An[áa]lise\s+de\s+Impacto|AIR)\b", artifact["label"], re.I | re.S))
+
+
+def _is_ambiguous(artifacts: list[dict]) -> bool:
+    """Tell whether some version still offers two files of the preferred format."""
+    formats = [(item["version"], item["format"]) for item in artifacts if not _is_supporting(item)]
+    return any(formats.count((version, "html" if (version, "html") in formats else "pdf")) > 1
+               for version in {version for version, _ in formats} - {None})
 
 
 def _linked_annexes(html: str, base: str) -> list[str]:
@@ -324,7 +336,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     if page["type"] != "resolucao":
         record["motivo"] = "familia-fora-do-mvp"
         return record, {}
-    artifacts = page["artifacts"]
+    artifacts = [item for item in page["artifacts"] if not _is_supporting(item)]
     if not artifacts:
         record["motivo"] = "integra-nao-encontrada"
         return record, {}
@@ -418,6 +430,15 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
                 return convert_pdf(fetched[url].bytes, url).pending_reason not in waiting
+    if "integra-ambigua" in str(old["motivo"]) and old["fonte_cvm"] in fetched:
+        page = fetched[old["fonte_cvm"]]
+        return not _is_ambiguous(parse_document_page(decode_html(page), page.url, "resolucoes")["artifacts"])
+    if "portao-fidelidade" in str(old["motivo"]):
+        for url in old["sha256_fontes"]:
+            if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
+                conversion = convert_pdf(fetched[url].bytes, url)
+                return not (conversion.pending_reason or check_fidelity(conversion.source_text, conversion.markdown)
+                            or check_pdf(fetched[url].bytes, conversion))
     return False
 
 
@@ -605,7 +626,7 @@ def main(argv=None, *, client=None, now=None) -> int:
         if "https://github.com/StaffeToxic/normas-cvm" not in args.user_agent:
             raise ValueError("User-Agent must identify this repository")
         if args.command == "collect" and not _poppler_ready():
-            raise ValueError("Poppler (pdftotext, pdftohtml) not found; install poppler-utils or set POPPLER_PATH")
+            raise ValueError("Poppler (pdftotext, pdftohtml, pdftocairo) not found; install poppler-utils or set POPPLER_PATH")
         clock = now or (lambda: datetime.now(timezone.utc))
         stamp = clock().astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
         if client is None:

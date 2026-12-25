@@ -69,6 +69,17 @@ class Edit:
 
 
 @dataclass(frozen=True, slots=True)
+class DrawnTable:
+    """A table read from the lines of a PDF, for independent review.
+
+    Each cell lists its ``(page, left, top, right, bottom)`` boxes in points:
+    one, or more when a page break splits the row. Cells are in reading order.
+    """
+
+    cells: tuple[tuple[tuple[int, float, float, float, float], ...], ...]
+
+
+@dataclass(frozen=True, slots=True)
 class Conversion:
     """Candidate output, never a publication approval by itself."""
 
@@ -77,3 +88,4 @@ class Conversion:
     warnings: tuple[str, ...] = ()
     pending_reason: str | None = None
     edits: tuple[Edit, ...] = ()
+    tables: tuple[DrawnTable, ...] = ()

@@ -11,7 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from cvm_archive.cli import main, verify_tree
+from cvm_archive.cli import _is_supporting, main, verify_tree
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import BlockedError, FetchError
 from cvm_archive.models import Artifact, CatalogEntry
@@ -227,6 +227,35 @@ class CliTests(unittest.TestCase):
             with patch("cvm_archive.cli._poppler_ready", return_value=False):
                 self.assertTrue(any("Poppler" in item for item in verify_tree(root, cache_dir=cache)["UNVERIFIED"]))
 
+    def test_pdf_with_a_table_passes_the_final_check_against_the_cached_file(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            page = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol070.html"
+            pdf = PDF.replace("015", "070")
+            raw = (FIXTURES / "pdf/resol070.pdf").read_bytes()
+            client = pdf_client(root)
+            client.replies = {pdf: raw, page: (
+                '<article class="contentTextoGeral"><h2>Resolução CVM 70</h2><section class="contentArticle">'
+                f'<p>Tue Mar 22 18:00:00 BRT 2022</p><p>Regra de teste.</p><p><a href="{pdf}">[PDF]</a></p>'
+                "</section></article>").encode()}
+            path = root / "catalogo/resolucoes.json"
+            catalog = json.loads(path.read_bytes())
+            catalog["registros"] = [asdict(CatalogEntry(page, "Resolução CVM 70", "resolucoes", "70", "2022-03-22"))]
+            path.write_text(json.dumps(catalog), encoding="utf-8")
+            # The real client caches what it downloads, so the collector checks its own output against it.
+            cache = root / "cache"
+            cache.mkdir()
+            (cache / (hashlib.sha256(raw).hexdigest() + ".pdf")).write_bytes(raw)
+            code, output, error = self.collect_pdf(root, client)
+            self.assertEqual((code, error), (0, ""))
+            self.assertEqual(output["publicados"], 1)
+            document = next((root / "reguladores").rglob("*.md"))
+            text = document.read_text(encoding="utf-8")
+            self.assertIn("<td>acima de 100.000.001</td>", text)
+            document.write_text(text.replace("<td>acima de 100.000.001</td>", "<td>acima de 100.000.002</td>"),
+                                encoding="utf-8", newline="\n")
+            self.assertTrue(any("pdf-tabela" in item for item in verify_tree(root, cache_dir=cache)["violacoes"]))
+
     def test_unconverted_pdf_is_pending_and_stays_in_denominator(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -279,7 +308,10 @@ class CliTests(unittest.TestCase):
             return replace(good, markdown=good.markdown.replace("\n\nPresidente", " Presidente"))
         def blind(data, url):
             return replace(convert_pdf(data, url), markdown="", pending_reason="tabela-nao-reproduzida")
-        for name, converter, files in (("format", older, 1), ("pending", blind, 0)):
+        def refused(data, url):
+            good = convert_pdf(data, url)
+            return replace(good, markdown=good.markdown.replace("**Art. 2º**", "Art. 2º"))
+        for name, converter, files in (("format", older, 1), ("pending", blind, 0), ("refused", refused, 0)):
             with self.subTest(name), TemporaryDirectory() as temporary:
                 root = Path(temporary)
                 client = pdf_client(root)
@@ -289,6 +321,16 @@ class CliTests(unittest.TestCase):
                 self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
                 text = next((root / "reguladores").rglob("*.md")).read_text(encoding="utf-8")
                 self.assertIn("\n\nPresidente em exercício\n", text)
+                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+
+    def test_document_the_gate_still_refuses_is_not_processed_again(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            with patch("cvm_archive.cli.check_pdf", return_value=("pdf-sequencia",)), patch(
+                    "cvm_archive.publish.markdown.check_pdf", return_value=("pdf-sequencia",)):
+                self.assertEqual(self.collect_pdf(root, client)[0], 0)
+                self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "portao-fidelidade: pdf-sequencia")
                 self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
 
     def test_consolidated_pdf_is_not_downloaded(self):
@@ -308,6 +350,34 @@ class CliTests(unittest.TestCase):
             client.replies[page] = client.replies[page].replace(b"[PDF]</a>", b'[PDF]</a> <a href="' + PDF.replace(".pdf", "b.pdf").encode() + b'">[PDF]</a>')
             self.assertEqual(self.collect_pdf(root, client)[0], 0)
             self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "integra-ambigua")
+
+    def test_justification_file_does_not_make_the_text_ambiguous(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            page = next(url for url in client.replies if url.endswith(".html"))
+            extra = PDF.replace(".pdf", "_Justificativa_DispensaAIR.pdf")
+            label = "Justificativa - Dispensa de Análise de Impacto Regulatório (AIR)"
+            client.replies[page] = client.replies[page].replace(
+                b"[PDF]</a>", f'[PDF]</a> <a href="{extra}">{label}</a>'.encode())
+            with patch("cvm_archive.cli._is_supporting", return_value=False):
+                self.assertEqual(self.collect_pdf(root, client)[0], 0)
+                self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "integra-ambigua")
+                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+            # The same sources are tried again once the choice is clear.
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
+            record = self.coverage(root)["documentos"][0]
+            self.assertEqual((record["estado"], len(record["arquivos"])), ("publicado", 1))
+            self.assertNotIn(extra, client.calls)
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+
+    def test_only_the_impact_analysis_justification_is_left_out(self):
+        url = "https://conteudo.cvm.gov.br/export/a.pdf"
+        for label, expected in (("Justificativa - Dispensa de Análise de Impacto Regulatório (AIR)", True),
+                                ("Resolução CVM 202", False), ("Justificativa", False),
+                                ("Resolução CVM 202 e Justificativa - Dispensa de AIR", False)):
+            with self.subTest(label):
+                self.assertEqual(_is_supporting({"url": url, "label": label}), expected)
 
     def test_missing_poppler_stops_before_any_request(self):
         with TemporaryDirectory() as temporary:
