@@ -136,6 +136,15 @@
       "sha256_origem": "a74f985108b91809c7d0a3344215b233ee97c36eda0a8e054825c681b4f62133",
       "capturado_em": "2026-12-25",
       "notas": "Oficio impresso pelo navegador, com cabecalho e endereco do SEI em cada pagina."
+    },
+    {
+      "arquivo": "resol232.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol232.pdf",
+      "sha256": "41b41d58af35c14056d36959b66e45afe3f98afb74c2342bda73ff1a235aa585",
+      "sha256_origem": "41b41d58af35c14056d36959b66e45afe3f98afb74c2342bda73ff1a235aa585",
+      "capturado_em": "2026-10-29",
+      "notas": "Doze notas de rodape: a marca sai em linha propria, acima do texto da nota."
     }
   ]
 }

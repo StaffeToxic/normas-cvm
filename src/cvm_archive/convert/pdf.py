@@ -18,6 +18,7 @@ import math
 import re
 import statistics
 
+from cvm_archive.convert.pdf_notes import place_notes, split_notes
 from cvm_archive.convert.pdf_strikes import UnclearStrike, mark_struck, struck_characters, without_strikes
 from cvm_archive.convert.pdf_tables import (
     UnreadableTable,
@@ -213,6 +214,18 @@ def _reader(data: bytes, page: int):
     return lambda word, left, right: box_text(data, page, left, word[1], right, word[3])
 
 
+def _paragraphs(pages: list[str], words, drawn, edits, struck) -> list[str]:
+    """Return the paragraphs of the file, with each footnote after the paragraph that ends its page."""
+    split = [split_notes(page, words[number - 1], drawn[number - 1], [edit.text for edit in edits if edit.page == number])
+             for number, page in enumerate(pages, 1)]
+    if any(any(flags) for _, flags in struck):
+        # Struck text is matched in the order of the file, so the notes stay where they are.
+        return reconstruct_pdf_paragraphs(["\n\n".join([page, *notes]) for page, notes in split])
+    bodies = [page for page, _ in split]
+    notes = [[text for note in notes for text in reconstruct_pdf_paragraphs([note])] for _, notes in split]
+    return place_notes(reconstruct_pdf_paragraphs(bodies), bodies, notes) or reconstruct_pdf_paragraphs(pages)
+
+
 def _body_strikes(pages: list[str], struck) -> tuple[str, list[bool]]:
     """Return the characters of the text outside tables, in order, and whether each one is struck."""
     body, marks = "", []
@@ -300,7 +313,7 @@ def convert_pdf(
         return Conversion(source_text=raw_text, markdown="", pending_reason=reason, edits=edits)
 
     try:
-        paragraphs, tables, texts = _join_split_tables(reconstruct_pdf_paragraphs(cleaned), tables, texts)
+        paragraphs, tables, texts = _join_split_tables(_paragraphs(cleaned, words, drawn, edits, struck), tables, texts)
     except UnreadableTable as exc:
         return Conversion(source_text=raw_text, markdown="", warnings=(str(exc),),
                           pending_reason="tabela-nao-reproduzida", edits=edits)

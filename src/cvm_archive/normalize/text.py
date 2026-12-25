@@ -496,6 +496,12 @@ def _starts_block(line: str, current: list[str]) -> bool:
     # Word bullets come out as characters of the Symbol and Wingdings private range.
     if re.match(r"[•▪●\uf000-\uf0ff]\s", line):
         return True
+    # Form fields often have no punctuation: the numbering itself shows where the next one begins.
+    if re.match(r"\d+(?:\.\d+)+\.\s+[A-ZÀ-Ú]", line) and not re.search(r"(?:\b(?:ite(?:m|ns)|e|ou|a)|,)$", previous, re.I):
+        return True
+    letter = re.match(r"([a-z])\)\s", line)
+    if letter and re.match(r"\d+(?:\.\d+)+\.\s" if letter[1] == "a" else rf"{chr(ord(letter[1]) - 1)}\)\s", current[0]):
+        return True
     if not _PDF_BLOCK_START_RE.match(line):
         return False
     # The ordinal sign counts as lowercase, as in "ANEXO A À RESOLUÇÃO CVM Nº 20".
