@@ -68,7 +68,7 @@ Dois dos cinco disparos manuais de 22/12 caíram com `transport-error` cerca de 
 - **FR-003**: O portão MUST extrair o texto do PDF por conta própria, a partir dos bytes do artefato, sem usar o texto do conversor como referência.
 - **FR-004**: O portão MUST recusar diferença não explicada pelo registro e remoção que não atenda ao critério do seu tipo.
 - **FR-005**: Página sem texto, tabela suspeita e imagem não identificada MUST deixar o documento pendente.
-- **FR-006**: Consolidada disponível só em PDF MUST ficar pendente com `tachado-nao-verificavel`.
+- **FR-006**: Consolidada disponível só em PDF MUST ficar pendente com `tachado-nao-verificavel`. Substituído pela [feature 006](../006-texto-tachado/spec.md).
 - **FR-007**: Pendência por `pdf-conversor-pendente` MUST ser reavaliada mesmo com hashes inalterados.
 - **FR-008**: O cliente MUST repetir somente falhas sem resposta HTTP, conforme a US3.
 - **FR-009**: A CLI MUST exigir Poppler e recusar outro `pdftotext`; nenhum caminho pessoal pode ficar no código.

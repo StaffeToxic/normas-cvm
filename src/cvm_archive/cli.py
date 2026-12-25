@@ -364,10 +364,6 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         if source_format is None:
             pending.append((version, "conversor-pendente"))
             continue
-        if source_format == "pdf" and version != "publicação original":
-            # Consolidated files strike revoked text, which PDF extraction does not show.
-            pending.append((version, "tachado-nao-verificavel"))
-            continue
         candidates = [item for item in variants if item["format"] == source_format]
         if len(candidates) != 1:
             pending.append((version, "integra-ambigua"))
@@ -430,8 +426,8 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
     """Tell whether today's converter gives another result for the same PDF bytes."""
     if not old:
         return False
-    # Records left by releases that could not convert PDF.
-    if "pdf-conversor-pendente" in str(old["motivo"]):
+    # Records left by releases that could not convert PDF, or could not see struck text in it.
+    if any(reason in str(old["motivo"]) for reason in ("pdf-conversor-pendente", "tachado-nao-verificavel")):
         return True
     for name in old["arquivos"]:
         fields, body = parse_document(safe_target(root, name).read_bytes())
@@ -439,7 +435,7 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
             conversion = convert_pdf(fetched[fields["fonte"]].bytes, fields["fonte"])
             if conversion.markdown.strip() != body.strip():
                 return True
-    waiting = [reason for reason in ("tabela-nao-reproduzida", "imagem-nao-verificada", "ocr-pendente") if reason in str(old["motivo"])]
+    waiting = [reason for reason in ("tabela-nao-reproduzida", "imagem-nao-verificada", "ocr-pendente", "tachado-ambiguo") if reason in str(old["motivo"])]
     if waiting:
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):

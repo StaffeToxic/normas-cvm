@@ -18,8 +18,10 @@ import math
 import re
 import statistics
 
+from cvm_archive.convert.pdf_strikes import UnclearStrike, mark_struck, struck_characters, without_strikes
 from cvm_archive.convert.pdf_tables import (
     UnreadableTable,
+    cell_words,
     extent,
     find_tables,
     join_pages,
@@ -36,6 +38,7 @@ from cvm_archive.normalize.text import (
 )
 from cvm_archive.poppler import (
     PopplerError,
+    box_text,
     find_tool,
     image_boxes,
     page_texts,
@@ -145,14 +148,13 @@ def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
 _PLACEHOLDER = "\x00{}\x00"
 
 
-def _lift_tables(data: bytes, pages: list[str], words) -> tuple[list[str], list, list]:
+def _lift_tables(data: bytes, pages: list[str], words, drawn) -> tuple[list[str], list, list]:
     """Replace every table drawn in the file with a placeholder line."""
-    drawn = rulings(data)
     if len(drawn) != len(pages) or len(words) != len(pages):
         raise PopplerError("the drawing and the text have different page counts")
     lifted, tables, texts = [], [], []
     for number, (page, lines) in enumerate(zip(pages, drawn), 1):
-        found = find_tables(number, lines)
+        found = find_tables(number, without_strikes(lines, words[number - 1]))
         if found:
             cells, parts, top = table_cells(found, words[number - 1]), [], 0
             for table, contents in zip(found, cells):
@@ -189,6 +191,45 @@ def _join_split_tables(paragraphs: list[str], tables: list, texts: list) -> tupl
     return kept, joined, contents
 
 
+def _reader(data: bytes, page: int):
+    """Return the function that reads a part of a word of one page."""
+    return lambda word, left, right: box_text(data, page, left, word[1], right, word[3])
+
+
+def _body_strikes(pages: list[str], struck) -> tuple[str, list[bool]]:
+    """Return the characters of the text outside tables, in order, and whether each one is struck."""
+    body, marks = "", []
+    for page, (characters, flags) in zip(pages, struck):
+        position = 0
+        for part in re.split(r"\x00\d+\x00", page):
+            part = "".join(part.split())
+            if any(flags):
+                position = characters.find(part, position)
+                if position < 0:
+                    raise UnclearStrike("the two extractions read the page in different orders")
+                marks += flags[position:position + len(part)]
+                position += len(part)
+            else:
+                marks += [False] * len(part)
+            body += part
+    return body, marks
+
+
+def _strike_blocks(markdown: str, strikes: tuple[str, list[bool]]) -> str:
+    """Mark the struck text between the placeholders of the tables."""
+    text, flags = strikes
+    parts = re.split(r"(\x00\d+\x00)", markdown)
+    position = 0
+    for index, part in enumerate(parts):
+        if index % 2 == 0:
+            size = len("".join(re.sub(r"(?m)^#+ |\*\*|\\(?=.)", lambda match: "", re.sub(r"\\(.)", "x", part)).split()))
+            parts[index] = mark_struck(part, text[position:position + size], flags[position:position + size])
+            position += size
+    if position != len(text):
+        raise UnclearStrike("the struck words do not match the formatted text")
+    return "".join(parts)
+
+
 def convert_pdf(
     pdf_bytes: bytes,
     source_url: str,
@@ -217,9 +258,14 @@ def convert_pdf(
             return Conversion(source_text="", markdown="", pending_reason="ocr-pendente")
         images = image_boxes(pdf_bytes)
         words = word_boxes(pdf_bytes)
-        lifted, tables, texts = _lift_tables(pdf_bytes, pages, words)
+        drawn = rulings(pdf_bytes)
+        lifted, tables, texts = _lift_tables(pdf_bytes, pages, words, drawn)
+        struck = [struck_characters(*page, _reader(pdf_bytes, number))
+                  for number, page in enumerate(zip(words, drawn), 1)]
     except UnreadableTable as exc:
         return Conversion(source_text="", markdown="", warnings=(str(exc),), pending_reason="tabela-nao-reproduzida")
+    except UnclearStrike as exc:
+        return Conversion(source_text="", markdown="", warnings=(str(exc),), pending_reason="tachado-ambiguo")
     except PopplerError as exc:
         return Conversion(source_text="", markdown="", warnings=(str(exc),), pending_reason="pdf-conversor-falha")
 
@@ -239,9 +285,21 @@ def convert_pdf(
     except UnreadableTable as exc:
         return Conversion(source_text=raw_text, markdown="", warnings=(str(exc),),
                           pending_reason="tabela-nao-reproduzida", edits=edits)
-    source_text, markdown = "\n\n".join(paragraphs), format_pdf_blocks(paragraphs)
+    source_text, markdown, strikes = "\n\n".join(paragraphs), format_pdf_blocks(paragraphs), None
+    if any(any(flags) for _, flags in struck):
+        try:
+            markdown = _strike_blocks(markdown, _body_strikes(cleaned, struck))
+            strikes = [[struck_characters([word], drawn[box[0] - 1], _reader(pdf_bytes, box[0])) for box in cell for word in cell_words((box,), words)]
+                       for table in tables for cell in table.cells]
+            strikes = [("".join(text for text, _ in parts), [flag for _, flags in parts for flag in flags]) for parts in strikes]
+        except UnclearStrike as exc:
+            return Conversion(source_text=raw_text, markdown="", warnings=(str(exc),), pending_reason="tachado-ambiguo", edits=edits)
     for index, (table, cells) in enumerate(zip(tables, texts)):
         mark = _PLACEHOLDER.format(index)
         source_text = source_text.replace(mark, table_text(table, cells))
-        markdown = markdown.replace(mark, render_table(table, cells))
+        marks = strikes and [strikes.pop(0) for _ in table.cells]
+        try:
+            markdown = markdown.replace(mark, render_table(table, cells, marks))
+        except UnclearStrike as exc:
+            return Conversion(source_text=raw_text, markdown="", warnings=(str(exc),), pending_reason="tachado-ambiguo", edits=edits)
     return Conversion(source_text=source_text, markdown=markdown, edits=edits, tables=tuple(tables))

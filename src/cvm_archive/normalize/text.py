@@ -409,7 +409,7 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
     The act title is kept on the first page. Anything not recognized stays in
     the text, where the publication gate can refuse it.
     """
-    title = None
+    titles: set[str] = set()
     cleaned: list[str] = []
     edits: list[Edit] = []
     for number, page in enumerate(pages, 1):
@@ -421,13 +421,17 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
                 continue
             if _LETTERHEAD_RE.match(collapsed):
                 kind = "letterhead"
-            elif number > 1 and title is not None and _compact(collapsed) in (title, f"{title}{number}"):
+            elif number > 1 and _compact(collapsed) in titles | {f"{title}{number}" for title in titles}:
                 kind = "running-title"
             elif number > 1 and collapsed == str(number):
                 kind = "page-number"
             else:
                 if number == 1 and _ACT_TITLE_RE.match(collapsed):
-                    title = _compact(collapsed)
+                    titles.add(_compact(collapsed))
+                    # A consolidated act adds the amending acts after the date, only on the first page.
+                    dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", collapsed, re.I)
+                    if dated:
+                        titles |= {_compact(dated[0]), _compact(dated[0]) + "."}
                 break
             edits.append(Edit(number, kind, collapsed))
             start = index + 1

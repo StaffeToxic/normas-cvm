@@ -109,6 +109,20 @@ def region_text(data: bytes, page: int, top: int, bottom: int) -> str:
     return _with_file("pdftotext", data, action) if bottom > top else ""
 
 
+def box_text(data: bytes, page: int, left: float, top: float, right: float, bottom: float) -> str:
+    """Return the characters of one page inside a box, in points, without spaces."""
+
+    def action(executable, source):
+        # At 720 dpi the whole numbers that the program takes are tenths of a point.
+        x, y, x2, y2 = (round(value * 10) for value in (left, top, right, bottom))
+        result = subprocess.run([executable, "-enc", "UTF-8", "-eol", "unix", "-r", "720", "-f", str(page), "-l", str(page),
+                                 "-x", str(x), "-y", str(y), "-W", str(max(1, x2 - x)), "-H", str(max(1, y2 - y)), str(source), "-"],
+                                capture_output=True, check=True, timeout=_TIMEOUT)
+        return "".join(result.stdout.decode("utf-8", errors="replace").split())
+
+    return _with_file("pdftotext", data, action)
+
+
 @functools.lru_cache(maxsize=2)
 def word_boxes(data: bytes) -> tuple[tuple[tuple[float, float, float, float, str], ...], ...]:
     """Return ``(left, top, right, bottom, text)`` per word, page by page, in points."""
