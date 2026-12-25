@@ -227,6 +227,35 @@ class CliTests(unittest.TestCase):
             with patch("cvm_archive.cli._poppler_ready", return_value=False):
                 self.assertTrue(any("Poppler" in item for item in verify_tree(root, cache_dir=cache)["UNVERIFIED"]))
 
+    def test_pdf_with_a_table_passes_the_final_check_against_the_cached_file(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            page = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol070.html"
+            pdf = PDF.replace("015", "070")
+            raw = (FIXTURES / "pdf/resol070.pdf").read_bytes()
+            client = pdf_client(root)
+            client.replies = {pdf: raw, page: (
+                '<article class="contentTextoGeral"><h2>Resolução CVM 70</h2><section class="contentArticle">'
+                f'<p>Tue Mar 22 18:00:00 BRT 2022</p><p>Regra de teste.</p><p><a href="{pdf}">[PDF]</a></p>'
+                "</section></article>").encode()}
+            path = root / "catalogo/resolucoes.json"
+            catalog = json.loads(path.read_bytes())
+            catalog["registros"] = [asdict(CatalogEntry(page, "Resolução CVM 70", "resolucoes", "70", "2022-03-22"))]
+            path.write_text(json.dumps(catalog), encoding="utf-8")
+            # The real client caches what it downloads, so the collector checks its own output against it.
+            cache = root / "cache"
+            cache.mkdir()
+            (cache / (hashlib.sha256(raw).hexdigest() + ".pdf")).write_bytes(raw)
+            code, output, error = self.collect_pdf(root, client)
+            self.assertEqual((code, error), (0, ""))
+            self.assertEqual(output["publicados"], 1)
+            document = next((root / "reguladores").rglob("*.md"))
+            text = document.read_text(encoding="utf-8")
+            self.assertIn("<td>acima de 100.000.001</td>", text)
+            document.write_text(text.replace("<td>acima de 100.000.001</td>", "<td>acima de 100.000.002</td>"),
+                                encoding="utf-8", newline="\n")
+            self.assertTrue(any("pdf-tabela" in item for item in verify_tree(root, cache_dir=cache)["violacoes"]))
+
     def test_unconverted_pdf_is_pending_and_stays_in_denominator(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
