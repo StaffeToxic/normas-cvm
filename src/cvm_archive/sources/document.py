@@ -53,7 +53,7 @@ _RELATION_STOP_RE = re.compile(
 _EPIGRAPH_TYPES = (
     ("parecer-de-orientacao", r"parecer\s+de\s+orientacao"),
     ("decisao-conjunta", r"decisao\s+conjunta"),
-    ("oficio-circular", r"oficio\s+circular"),
+    ("oficio-circular", r"oficio[\s-]+circular"),
     ("nota-explicativa", r"nota\s+explicativa"),
     ("resolucao", r"resolucao"),
     ("instrucao", r"instrucao"),
@@ -252,7 +252,7 @@ def _epigraph(epigraph: str) -> tuple[str, str | None]:
     raise DocumentParseError(f"unrecognised document epigraph: {epigraph!r}")
 
 
-def _letter_identity(epigraph: str) -> tuple[str | None, str | None, str | None]:
+def letter_identity(epigraph: str) -> tuple[str | None, str | None, str | None]:
     """Read the units, the number and the year of a circular letter; the number restarts every year in each unit.
 
     Titles vary, as in "Ofício Circular CVM/SEP 06/26" and "Ofício-Circular nº 4/2026/CVM/SMI".
@@ -265,7 +265,7 @@ def _letter_identity(epigraph: str) -> tuple[str | None, str | None, str | None]
     if found is None or number and annual:
         return None, None, None
     rest = rest[:found.start()] + " " + rest[found.end():]
-    rest = re.sub(r"(?i)\bn\s*[.ºo°]\s*(?=\s|$)|\bCVM\b", " ", rest)
+    rest = re.sub(r"(?i)\bn\s*[.ºo°]+\s*(?=\s|$)|\bCVM\b", " ", rest)
     units = [unit for unit in re.split(r"[\s/]+|-(?!\d)", rest) if unit]
     if not units or any(re.fullmatch(r"[A-Z]{3,5}(?:-\d)?", unit) is None for unit in units):
         return None, None, None
@@ -476,7 +476,7 @@ def parse_document_page(html: str, url: str, category: str) -> dict[str, object]
     title = _STATUS_SUFFIX_RE.sub("", epigraph_text).strip()
     unit = None
     if doc_type == "oficio-circular":
-        unit, number, letter_year = _letter_identity(title)
+        unit, number, letter_year = letter_identity(title)
     content = _find_first(article, "section", "contentArticle") or article
     content.attrs["_base"] = url
 

@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 from cvm_archive.cli import KINDS, main, verify_tree
 from cvm_archive.fetch.client import BlockedError, DisallowedError
 from cvm_archive.models import Artifact, CatalogEntry
+from cvm_archive.publish.markdown import check_identity
 
 
 BASE = "https://conteudo.cvm.gov.br/legislacao/"
@@ -29,7 +30,8 @@ class Client:
         self.calls.append(url)
         if isinstance(self.replies[url], Exception):
             raise self.replies[url]
-        return Artifact.from_bytes(url, self.replies[url], "text/html", "2026-10-29T12:00:00Z")
+        kind = "application/pdf" if url.endswith(".pdf") else "text/html"
+        return Artifact.from_bytes(url, self.replies[url], kind, "2026-10-29T12:00:00Z")
 
 
 def add_family(root, client, category, count=1, kind=None):
@@ -64,6 +66,52 @@ def collect(root, client, category):
 
 def report(root, category):
     return json.loads((root / f"cobertura/{category}.json").read_bytes())
+
+
+PDF_FIXTURES = Path(__file__).resolve().parents[1] / "fixtures/pdf"
+
+
+def add_letter(root, client, name, title, date, stamp):
+    """Catalog with one circular letter, published as its official PDF."""
+    page, pdf = f"{BASE}oficios-circulares/{name}.html", f"{BASE}oficios-circulares/anexos/{name}.pdf"
+    client.replies[page] = (f'<article class="contentTextoGeral"><h2>{title}</h2><section class="contentArticle"><p>{stamp}</p>'
+                            f'<p>Ementa.</p><p><a href="{pdf}">[PDF]</a></p></section></article>').encode()
+    client.replies[pdf] = (PDF_FIXTURES / f"{name}.pdf").read_bytes()
+    path = root / "catalogo/oficios-circulares.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    entry = CatalogEntry(page, title, "oficios-circulares", None, date)
+    path.write_text(json.dumps({"schema_versao": "1.0", "gerado_em": "2026-10-29T12:00:00Z", "metodo": "enumeracao",
+                                "contador_divulgado": 1, "total": 1, "registros": [asdict(entry)]}), encoding="utf-8")
+
+
+class CircularLetterTests(unittest.TestCase):
+    LETTERS = (("oc-sep-0224", "Ofício-Circular CVM/SEP 02/24", "2024-02-15", "Thu Feb 15 12:00:00 BRT 2024"),
+               ("oc-sin-0205", "Ofício-Circular CVM/SIN 02/05", "2005-02-14", "Mon Feb 14 12:00:00 BRT 2005"),
+               ("oc-smi-0119", "Ofício-Circular nº 1/2019-CVM/SMI", "2019-08-07", "Wed Aug 07 12:00:00 BRT 2019"))
+
+    def test_official_letters_are_published_and_verified(self):
+        for letter in self.LETTERS:
+            with self.subTest(letter[0]), TemporaryDirectory() as temporary:
+                root, client = Path(temporary), Client()
+                add_letter(root, client, *letter)
+                self.assertEqual(collect(root, client, "oficios-circulares")[0], 0)
+                record = report(root, "oficios-circulares")["documentos"][0]
+                self.assertEqual((record["estado"], record["motivo"]), ("publicado", None))
+                text = (root / record["arquivos"][0]).read_text(encoding="utf-8")
+                self.assertNotIn("\u00ad", text)
+                self.assertNotIn("/ pg. ", text)
+                self.assertNotIn("controlador.php", text)
+                self.assertEqual(verify_tree(root, "oficios-circulares")["violacoes"], [])
+
+    def test_heading_of_another_letter_is_refused(self):
+        text = "Ofício-Circular nº 4/2024/CVM/SIN\n\nRio de Janeiro, 6 de agosto de 2024\n\nTexto"
+        good = {"tipo": "Ofício Circular", "unidade": "SIN", "numero": "04", "data": "2024-08-06"}
+        self.assertEqual(check_identity(text, good), ())
+        for change, failure in (({"unidade": "SMI"}, "artifact-identity"), ({"numero": "5"}, "artifact-identity"),
+                                ({"numero": None}, "artifact-identity"), ({"data": "2024-08-07"}, "artifact-act-date")):
+            with self.subTest(change):
+                self.assertIn(failure, check_identity(text, {**good, **change}))
+        self.assertIn("artifact-identity", check_identity("Manual de uso\n\n" + text, good))
 
 
 class FamilyTests(unittest.TestCase):

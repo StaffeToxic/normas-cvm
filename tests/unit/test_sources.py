@@ -15,7 +15,7 @@ from cvm_archive.sources import (
     parse_catalog,
     parse_document_page,
 )
-from cvm_archive.sources.document import _letter_identity
+from cvm_archive.sources.document import letter_identity
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "sources"
 DOCUMENT_URL = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
@@ -80,12 +80,13 @@ class CircularLetterTests(unittest.TestCase):
             ("Ofício-Circular n. 1/2016/CVM/SOI/GOI-1", ("SOI/GOI-1", "1", "2016")),
             ("Oficio Circular CVM SIN Nº 01 / 2016", ("SIN", "01", "2016")),
             ("Ofício-Circular nº 1/2022-CVM/SSE", ("SSE", "1", "2022")),
+            ("OFÍCIO-CIRCULAR/CVM/SNC/SEP/n.º 01/2021", ("SNC/SEP", "01", "2021")),
             ("Ofício Circular Anual 2026 CVM/SEP", ("SEP", None, "2026")),
             ("Ofício Circular Conjunto CVM/SEP/SIN/SMI/SNC/SRE", (None, None, None)),
             ("Ofício Circular sobre fundos 01/22", (None, None, None)),
         ):
             with self.subTest(title):
-                self.assertEqual(_letter_identity(title), expected)
+                self.assertEqual(letter_identity(title), expected)
 
     def test_identity_needs_the_unit_and_the_year_of_the_title(self):
         def page(title):

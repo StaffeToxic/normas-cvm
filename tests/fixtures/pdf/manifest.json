@@ -109,6 +109,33 @@
       "sha256_origem": "724c82ebe0cb26d7fe84cadc24e1331fbc73541054413e0516a9828b8199a265",
       "capturado_em": "2026-12-25",
       "notas": "PDF oficial consolidado antigo, com faixa TEXTO INTEGRAL antes do titulo e redacoes riscadas."
+    },
+    {
+      "arquivo": "oc-sep-0224.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0224.pdf",
+      "sha256": "ea71605afcbb761495fd39572e66fa6dcee08a603883514d110910be3d18731a",
+      "sha256_origem": "ea71605afcbb761495fd39572e66fa6dcee08a603883514d110910be3d18731a",
+      "capturado_em": "2026-12-25",
+      "notas": "Oficio do sistema SEI: selo e codigo da assinatura eletronica, rodape do sistema."
+    },
+    {
+      "arquivo": "oc-sin-0205.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0205.pdf",
+      "sha256": "eed4695e4ce5355141c787701dab919a460cdcd6089dad419e3dcf4ffeaf78e6",
+      "sha256_origem": "eed4695e4ce5355141c787701dab919a460cdcd6089dad419e3dcf4ffeaf78e6",
+      "capturado_em": "2026-12-25",
+      "notas": "Oficio antigo cuja fonte grava o hifen como hifen opcional (U+00AD)."
+    },
+    {
+      "arquivo": "oc-smi-0119.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0119.pdf",
+      "sha256": "a74f985108b91809c7d0a3344215b233ee97c36eda0a8e054825c681b4f62133",
+      "sha256_origem": "a74f985108b91809c7d0a3344215b233ee97c36eda0a8e054825c681b4f62133",
+      "capturado_em": "2026-12-25",
+      "notas": "Oficio impresso pelo navegador, com cabecalho e endereco do SEI em cada pagina."
     }
   ]
 }

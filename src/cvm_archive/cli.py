@@ -253,8 +253,8 @@ def _annex_candidate(artifact: dict) -> bool:
 
 
 def _is_supporting(artifact: dict) -> bool:
-    """Recognize the note that waives the regulatory impact analysis; it is not the text of the act."""
-    return bool(re.match(r"\s*Justificativa\b.*\b(?:An[áa]lise\s+de\s+Impacto|AIR)\b", artifact["label"], re.I | re.S))
+    """Recognize a document listed with the act that is not its text: a waiver note, an explanatory note or a later declaration."""
+    return bool(re.match(r"\s*(?:Justificativa\b.*\b(?:An[áa]lise\s+de\s+Impacto|AIR)|Nota\s+Explicativa|Ato\s+Declarat[óo]rio)\b", artifact["label"], re.I | re.S))
 
 
 def _is_ambiguous(artifacts: list[dict]) -> bool:
