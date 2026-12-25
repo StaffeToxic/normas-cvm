@@ -11,7 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from cvm_archive.cli import main, verify_tree
+from cvm_archive.cli import _is_supporting, main, verify_tree
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import BlockedError, FetchError
 from cvm_archive.models import Artifact, CatalogEntry
@@ -321,6 +321,34 @@ class CliTests(unittest.TestCase):
             client.replies[page] = client.replies[page].replace(b"[PDF]</a>", b'[PDF]</a> <a href="' + PDF.replace(".pdf", "b.pdf").encode() + b'">[PDF]</a>')
             self.assertEqual(self.collect_pdf(root, client)[0], 0)
             self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "integra-ambigua")
+
+    def test_justification_file_does_not_make_the_text_ambiguous(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            page = next(url for url in client.replies if url.endswith(".html"))
+            extra = PDF.replace(".pdf", "_Justificativa_DispensaAIR.pdf")
+            label = "Justificativa - Dispensa de Análise de Impacto Regulatório (AIR)"
+            client.replies[page] = client.replies[page].replace(
+                b"[PDF]</a>", f'[PDF]</a> <a href="{extra}">{label}</a>'.encode())
+            with patch("cvm_archive.cli._is_supporting", return_value=False):
+                self.assertEqual(self.collect_pdf(root, client)[0], 0)
+                self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "integra-ambigua")
+                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+            # The same sources are tried again once the choice is clear.
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
+            record = self.coverage(root)["documentos"][0]
+            self.assertEqual((record["estado"], len(record["arquivos"])), ("publicado", 1))
+            self.assertNotIn(extra, client.calls)
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+
+    def test_only_the_impact_analysis_justification_is_left_out(self):
+        url = "https://conteudo.cvm.gov.br/export/a.pdf"
+        for label, expected in (("Justificativa - Dispensa de Análise de Impacto Regulatório (AIR)", True),
+                                ("Resolução CVM 202", False), ("Justificativa", False),
+                                ("Resolução CVM 202 e Justificativa - Dispensa de AIR", False)):
+            with self.subTest(label):
+                self.assertEqual(_is_supporting({"url": url, "label": label}), expected)
 
     def test_missing_poppler_stops_before_any_request(self):
         with TemporaryDirectory() as temporary:

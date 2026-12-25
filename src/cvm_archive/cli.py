@@ -241,6 +241,18 @@ def _annex_candidate(artifact: dict) -> bool:
                           artifact["url"] + "\n" + artifact["label"], re.I | re.M))
 
 
+def _is_supporting(artifact: dict) -> bool:
+    """Recognize the note that waives the regulatory impact analysis; it is not the text of the act."""
+    return bool(re.match(r"\s*Justificativa\b.*\b(?:An[áa]lise\s+de\s+Impacto|AIR)\b", artifact["label"], re.I | re.S))
+
+
+def _is_ambiguous(artifacts: list[dict]) -> bool:
+    """Tell whether some version still offers two files of the preferred format."""
+    formats = [(item["version"], item["format"]) for item in artifacts if not _is_supporting(item)]
+    return any(formats.count((version, "html" if (version, "html") in formats else "pdf")) > 1
+               for version in {version for version, _ in formats} - {None})
+
+
 def _linked_annexes(html: str, base: str) -> list[str]:
     class Anchors(HTMLParser):
         def __init__(self):
@@ -324,7 +336,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     if page["type"] != "resolucao":
         record["motivo"] = "familia-fora-do-mvp"
         return record, {}
-    artifacts = page["artifacts"]
+    artifacts = [item for item in page["artifacts"] if not _is_supporting(item)]
     if not artifacts:
         record["motivo"] = "integra-nao-encontrada"
         return record, {}
@@ -418,6 +430,9 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
                 return convert_pdf(fetched[url].bytes, url).pending_reason not in waiting
+    if "integra-ambigua" in str(old["motivo"]) and old["fonte_cvm"] in fetched:
+        page = fetched[old["fonte_cvm"]]
+        return not _is_ambiguous(parse_document_page(decode_html(page), page.url, "resolucoes")["artifacts"])
     if "portao-fidelidade" in str(old["motivo"]):
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
