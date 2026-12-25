@@ -1,4 +1,4 @@
-"""Resolution MVP: exhaustive catalog, bounded collection and offline verification."""
+"""Exhaustive catalogs, bounded collection and offline verification, one act family at a time."""
 
 from __future__ import annotations
 
@@ -17,23 +17,27 @@ from urllib.parse import urljoin, urlsplit
 
 from cvm_archive.convert.html import convert_html
 from cvm_archive.convert.pdf import convert_pdf
-from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, FetchError, PoliteClient
+from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, DisallowedError, FetchError, PoliteClient
 from cvm_archive.gates.fidelity import check_fidelity, check_html_structure, read_html_text
 from cvm_archive.gates.metadata import TYPES, confirmed_id, valid_date, valid_url, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, CatalogEntry, Conversion
 from cvm_archive.poppler import PopplerError, find_tool
-from cvm_archive.publish.coverage import aggregate_aliases, build_coverage, coverage_files, pending_entry, validate_coverage
+from cvm_archive.publish.coverage import aggregate_aliases, build_coverage, coverage_files, coverage_paths, pending_entry, validate_coverage
 from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, render_document
 from cvm_archive.publish.transaction import promote, safe_target
 from cvm_archive.sources import DocumentConflictError, DocumentParseError, enumerate_catalog, parse_document_page
+from cvm_archive.sources.catalog import SUPPORTED_CATEGORIES
 from cvm_archive.sources.feeds import FEED_URLS, incremental_urls, match_catalog, parse_feed
 
 
 BATCH_SIZE = 50
-CATALOG_PATH = "catalogo/resolucoes.json"
-COVERAGE_PATH = "cobertura/cobertura.json"
+KINDS = {category: next(kind for kind, value in TYPES.items() if value[2] == category) for category in SUPPORTED_CATEGORIES}
 RECORD_KEYS = {"url", "title", "category", "number", "date"}
+
+
+def _catalog_path(category: str) -> str:
+    return f"catalogo/{category}.json"
 
 
 def _json_bytes(value) -> bytes:
@@ -51,7 +55,7 @@ def _read_json(data: bytes):
     return json.loads(data.decode("utf-8"), object_pairs_hook=unique)
 
 
-def _catalog_entries(catalog: dict) -> list[CatalogEntry]:
+def _catalog_entries(catalog: dict, category: str) -> list[CatalogEntry]:
     keys = {"schema_versao", "gerado_em", "metodo", "contador_divulgado", "total", "registros"}
     if (not isinstance(catalog, dict) or set(catalog) != keys or catalog["schema_versao"] != "1.0" or
             catalog["metodo"] != "enumeracao" or not isinstance(catalog["registros"], list) or
@@ -66,13 +70,13 @@ def _catalog_entries(catalog: dict) -> list[CatalogEntry]:
     datetime.fromisoformat(catalog["gerado_em"].replace("Z", "+00:00"))
     entries = []
     for row in catalog["registros"]:
-        if (not isinstance(row, dict) or set(row) != RECORD_KEYS or row["category"] != "resolucoes" or
+        if (not isinstance(row, dict) or set(row) != RECORD_KEYS or row["category"] != category or
                 not valid_url(row["url"]) or not isinstance(row["title"], str) or not row["title"].strip() or
                 row["number"] is not None and not isinstance(row["number"], str) or
                 row["date"] is not None and not valid_date(row["date"])):
             raise ValueError("invalid catalog candidate")
         if urlsplit(row["url"]).hostname != "conteudo.cvm.gov.br" or not urlsplit(row["url"]).path.startswith("/legislacao/"):
-            raise ValueError("catalog candidate is outside the official MVP source")
+            raise ValueError("catalog candidate is outside the official source")
         entries.append(CatalogEntry(**row))
     urls = [entry.url for entry in entries]
     if urls != sorted(set(urls)):
@@ -80,14 +84,14 @@ def _catalog_entries(catalog: dict) -> list[CatalogEntry]:
     return entries
 
 
-def _enumerated_catalog(client, stamp: str, first_page_urls: list[str] | None = None) -> dict:
+def _enumerated_catalog(client, category: str, stamp: str, first_page_urls: list[str] | None = None) -> dict:
     first = [] if first_page_urls is not None else None
-    entries = sorted(enumerate_catalog(client, "resolucoes", first_page=first), key=lambda entry: entry.url)
+    entries = sorted(enumerate_catalog(client, category, first_page=first), key=lambda entry: entry.url)
     if first_page_urls is not None:
         first_page_urls.extend(entry.url for entry in first)
     catalog = {"schema_versao": "1.0", "gerado_em": stamp, "metodo": "enumeracao",
                "contador_divulgado": len(entries), "total": len(entries), "registros": [asdict(entry) for entry in entries]}
-    _catalog_entries(catalog)
+    _catalog_entries(catalog, category)
     return catalog
 
 
@@ -124,8 +128,10 @@ def _poppler_ready() -> bool:
     return all(find_tool(name) for name in ("pdftotext", "pdftohtml", "pdftocairo"))
 
 
-def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str, bytes | None] | None = None) -> dict:
-    """Inspect proposed or existing files without modifying them or using HTTP."""
+def verify_tree(root: Path, category: str = "resolucoes", *, cache_dir: Path | None = None, updates: dict[str, bytes | None] | None = None) -> dict:
+    """Inspect the proposed or existing files of one family without modifying them or using HTTP."""
+    machine_path, human_path = coverage_paths(category)
+    folder = f"reguladores/cvm/{category}/"
     updates = updates or {}
     def read(name):
         if name in updates:
@@ -135,8 +141,10 @@ def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str,
         return safe_target(root, name).read_bytes()
     errors, unverified = [], []
     try:
-        report = _read_json(read(COVERAGE_PATH))
+        report = _read_json(read(machine_path))
         errors.extend(validate_coverage(report))
+        if not errors and report["categorias"][0]["tipo"] != KINDS[category]:
+            errors.append("coverage report of another family")
         if errors:
             return {"violacoes": errors, "UNVERIFIED": unverified}
     except (OSError, ValueError, TypeError) as exc:
@@ -144,7 +152,7 @@ def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str,
     listed = set()
     expected_files = coverage_files(report)
     try:
-        if read("cobertura/COBERTURA.md") != expected_files["cobertura/COBERTURA.md"]:
+        if read(human_path) != expected_files[human_path]:
             errors.append("human coverage disagrees with machine coverage")
     except OSError as exc:
         errors.append(str(exc))
@@ -191,15 +199,15 @@ def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str,
                         unverified.append(f"source bytes: {url}")
                 except (OSError, ValueError) as exc:
                     errors.append(f"{url}: {exc}")
-    actual = {path.relative_to(root).as_posix() for path in (root / "reguladores").rglob("*.md")}
-    actual.update(name for name, data in updates.items() if name.startswith("reguladores/") and name.endswith(".md") and data is not None)
+    actual = {path.relative_to(root).as_posix() for path in (root / folder).rglob("*.md")}
+    actual.update(name for name, data in updates.items() if name.startswith(folder) and name.endswith(".md") and data is not None)
     actual.difference_update(name for name, data in updates.items() if data is None)
     if actual != listed:
         errors.append("published files outside coverage or missing files")
     try:
-        catalog_path = safe_target(root, CATALOG_PATH)
-        if CATALOG_PATH in updates or catalog_path.is_file():
-            entries = _catalog_entries(_read_json(read(CATALOG_PATH)))
+        catalog_name = _catalog_path(category)
+        if catalog_name in updates or safe_target(root, catalog_name).is_file():
+            entries = _catalog_entries(_read_json(read(catalog_name)), category)
             for entry in entries:
                 matches = [record for record in report["documentos"] if entry.url in (record["fonte_cvm"], *record["urls_alternativas"])]
                 if not matches:
@@ -296,6 +304,9 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         return artifact
     try:
         page_artifact = fetch(entry.url)
+    except DisallowedError:
+        record["motivo"] = "excluida-por-robots"
+        return record, {}
     except FetchError as exc:
         if exc.status not in (404, 410):
             raise
@@ -333,8 +344,8 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     except (StopIteration, ValueError):
         record["motivo"] = "identidade-nao-confirmada"
         return record, {}
-    if page["type"] != "resolucao":
-        record["motivo"] = "familia-fora-do-mvp"
+    if TYPES[kind][2] != entry.category:
+        record["motivo"] = "tipo-de-outra-familia"
         return record, {}
     artifacts = [item for item in page["artifacts"] if not _is_supporting(item)]
     if not artifacts:
@@ -366,6 +377,9 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
             continue
         try:
             artifact = fetch(candidates[0]["url"])
+        except DisallowedError:
+            pending.append((version, "excluida-por-robots"))
+            continue
         except FetchError as exc:
             if exc.status not in (404, 410):
                 raise
@@ -412,7 +426,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     return record, files
 
 
-def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: Path) -> bool:
+def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: Path, category: str) -> bool:
     """Tell whether today's converter gives another result for the same PDF bytes."""
     if not old:
         return False
@@ -432,7 +446,7 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
                 return convert_pdf(fetched[url].bytes, url).pending_reason not in waiting
     if "integra-ambigua" in str(old["motivo"]) and old["fonte_cvm"] in fetched:
         page = fetched[old["fonte_cvm"]]
-        return not _is_ambiguous(parse_document_page(decode_html(page), page.url, "resolucoes")["artifacts"])
+        return not _is_ambiguous(parse_document_page(decode_html(page), page.url, category)["artifacts"])
     if "portao-fidelidade" in str(old["motivo"]):
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
@@ -444,17 +458,18 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
 
 def _collect(args, client, stamp: str) -> dict:
     root = Path(args.output)
-    catalog_path = safe_target(root, CATALOG_PATH)
+    catalog_name, coverage_name = _catalog_path(args.category), coverage_paths(args.category)[0]
+    catalog_path = safe_target(root, catalog_name)
     previous_catalog = _read_json(catalog_path.read_bytes()) if catalog_path.is_file() else None
     # Invalid existing state must fail before any source requests.
-    entries = _catalog_entries(previous_catalog) if previous_catalog is not None else None
-    coverage_path = safe_target(root, COVERAGE_PATH)
+    entries = _catalog_entries(previous_catalog, args.category) if previous_catalog is not None else None
+    coverage_path = safe_target(root, coverage_name)
     previous = _read_json(coverage_path.read_bytes()) if coverage_path.is_file() else None
     if previous is not None:
-        checked = verify_tree(root, cache_dir=Path(args.cache_dir))
+        checked = verify_tree(root, args.category, cache_dir=Path(args.cache_dir))
         if checked["violacoes"]:
             raise PublicationError("; ".join(checked["violacoes"]))
-    elif any((root / "reguladores").rglob("*.md")):
+    elif any((root / "reguladores/cvm" / args.category).rglob("*.md")):
         raise PublicationError("published files exist without coverage")
     first_page_urls, feed_items = [], []
     if args.incremental:
@@ -465,10 +480,10 @@ def _collect(args, client, stamp: str) -> dict:
             _operational_event(args, stamp, "rss-signals", source=artifact.url, sha256=artifact.sha256,
                                items=[{"url": item.url, "title": item.title, "pub_date": item.pub_date} for item in items])
     if previous_catalog is None or args.incremental:
-        catalog = _enumerated_catalog(client, stamp, first_page_urls)
+        catalog = _enumerated_catalog(client, args.category, stamp, first_page_urls)
         if previous_catalog is not None and {key: value for key, value in catalog.items() if key != "gerado_em"} == {key: value for key, value in previous_catalog.items() if key != "gerado_em"}:
             catalog = previous_catalog
-        entries = _catalog_entries(catalog)
+        entries = _catalog_entries(catalog, args.category)
     else:
         catalog = previous_catalog
     old_records = {url: record for record in previous["documentos"] for url in (record["fonte_cvm"], *(record["urls_alternativas"] if record["id"] is not None else []))} if previous else {}
@@ -511,6 +526,8 @@ def _collect(args, client, stamp: str) -> dict:
                 fetched[entry.url] = fetched[page.url] = page
                 if old["sha256_fontes"].get(page.url) != page.sha256:
                     unchanged = False
+            except DisallowedError:
+                unchanged = False
             except FetchError as exc:
                 if exc.status not in (404, 410):
                     raise
@@ -527,7 +544,7 @@ def _collect(args, client, stamp: str) -> dict:
                     unchanged = False
         needs_reconciliation = old and (old["estado"] == "divergente" or str(old["motivo"]).startswith("reconciliacao-de-metadados"))
         if unchanged and not needs_reconciliation:
-            needs_reconciliation = _pdf_needs_conversion(old, fetched, root)
+            needs_reconciliation = _pdf_needs_conversion(old, fetched, root, args.category)
         if unchanged and not args.document and not needs_reconciliation:
             handled_urls.update(url for url, record in old_records.items() if record is old)
             continue
@@ -564,14 +581,15 @@ def _collect(args, client, stamp: str) -> dict:
     findings.extend(finding for finding in alias_findings if finding not in findings)
     report = build_coverage(grouped, len(grouped), stamp,
                             {"modo": "incremental" if args.incremental else "documento" if args.document else "completa", **_metrics(client)}, existing=previous,
-                            divergences=sorted(findings, key=lambda item: (item["id"] or "", item["evidencias"], item["descricao"])))
+                            divergences=sorted(findings, key=lambda item: (item["id"] or "", item["evidencias"], item["descricao"])),
+                            kind=KINDS[args.category])
     reports = coverage_files(report)
     if previous is not None and report == previous:
         reports = {name: safe_target(root, name).read_bytes() for name in reports}
     updates.update(reports)
     if previous_catalog is None or catalog != previous_catalog:
-        updates[CATALOG_PATH] = _json_bytes(catalog)
-    checked = verify_tree(root, cache_dir=Path(args.cache_dir), updates=updates)
+        updates[catalog_name] = _json_bytes(catalog)
+    checked = verify_tree(root, args.category, cache_dir=Path(args.cache_dir), updates=updates)
     if checked["violacoes"]:
         raise PublicationError("; ".join(checked["violacoes"]))
     before = {name: safe_target(root, name).read_bytes() if safe_target(root, name).is_file() else None for name in updates}
@@ -597,11 +615,11 @@ def _positive(value):
 
 
 def main(argv=None, *, client=None, now=None) -> int:
-    parser = argparse.ArgumentParser(description="Official CVM resolution archive collector")
+    parser = argparse.ArgumentParser(description="Official CVM act archive collector")
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("catalog", "collect"):
         command = commands.add_parser(name)
-        command.add_argument("--category", choices=("resolucoes",), required=True)
+        command.add_argument("--category", choices=sorted(SUPPORTED_CATEGORIES), required=True)
         command.add_argument("--output", required=True)
         command.add_argument("--min-interval", type=float, default=5.0)
         command.add_argument("--user-agent", default=DEFAULT_USER_AGENT)
@@ -616,7 +634,15 @@ def main(argv=None, *, client=None, now=None) -> int:
     try:
         args = parser.parse_args(argv)
         if args.command == "verify":
-            result = verify_tree(Path(args.root), cache_dir=Path(".scratch/cache"))
+            root = Path(args.root)
+            # Resolutions are always expected; the other families count once they were collected.
+            results = [verify_tree(root, category, cache_dir=Path(".scratch/cache")) for category in sorted(SUPPORTED_CATEGORIES)
+                       if category == "resolucoes" or (root / coverage_paths(category)[0]).is_file()
+                       or any((root / "reguladores/cvm" / category).rglob("*.md"))]
+            result = {"categorias": [row for item in results for row in item.get("categorias", [])],
+                      **{key: sorted({error for item in results for error in item[key]}) for key in ("violacoes", "UNVERIFIED")}}
+            folders = {path.name for path in (root / "reguladores/cvm").glob("*") if path.is_dir()}
+            result["violacoes"].extend(f"folder of an unknown family: {name}" for name in sorted(folders - SUPPORTED_CATEGORIES))
             print(json.dumps(result, ensure_ascii=False))
             return 2 if result["violacoes"] else 0
         if args.command == "collect" and args.incremental and args.document:
@@ -634,17 +660,18 @@ def main(argv=None, *, client=None, now=None) -> int:
             client = PoliteClient(min_interval=args.min_interval, user_agent=args.user_agent,
                                   cache_dir=cache, log_path=cache.parent / "logs" / (stamp.replace(":", "-") + ".jsonl"))
         if args.command == "catalog":
-            catalog = _enumerated_catalog(client, stamp)
-            target = safe_target(Path(args.output), CATALOG_PATH)
+            catalog = _enumerated_catalog(client, args.category, stamp)
+            name = _catalog_path(args.category)
+            target = safe_target(Path(args.output), name)
             encoded = _json_bytes(catalog)
             if target.is_file():
                 old_bytes = target.read_bytes()
                 old = _read_json(old_bytes)
-                _catalog_entries(old)
+                _catalog_entries(old, args.category)
                 if {key: value for key, value in old.items() if key != "gerado_em"} == {key: value for key, value in catalog.items() if key != "gerado_em"}:
                     catalog = old
                     encoded = old_bytes
-            changed = promote(Path(args.output), {CATALOG_PATH: encoded})
+            changed = promote(Path(args.output), {name: encoded})
             print(json.dumps({"changed": changed, "total": catalog["total"], **_metrics(client)}))
         else:
             print(json.dumps(_collect(args, client, stamp), ensure_ascii=False))

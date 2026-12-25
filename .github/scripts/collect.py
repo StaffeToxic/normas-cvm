@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
+CATEGORIES = ("resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao")
 BRANCH = "data/coleta"
 DATA_PATHS = ("reguladores", "cobertura", "catalogo")
 BOT = {"GIT_AUTHOR_NAME": "github-actions[bot]", "GIT_COMMITTER_NAME": "github-actions[bot]",
@@ -50,7 +51,7 @@ def parameters():
     batch = int(os.environ.get("CVM_COLLECT_BATCH", "0"))
     limit = int(os.environ.get("CVM_COLLECT_LIMIT", "10"))
     mode = os.environ.get("CVM_COLLECT_MODE", "batch")
-    if category != "resolucoes" or batch < 0 or limit < 0 or mode not in ("batch", "incremental"):
+    if category not in CATEGORIES or batch < 0 or limit < 0 or mode not in ("batch", "incremental"):
         raise ValueError("invalid collection parameters")
     args = ["collect", "--category", category, "--output", ".", "--batch", str(batch),
             "--cache-dir", str(Path(os.environ["RUNNER_TEMP"]) / "cvm-cache"), "--min-interval", "5",

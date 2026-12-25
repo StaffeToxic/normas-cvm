@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação e ofícios circulares da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 346 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
+> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 352 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
 
 ---
 
@@ -32,9 +32,9 @@ Contagens do catálogo oficial da CVM consultado em 21/10/2026 comparadas ao ace
 | Família | Planejado (Catálogo CVM) | Catalogados | Publicados | Pendentes | Status |
 |---|---:|---:|---:|---:|---|
 | **Resoluções** | 249 | 249 | 1 | 248 | MVP implementado (1 publicada, 248 catalogadas/pendentes) |
-| **Instruções** | 627 | 0 | 0 | 0 | Planejado (próxima fase) |
-| **Deliberações** | 907 | 0 | 0 | 0 | Planejado (próxima fase) |
-| **Pareceres de Orientação** | 41 | 0 | 0 | 0 | Planejado (próxima fase) |
+| **Instruções** | 627 | 0 | 0 | 0 | Coletor pronto; carga pendente |
+| **Deliberações** | 907 | 0 | 0 | 0 | Coletor pronto; carga pendente |
+| **Pareceres de Orientação** | 41 | 0 | 0 | 0 | Coletor pronto; carga pendente |
 | **Ofícios Circulares** | 600 | 0 | 0 | 0 | Planejado (próxima fase) |
 | **Total** | **2.424** | **249** | **1** | **248** | **Fase 1 (Resoluções MVP) em andamento** |
 
