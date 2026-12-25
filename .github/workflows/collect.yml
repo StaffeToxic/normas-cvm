@@ -10,7 +10,7 @@ on:
       categoria:
         description: Catalog category
         type: choice
-        options: [resolucoes]
+        options: [resolucoes, instrucoes, deliberacoes, pareceres-orientacao]
         default: resolucoes
       documento:
         description: Optional official document page
@@ -33,7 +33,6 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CVM_COLLECT_CATEGORY: ${{ inputs.categoria || 'resolucoes' }}
   CVM_COLLECT_DOCUMENT: ${{ inputs.documento || '' }}
   CVM_COLLECT_BATCH: ${{ inputs.lote || 0 }}
   CVM_COLLECT_LIMIT: ${{ github.event_name == 'schedule' && '10' || inputs.limite }}
@@ -43,6 +42,14 @@ jobs:
   collect:
     runs-on: ubuntu-24.04
     timeout-minutes: 360
+    strategy:
+      # One family at a time: the source gets one request at a time, and each run pushes to the data branch.
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        categoria: ${{ fromJSON(inputs.categoria && format('["{0}"]', inputs.categoria) || '["resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao"]') }}
+    env:
+      CVM_COLLECT_CATEGORY: ${{ matrix.categoria }}
     steps:
       - uses: actions/checkout@v5
         with:

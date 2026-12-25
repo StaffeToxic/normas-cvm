@@ -1,4 +1,4 @@
-"""Official CVM catalogue discovery for the MVP resolution family."""
+"""Official CVM catalogue discovery for the numbered act families."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from cvm_archive.models import CatalogEntry
 CATALOG_BASE = "https://conteudo.cvm.gov.br"
 CATALOG_PATH = "/legislacao/index.html"
 PAGE_SIZE = 50
-SUPPORTED_CATEGORIES = frozenset({"resolucoes"})
+SUPPORTED_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao"})
 MAX_PAGES = 1000
 
 _ARTICLE_RE = re.compile(r"<article\b[^>]*>(.*?)</article>", re.IGNORECASE | re.DOTALL)
@@ -42,7 +42,7 @@ class CatalogError(ValueError):
 
 
 class UnsupportedCategoryError(CatalogError):
-    """The requested family is outside this ticket's MVP scope."""
+    """The requested family has no collector yet."""
 
 
 class CatalogCountError(CatalogError):
@@ -73,7 +73,7 @@ def _require_category(category: str) -> None:
     if category not in SUPPORTED_CATEGORIES:
         supported = ", ".join(sorted(SUPPORTED_CATEGORIES))
         raise UnsupportedCategoryError(
-            f"unsupported catalogue category {category!r}; MVP supports only {supported}"
+            f"unsupported catalogue category {category!r}; supported: {supported}"
         )
 
 

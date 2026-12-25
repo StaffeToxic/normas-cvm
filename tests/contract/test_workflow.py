@@ -13,6 +13,8 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import patch
 
+from cvm_archive.sources.catalog import SUPPORTED_CATEGORIES
+
 
 ROOT = Path(__file__).resolve().parents[2]
 SPEC = importlib.util.spec_from_file_location("collection_workflow", ROOT / ".github/scripts/collect.py")
@@ -123,6 +125,14 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("CVM_COLLECT_LIMIT:", source)
         self.assertIn("python .github/scripts/collect.py run", source)
         self.assertIn("python .github/scripts/collect.py commit", source)
+
+    def test_every_supported_family_can_be_collected_one_at_a_time(self):
+        source = (ROOT / ".github/workflows/collect.yml").read_text(encoding="utf-8")
+        self.assertEqual(sorted(WORKFLOW.CATEGORIES), sorted(SUPPORTED_CATEGORIES))
+        self.assertIn(f"options: [{', '.join(WORKFLOW.CATEGORIES)}]", source)
+        self.assertIn(json.dumps(list(WORKFLOW.CATEGORIES)), source)
+        self.assertIn("max-parallel: 1", source)
+        self.assertIn("CVM_COLLECT_CATEGORY: ${{ matrix.categoria }}", source)
 
     def test_main_pushes_run_the_suite(self):
         source = (ROOT / ".github/workflows/test.yml").read_text(encoding="utf-8")

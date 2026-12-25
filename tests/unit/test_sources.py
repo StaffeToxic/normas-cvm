@@ -61,8 +61,8 @@ class CatalogUrlTests(unittest.TestCase):
                 catalog_url("resolucoes", value)  # type: ignore[arg-type]
 
     def test_other_category_is_explicitly_unsupported(self):
-        with self.assertRaisesRegex(UnsupportedCategoryError, "only resolucoes"):
-            catalog_url("deliberacoes", 1)
+        with self.assertRaisesRegex(UnsupportedCategoryError, "supported: deliberacoes, instrucoes"):
+            catalog_url("oficios-circulares", 1)
 
 
 class CatalogParsingTests(unittest.TestCase):
@@ -150,7 +150,7 @@ class CatalogEnumerationTests(unittest.TestCase):
     def test_unsupported_category_never_fetches(self):
         client = _StubClient({})
         with self.assertRaises(UnsupportedCategoryError):
-            enumerate_catalog(client, "deliberacoes")
+            enumerate_catalog(client, "oficios-circulares")
         self.assertEqual(client.calls, [])
 
 

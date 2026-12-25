@@ -20,7 +20,7 @@ de log em inglês; documentação e mensagens voltadas a pessoas em português b
 |---|---|
 | `<output>/catalogo/<category>.json` | catálogo enumerado da categoria (ver abaixo) |
 | `<output>/reguladores/cvm/<tipo>/<ano>/` | `.md` publicados (contrato front-matter) |
-| `<output>/cobertura/cobertura.json` e `cobertura/COBERTURA.md` | relatório de cobertura (contrato coverage-report) |
+| `<output>/cobertura/cobertura.json` e `cobertura/COBERTURA.md` | relatório das resoluções (contrato coverage-report); cada outra família usa `cobertura/<família>.json` e `.md` |
 
 `--cache-dir DIR` (default `.scratch/cache`) guarda os **bytes originais baixados** e o SHA-256
 registrado (FR-005): `<cache-dir>/<hex>.<ext>` + `<hex>.meta.json`. É argumento operacional
@@ -36,7 +36,7 @@ python -m cvm_archive.cli catalog --category resolucoes --output DIR
 
 | Flag | Obrig. | Valor |
 |---|---|---|
-| `--category` | sim | família do catálogo; MVP: só `resolucoes` (valores futuros seguem a tabela de tipos do contrato front-matter em código inglês, ex. `instrucoes`) |
+| `--category` | sim | `resolucoes`, `instrucoes`, `deliberacoes` ou `pareceres-orientacao` |
 | `--output` | sim | raiz de dados |
 | `--min-interval` | não | segundos entre requisições (default `5`) |
 | `--user-agent` | não | User-Agent (default: UA do projeto com link para o repositório) |
@@ -57,7 +57,7 @@ Comportamento (FR-001):
 3. Deduplica entradas pelo mesmo destino canônico, deduplica alias de caminho (uma identidade,
    uma URL canônica; alternativas ficam para a cobertura) e registra contagem incoerente (ex.:
    contador da fonte oscila entre páginas) sem inventar número.
-4. Grava `<output>/catalogo/resolucoes.json` com `schema_versao`, `gerado_em`, `metodo`
+4. Grava `<output>/catalogo/<família>.json` com `schema_versao`, `gerado_em`, `metodo`
    (`"enumeracao"`), `contador_divulgado` (quando a fonte exibe), `total` e lista `registros`
    ordenada por `url` (ordem estável do catálogo).
 5. O catálogo **não publica nada** e **não toca** em `reguladores/` nem em `cobertura/`.
@@ -81,7 +81,7 @@ python -m cvm_archive.cli collect --category resolucoes \
 
 | Flag | Obrig. | Valor |
 |---|---|---|
-| `--category` | sim | MVP: `resolucoes` |
+| `--category` | sim | os mesmos valores de `catalog` |
 | `--document` | não | URL da página de uma norma: modo documento único (FR-024), para revisão pontual; ignora `--batch`/`--limit` |
 | `--limit` | não | `N` > 0: dentro da fatia do lote, processa no máximo `N` documentos **com trabalho pendente**, na ordem estável do catálogo; o restante da fatia não é tocado nesta passada |
 | `--batch` | não | default `0`, ignorado com `--document`; `N` ≥ 0: **particiona o catálogo completo estável** (ordem por `url`), não o conjunto mutável de pendentes — fatia fixa `[N×S, (N+1)×S)` com tamanho `S=50`. Documentos sem trabalho pendente são rechecados por hash sem sair do denominador |
