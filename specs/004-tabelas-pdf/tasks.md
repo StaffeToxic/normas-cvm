@@ -1,0 +1,10 @@
+# Tasks: Tabelas de resoluções em PDF
+
+- [x] T001 Leitura de linhas, palavras e regiões em `poppler.py`.
+- [x] T002 Reconstrução e união de páginas em `convert/pdf_tables.py`; integração em `convert/pdf.py`.
+- [x] T003 Conferência de tabelas em `gates/pdf.py`.
+- [x] T004 Falsos vãos de coluna, `Art. 42-A`, `ANEXO “B”` e marcadores do Word em `normalize/text.py`.
+- [x] T005 Reavaliação de `portao-fidelidade` em `cli.py`.
+- [x] T006 Fixtures oficiais 11, 45 e 70; sabotagem; comparação com o Word oficial.
+- [ ] T007 Depois do merge: rodar os lotes 0 a 4 e atualizar o PR de `data/coleta`. blockedBy=[merge]
+- [ ] T008 Revisão humana da amostra (SC-004 da feature 003), incluindo ao menos três normas com tabela. Só o mantenedor libera.
