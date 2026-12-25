@@ -141,17 +141,92 @@ def _repeated_edges(pages: list[list[str]]) -> bool:
     return any(count > 1 and count > len(pages) / 2 for count in counts.values())
 
 
+def _called(number: str, words, bottom: float) -> bool:
+    """Tell whether a raised number follows a word above the notes."""
+    return any(word[4] == number and word[3] < bottom and any(
+        0 <= word[0] - other[2] + 1 < 6 and other[1] < word[3] <= other[3] and word[3] - word[1] < 0.8 * (other[3] - other[1])
+        for other in words) for word in words)
+
+
+def _join_notes(data: bytes, pages: list[list[str]]) -> tuple[list[list[str]], list[int | None]]:
+    """Put each footnote mark, alone in its line, next to its text; also return where the notes of each page start.
+
+    The file must show the proof: a two-inch line above, small consecutive marks at the left and their calls in the text.
+    """
+    joined, starts = [], []
+    for lines, words, rules in zip(pages, word_boxes(data), rulings(data)):
+        result, start = lines, None
+        tops = [rule[3] for rule in rules if 140 <= rule[2] - rule[0] <= 148 and rule[3] - rule[1] <= 2.5]
+        numbers = []
+        for word in sorted(words, key=lambda word: word[1]):
+            if not tops or word[1] < max(tops) - 1 or not word[4].isdecimal():
+                continue
+            row = sorted((other for other in words if min(other[3], word[3]) > max(other[1], word[1])), key=lambda other: other[0])
+            if row[0] == word and len(row) > 1 and row[1][0] - word[2] < 12 and (
+                    word[3] - word[1]) / (row[1][3] - row[1][1]) < 0.8:
+                numbers.append(word[4])
+        if numbers and [int(number) for number in numbers] == list(range(int(numbers[0]), int(numbers[0]) + len(numbers))):
+            for index in range(len(lines) - 1, -1, -1):
+                if lines[index] == numbers[0] or lines[index].startswith(numbers[0] + " "):
+                    start = index
+                    break
+        if start is not None:
+            above = " ".join(lines[:start])
+            pending, result = list(numbers), lines[:start]
+            for line in lines[start:]:
+                if pending and (line == pending[0] or line.startswith(pending[0] + " ")):
+                    result.append(line)
+                    pending.pop(0)
+                elif result[-1] in numbers and not isinstance(line, _Table):
+                    result[-1] += " " + line
+                else:
+                    result.append(line)
+            called = all(re.search(rf"[^\W\d_][^\w\s]*{number}(?!\d)", above) or _called(number, words, max(tops)) for number in numbers)
+            if pending or not called:
+                result, start = lines, None
+        joined.append(result)
+        starts.append(start)
+    return joined, starts
+
+
+def _place_notes(pages: list[list[str]], starts: list[int | None], plain: str) -> list[list[str]]:
+    """Move the notes that cut a sentence at a page break to where the published paragraph ends."""
+    paragraphs = [_compact(line) for line in plain.splitlines() if line.strip()]
+    placed = [list(lines) for lines in pages]
+    # From the last page to the first, so that moving lines does not change the positions still to use.
+    for number, start in reversed(list(enumerate(starts[:-1]))):
+        if not start or isinstance(pages[number][start - 1], _Table):
+            continue
+        note = _compact(pages[number][start])
+        found = [index for index, paragraph in enumerate(paragraphs) if paragraph.startswith(note)]
+        following = pages[number + 1][:starts[number + 1]]
+        if len(found) != 1 or not found[0]:
+            continue
+        whole = _compact(pages[number][start - 1])
+        for size, line in enumerate(following, 1):
+            whole += _compact(line)
+            if isinstance(line, _Table):
+                break
+            if paragraphs[found[0] - 1].endswith(whole):
+                placed[number + 1][size:size] = pages[number][start:]
+                del placed[number][start:]
+                break
+    return placed
+
+
 def _note_inside_sentence(pages: list[list[str]]) -> bool:
     """Find a footnote placed between the two halves of a sentence that crosses a page break."""
     for number, lines in enumerate(pages):
         text = [line for line in lines if not isinstance(line, _Table)]
+        following = pages[number + 1] if number + 1 < len(pages) else []
         for before, line in zip(text, text[1:]):
             note = re.match(r"(\d{1,2})\s+[A-ZÀ-Ú]", line)
+            # A list item or a new device after the notes shows that the sentence before them had ended.
+            item = re.match(r"[a-z]\)\s|\d+(?:\.\d+)*\.\s|Art\. \d|§ \d|[IVXLC]+ [–-] |ANEXO ", following[0]) if following else None
             # The mark of a note touches the word it follows.
-            if note and not re.search(r"[.:;]\d*$", before) and re.search(
+            if note and not item and not re.search(r"(?:[.:;][”\"]?|\(NR\))\d*$", before) and re.search(
                     rf"[^\W\d][.,;:)”]*{note[1]}(?!\d)", " ".join(text)):
                 return True
-        following = pages[number + 1] if number + 1 < len(pages) else []
         if (text and following and text[-1] == lines[-1] and re.search(r"\.$", text[-1])
                 and re.match(r"[a-zà-ú]{2,}\s", following[0])):
             return True
@@ -398,11 +473,16 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         failures.append("pdf-inicio-inesperado")
     if not _strikes_match(data, remaining, conversion):
         failures.append("pdf-tachado")
+    plain = _markdown_parts(conversion.markdown)[0]
+    edges = remaining
+    if remaining is not pages or not conversion.edits:
+        joined, starts = _join_notes(data, remaining)
+        remaining = _place_notes(joined, starts, plain)
     if any(_DETACHED.fullmatch(line) for lines in remaining for line in lines if not isinstance(line, _Table)):
         failures.append("pdf-sobrescrito-isolado")
     if _note_inside_sentence(remaining):
         failures.append("pdf-nota-no-meio")
-    if _repeated_edges(remaining):
+    if _repeated_edges(edges):
         failures.append("pdf-cabecalho-no-corpo")
     # A table split by a page break is published whole, where it begins.
     written, seen = [], set()
@@ -414,7 +494,6 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
             seen.add(line.index)
             written.append(published[line.index])
     source = "\n".join(written)
-    plain = _markdown_parts(conversion.markdown)[0]
     if _tokens(source) != _tokens(plain):
         failures.append("pdf-sequencia")
     # An annex title inside a paragraph would also be missing from the metadata.

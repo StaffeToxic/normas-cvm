@@ -216,6 +216,50 @@ class OldActGateTests(unittest.TestCase):
                 self.assertIs(gate._justified("running-title", text, 2, 3, title, True), expected)
 
 
+class NoteGateTests(unittest.TestCase):
+    """Notes may only be where the file, or the end of the sentence they would cut, puts them."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = (FIXTURES / "resol232.pdf").read_bytes()
+        cls.good = convert_pdf(cls.data, "https://conteudo.cvm.gov.br/resol232.pdf")
+        cls.blocks = cls.good.markdown.split("\n\n")
+        cls.note = next(index for index, block in enumerate(cls.blocks) if block.startswith("2 A identificação"))
+
+    def refuse(self, blocks, failure="pdf-sequencia"):
+        self.assertIn(failure, check_pdf(self.data, dataclasses.replace(self.good, markdown="\n\n".join(blocks))))
+
+    def test_real_file_passes(self):
+        self.assertEqual(check_pdf(self.data, self.good), ())
+
+    def test_note_moved_or_lost(self):
+        rest = [block for index, block in enumerate(self.blocks) if index != self.note]
+        self.refuse(rest)
+        for place in (self.note - 1, self.note + 1, self.note + 4):
+            with self.subTest(place - self.note):
+                self.refuse([*rest[:place], self.blocks[self.note], *rest[place:]])
+
+    def test_note_with_another_number(self):
+        self.refuse([*self.blocks[:self.note], "3" + self.blocks[self.note][1:], *self.blocks[self.note + 1:]])
+
+    def test_marks_without_the_line_above_them_are_refused(self):
+        with patch.object(gate, "rulings", lambda data: tuple(() for _ in gate.word_boxes(data))):
+            self.refuse(self.blocks, "pdf-sobrescrito-isolado")
+
+    def test_mark_that_nothing_calls_is_refused(self):
+        pages = [["Regra geral", "1", "Nota."]]
+        words = (((85, 650, 120, 662, "Regra"), (122, 650, 160, 662, "geral"), (85, 710, 88, 716, "1"), (91, 711, 120, 721, "Nota.")),)
+        with patch.object(gate, "rulings", lambda data: (((85, 700, 229, 700.7),),)), patch.object(gate, "word_boxes", lambda data: words):
+            self.assertEqual(gate._join_notes(b"", pages), (pages, [None]))
+            self.assertEqual(gate._join_notes(b"", [["Regra geral1", "1", "Nota."]]), ([["Regra geral1", "1 Nota."]], [1]))
+
+    def test_note_placed_after_the_sentence_it_would_cut(self):
+        pages = [["o seu valor", "1 Nota."], ["residual.", "Art. 2º Outra."]]
+        moved = gate._place_notes(pages, [1, None], "o seu valor residual.\n1 Nota.\nArt. 2º Outra.")
+        self.assertEqual(moved, [["o seu valor"], ["residual.", "1 Nota.", "Art. 2º Outra."]])
+        self.assertEqual(gate._place_notes(pages, [1, None], "o seu valor\n1 Nota.\nresidual."), pages)
+
+
 class SystemStampTests(unittest.TestCase):
     """Only the stamps of the document system, with the right page, may be taken off a letter."""
 
