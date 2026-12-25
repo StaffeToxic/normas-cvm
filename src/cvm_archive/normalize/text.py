@@ -102,8 +102,8 @@ LEXICAL_HYPHEN_PREFIXES: frozenset[str] = frozenset(
 _WHITESPACE_RE = re.compile(r"\s+")
 _NON_BREAKING_SPACE = "\u00a0"
 
-_ARTICLE_MARKER_RE = re.compile(r"^Art\.\s*(?:\d+[º°]*(?:-[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.]|$)")
-_SECTION_MARKER_RE = re.compile(r"^§\s*(?:\d+[º°]*(?:-[A-Z]+)?)?\.?(?=[\s.]|$)")
+_ARTICLE_MARKER_RE = re.compile(r"^Art\.?\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.]|$)")
+_SECTION_MARKER_RE = re.compile(r"^§\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?)?\.?(?=[\s.]|$)")
 _UNIQUE_PARAGRAPH_MARKER_RE = re.compile(
     r"^Par[áa]grafo\s+[úu]nico[.:]?(?=\s|$)", re.IGNORECASE
 )
@@ -124,7 +124,7 @@ _HEADING_RE = re.compile(
     r"\s+(?P<number>[IVXLCDM]+|\d+)\b",
     re.IGNORECASE,
 )
-_ANNEX_RE = re.compile(r"^ANEXO\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b")
+_ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo(?=\s+\d+(?:-[A-Z])?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b")
 
 _LIST_MARKER_RE = re.compile(r"^(?P<marker>\d+[.)]|[*+-])(?=\s)")
 _URL_TOKEN_RE = re.compile(r"(?:[a-z][a-z0-9+.-]*://|www\.)\S+", re.IGNORECASE)
@@ -304,6 +304,7 @@ _LETTERHEAD_RE = re.compile(
     r"^(?:COMISS[ÃA]O DE VALORES MOBILI[ÁA]RIOS"
     r"|Rua Sete de Setembro, 111\b.*"
     r"|Rua Cincinato Braga, 340\b.*"
+    r"|Rua Teixeira da Silva, 217\b.*"
     r"|SCN Q\. ?02\b.*"
     r"|2030/2031"
     r"|Tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br"
@@ -316,6 +317,13 @@ _ACT_TITLE_RE = re.compile(
     r"^(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM\b",
     re.IGNORECASE,
 )
+
+
+#: The whole title of an act on a line of its own, as it opens the document.
+_OPENING_TITLE_RE = re.compile(
+    r"^(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO) CVM N[ºO°o.]*\s*\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$")
+#: Older consolidated acts open with a banner before the title.
+_BANNER_RE = re.compile(r"^TEXTO INTEGRAL D[AO] ")
 
 
 def clean_page_zones(pages: list[str]) -> list[str]:
@@ -409,7 +417,7 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
     The act title is kept on the first page. Anything not recognized stays in
     the text, where the publication gate can refuse it.
     """
-    titles: set[str] = set()
+    title = None
     cleaned: list[str] = []
     edits: list[Edit] = []
     for number, page in enumerate(pages, 1):
@@ -421,17 +429,21 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
                 continue
             if _LETTERHEAD_RE.match(collapsed):
                 kind = "letterhead"
-            elif number > 1 and _compact(collapsed) in titles | {f"{title}{number}" for title in titles}:
+            elif number > 1 and title is not None and _title_key(collapsed) in (title, title + str(number)):
                 kind = "running-title"
             elif number > 1 and collapsed == str(number):
                 kind = "page-number"
             else:
-                if number == 1 and _ACT_TITLE_RE.match(collapsed):
-                    titles.add(_compact(collapsed))
+                opening = [collapse_whitespace(text) for text in lines[index:] if text.strip()][:8] if number == 1 else []
+                if opening and _BANNER_RE.match(collapsed):
+                    # Some have only the banner, which contains the title.
+                    collapsed = next((text for text in opening if _ACT_TITLE_RE.match(text)), _BANNER_RE.sub("", collapsed))
+                if opening and _ACT_TITLE_RE.match(collapsed):
+                    title = _title_key(collapsed)
                     # A consolidated act adds the amending acts after the date, only on the first page.
                     dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", collapsed, re.I)
                     if dated:
-                        titles |= {_compact(dated[0]), _compact(dated[0]) + "."}
+                        title = _title_key(dated[0])
                 break
             edits.append(Edit(number, kind, collapsed))
             start = index + 1
@@ -447,8 +459,10 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
     return cleaned, tuple(edits)
 
 
-def _compact(text: str) -> str:
-    return "".join(text.split())
+def _title_key(text: str) -> str:
+    """Reduce a title to its letters and numbers: the pages of one file write "Nº 8" and "No 08"."""
+    text = re.sub(r"(?<!\d)0+(?=\d)", "", unicodedata.normalize("NFKC", text.replace("°", "º")).casefold())
+    return re.sub(r"\W", "", text)
 
 
 def _starts_block(line: str, current: list[str]) -> bool:
@@ -457,6 +471,10 @@ def _starts_block(line: str, current: list[str]) -> bool:
     if any(_SIGNATURE_RE.fullmatch(text) for text in (previous, line)):
         return True
     if previous.isupper() and re.match(r"(?:Presidente|Diretora?|Superintendente)\b", line) and len(line) < 60:
+        return True
+    if re.search(r"\b(?:RESOLVEU|DELIBEROU):$", previous):
+        return True
+    if re.match(r"[OA] (?:PRESIDENTE|COLEGIADO|SUPERINTENDENTE)\b", line) and _SENTENCE_END_RE.search(previous):
         return True
     # The accounting standards attached to a resolution begin with the name of their committee.
     if _ANNEX_RE.match(previous) and line.startswith("COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS"):
@@ -511,6 +529,12 @@ def reconstruct_pdf_paragraphs(pages: list[str]) -> list[str]:
                     (stripped[0].islower() and not re.match(r"[a-z]\)\s", stripped))
                     or (current[-1].endswith(",") and stripped[0] in "§0123456789")
                 )
+                if len(paragraphs) < 2 and (_OPENING_TITLE_RE.match(collapse_whitespace(current[0])) and len(current) == 1
+                                            or _BANNER_RE.match(current[0]) and _OPENING_TITLE_RE.match(collapse_whitespace(stripped))):
+                    flush()
+                    current.append(stripped)
+                    blank = False
+                    continue
                 signer = bool(paragraphs) and _SIGNATURE_RE.fullmatch(paragraphs[-1])
                 if signer or (blank and not continues) or _starts_block(stripped, current):
                     flush()

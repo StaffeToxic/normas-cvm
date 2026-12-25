@@ -13,7 +13,7 @@ _BLOCKS = {"p", "div", "section", "article", "li", "ul", "ol", "br", "hr", "tr",
 _IGNORED = {"head", "script", "style", "nav", "noscript", "template"}
 _VOID = {"meta", "link", "img", "input", "br", "hr", "col", "wbr", "source", "area", "embed", "param", "track", "base"}
 _LINK = re.compile(r"(?<!!)\[([^\]\n]*)\]\(([^\s)]+)\)")
-_DEVICES = re.compile(r"(?mi)^\s*(Art\.\s*\d+[º°.]?|§\s*\d+[º°.]?|Par[áa]grafo\s+[úu]nico[.:]?|[IVXLCDM]+\s*[–—-]|[a-z]\)|ANEXO\s+\S+)(?=\s|$)")
+_DEVICES = re.compile(r"(?mi)^\s*(Art\.\s*\d+[º°o.]?|§\s*\d+[º°o.]?|Par[áa]grafo\s+[úu]nico[.:]?|[IVXLCDM]+\s*[–—-]|[a-z]\)|ANEXO\s+\S+)(?=\s|$)")
 
 
 def _tokens(text: str) -> tuple[str, ...]:

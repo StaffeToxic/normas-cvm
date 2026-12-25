@@ -372,6 +372,23 @@ class PageFurnitureTests(unittest.TestCase):
         self.assertEqual([(e.page, e.kind) for e in edits],
                          [(1, "letterhead"), (2, "letterhead"), (2, "running-title"), (2, "page-number")])
 
+    def test_running_title_written_in_another_way(self):
+        for first, later in (("INSTRUÇÃO CVM Nº 8, DE 8 DE JANEIRO DE 1980.", "INSTRUÇÃO CVM No 08, DE 08 DE JANEIRO DE 1980"),
+                             ("TEXTO INTEGRAL DA INSTRUÇÃO CVM No 8, DE 8 DE JANEIRO DE 1980, COM AS\nALTERAÇÕES DA INSTRUÇÃO CVM Nº 9/81.",
+                              "INSTRUÇÃO CVM Nº 8, DE 8 DE JANEIRO DE 1980.")):
+            with self.subTest(first):
+                cleaned, edits = strip_page_furniture([first + "\nTexto", later + "\ncontinua."])
+                self.assertEqual((cleaned[0], cleaned[1]), (first + "\nTexto", "continua."))
+                self.assertEqual([edit.kind for edit in edits], ["running-title"])
+        cleaned, edits = strip_page_furniture(["INSTRUÇÃO CVM Nº 8, DE 8 DE JANEIRO DE 1980.\nTexto",
+                                               "INSTRUÇÃO CVM Nº 80, DE 8 DE JANEIRO DE 1980.\ncontinua."])
+        self.assertEqual(edits, ())
+
+    def test_banner_and_title_are_separate_paragraphs(self):
+        page = ("TEXTO INTEGRAL DA INSTRUÇÃO CVM No 8, DE 8 DE JANEIRO DE 1980, COM AS\nALTERAÇÕES DA INSTRUÇÃO CVM Nº 9/81.\n"
+                "INSTRUÇÃO CVM Nº 8, DE 8 DE JANEIRO DE 1980.\nDispõe sobre ações.\nO PRESIDENTE DA COMISSÃO torna público")
+        self.assertEqual([text.split()[0] for text in reconstruct_pdf_paragraphs([page])], ["TEXTO", "INSTRUÇÃO", "Dispõe", "O"])
+
     def test_unknown_repeated_line_is_kept(self):
         cleaned, edits = strip_page_furniture(["Minuta\nTexto um.", "Minuta\nTexto dois."])
         self.assertEqual((cleaned[1], edits), ("Minuta\nTexto dois.", ()))

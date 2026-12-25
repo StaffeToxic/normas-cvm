@@ -55,6 +55,10 @@ def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
                r"\s+(?:CVM\s+)?(?:N[º°o.]?\s*)?0*(\d+)\b")
     epigraphs = [match[1] for line in source_text.splitlines()
                  if (match := re.match(pattern, line, re.I))]
+    if not epigraphs:
+        # Some older consolidated acts have only a banner, which contains the title.
+        pattern = r"^TEXTO INTEGRAL D[AO] " + pattern[1:]
+        epigraphs = [match[1] for line in source_text.splitlines()[:1] if (match := re.match(pattern, line, re.I))]
     if epigraphs != [metadata["numero"]]:
         errors.append("artifact-identity")
     months = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro")

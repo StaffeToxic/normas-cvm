@@ -21,6 +21,7 @@ _LETTERHEAD = (
     r"comiss[ãa]o de valores mobili[áa]rios",
     r"rua sete de setembro, 111\b.*",
     r"rua cincinato braga, 340\b.*",
+    r"rua teixeira da silva, 217\b.*",
     r"scn q\. ?02\b.*",
     r"2030/2031",
     r"tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br",
@@ -41,15 +42,19 @@ def _compact(text: str) -> str:
     return "".join(text.split())
 
 
+def _title_parts(text: str) -> list[str]:
+    """Return the words of a title; the pages of one file write "Nº 8" and "No 08"."""
+    return [word.lstrip("0") for word in re.findall(r"\w+", re.sub(r"\b(n[oº°]?)[.\s]*(?=\d)", " ", text, flags=re.I).lower())]
+
+
 def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool) -> bool:
     if kind == "letterhead":
         return leading and any(re.fullmatch(pattern, text, re.I) for pattern in _LETTERHEAD)
     if kind == "running-title":
         # The first page of a consolidated act adds the amending acts after the date.
         dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", title, re.I)
-        names = {_compact(title)} | ({_compact(dated[0]), _compact(dated[0]) + "."} if dated else set())
-        return leading and page > 1 and bool(_ACT_TITLE.match(title)) and _compact(text) in {
-            name + number for name in names for number in ("", str(page))}
+        same = _title_parts(dated[0] if dated else title)
+        return leading and page > 1 and bool(_ACT_TITLE.match(title)) and _title_parts(text) in (same, [*same, str(page)])
     if kind == "page-number":
         if leading:
             return page > 1 and text == str(page)
@@ -76,8 +81,25 @@ def _apply_edits(pages: list[list[str]], conversion: Conversion) -> list[list[st
                 return None
             del lines[position]
         if number == 1 and lines:
-            title = lines[0]
+            title = _opening_title(lines)
     return remaining
+
+
+def _opening_title(lines: list[str]) -> str:
+    """Return the act title that opens the file, below the banner of the older consolidated acts."""
+    if lines[0].startswith(("TEXTO INTEGRAL DA ", "TEXTO INTEGRAL DO ")):
+        # Some have only the banner, which contains the title.
+        return next((line for line in lines[1:8] if _ACT_TITLE.match(line)), lines[0][len("TEXTO INTEGRAL DA "):])
+    return lines[0]
+
+
+def _without(found: list[str], text: str) -> list[str] | None:
+    """Take a text off the lines, where it may be split into consecutive ones; ``None`` if it is not there."""
+    for start in range(len(found)):
+        for end in range(start + 1, min(len(found), start + 4) + 1):
+            if "".join(found[start:end]) == text:
+                return found[:start] + found[end:]
+    return None
 
 
 def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversion) -> bool:
@@ -91,11 +113,11 @@ def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversi
                 continue
             whole = _compact(edit.text)
             # The two extractions may split "title  2" into two lines or not.
-            parts = [whole] if whole in found else [whole.removesuffix(str(number)), str(number)]
-            if any(part not in found for part in parts):
-                return False
+            parts = [whole] if _without(found, whole) is not None else [whole.removesuffix(str(number)), str(number)]
             for part in parts:
-                found.remove(part)
+                found = _without(found, part)
+                if found is None:
+                    return False
         if "".join(found) != _compact("".join(lines)):
             return False
     return True
@@ -106,7 +128,8 @@ def _repeated_edges(pages: list[list[str]]) -> bool:
     counts = collections.Counter()
     for lines in pages:
         edges = {re.sub(r"\d+", "#", line) for line in (*lines[:_EDGE], *lines[-_EDGE:])}
-        counts.update(edge for edge in edges if re.search(r"\w", edge))
+        # An act with several signatures repeats these words above each name.
+        counts.update(edge for edge in edges if re.search(r"\w", edge) and edge not in ("Original assinado por", "Presidente"))
     return any(count > 1 and count > len(pages) / 2 for count in counts.values())
 
 
@@ -363,7 +386,7 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         remaining = pages
     elif not _same_order(remaining, raw, conversion):
         failures.append("pdf-ordem-divergente")
-    if not remaining or not remaining[0] or not _ACT_TITLE.match(remaining[0][0]):
+    if not remaining or not remaining[0] or not _ACT_TITLE.match(_opening_title(remaining[0])):
         failures.append("pdf-inicio-inesperado")
     if not _strikes_match(data, remaining, conversion):
         failures.append("pdf-tachado")
