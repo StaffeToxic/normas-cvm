@@ -304,6 +304,10 @@ class SelectionTests(unittest.TestCase):
 class NormalizerTests(unittest.TestCase):
     """The normalizer formats the legal text without rewriting it."""
 
+    def test_ordinal_typed_as_a_letter_belongs_to_the_marker(self):
+        for text, marker in (("Art. 1o Fica", "Art. 1o"), ("§ 2o Caso", "§ 2o"), ("§1o-A Caso", "§1o-A"), ("Art. 6ºA O", "Art. 6ºA")):
+            self.assertEqual(normalize_paragraph(text), f"**{marker}**{text[len(marker):]}")
+
     def test_device_markers_are_bolded(self):
         self.assertEqual(
             normalize_paragraph("Art. 1º Fica instituído"), "**Art. 1º** Fica instituído"

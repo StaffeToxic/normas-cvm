@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.gates import pdf as gate
+from cvm_archive.gates.fidelity import check_fidelity
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import DrawnTable, Edit
 
@@ -194,6 +195,25 @@ class TableGateTests(unittest.TestCase):
         damaged = self.good.markdown.replace(old, "RELAÇÃO EM PERCENTUAL AO", 1)
         self.assertNotEqual(damaged, self.good.markdown)
         self.assertIn("pdf-ordem-divergente", check_pdf(self.data, dataclasses.replace(self.good, markdown=damaged)))
+
+
+class OldActGateTests(unittest.TestCase):
+    """Acts from 1978 on write the title in more than one way."""
+
+    def test_real_files_pass(self):
+        for name in ("inst001.pdf", "inst040consolid.pdf"):
+            with self.subTest(name):
+                data = (FIXTURES / name).read_bytes()
+                conversion = convert_pdf(data, "https://conteudo.cvm.gov.br/" + name)
+                self.assertEqual(check_pdf(data, conversion) + check_fidelity(conversion.source_text, conversion.markdown), ())
+
+    def test_only_the_same_title_is_taken_off_a_page(self):
+        title = "INSTRUÇÃO CVM Nº 8, DE 8 DE JANEIRO DE 1980."
+        for text, expected in (("INSTRUÇÃO CVM No 08, DE 08 DE JANEIRO DE 1980 2", True), ("INSTRUÇÃO CVM Nº 8, DE 8 DE JANEIRO DE 1980", True),
+                               ("INSTRUÇÃO CVM Nº 80, DE 8 DE JANEIRO DE 1980.", False), ("INSTRUÇÃO CVM Nº 8, DE 9 DE JANEIRO DE 1980.", False),
+                               ("DELIBERAÇÃO CVM Nº 8, DE 8 DE JANEIRO DE 1980.", False), (title + " Revogada", False)):
+            with self.subTest(text):
+                self.assertIs(gate._justified("running-title", text, 2, 3, title, True), expected)
 
 
 class StrikeGateTests(unittest.TestCase):
