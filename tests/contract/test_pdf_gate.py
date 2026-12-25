@@ -196,5 +196,58 @@ class TableGateTests(unittest.TestCase):
         self.assertIn("pdf-ordem-divergente", check_pdf(self.data, dataclasses.replace(self.good, markdown=damaged)))
 
 
+class StrikeGateTests(unittest.TestCase):
+    """Revoked wording must never look like wording in force, nor the reverse."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = (FIXTURES / "resol193consolid.pdf").read_bytes()
+        cls.good = convert_pdf(cls.data, "https://conteudo.cvm.gov.br/resol193consolid.pdf")
+
+    def refuse(self, markdown):
+        self.assertNotEqual(markdown, self.good.markdown)
+        self.assertIn("pdf-tachado", check_pdf(self.data, dataclasses.replace(self.good, markdown=markdown)))
+
+    def test_real_file_passes(self):
+        self.assertEqual(check_pdf(self.data, self.good), ())
+        self.assertEqual(self.good.markdown.count("~~") % 2, 0)
+
+    def test_lost_strikes(self):
+        self.refuse(self.good.markdown.replace("~~", ""))
+        first = self.good.markdown.index("~~")
+        end = self.good.markdown.index("~~", first + 2)
+        self.refuse(self.good.markdown[:first] + self.good.markdown[first + 2:end] + self.good.markdown[end + 2:])
+
+    def test_strike_on_text_in_force(self):
+        self.assertIn("**Art. 1º**", self.good.markdown)
+        self.refuse(self.good.markdown.replace("**Art. 1º**", "~~**Art. 1º**~~", 1))
+
+    def test_strike_that_ends_one_word_early(self):
+        block = next(block for block in self.good.markdown.split("\n\n") if block.startswith("~~") and block.endswith("~~"))
+        words = block[:-2].rsplit(" ", 1)
+        self.refuse(self.good.markdown.replace(block, f"{words[0]}~~ {words[1]}", 1))
+
+    def test_struck_text_in_a_file_without_strikes(self):
+        data = (FIXTURES / "resol015.pdf").read_bytes()
+        good = convert_pdf(data, "https://conteudo.cvm.gov.br/resol015.pdf")
+        damaged = dataclasses.replace(good, markdown=good.markdown.replace("**Art. 1º**", "~~**Art. 1º**~~", 1))
+        self.assertIn("pdf-tachado", check_pdf(data, damaged))
+
+    def test_word_struck_only_in_part_is_read_from_the_file(self):
+        word = (0, 0, 100, 10, "palavra")
+        for read, expected in (("pala", [True] * 4 + [False] * 3), ("pale", None)):
+            with self.subTest(read), patch.object(gate, "box_text", lambda *box: read):
+                marks = gate._struck(b"", 1, word, [(0, 5, 50, 5.3)])
+                self.assertEqual(marks and [struck for _, struck in marks], expected)
+        self.assertFalse(gate._bands(word, [(0, 9.5, 100, 9.8)]))
+
+    def test_underlined_ordinal_and_symbol(self):
+        for text, line in (("Nº", (5, 5, 10, 5.3)), ("\uf02d", (0, 5, 10, 5.3))):
+            self.assertFalse(gate._bands((0, 0, 10, 10, text), [line]))
+            self.assertTrue(gate._bands((0, 0, 10, 10, text), [(-20, 5, 40, 5.3)]))
+        # An ordinal struck in two pieces is struck.
+        self.assertEqual(gate._bands((0, 0, 10, 10, "2º"), [(0, 5, 5, 5.3), (5, 5, 10, 5.3)]), [(0, 10)])
+
+
 if __name__ == "__main__":
     unittest.main()

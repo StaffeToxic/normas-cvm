@@ -82,6 +82,15 @@
       "sha256_origem": "eb19d9574e51768eec12779d273ee4d038dce8c6de045ebb072f2f80faee2a94",
       "capturado_em": "2026-12-25",
       "notas": "PDF oficial com linha nova iniciada em minuscula logo depois da quebra de pagina."
+    },
+    {
+      "arquivo": "resol193consolid.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol193consolid.pdf",
+      "sha256": "d561d6cad76a08caa46c0e01a72de7cbd6aa089a2e5eead77bab85959412eb58",
+      "sha256_origem": "d561d6cad76a08caa46c0e01a72de7cbd6aa089a2e5eead77bab85959412eb58",
+      "capturado_em": "2026-12-25",
+      "notas": "PDF oficial consolidado, com redacoes revogadas riscadas e titulo da primeira pagina diferente do das demais."
     }
   ]
 }

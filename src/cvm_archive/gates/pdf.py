@@ -13,7 +13,7 @@ import unicodedata
 
 from cvm_archive.gates.fidelity import _markdown_parts, _read_html, _tokens
 from cvm_archive.models import Conversion
-from cvm_archive.poppler import page_texts, region_text, rulings, word_boxes
+from cvm_archive.poppler import box_text, page_texts, region_text, rulings, word_boxes
 
 __all__ = ["check_pdf"]
 
@@ -45,8 +45,11 @@ def _justified(kind: str, text: str, page: int, total: int, title: str, leading:
     if kind == "letterhead":
         return leading and any(re.fullmatch(pattern, text, re.I) for pattern in _LETTERHEAD)
     if kind == "running-title":
-        return leading and page > 1 and bool(_ACT_TITLE.match(title)) and _compact(text) in (
-            _compact(title), _compact(title) + str(page))
+        # The first page of a consolidated act adds the amending acts after the date.
+        dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", title, re.I)
+        names = {_compact(title)} | ({_compact(dated[0]), _compact(dated[0]) + "."} if dated else set())
+        return leading and page > 1 and bool(_ACT_TITLE.match(title)) and _compact(text) in {
+            name + number for name in names for number in ("", str(page))}
     if kind == "page-number":
         if leading:
             return page > 1 and text == str(page)
@@ -167,12 +170,109 @@ def _spans(cells) -> list[tuple[int, int]]:
              sum((cell[0][0], cell[0][2]) <= top < (cell[-1][0], cell[-1][4] - 3) for top in tops)) for cell in cells]
 
 
+def _bands(word, lines) -> list[tuple[float, float]]:
+    """Return the stretches of a word with a line along its middle, in order and without overlaps."""
+    left, top, right, bottom, text = word
+    along = [line for line in lines
+             if line[3] - line[1] < line[2] - line[0] and min(right, line[2]) > max(left, line[0])
+             and abs((line[1] + line[3] - top - bottom) / 2) < 0.24 * (bottom - top)]
+    # A line only under a raised ordinal, or only under a lone sign of a symbol font, is an underline.
+    ordinal = text.rstrip(".,;:)").endswith(("º", "ª", "°")) and min((line[0] for line in along), default=0) > left + 0.35 * (right - left)
+    symbol = all("\ue000" <= character <= "\uf8ff" for character in text) and not any(
+        line[0] <= left - 2 or line[2] >= right + 2 for line in along)
+    bands: list[tuple[float, float]] = []
+    for start, end in sorted((max(left, line[0]), min(right, line[2])) for line in along if not ordinal and not symbol):
+        if bands and start <= bands[-1][1] + 1:
+            start, end = bands[-1][0], max(end, bands.pop()[1])
+        bands.append((start, end))
+    return [(start, end) for start, end in bands if end - start >= 1]
+
+
+def _struck(data: bytes, page: int, word, lines) -> list[tuple[str, bool]] | None:
+    """Return each character of a word and whether it is struck; ``None`` when the file does not settle it."""
+    left, top, right, bottom = word[:4]
+    text, bands = unicodedata.normalize("NFC", _compact(word[4])), _bands(word, lines)
+    if not bands or bands[0][0] < left + 1 and bands[0][1] > right - 1:
+        return [(character, bool(bands)) for character in text]
+    marks = [False] * len(text)
+    for band in bands:
+        # Count the characters up to each end of the line; a box also takes the character it touches.
+        before, until = (text if edge > right - 1 else "" if edge < left + 1 else unicodedata.normalize(
+            "NFC", box_text(data, page, left + 1, top, max(left + 1.1, edge - 1), bottom)) for edge in band)
+        if not text.startswith(until) or not until.startswith(before):
+            return None
+        marks[len(before):len(until)] = [True] * (len(until) - len(before))
+    return list(zip(text, marks))
+
+
+def _flagged(markdown: str) -> list[tuple[str, bool]]:
+    """Return each character of the published text, without spaces, and whether it is struck."""
+    # Markers that no document has stand for the strikes while the text is read.
+    text = re.sub(r"(?<!\\)~~([^\n]+?)(?<!\\)~~", "\ufdd0\\1\ufdd1", markdown)
+    text = re.sub(r"<del>", "\ufdd0", re.sub(r"</del>", "\ufdd1", text))
+    found, struck = [], False
+    for character in unicodedata.normalize("NFC", _markdown_parts(text)[0]):
+        if character in "\ufdd0\ufdd1":
+            struck = character == "\ufdd0"
+        elif not character.isspace():
+            found.append((character, struck))
+    return found
+
+
+def _strikes_match(data: bytes, remaining: list[list[str]], conversion: Conversion) -> bool:
+    """Compare the struck words of the file with the published ones, character by character."""
+    words, lines = word_boxes(data), rulings(data)
+    if len(words) != len(remaining) or len(lines) != len(remaining):
+        return False
+    pages, any_struck = [], False
+    for number, page in enumerate(words):
+        marks = [_struck(data, number + 1, word, lines[number]) for word in page]
+        if None in marks:
+            return False
+        pages.append([pair for mark in marks for pair in mark])
+        any_struck = any_struck or any(struck for _, struck in pages[-1])
+    if not any_struck:
+        return not any(struck for _, struck in _flagged(conversion.markdown))
+    expected = []
+    for characters, content in zip(pages, remaining):
+        text, position = "".join(character for character, _ in characters), 0
+        for line in content:
+            if isinstance(line, _Table):
+                continue
+            line = _compact(unicodedata.normalize("NFC", line))
+            if not any(mark for _, mark in characters):
+                expected += [(character, False) for character in line]
+                continue
+            start = text.find(line, position)
+            if start < 0:
+                return False
+            expected += characters[start:start + len(line)]
+            position = start + len(line)
+    if expected != _flagged(re.sub(r"(?ms)^<table>$.*?^</table>$", "", conversion.markdown)):
+        return False
+    contents = [cell for table in re.findall(r"(?ms)^<table>$(.*?)^</table>$", conversion.markdown)
+                for cell in re.findall(r"<td[^>]*>(.*?)</td>", table, re.S)]
+    cells = [cell for table in conversion.tables for cell in table.cells]
+    for cell, content in zip(cells, contents):
+        inside = collections.Counter()
+        for page, left, top, right, bottom in cell:
+            for word in words[page - 1]:
+                if left <= (word[0] + word[2]) / 2 <= right and top <= (word[1] + word[3]) / 2 <= bottom:
+                    inside.update(_struck(data, page, word, lines[page - 1]))
+        if inside != collections.Counter(_flagged(content)):
+            return False
+    return True
+
+
 def _table_pages(data: bytes, conversion: Conversion) -> dict[int, list[tuple[float, float, int, str]]] | None:
     """Check every cell against the file; return ``(top, bottom, table, text)`` per page, or ``None``."""
     published = _published_tables(conversion.markdown)
     if len(published) != len(conversion.tables):
         return None
-    drawn, words = rulings(data), word_boxes(data)
+    words = word_boxes(data)
+    # A strike across a cell is not a border.
+    drawn = [[line for line in lines if line[3] - line[1] >= line[2] - line[0] or not any(
+        _bands(word, [line]) for word in page)] for lines, page in zip(rulings(data), words)]
     found = collections.defaultdict(list)
     for index, (table, (whole, rows, texts)) in enumerate(zip(conversion.tables, published)):
         # Nothing may be written between the cells, and rows must start where the file starts them.
@@ -265,6 +365,8 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         failures.append("pdf-ordem-divergente")
     if not remaining or not remaining[0] or not _ACT_TITLE.match(remaining[0][0]):
         failures.append("pdf-inicio-inesperado")
+    if not _strikes_match(data, remaining, conversion):
+        failures.append("pdf-tachado")
     if any(_DETACHED.fullmatch(line) for lines in remaining for line in lines if not isinstance(line, _Table)):
         failures.append("pdf-sobrescrito-isolado")
     if _note_inside_sentence(remaining):
