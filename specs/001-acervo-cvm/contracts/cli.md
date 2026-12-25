@@ -118,7 +118,8 @@ Comportamento por documento (FR-006 para o MVP):
   pelo portão de `gates/pdf.py`, que relê o arquivo por conta própria (feature 003). Sai com
   `formato_fonte: "pdf"`. O que não puder ser provado fica **pendente** com o motivo no relatório:
   `tabela-nao-reproduzida`, `imagem-nao-verificada`, `ocr-pendente`, `pdf-conversor-falha` ou
-  `portao-fidelidade: …`. Consolidada só em PDF fica `tachado-nao-verificavel`, sem download.
+  `portao-fidelidade: …`. Consolidada em PDF mantém riscada a redação revogada; risco que não
+  possa ser decidido fica `tachado-ambiguo` (feature 006).
 - `collect` exige Poppler (`pdftotext`, `pdftohtml` e `pdftocairo`) no PATH ou em `POPPLER_PATH`. Sem ele, sai
   com 2 antes de qualquer requisição. O Xpdf, que tem programas de mesmo nome, é recusado.
 - PDF inalterado é refeito quando o conversor atual dá outro resultado; se der o mesmo, nada muda.

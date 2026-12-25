@@ -86,12 +86,25 @@ def synthetic(root, count=1, pdf=False, consolidated=False):
 PDF = "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/resol015.pdf"
 
 
-def pdf_client(root, consolidated=False):
+def consolidated_client(root):
+    """Catalog with Resolution 193, published only as its official consolidated PDF."""
+    page = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol193.html"
+    url = "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol193consolid.pdf"
+    replies = {url: (FIXTURES / "pdf/resol193consolid.pdf").read_bytes(), page: (
+        '<article class="contentTextoGeral"><h2>Resolução CVM 193</h2><section class="contentArticle">'
+        '<p>Fri Oct 20 18:00:00 BRT 2023</p><p>Regra de teste.</p>'
+        f'<p><a href="{url}">Texto consolidado</a></p></section></article>').encode()}
+    catalog = {"schema_versao": "1.0", "gerado_em": STAMP, "metodo": "enumeracao", "contador_divulgado": 1, "total": 1,
+               "registros": [asdict(CatalogEntry(page, "Resolução CVM 193", "resolucoes", "193", "2023-10-20"))]}
+    (root / "catalogo").mkdir(parents=True)
+    (root / "catalogo/resolucoes.json").write_text(json.dumps(catalog), encoding="utf-8")
+    return Client(replies)
+
+
+def pdf_client(root):
     """Catalog with one act, published only as the official PDF of Resolution 15."""
     page = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol015.html"
     links = f'<a href="{PDF}">[PDF]</a>'
-    if consolidated:
-        links += f'<a href="{PDF[:-4]}consolid.pdf">Texto consolidado</a>'
     replies = {PDF: (FIXTURES / "pdf/resol015.pdf").read_bytes(), page: (
         '<article class="contentTextoGeral"><h2>Resolução CVM 15</h2><section class="contentArticle">'
         f'<p>Tue Jan 19 18:00:00 BRT 2021</p><p>Regra de teste.</p><p>{links}</p></section></article>').encode()}
@@ -333,14 +346,28 @@ class CliTests(unittest.TestCase):
                 self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "portao-fidelidade: pdf-sequencia")
                 self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
 
-    def test_consolidated_pdf_is_not_downloaded(self):
+    def test_consolidated_pdf_is_published_with_its_struck_text(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
-            client = pdf_client(root, consolidated=True)
+            client = consolidated_client(root)
             self.assertEqual(self.collect_pdf(root, client)[0], 0)
             record = self.coverage(root)["documentos"][0]
-            self.assertEqual((len(record["arquivos"]), record["motivo"]), (1, "consolidada: tachado-nao-verificavel"))
-            self.assertFalse([url for url in client.calls if "consolid" in url])
+            self.assertEqual((record["estado"], record["motivo"], len(record["arquivos"])), ("publicado", None, 1))
+            text = (root / record["arquivos"][0]).read_text(encoding="utf-8")
+            self.assertIn("~~**Art. 2º** Fica estabelecida", text)
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+
+    def test_consolidated_act_left_by_an_older_release_is_processed_again(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = consolidated_client(root)
+            def blind(data, url):
+                return replace(convert_pdf(data, url), markdown="", pending_reason="tachado-nao-verificavel")
+            with patch("cvm_archive.cli.convert_pdf", side_effect=blind):
+                self.assertEqual(self.collect_pdf(root, client)[0], 0)
+            self.assertIn("tachado-nao-verificavel", self.coverage(root)["documentos"][0]["motivo"])
+            self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
+            self.assertEqual(self.coverage(root)["documentos"][0]["estado"], "publicado")
 
     def test_two_pdf_files_for_one_version_are_ambiguous(self):
         with TemporaryDirectory() as temporary:
@@ -416,13 +443,15 @@ class CliTests(unittest.TestCase):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
             client, _ = synthetic(root, consolidated=True)
+            client.replies["https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/resol001consolid.pdf"] = (
+                FIXTURES / "pdf/sem-texto.pdf").read_bytes()
             code, output, error = command(["collect", "--category", "resolucoes", "--output", str(root)], client)
             self.assertEqual((code, error), (0, ""))
             self.assertEqual((output["pendentes"], output["publicados"]), (1, 0))
             report = json.loads((root / "cobertura/cobertura.json").read_bytes())
             record = report["documentos"][0]
             self.assertEqual(len(record["arquivos"]), 1)
-            self.assertIn("consolidada:", record["motivo"])
+            self.assertIn("consolidada: ocr-pendente", record["motivo"])
             self.assertEqual(verify_tree(root)["violacoes"], [])
 
     def test_changed_original_that_fails_conversion_leaves_no_current_publication(self):

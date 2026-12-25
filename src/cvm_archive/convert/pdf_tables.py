@@ -9,10 +9,11 @@ from __future__ import annotations
 import re
 from html import escape
 
+from cvm_archive.convert.pdf_strikes import mark_struck
 from cvm_archive.models import DrawnTable
 from cvm_archive.normalize.text import reconstruct_pdf_paragraphs
 
-__all__ = ["UnreadableTable", "extent", "find_tables", "join_pages", "render_table", "table_cells", "table_text"]
+__all__ = ["UnreadableTable", "cell_words", "extent", "find_tables", "join_pages", "render_table", "table_cells", "table_text"]
 
 #: Lines closer than this, in points, are one border.
 _NEAR = 3.0
@@ -232,7 +233,7 @@ def join_pages(above: DrawnTable, texts: list[str], below: DrawnTable, more: lis
     return DrawnTable((*upper, *lower)), texts + more
 
 
-def _cell_text(words) -> str:
+def _word_lines(words) -> list[list]:
     lines: list[list] = []
     for word in sorted(words, key=lambda word: (word[1] + word[3]) / 2):
         middle = (word[1] + word[3]) / 2
@@ -240,9 +241,12 @@ def _cell_text(words) -> str:
             lines[-1].append(word)
         else:
             lines.append([word])
+    return [sorted(line, key=lambda word: word[0]) for line in lines]
+
+
+def _cell_text(words) -> str:
     text, bottom = [], None
-    for line in lines:
-        line.sort(key=lambda word: word[0])
+    for line in _word_lines(words):
         top = min(word[1] for word in line)
         if bottom is not None and top - bottom > 0.6 * (line[0][3] - line[0][1]):
             text.append("")
@@ -252,6 +256,13 @@ def _cell_text(words) -> str:
             joined += ("" if word[0] - before[2] < 0.5 else " ") + word[4]
         text.append(joined)
     return "\n".join(reconstruct_pdf_paragraphs(["\n".join(text)]))
+
+
+def cell_words(cell, pages) -> list:
+    """Return the words of a finished cell in reading order; ``pages`` has the words of the file."""
+    return [word for page, left, top, right, bottom in cell for line in _word_lines(
+        [word for word in pages[page - 1] if left <= (word[0] + word[2]) / 2 <= right and top <= (word[1] + word[3]) / 2 <= bottom])
+        for word in line]
 
 
 def _rows(table: DrawnTable, texts: list[str]):
@@ -264,16 +275,22 @@ def _rows(table: DrawnTable, texts: list[str]):
                for cell, text in zip(table.cells, texts) if (cell[0][0], cell[0][2]) == top]
 
 
-def render_table(table: DrawnTable, texts: list[str]) -> str:
-    """Render HTML with plain cells: a PDF does not tell which cells are headers."""
+def render_table(table: DrawnTable, texts: list[str], strikes=None) -> str:
+    """Render HTML with plain cells: a PDF does not tell which cells are headers.
+
+    ``strikes`` has the characters of each cell and whether each one is struck.
+    """
+    contents = []
+    for index, text in enumerate(texts):
+        content = escape(text, quote=False).replace("\n", "<br>")
+        # Entities keep the characters that Markdown would consume.
+        content = re.sub(r"[\\`*_~|\[\]]", lambda match: f"&#{ord(match[0])};", content)
+        contents.append(mark_struck(content, *strikes[index], cell=True) if strikes else content)
     lines = ["<table>"]
-    for row in _rows(table, texts):
+    for row in _rows(table, contents):
         cells = []
-        for text, columns, rows in row:
+        for content, columns, rows in row:
             spans = (f' colspan="{columns}"' if columns > 1 else "") + (f' rowspan="{rows}"' if rows > 1 else "")
-            content = escape(text, quote=False).replace("\n", "<br>")
-            # Entities keep the characters that Markdown would consume.
-            content = re.sub(r"[\\`*_~|\[\]]", lambda match: f"&#{ord(match[0])};", content)
             cells.append(f"<td{spans}>{content}</td>")
         lines.append("<tr>" + "".join(cells) + "</tr>")
     lines.append("</table>")
