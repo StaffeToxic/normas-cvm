@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol009.html"
 sha256_fonte: "55b6b44cb9de022304122a4fe3a88e000a977971f7376b3d7cee460aeffdf2f9"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-23"
+baixado_em: "2026-12-25"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 9, DE 27 DE OUTUBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol009.pdf", "sha256": "55b6b44cb9de022304122a4fe3a88e000a977971f7376b3d7cee460aeffdf2f9", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 9, DE 27 DE OUTUBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol009.pdf", "sha256": "55b6b44cb9de022304122a4fe3a88e000a977971f7376b3d7cee460aeffdf2f9", "formato": "pdf"}]
 ---
 # Resolução CVM 9
@@ -524,120 +524,112 @@ Conteúdo do Formulário de Referência
 
 (informações prestadas com base no exercício encerrado em 31 de dezembro ou em posições mantidas nesta data, conforme o caso)
 
-1\. Identificação das pessoas responsáveis pelo conteúdo do formulário
-
-1.1 Declaração do administrador responsável pela agência e do administrador responsável pela supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução, atestando que:
-
-a. reviram o formulário de referência b. o conjunto de informações nele contido é um retrato verdadeiro, preciso e completo da estrutura, dos negócios, das políticas e das práticas adotadas pela agência
-
-2\. Histórico da agência de classificação de risco de crédito
-
-2.1 Breve histórico sobre a constituição da empresa
-
-2.2 Descrever os principais eventos societários, tais como incorporações, fusões, cisões, alienações e aquisições de controle societário, pelos quais tenha passado a agência nos últimos 3 (três) anos
-
-3\. Recursos Humanos
-
-3.1 Descrever os recursos humanos da agência, fornecendo as seguintes informações:
-
-a. número de analistas de classificação de risco de crédito (discriminar analistas juniores e seniores)
-
-b. número de demais empregados (por grupos com base na atividade desempenhada)
-
-4\. Escopo das Atividades
-
-4.1 Descrever sumariamente as atividades desenvolvidas
-
-4.2 Em relação a cada segmento operacional, indicar as seguintes informações:
-
-a. produtos e serviços comercializados b. percentual da receita líquida da agência proveniente de cada segmento c. a quantidade de emissores, operações estruturadas, obrigações financeiras ou outros ativos financeiros classificados pela agência, por segmento
-
-4.3 Identificar as entidades avaliadas ou partes a elas relacionadas que sejam responsáveis por mais de 5% (cinco por cento) da receita líquida anual da agência, informando o montante total de receitas geradas para a agência
-
-5\. Grupo econômico
-
-5.1 Descrever o grupo econômico em que se insere a agência, indicando:
-
-a. controladores diretos e indiretos b. controladas e coligadas c. participações da agência em sociedades do grupo d. participações de sociedades do grupo na agência e. sociedades sob controle comum
-
-5.2 Caso a agência deseje, incluir organograma do grupo econômico em que se insere, desde que compatível com as informações apresentadas no item 5.1.
-
-6\. Estrutura operacional e administrativa 6.1 Descrever a estrutura administrativa da agência, conforme estabelecido no seu contrato ou estatuto social e regimento interno, identificando:
-
-a. atribuições de cada órgão e comitê b. em relação aos administradores, suas atribuições e poderes individuais c. informação sobre os pré-requisitos para o exercício do cargo de analista de classificação de risco de crédito d. informação sobre a qualificação mínima exigida de seus analistas de classificação de risco de crédito e demais pessoas envolvidas no processo de emissão da classificação de risco, distinguindo em júnior, pleno e sênior, se aplicável, incluindo:
-
-i. formação acadêmica ii. experiência profissional
-
-6.2 Em relação ao administrador responsável pela agência, fornecer:
-
-a. nome b. idade c. profissão d. CPF e. outros cargos ou funções exercidos na agência f. currículo, contendo as seguintes informações:
-
-i. principais experiências profissionais durante os últimos 5 anos, indicando:
-
-• nome da empresa • cargo e funções inerentes ao cargo
-
-• atividade principal da empresa na qual tais experiências ocorreram
-
-7\. Regras, procedimentos e controles internos
-
-7.1 Descrever os serviços desempenhados, indicando as políticas de supervisão e monitoramento das atividades desenvolvidas
-
-7.2 Informar a quantidade de profissionais envolvidos no processo de supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução
-
-7.3 Descrever a estrutura tecnológica para assegurar a supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução
-
-7.4 Em relação ao administrador responsável pela supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução, indicar:
-
-a. nome b. idade c. profissão d. CPF e. outros cargos ou funções exercidos na agência f. currículo, contendo as seguintes informações:
-
-i. principais experiências profissionais durante os últimos 5 anos, indicando:
-
-• nome da empresa • cargo e funções inerentes ao cargo
-
-• atividade principal da empresa na qual tais experiências ocorreram
-
-7.5 Descrever a política de controles internos, identificando:
-
-a. mecanismos de controle de informações confidenciais b. procedimentos de manutenção de arquivos c. procedimento de rodízio de analistas, se aplicável d. política de divulgação de classificação de risco não solicitada e. política de segregação de atividades f. programa de treinamento dos analistas de classificação de risco de crédito e demais pessoas envolvidas no processo de emissão da classificação de risco
-
-8\. Remuneração
-
-8.1 Descrever o método de avaliação de desempenho dos analistas de classificação de risco de crédito e das demais pessoas envolvidas na emissão de classificação de risco e do comitê de classificação de risco
-
-8.2 Descrever o modelo de remuneração do administrador responsável pela agência e do administrador responsável pela supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução
-
-8.3 Informar a periodicidade de revisão da política de remuneração da agência
-
-8.4 Fornecer outras informações sobre política de remuneração que a agência julgue relevantes
-
-9\. Conflitos de Interesse 9.1 Descrever as regras e as políticas de gerenciamento de conflito de interesses, indicando:
-
-a. práticas que a agência de classificação de risco de crédito considere como conflituosas b. regras de identificação e administração dos conflitos de interesses c. procedimento de acompanhamento profissional do ex-analista de classificação de risco de crédito que tenha participado do processo de emissão ou aprovação de classificação de risco, indicando as medidas de revisão das classificações d. vedações
-
-9.2 Fornecer outras informações que a agência julgue relevantes
-
-10\. Classificação de Risco
-
-10.1 Procedimentos e Metodologias
-
-10.1.1 Descrever os procedimentos e a metodologia utilizada para a atribuição da classificação de risco, indicando:
-
-a. critérios, métodos e simbologia adotada b. relacionamento com as entidades avaliadas ou partes a elas relacionadas; e peso atribuído às informações por elas fornecidas c. processo de elaboração, aprovação e publicação da classificação de risco d. processo de monitoramento, revisão e atualização da classificação de risco e. hipóteses de recusa da emissão de classificação de risco, suspensão ou retirada da classificação emitida f. procedimento adotado para elaboração de classificações de risco não solicitadas
-
-11\. Descrever eventuais atualizações do código de conduta da agência
-
-12\. Matriz de transição de classificação de risco de crédito
-
-12.1 Informar, com base no histórico de desempenho das classificações efetuadas desde 2002 pela agência, as classificações de risco iniciais, as transições ocorridas para cada classificação no prazo de 1 (um) e 3 (três) anos. O histórico deve ser apresentado separadamente para cada um dos seguintes segmentos:
-
-a. instituições financeiras b. seguradoras e resseguradoras c. outras entidades avaliadas d. títulos e valores mobiliários e. produtos de securitização f. finanças públicas
-
-12.2 Inserir matriz de transição de classificação de risco de crédito, com base no histórico de desempenho das classificações efetuadas pela agência, no mercado global, se for o caso.
-
-13\. Matriz de taxa de inadimplência
-
-13.1 Informar a taxa de inadimplência relativa a um emissor, uma operação estruturada, uma obrigação financeira ou qualquer outro ativo financeiro no prazo de 1 (um) e 3 (três) anos, com base no histórico de desempenho da agência desde 2002. As taxas devem ser apresentadas separadamente para cada um dos seguintes segmentos:
-
-a. instituições financeiras b. seguradoras e resseguradoras c. outras entidades avaliadas d. títulos e valores mobiliários e. produtos financeiros estruturados f. finanças públicas
-
-13.2 Inserir matriz de taxa de inadimplência, com base no histórico de desempenho das classificações efetuadas pela agência, no mercado global, se for o caso.
+<table>
+<tr><td>1. Identificação das pessoas responsáveis pelo conteúdo do formulário</td></tr>
+<tr><td>1.1 Declaração do administrador responsável pela agência e do administrador responsável pela supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução, atestando que:</td></tr>
+<tr><td>a. reviram o formulário de referência</td></tr>
+<tr><td>b. o conjunto de informações nele contido é um retrato verdadeiro, preciso e completo da estrutura, dos negócios, das políticas e das práticas adotadas pela agência</td></tr>
+<tr><td>2. Histórico da agência de classificação de risco de crédito</td></tr>
+<tr><td>2.1 Breve histórico sobre a constituição da empresa</td></tr>
+<tr><td>2.2 Descrever os principais eventos societários, tais como incorporações, fusões, cisões, alienações e aquisições de controle societário, pelos quais tenha passado a agência nos últimos 3 (três) anos</td></tr>
+<tr><td>3. Recursos Humanos</td></tr>
+<tr><td>3.1 Descrever os recursos humanos da agência, fornecendo as seguintes informações:</td></tr>
+<tr><td>a. número de analistas de classificação de risco de crédito (discriminar analistas juniores e seniores)</td></tr>
+<tr><td>b. número de demais empregados (por grupos com base na atividade desempenhada)</td></tr>
+<tr><td>4. Escopo das Atividades</td></tr>
+<tr><td>4.1 Descrever sumariamente as atividades desenvolvidas</td></tr>
+<tr><td>4.2 Em relação a cada segmento operacional, indicar as seguintes informações:</td></tr>
+<tr><td>a. produtos e serviços comercializados</td></tr>
+<tr><td>b. percentual da receita líquida da agência proveniente de cada segmento</td></tr>
+<tr><td>c. a quantidade de emissores, operações estruturadas, obrigações financeiras ou outros ativos financeiros classificados pela agência, por segmento</td></tr>
+<tr><td>4.3 Identificar as entidades avaliadas ou partes a elas relacionadas que sejam responsáveis por mais de 5% (cinco por cento) da receita líquida anual da agência, informando o montante total de receitas geradas para a agência</td></tr>
+<tr><td>5. Grupo econômico</td></tr>
+<tr><td>5.1 Descrever o grupo econômico em que se insere a agência, indicando:</td></tr>
+<tr><td>a. controladores diretos e indiretos</td></tr>
+<tr><td>b. controladas e coligadas</td></tr>
+<tr><td>c. participações da agência em sociedades do grupo</td></tr>
+<tr><td>d. participações de sociedades do grupo na agência</td></tr>
+<tr><td>e. sociedades sob controle comum</td></tr>
+<tr><td>5.2 Caso a agência deseje, incluir organograma do grupo econômico em que se insere, desde que compatível com as informações apresentadas no item 5.1.</td></tr>
+<tr><td>6. Estrutura operacional e administrativa</td></tr>
+<tr><td>6.1 Descrever a estrutura administrativa da agência, conforme estabelecido no seu contrato ou estatuto social e regimento interno, identificando:</td></tr>
+<tr><td>a. atribuições de cada órgão e comitê</td></tr>
+<tr><td>b. em relação aos administradores, suas atribuições e poderes individuais</td></tr>
+<tr><td>c. informação sobre os pré-requisitos para o exercício do cargo de analista de classificação de risco de crédito</td></tr>
+<tr><td>d. informação sobre a qualificação mínima exigida de seus analistas de classificação de risco de crédito e demais pessoas envolvidas no processo de emissão da classificação de risco, distinguindo em júnior, pleno e sênior, se aplicável, incluindo:</td></tr>
+<tr><td>i. formação acadêmica</td></tr>
+<tr><td>ii. experiência profissional</td></tr>
+<tr><td>6.2 Em relação ao administrador responsável pela agência, fornecer:</td></tr>
+<tr><td>a. nome</td></tr>
+<tr><td>b. idade</td></tr>
+<tr><td>c. profissão</td></tr>
+<tr><td>d. CPF</td></tr>
+<tr><td>e. outros cargos ou funções exercidos na agência</td></tr>
+<tr><td>f. currículo, contendo as seguintes informações:</td></tr>
+<tr><td>i. principais experiências profissionais durante os últimos 5 anos, indicando:</td></tr>
+<tr><td>• nome da empresa</td></tr>
+<tr><td>• cargo e funções inerentes ao cargo</td></tr>
+<tr><td>• atividade principal da empresa na qual tais experiências ocorreram</td></tr>
+<tr><td>7. Regras, procedimentos e controles internos</td></tr>
+<tr><td>7.1 Descrever os serviços desempenhados, indicando as políticas de supervisão e monitoramento das atividades desenvolvidas</td></tr>
+<tr><td>7.2 Informar a quantidade de profissionais envolvidos no processo de supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução</td></tr>
+<tr><td>7.3 Descrever a estrutura tecnológica para assegurar a supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução</td></tr>
+<tr><td>7.4 Em relação ao administrador responsável pela supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução, indicar:</td></tr>
+<tr><td>a. nome</td></tr>
+<tr><td>b. idade</td></tr>
+<tr><td>c. profissão</td></tr>
+<tr><td>d. CPF</td></tr>
+<tr><td>e. outros cargos ou funções exercidos na agência</td></tr>
+<tr><td>f. currículo, contendo as seguintes informações:</td></tr>
+<tr><td>i. principais experiências profissionais durante os últimos 5 anos, indicando:</td></tr>
+<tr><td>• nome da empresa</td></tr>
+<tr><td>• cargo e funções inerentes ao cargo</td></tr>
+<tr><td>• atividade principal da empresa na qual tais experiências ocorreram</td></tr>
+<tr><td>7.5 Descrever a política de controles internos, identificando:</td></tr>
+<tr><td>a. mecanismos de controle de informações confidenciais</td></tr>
+<tr><td>b. procedimentos de manutenção de arquivos</td></tr>
+<tr><td>c. procedimento de rodízio de analistas, se aplicável</td></tr>
+<tr><td>d. política de divulgação de classificação de risco não solicitada</td></tr>
+<tr><td>e. política de segregação de atividades</td></tr>
+<tr><td>f. programa de treinamento dos analistas de classificação de risco de crédito e demais pessoas envolvidas no processo de emissão da classificação de risco</td></tr>
+<tr><td>8. Remuneração</td></tr>
+<tr><td>8.1 Descrever o método de avaliação de desempenho dos analistas de classificação de risco de crédito e das demais pessoas envolvidas na emissão de classificação de risco e do comitê de classificação de risco</td></tr>
+<tr><td>8.2 Descrever o modelo de remuneração do administrador responsável pela agência e do administrador responsável pela supervisão do cumprimento de regras, procedimentos e controles internos e desta Resolução</td></tr>
+<tr><td>8.3 Informar a periodicidade de revisão da política de remuneração da agência</td></tr>
+<tr><td>8.4 Fornecer outras informações sobre política de remuneração que a agência julgue relevantes</td></tr>
+<tr><td>9. Conflitos de Interesse</td></tr>
+<tr><td>9.1 Descrever as regras e as políticas de gerenciamento de conflito de interesses, indicando:</td></tr>
+<tr><td>a. práticas que a agência de classificação de risco de crédito considere como conflituosas</td></tr>
+<tr><td>b. regras de identificação e administração dos conflitos de interesses</td></tr>
+<tr><td>c. procedimento de acompanhamento profissional do ex-analista de classificação de risco de crédito que tenha participado do processo de emissão ou aprovação de classificação de risco, indicando as medidas de revisão das classificações</td></tr>
+<tr><td>d. vedações</td></tr>
+<tr><td>9.2 Fornecer outras informações que a agência julgue relevantes</td></tr>
+<tr><td>10. Classificação de Risco</td></tr>
+<tr><td>10.1 Procedimentos e Metodologias</td></tr>
+<tr><td>10.1.1 Descrever os procedimentos e a metodologia utilizada para a atribuição da classificação de risco, indicando:</td></tr>
+<tr><td>a. critérios, métodos e simbologia adotada</td></tr>
+<tr><td>b. relacionamento com as entidades avaliadas ou partes a elas relacionadas; e peso atribuído às informações por elas fornecidas</td></tr>
+<tr><td>c. processo de elaboração, aprovação e publicação da classificação de risco</td></tr>
+<tr><td>d. processo de monitoramento, revisão e atualização da classificação de risco</td></tr>
+<tr><td>e. hipóteses de recusa da emissão de classificação de risco, suspensão ou retirada da classificação emitida</td></tr>
+<tr><td>f. procedimento adotado para elaboração de classificações de risco não solicitadas</td></tr>
+<tr><td>11. Descrever eventuais atualizações do código de conduta da agência</td></tr>
+<tr><td>12. Matriz de transição de classificação de risco de crédito</td></tr>
+<tr><td>12.1 Informar, com base no histórico de desempenho das classificações efetuadas desde 2002 pela agência, as classificações de risco iniciais, as transições ocorridas para cada classificação no prazo de 1 (um) e 3 (três) anos. O histórico deve ser apresentado separadamente para cada um dos seguintes segmentos:</td></tr>
+<tr><td>a. instituições financeiras</td></tr>
+<tr><td>b. seguradoras e resseguradoras</td></tr>
+<tr><td>c. outras entidades avaliadas</td></tr>
+<tr><td>d. títulos e valores mobiliários</td></tr>
+<tr><td>e. produtos de securitização</td></tr>
+<tr><td>f. finanças públicas</td></tr>
+<tr><td>12.2 Inserir matriz de transição de classificação de risco de crédito, com base no histórico de desempenho das classificações efetuadas pela agência, no mercado global, se for o caso.</td></tr>
+<tr><td>13. Matriz de taxa de inadimplência</td></tr>
+<tr><td>13.1 Informar a taxa de inadimplência relativa a um emissor, uma operação estruturada, uma obrigação financeira ou qualquer outro ativo financeiro no prazo de 1 (um) e 3 (três) anos, com base no histórico de desempenho da agência desde 2002. As taxas devem ser apresentadas separadamente para cada um dos seguintes segmentos:</td></tr>
+<tr><td>a. instituições financeiras</td></tr>
+<tr><td>b. seguradoras e resseguradoras</td></tr>
+<tr><td>c. outras entidades avaliadas</td></tr>
+<tr><td>d. títulos e valores mobiliários</td></tr>
+<tr><td>e. produtos financeiros estruturados</td></tr>
+<tr><td>f. finanças públicas</td></tr>
+<tr><td>13.2 Inserir matriz de taxa de inadimplência, com base no histórico de desempenho das classificações efetuadas pela agência, no mercado global, se for o caso.</td></tr>
+</table>
