@@ -1,0 +1,1277 @@
+# Cobertura do acervo
+
+Gerado em 2026-12-25T22:53:11.395177Z. Schema 2.0.
+
+| Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
+|---|---:|---:|---:|---:|---:|---:|
+| Instrução | 627 | 23 | 604 | 0 | 0 | 0 |
+
+| Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
+|---|---|---|---|---|
+| cvm-instrucao-1-1978 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html |  |
+| cvm-instrucao-10-1980 | pendente | consolidada: portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity; publicação original: integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst010.html |  |
+| cvm-instrucao-11-1980 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst011.html | reguladores/cvm/instrucoes/1980/cvm-instrucao-11-1980.md |
+| cvm-instrucao-12-1980 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst012.html |  |
+| cvm-instrucao-13-1980 | pendente | consolidada: imagem-nao-verificada; publicação original: integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst013.html |  |
+| cvm-instrucao-14-1980 | pendente | consolidada: portao-fidelidade: device-format, pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity; publicação original: integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst014.html |  |
+| cvm-instrucao-15-1980 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst015.html |  |
+| cvm-instrucao-16-1980 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html |  |
+| cvm-instrucao-17-1981 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst017.html | reguladores/cvm/instrucoes/1981/cvm-instrucao-17-1981.md |
+| cvm-instrucao-18-1981 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst018.html | reguladores/cvm/instrucoes/1981/cvm-instrucao-18-1981.md |
+| cvm-instrucao-19-1981 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst019.html |  |
+| cvm-instrucao-2-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst002.html | reguladores/cvm/instrucoes/1978/cvm-instrucao-2-1978.md |
+| cvm-instrucao-20-1982 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota025.pdf: republicacao-revisao-manual; publicação original: portao-fidelidade: device-format, pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst020.html |  |
+| cvm-instrucao-21-1982 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst021.html |  |
+| cvm-instrucao-22-1982 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst022.html |  |
+| cvm-instrucao-23-1982 | pendente | portao-fidelidade: device-format | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst023.html |  |
+| cvm-instrucao-24-1982 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst024.html | reguladores/cvm/instrucoes/1982/cvm-instrucao-24-1982.md |
+| cvm-instrucao-25-1982 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst025.html | reguladores/cvm/instrucoes/1982/cvm-instrucao-25-1982.md |
+| cvm-instrucao-26-1982 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst026.html | reguladores/cvm/instrucoes/1982/cvm-instrucao-26-1982.md |
+| cvm-instrucao-27-1983 | pendente | portao-fidelidade: device-format, pdf-ordem-divergente, pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst027.html |  |
+| cvm-instrucao-28-1983 | pendente | consolidada: portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity; publicação original: integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst028.html |  |
+| cvm-instrucao-29-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-29-1984.md |
+| cvm-instrucao-3-1978 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst003.html |  |
+| cvm-instrucao-30-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst030.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-30-1984.md |
+| cvm-instrucao-31-1984 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst031.html |  |
+| cvm-instrucao-32-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst032.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-32-1984.md |
+| cvm-instrucao-33-1984 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst033.html |  |
+| cvm-instrucao-34-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst034.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-34-1984.md |
+| cvm-instrucao-35-1984 | pendente | portao-fidelidade: device-format | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst035.html |  |
+| cvm-instrucao-36-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst036.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-36-1984.md |
+| cvm-instrucao-37-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst037.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-37-1984.md |
+| cvm-instrucao-38-1984 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst038.html |  |
+| cvm-instrucao-39-1984 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst039.html |  |
+| cvm-instrucao-4-1978 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst004.html |  |
+| cvm-instrucao-40-1984 | pendente | consolidada: portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst040.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-40-1984.md |
+| cvm-instrucao-41-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-41-1985.md |
+| cvm-instrucao-42-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst042.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-42-1985.md |
+| cvm-instrucao-43-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst043.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-43-1985.md |
+| cvm-instrucao-44-1985 | pendente | portao-fidelidade: device-format | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst044.html |  |
+| cvm-instrucao-45-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst045.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-45-1985.md |
+| cvm-instrucao-46-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst046.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-46-1985.md |
+| cvm-instrucao-47-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst047.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-47-1985.md |
+| cvm-instrucao-48-1986 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst048.html | reguladores/cvm/instrucoes/1986/cvm-instrucao-48-1986.md |
+| cvm-instrucao-49-1986 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst049.html | reguladores/cvm/instrucoes/1986/cvm-instrucao-49-1986.md |
+| cvm-instrucao-5-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst005.html | reguladores/cvm/instrucoes/1978/cvm-instrucao-5-1978.md |
+| cvm-instrucao-50-1986 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst050.html |  |
+| cvm-instrucao-6-1979 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst006.html |  |
+| cvm-instrucao-7-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst007.html | reguladores/cvm/instrucoes/1979/cvm-instrucao-7-1979.md |
+| cvm-instrucao-8-1979 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst008.html |  |
+| cvm-instrucao-9-1979 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst009.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst051.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst052.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst053.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst054.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst056.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst057.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst058.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst059.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst060.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst061.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst062.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst063.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst064.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst065.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst066.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst067.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst069.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst070.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst071.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst072.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst073.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst074.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst075.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst076.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst077.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst078.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst080.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst082.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst083.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst084.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst085.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst086.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst087.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst088.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst089.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst090.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst091.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst092.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst093.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst094.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst095.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst096.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst097.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst098.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst099.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst100.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst101.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst102.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst103.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst104.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst105.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst106.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst107.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst108.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst109.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst110.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst111.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst112.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst113.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst114.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst115.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst116.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst117.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst118.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst119.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst120.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst121.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst122.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst123.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst124.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst125.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst126.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst127.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst128.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst129.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst130.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst131.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst132.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst133.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst135.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst136.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst137.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst138.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst139.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst140.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst141.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst142.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst143.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst144.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst145.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst146.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst147.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst148.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst149.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst150.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst151.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst152.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst153.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst154.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst155.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst156.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst157.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst158.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst159.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst160.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst161.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst162.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst163.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst164.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst165.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst166.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst167.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst168.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst169.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst170.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst171.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst172.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst173.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst174.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst175.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst176.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst178.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst179.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst180.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst181.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst182.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst183.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst185.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst186.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst187.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst188.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst189.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst190.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst191.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst192.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst193.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst194.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst195.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst196.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst198.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst199.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst200.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst201.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst202.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst203.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst204.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst205.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst206.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst207.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst208.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst209.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst210.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst211.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst212.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst213.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst214.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst215.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst216.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst217.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst218.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst219.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst220.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst221.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst222.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst223.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst224.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst225.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst226.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst227.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst228.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst229.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst230.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst231.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst232.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst233.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst234.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst235.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst236.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst237.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst238.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst239.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst240.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst241.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst242.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst243.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst244.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst245.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst246.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst247.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst248.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst249.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst250.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst251.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst252.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst253.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst254.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst255.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst256.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst257.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst258.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst259.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst260.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst261.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst262.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst263.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst264.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst265.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst266.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst267.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst268.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst269.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst270.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst271.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst272.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst273.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst274.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst275.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst276.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst277.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst278.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst279.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst280.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst281.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst282.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst283.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst284.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst285.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst286.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst287.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst288.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst289.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst290.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst291.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst292.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst293.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst294.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst295.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst296.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst297.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst298.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst299.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst300.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst301.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst302.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst303.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst304.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst305.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst306.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst307.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst308.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst309.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst310.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst311.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst312.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst313.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst314.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst315.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst316.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst317.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst318.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst319.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst320.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst321.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst322.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst323.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst324.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst325.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst326.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst327.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst328.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst329.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst330.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst331.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst332.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst333.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst334.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst335.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst336.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst337.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst338.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst339.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst340.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst341.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst342.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst343.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst344.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst345.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst346.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst347.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst348.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst349.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst350.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst351.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst352.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst353.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst354.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst355.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst356.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst357.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst358.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst359.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst360.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst361.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst362.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst363.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst364.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst365.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst366.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst367.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst368.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst369.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst370.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst371.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst372.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst373.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst374.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst375.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst376.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst377.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst378.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst379.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst380.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst381.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst382.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst383.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst384.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst385.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst386.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst387.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst388.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst389.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst390.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst391.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst392.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst393.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst394.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst395.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst396.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst397.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst398.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst399.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst400.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst409.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst412.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst421.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst425.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst427.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst437.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst449.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst451.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst452.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst453.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst454.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst455.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst456.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst457.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst458.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst459.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst460.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst461.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst462.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst463.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst464.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst465.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst466.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst467.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst468.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst469.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst470.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst471.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst472.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst473.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst474.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst475.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst476.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst477.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst478.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst479.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst480.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst481.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst482.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst483.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst484.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst485.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst486.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst487.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst488.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst489.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst490.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst491.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst492.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst493.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst494.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst495.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst496.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst497.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst498.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst499.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst500.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst501.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst502.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst503.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst504.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst505.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst506.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst507.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst508.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst509.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst510.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst511.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst512.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst513.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst514.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst515.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst516.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst517.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst518.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst519.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst520.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst521.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst522.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst523.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst524.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst525.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst526.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst527.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst528.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst529.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst530.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst531.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst532.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst533.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst534.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst535.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst536.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst537.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst538.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst539.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst540.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst541.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst542.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst543.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst544.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst545.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst546.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst547.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst548.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst549.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst550.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst551.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst552.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst553.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst554.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst555.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst556.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst557.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst558.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst559.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst560.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst561.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst562.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst563.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst564.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst565.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst566.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst567.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst568.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst569.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst570.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst571.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst572.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst573.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst574.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst575.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst576.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst577.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst578.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst579.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst580.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst581.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst582.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst583.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst584.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst585.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst586.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst587.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst588.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst589.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst590.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst591.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst592.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst593.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst594.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst595.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst596.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst597.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst598.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst599.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst600.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst601.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst602.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst603.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst604.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst605.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst606.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst607.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst608.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst609.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst610.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst611.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst612.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst613.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst614.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst615.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst616.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst617.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst618.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst620.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst621.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst622.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst623.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst624.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst625.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst626.html |  |
+| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst627.html |  |
+
+## Coleta registrada
+
+Modo: completa. Requisições: 104. Falhas HTTP: 0.
+
+## Divergências
+
+Nenhuma divergência registrada neste relatório.
+
+## Proveniência
+
+| Identidade / página | Verificado em | URLs alternativas | Fontes e SHA-256 |
+|---|---|---|---|
+| cvm-instrucao-1-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst001.pdf : ae22ba9ae511de4cef5bc91374aadaa918749b578f3e04b985254df1ac82a1ff ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html : ee8288f4d4da0d0010f269f0da974a48fb1466e31301ace721ec4ac96e15ece7 |
+| cvm-instrucao-10-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst010consolid.pdf : 517f856f733c8a7bb3cc33ff3fdf6c778efb9a137776df9f8b61ebf92f879aa5 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst010.html : abaa3d9922be56f6f2f75bbba3592caa78ada15defebcbcac2aa991cb7dd11fb |
+| cvm-instrucao-11-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst011.pdf : 26f0df7a3805c5038fb375f22950cb083f424510f38104f5d03545793b025091 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst011.html : 9982041a5f219fca1c4f85fe870cd568df624fc783b4e038be059028aef6f705 |
+| cvm-instrucao-12-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst012.html : 8fe92795225e4308c756916acb50e1bd96f3a3ba0f6e22946b8b6fec104ff4c8 |
+| cvm-instrucao-13-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst013consolid.pdf : 8197d0245bb12c325694dcbb1b8f7dbcebb78df23abb7bba4a1c5ede04ca9c8a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst013.html : 1160f4a16df35c3f8819e340ca283cfd179389aaf4e9bba513b93b4554acce4c |
+| cvm-instrucao-14-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst014consolid.pdf : a24d41d70ca9bded996a96ed3251937df898cd253636e119f34493ec0c2a5f41 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst014.html : 9c5cbe7aa30162e598d946ebcfdb1ee1ada8791d061e2849a6e89a9431ef8a6b |
+| cvm-instrucao-15-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst015.html : b3bae4a285509bbd90a0b2c3639fc3d6bfbee83ee2d0a8622d13e95ab84f905a |
+| cvm-instrucao-16-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html : 60802ceb6f84681d0cd6116430bff3b5c31a107cc5e2389e7815f9d11bceec86 |
+| cvm-instrucao-17-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst017.pdf : bc0e6b8df091716ee89a0e0e79af484f9d780e70f04d8b011a94252d72a2ad0d ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst017.html : 38490abd80b31db31b739e5aef07efb2cdb659eec8524260ddae1f41f663a115 |
+| cvm-instrucao-18-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst018.pdf : a91776ec689d989307583f74e994955eedc6d064624910ddf1752c97b2f73d0a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst018.html : abf05446ed3c1547ba272cbe16371a61fa8b08eefa2374f0785cb5e5fa6b9e3e |
+| cvm-instrucao-19-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst019.pdf : cf881fdbefa6efa573cb029763fd9e064c0cfa07c26219cebb9ac30c9f1dc1cd ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst019.html : 2a5f2d47341b1a217b1ce2ddce77774e9e6cb30cf573b91c3755a71fd3a77245 |
+| cvm-instrucao-2-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst002.pdf : 299698bba1c9261b7c5a2a93d3695eacbda610dfaa49d6cbe955ba1a9a6efd18 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst002.html : b9f46176f694aae0ce5f60dc1ac1cbab85c8e42afae6de5e623f94fe8a12bfcf |
+| cvm-instrucao-20-1982 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst020.pdf : 3e8c39e67eb3fc92bd45d1004dd8369171ab7c7cf684aeab8d93b57cc29c473e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst020.html : d88412144f4d668c3b974f848bf9ccc35f93074ee43f38d149930f56289e83cb |
+| cvm-instrucao-21-1982 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst021.pdf : 2ac1fa292b12c3edc946b53ea08dbb9b7a13dd951392ef8b252b51f3ba1d539e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst021.html : 2a0d5990d9682463d00aadd4e3e20bc8be38b4265ce671f65bc6039f523c99a8 |
+| cvm-instrucao-22-1982 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst022.html : 63ea23fed60c5ca46d8ab6540cd464adcce34004cb45454b9ca786ecb51ec673 |
+| cvm-instrucao-23-1982 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst023.pdf : 9d900f35a95913f686c8fc8822e713311e7dc89b30623b9d64675f48a324067e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst023.html : 9d0a6ed69e216179951d46d33e472daf7bf67755d6718a93e171d7cf23a9888b |
+| cvm-instrucao-24-1982 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst024.pdf : de734724ebeceaa7f3e92b30b47ca712aba3bff277c7272b3f90168bb0f08b14 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst024.html : 2af616a06047e8c846986adc9ae35b7a69405623f47354345f8158d869181106 |
+| cvm-instrucao-25-1982 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst025.pdf : 3692dbbf50b8118902989d1d070f675035a24968e75d35aa17305ba8605d28dd ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst025.html : 4d182caa29d4c09f120772407e5561d9a93d85acb46bc08ebdf1d0b680446b59 |
+| cvm-instrucao-26-1982 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst026.pdf : 2183ad5cee89562f778b69420d4cb53268776b76ca697034231e495437d05e97 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst026.html : 0d8d99cb538b57996d1a2ba47d04dfe1d02212fa5d9d89b66b1b07f07be7dc68 |
+| cvm-instrucao-27-1983 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst027.pdf : 02227274e4a0cfc633db773f36e3184fa5f3ce2678713d25c82d464e85453dd1 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst027.html : 93a847b2bcd4fd2b2b84afec03a0d6dada89a84f8fef976a6498466bfb871da0 |
+| cvm-instrucao-28-1983 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst028consolid.pdf : 5ab2fc771d7ad046f007dcb2eebb0d78415c47092b6767c1baed0ea393203f14 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst028.html : 863b434d207e34ad2933dd2cf20fa3f9c7f09908a2003fff8189d27833ce3d7b |
+| cvm-instrucao-29-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst029.pdf : 0dc668286d00eba71ec0db6a696e2a2a45ba107c68e47fc882f655f03492d381 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html : 8204a5078235c4d19b441c7aaa15ee23334ebd69b73cb720d543973c1a66f197 |
+| cvm-instrucao-3-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst003.html : 5822e380326c1eaf78d007fea733d552000433d8c51fe52b451addc1a70e33dd |
+| cvm-instrucao-30-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst030.pdf : 23e4ff0fca13acf28e72c62aa60e672e7d8b1233d34cc16ebf1739b03f937f01 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst030.html : 6bdb5c11693f5d74a6f70784e2c84fa168d68a75788a3c7e64b1d5c74b6821c6 |
+| cvm-instrucao-31-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst031.html : 4d895558f200775f6e0889156819bc4e697438de4244b2df9d65bf77ef658acf |
+| cvm-instrucao-32-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst032.pdf : 0cc4fd64645bd820da62b3b749ae3388479bacf1f216a1f0244df4a54d0f7298 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst032.html : ad53c10c8c457f8623af4805ecb644bb78708a23736bcbc30e7a839290b8765f |
+| cvm-instrucao-33-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst033.html : 6e3e4f6df6113ad4c33de88a9552e2db5c95583e0f6a4c0af879eab61595b790 |
+| cvm-instrucao-34-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst034.pdf : 3549ead70ee868de1a505b59d2ff8b8730e1a9cb174ec68fafd55e50dbfaeaac ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst034.html : 039cfdfb731b078f27a4cc7ad04f68b70ca14148499b072a1bdee473d10ebf00 |
+| cvm-instrucao-35-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst035.pdf : 6eb93f8f77aab0986e04ab13f260d0bf363cfc7a31cae380d5bb6d58a575640c ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst035.html : 36a370a1a4619f6f581bc20c2fb7285372f090e10e44ac9f82a2319dde70c4c9 |
+| cvm-instrucao-36-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst036.pdf : 3f79f9ee2f2dc234ed830c0802276a5d3604e6dc22b0da1937d5ac6bae81eeb3 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst036.html : 78eed35aae4f454152abb28d2266546c80e6a4bb25937cf05cf5ec2183e8012a |
+| cvm-instrucao-37-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst037.pdf : 7603389f559d228155e7e832d600b7bef549805e8b620a11af3bc76a7c264d93 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst037.html : c4889561e70efe05af11c8dc4fdea1e8a052dc352bbbf2deaf74eed76b25ea0b |
+| cvm-instrucao-38-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst038.html : 6bc99ef4b834153fad0126d0d8ae8cd0e94b9b91bc432c921adf4a7926925bec |
+| cvm-instrucao-39-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst039.pdf : b8ef04c7a9bc4d65b42a310ebd7b690313a630254b1d6510fb56a671a96de9e1 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst039.html : 2f1b729f73ffef86810b5a9afbda46c5591983781dfa76cc9d7f564573366479 |
+| cvm-instrucao-4-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst004.html : b756168afdbd1a609ffd56c5cd76d10af1a2ee338a61fa8aac69e11a4c4bf6fe |
+| cvm-instrucao-40-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst040.pdf : d292227c4bfbe52ba39236395c5573b0fe3a8c6a331731f17573f961f04f15e0 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst040consolid.pdf : 724c82ebe0cb26d7fe84cadc24e1331fbc73541054413e0516a9828b8199a265 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst040.html : fc66cf3acc3623332463c54906dd06018b50856154c7d43d4a0267b213015c0e |
+| cvm-instrucao-41-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst041.pdf : bbddda2fa3dabe5139f56708faf73f971ed0f019ccfc40bb265a38d05ca06d9c ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html : a37f110b0f9c954d1a5515a17aae1c33009dab1e0c9edb7147dd4ec10dd4f4c3 |
+| cvm-instrucao-42-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst042.pdf : 1aa0368edea6a05a410c203ffa1c3a91d698e3c7fe32c6e5c128ba22bd65a5de ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst042.html : 537fab0c2b030682d26eb0c70111bee57fe77d524408c22b2bb8ac7e9bca97bb |
+| cvm-instrucao-43-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst043.pdf : bb897a61a2a9afdc31efa92de979923d0c75965b537c770c53c9da5785e4236a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst043.html : d5debae3d95e58ba729d917c223159dd2c114cd39b56a062e1283e40f45f473c |
+| cvm-instrucao-44-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst044.pdf : 8822ceedcbf8d1ea568659d03d2612999ba5340c86128201988c0b097639b576 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst044.html : f47592ed9982aa592d7ad2302846cd2b42980c9fff89e4c987667216b207ea1c |
+| cvm-instrucao-45-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst045.pdf : 3c0dbda24391dd3a0ae37d815afe8c5b85ae06b7b3bb499ad66e3da8480af8cd ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst045.html : 54b657d44f2b20e723b4fb152e945fed750ce36fbbf090138c5d1e1c2cb79801 |
+| cvm-instrucao-46-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst046.pdf : a771acc6e9051bd2d3d658aae8b778d050a018a24fa47eb4838af405438ac05b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst046.html : e41b24cc4165c4a5648cd3a6349eaa1ecb6f3a19358e36e2487fff587939bfd3 |
+| cvm-instrucao-47-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst047.pdf : 1c776120f621c9ab2e8208b17255185d0597ea6784e3e92f49fab86e4b2bd0f5 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst047.html : 36d71f51dee581bb924bd9c67fd20cac2f50c96ff39711a8a274200d126edfe1 |
+| cvm-instrucao-48-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst048.pdf : 4005e1109c4a9017f13458b7df92308906b3da73ac69e996592251f3b2881cfe ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst048.html : 4773a7b56283338dfd86b5ce745d01432f97ad4559a4fcb5f224df8bc4081319 |
+| cvm-instrucao-49-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst049.pdf : 87ff5c3c699e629ad15b35ab3b67dd0f25c41086904c69a17ed94bdb1679b456 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst049.html : 54a659323a4fdd1cdbada45c38737d106155740c004738419e3cdf5d70327cde |
+| cvm-instrucao-5-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst005.pdf : e4068a8dfe275818b4559cab50ef8baea965ae625f27abfd55bdbaec4f55ecd1 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst005.html : 33f943e3ab49da8d8335592ea06a8ce547eb7427f7d7e6aafe83afb185691ad4 |
+| cvm-instrucao-50-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst050.html : 868b4ecd1b0a7d3c11b69fe53cfc2b3f07a4c6a8e643f079a5f89915c6bc970e |
+| cvm-instrucao-6-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst006.html : 58372eef8d3cdea66b42785792117cd53cb170358a8cdd833a18becf5b5c3e3b |
+| cvm-instrucao-7-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst007.pdf : dbd99e7941a1102f7b034275a56ca7cdbdf9a59073e78753cee3587e2f0d2add ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst007.html : 8ea7f1c65b340e6c0ce954a2503157f879e540065d8cc744d982c57d4b8b8603 |
+| cvm-instrucao-8-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst008.html : a42086b19b82bd0ba30fdc5a4500f206ae09126f805f42f76dc1a51a3838a149 |
+| cvm-instrucao-9-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst009.html : 0c60b0c551ecb4a532e9f1cdb62d4b8227fb9b3068da999bc91a820758a06c13 |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst051.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst052.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst053.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst054.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst056.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst057.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst058.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst059.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst060.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst061.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst062.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst063.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst064.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst065.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst066.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst067.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst069.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst070.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst071.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst072.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst073.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst074.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst075.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst076.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst077.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst078.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst080.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst082.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst083.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst084.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst085.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst086.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst087.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst088.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst089.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst090.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst091.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst092.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst093.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst094.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst095.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst096.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst097.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst098.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst099.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst100.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst101.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst102.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst103.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst104.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst105.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst106.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst107.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst108.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst109.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst110.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst111.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst112.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst113.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst114.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst115.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst116.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst117.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst118.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst119.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst120.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst121.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst122.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst123.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst124.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst125.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst126.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst127.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst128.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst129.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst130.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst131.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst132.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst133.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst135.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst136.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst137.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst138.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst139.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst140.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst141.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst142.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst143.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst144.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst145.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst146.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst147.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst148.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst149.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst150.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst151.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst152.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst153.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst154.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst155.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst156.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst157.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst158.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst159.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst160.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst161.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst162.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst163.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst164.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst165.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst166.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst167.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst168.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst169.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst170.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst171.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst172.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst173.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst174.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst175.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst176.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst178.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst179.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst180.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst181.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst182.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst183.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst185.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst186.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst187.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst188.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst189.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst190.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst191.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst192.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst193.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst194.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst195.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst196.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst198.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst199.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst200.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst201.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst202.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst203.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst204.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst205.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst206.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst207.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst208.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst209.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst210.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst211.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst212.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst213.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst214.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst215.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst216.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst217.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst218.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst219.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst220.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst221.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst222.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst223.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst224.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst225.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst226.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst227.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst228.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst229.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst230.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst231.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst232.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst233.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst234.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst235.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst236.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst237.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst238.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst239.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst240.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst241.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst242.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst243.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst244.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst245.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst246.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst247.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst248.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst249.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst250.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst251.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst252.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst253.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst254.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst255.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst256.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst257.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst258.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst259.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst260.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst261.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst262.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst263.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst264.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst265.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst266.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst267.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst268.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst269.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst270.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst271.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst272.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst273.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst274.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst275.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst276.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst277.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst278.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst279.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst280.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst281.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst282.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst283.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst284.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst285.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst286.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst287.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst288.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst289.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst290.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst291.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst292.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst293.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst294.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst295.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst296.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst297.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst298.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst299.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst300.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst301.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst302.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst303.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst304.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst305.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst306.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst307.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst308.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst309.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst310.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst311.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst312.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst313.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst314.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst315.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst316.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst317.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst318.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst319.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst320.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst321.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst322.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst323.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst324.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst325.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst326.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst327.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst328.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst329.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst330.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst331.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst332.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst333.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst334.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst335.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst336.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst337.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst338.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst339.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst340.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst341.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst342.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst343.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst344.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst345.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst346.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst347.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst348.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst349.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst350.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst351.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst352.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst353.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst354.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst355.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst356.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst357.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst358.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst359.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst360.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst361.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst362.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst363.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst364.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst365.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst366.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst367.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst368.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst369.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst370.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst371.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst372.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst373.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst374.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst375.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst376.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst377.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst378.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst379.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst380.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst381.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst382.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst383.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst384.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst385.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst386.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst387.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst388.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst389.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst390.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst391.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst392.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst393.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst394.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst395.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst396.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst397.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst398.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst399.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst400.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst409.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst412.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst421.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst425.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst427.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst437.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst449.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst451.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst452.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst453.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst454.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst455.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst456.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst457.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst458.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst459.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst460.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst461.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst462.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst463.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst464.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst465.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst466.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst467.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst468.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst469.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst470.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst471.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst472.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst473.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst474.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst475.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst476.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst477.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst478.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst479.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst480.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst481.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst482.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst483.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst484.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst485.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst486.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst487.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst488.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst489.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst490.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst491.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst492.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst493.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst494.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst495.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst496.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst497.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst498.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst499.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst500.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst501.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst502.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst503.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst504.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst505.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst506.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst507.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst508.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst509.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst510.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst511.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst512.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst513.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst514.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst515.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst516.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst517.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst518.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst519.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst520.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst521.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst522.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst523.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst524.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst525.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst526.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst527.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst528.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst529.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst530.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst531.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst532.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst533.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst534.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst535.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst536.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst537.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst538.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst539.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst540.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst541.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst542.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst543.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst544.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst545.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst546.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst547.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst548.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst549.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst550.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst551.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst552.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst553.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst554.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst555.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst556.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst557.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst558.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst559.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst560.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst561.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst562.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst563.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst564.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst565.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst566.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst567.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst568.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst569.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst570.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst571.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst572.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst573.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst574.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst575.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst576.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst577.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst578.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst579.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst580.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst581.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst582.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst583.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst584.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst585.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst586.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst587.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst588.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst589.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst590.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst591.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst592.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst593.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst594.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst595.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst596.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst597.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst598.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst599.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst600.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst601.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst602.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst603.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst604.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst605.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst606.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst607.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst608.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst609.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst610.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst611.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst612.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst613.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst614.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst615.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst616.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst617.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst618.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst620.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst621.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst622.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst623.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst624.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst625.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst626.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst627.html | não consultado |  |  |
