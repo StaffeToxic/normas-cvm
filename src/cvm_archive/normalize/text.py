@@ -121,7 +121,7 @@ _SUBITEM_MARKER_RE = re.compile(r"^[a-z]\)\s")
 
 _HEADING_RE = re.compile(
     r"^(?P<kind>T[ÍI]TULO|CAP[ÍI]TULO|SUBSE[ÇC][ÃA]O|SE[ÇC][ÃA]O)"
-    r"\s+(?P<number>[IVXLCDM]+|\d+)\b",
+    r"\s+(?P<number>(?:[IVXLCDM]+|\d+)\b|[A-Z]\.(?=\s))",
     re.IGNORECASE,
 )
 _ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo(?=\s+\d+(?:-[A-Z])?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b")
@@ -301,12 +301,12 @@ _SIGNATURE_RE = re.compile(r"Assinado (?:eletronicamente|digitalmente) por")
 
 #: Institutional letterhead used in CVM files; matched only at the top of a page.
 _LETTERHEAD_RE = re.compile(
-    r"^(?:COMISS[ÃA]O DE VALORES MOBILI[ÁA]RIOS"
+    r"^(?:COMIS\s?S\s?[ÃA]O DE VALORES MOBILI[ÁA]RIOS"
     r"|Rua Sete de Setembro, 111\b.*"
     r"|Rua Cincinato Braga, 340\b.*"
-    r"|Rua Teixeira da Silva, 217\b.*"
+    r"|Rua Teixeira da Silva, (?:nº )?217\b.*"
     r"|SCN Q\. ?02\b.*"
-    r"|2030/2031"
+    r"|3554-8686|(?:3327-)?2030/2031"
     r"|Tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br"
     r"|(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?)$",
     re.IGNORECASE,
@@ -314,7 +314,7 @@ _LETTERHEAD_RE = re.compile(
 
 _TOPIC_HEADING_RE = re.compile(r"^\d+\.\s+[A-ZÀ-Ú]")
 _ACT_TITLE_RE = re.compile(
-    r"^(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM\b",
+    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR)\b",
     re.IGNORECASE,
 )
 
@@ -411,6 +411,12 @@ def join_pdf_lines(lines: list[str]) -> str:
     return result
 
 
+#: The document system stamps this below each page of the letters it issues.
+_SEI_FOOTER = (r"[^\W\d][\w -]* \d+ \(\d+\) SEI \d{{5}}\.\d{{6}}/\d{{4}}-\d{{2}} / pg\. {page}"
+               r"|(?:https://)?sei\.cvm\.gov\.br/\S+ {page}/{total}")
+_SEI_HEADER = r"\d{2}/\d{2}/\d{4}(?: \d{2}:\d{2})? SEI/CVM - \d+ - Of[ií]cio[\w -]*"
+
+
 def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]:
     """Remove letterheads, running titles and page numbers, reporting each line.
 
@@ -427,8 +433,11 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
             collapsed = collapse_whitespace(line)
             if not collapsed:
                 continue
-            if _LETTERHEAD_RE.match(collapsed):
+            # "2000" is the end of a telephone number that did not fit in the address line.
+            if _LETTERHEAD_RE.match(collapsed) or (collapsed == "2000" and edits and edits[-1].kind == "letterhead" and edits[-1].page == number):
                 kind = "letterhead"
+            elif re.fullmatch(_SEI_HEADER, collapsed):
+                kind = "system-header"
             elif number > 1 and title is not None and _title_key(collapsed) in (title, title + str(number)):
                 kind = "running-title"
             elif number > 1 and collapsed == str(number):
@@ -450,6 +459,11 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
         end = len(lines)
         while end > start and not lines[end - 1].strip():
             end -= 1
+        if end > start and re.fullmatch(_SEI_FOOTER.format(page=number, total=len(pages)), collapse_whitespace(lines[end - 1])):
+            edits.append(Edit(number, "system-footer", collapse_whitespace(lines[end - 1])))
+            end -= 1
+            while end > start and not lines[end - 1].strip():
+                end -= 1
         if end > start:
             last = collapse_whitespace(lines[end - 1])
             if re.fullmatch(rf"(?:P[áa]gina\s+)?{number}(?:\s*(?:/|de)\s*{len(pages)})?", last, re.I):
@@ -472,7 +486,7 @@ def _starts_block(line: str, current: list[str]) -> bool:
         return True
     if previous.isupper() and re.match(r"(?:Presidente|Diretora?|Superintendente)\b", line) and len(line) < 60:
         return True
-    if re.search(r"\b(?:RESOLVEU|DELIBEROU):$", previous):
+    if re.search(r"\b(?:RESOLVEU|DELIBEROU):$", previous) or (previous.endswith(",") and re.match(r"1\. [A-ZÀ-Ú]", line)):
         return True
     if re.match(r"[OA] (?:PRESIDENTE|COLEGIADO|SUPERINTENDENTE)\b", line) and _SENTENCE_END_RE.search(previous):
         return True
@@ -516,6 +530,9 @@ def reconstruct_pdf_paragraphs(pages: list[str]) -> list[str]:
                 blank = blank or not leading
                 continue
             leading = False
+            if current and re.match(r"o\s{3,}\S", stripped):
+                # Lists of some old files use this letter as the bullet.
+                flush()
             if stripped.startswith("\x00"):
                 # A rebuilt table is a block of its own.
                 flush()

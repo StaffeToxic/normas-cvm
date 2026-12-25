@@ -401,7 +401,8 @@ class CliTests(unittest.TestCase):
     def test_only_the_impact_analysis_justification_is_left_out(self):
         url = "https://conteudo.cvm.gov.br/export/a.pdf"
         for label, expected in (("Justificativa - Dispensa de Análise de Impacto Regulatório (AIR)", True),
-                                ("Resolução CVM 202", False), ("Justificativa", False),
+                                ("Nota Explicativa à Instrução 087", True), ("Ato Declaratório 7902/04", True),
+                                ("Anexo - Manual de uso", False), ("Resolução CVM 202", False), ("Justificativa", False),
                                 ("Resolução CVM 202 e Justificativa - Dispensa de AIR", False)):
             with self.subTest(label):
                 self.assertEqual(_is_supporting({"url": url, "label": label}), expected)

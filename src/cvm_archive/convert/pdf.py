@@ -22,6 +22,7 @@ from cvm_archive.convert.pdf_strikes import UnclearStrike, mark_struck, struck_c
 from cvm_archive.convert.pdf_tables import (
     UnreadableTable,
     cell_words,
+    word_lines,
     extent,
     find_tables,
     join_pages,
@@ -41,6 +42,7 @@ from cvm_archive.poppler import (
     box_text,
     find_tool,
     image_boxes,
+    page_heights,
     page_texts,
     region_text,
     rulings,
@@ -53,10 +55,10 @@ __all__ = ["convert_pdf", "extract_pdf_pages_raw", "find_pdftotext"]
 _LETTERHEAD_BOTTOM = 0.16
 
 _MARKER_GAP_RE = re.compile(
-    r"^\s*[“\"]?(?:Art\.\s*\S+|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
+    r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
     r"|(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]{1,2})(?:\.\d+)*[.)]"
     # An item number without punctuation counts only before a long sentence.
-    r"|[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}(?=\s+[“\"]?[A-ZÀ-Ú].{45}))\s+"
+    r"|(?:[A-Z]{2}\s)?[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}(?=\s+[“\"]?[A-ZÀ-Ú].{45}))\s+"
 )
 _COLUMN_GAP_RE = re.compile(r"\S\s{3,}\S")
 
@@ -76,6 +78,8 @@ _INDEX_HEAD_RE = re.compile(r"\s*(?:Índice|Sumário|ÍNDICE|SUMÁRIO)\b(?:\s{3,
 _INDEX_LINE_RE = re.compile(
     r"\s*\S.*?\s{3,}(?:Ite(?:m|ns)|[A-Z]{0,3}\d+[A-Z]*(?:\s*(?:[-–,ae]|até)\s*[A-Z]{0,3}\d+[A-Z]*)*)\s*"
 )
+#: The document system prints these two references on one line.
+_REFERENCE_RE = re.compile(r"\s*Referência: Proces\s?s\s?o nº [\d./-]+\s+Documento SEI nº \d+\s*")
 _FIELD_RE = re.compile(r"[^:]+:|[\[(]\s*[\])]\s*\S.*")
 
 
@@ -92,7 +96,7 @@ def _separate_entries(pages: list[str]) -> tuple[list[str], set[str]]:
             index = index or bool(_INDEX_HEAD_RE.fullmatch(line))
             fields = re.split(r"\s{3,}", line.strip())
             single = len(fields) == 2 and bool(_INDEX_LINE_RE.fullmatch(line))
-            if (index and single) or (len(fields) > 1 and all(_FIELD_RE.fullmatch(field) for field in fields)):
+            if (index and single) or _REFERENCE_RE.fullmatch(line) or (len(fields) > 1 and all(_FIELD_RE.fullmatch(field) for field in fields)):
                 entries.add("".join(line.split()))
                 lines += [line, ""]
             else:
@@ -109,6 +113,10 @@ def _without_summary(page: str) -> str:
     It is justified in a narrow column, so its word gaps look like table columns.
     """
     lines = page.split("\n")
+    for index, line in enumerate(lines[:3]):
+        # The heading of a letter may have the place and date on the right.
+        if re.match(r"\s*OF[ÍI]CIO[\s-]*CIRCULAR\b.*\sde\s+\d{4}\.?$", line, re.I):
+            return "\n".join(lines[index + 1:])
     for index, line in enumerate(lines[:30]):
         if re.match(r"\s*[OA] (?:PRESIDENTE|SUPERINTENDENTE|COLEGIADO|COMISSÃO DE VALORES)\b", line):
             return "\n".join(lines[index:])
@@ -120,25 +128,34 @@ def _justified_lines(words) -> set[str]:
 
     In a table some gaps are much wider than the others of the same line.
     """
-    found, line = set(), []
-    for word in (*words, None):
-        if line and (word is None or word[0] < line[-1][0] or abs(word[3] - line[-1][3]) > 2):
-            gaps = [after[0] - before[2] for before, after in zip(line, line[1:])]
-            if len(gaps) >= 4 and max(gaps) <= 1.6 * statistics.median(gaps):
-                found.add("".join(item[4] for item in line))
-            line = []
-        if word is not None:
-            line.append(word)
+    found = set()
+    for line in word_lines(words):
+        gaps = [after[0] - before[2] for before, after in zip(line, line[1:])]
+        # A short line needs equal gaps, and no numbers that could be the values of a row.
+        equal = len(gaps) == 3 and max(gaps) <= 1.05 * min(gaps) and not any(re.search(r"\d", word[4]) for word in line[1:])
+        if equal or (len(gaps) >= 4 and max(gaps) <= 1.6 * statistics.median(gaps)):
+            found.add("".join(word[4] for word in line))
     return found
+
+
+def _is_signature_seal(words, top: float, bottom: float) -> bool:
+    """Recognize the seal and the code printed beside the text of an electronic signature."""
+    beside = " ".join(word[4] for word in words if top - 3 <= (word[1] + word[3]) / 2 <= bottom + 3)
+    return bottom - top < 90 and bool(re.search(r"assinado eletronicamente por|autenticidade do documento|código verificador", beside))
 
 
 def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
     """Suspect a table wherever a line has a column gap; doubts stay pending."""
     pages = [_without_summary(pages[0]), *pages[1:]] if pages else pages
     for number, page in enumerate(pages):
-        suspects = ["".join(line.split()) for line in page.split("\n")
-                    if "|" in line or _COLUMN_GAP_RE.search(_MARKER_GAP_RE.sub("", line, count=1).strip())]
-        suspects = set(suspects) - known
+        lines = [line for line in page.split("\n")
+                 if "|" in line or _COLUMN_GAP_RE.search(re.sub(r"\s+\(NR\)$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
+        suspects = {"".join(line.split()) for line in lines} - known
+        # A table has more than one line. A single gap between long halves of a lone line is spacing.
+        if len(suspects) == 1 and len(lines) == 1:
+            halves = re.split(r"\s{3,}", lines[0].strip())
+            if len(halves) == 2 and all(len(re.findall(r"[^\W\d]{2,}", half)) >= 4 for half in halves):
+                continue
         if suspects and not (number < len(words) and suspects <= _justified_lines(words[number])):
             return True
     return False
@@ -273,7 +290,9 @@ def convert_pdf(
     cleaned, edits = strip_page_furniture(lifted)
     cleaned, entries = _separate_entries(cleaned)
     reason = None
-    if any(bottom > _LETTERHEAD_BOTTOM for _, _, bottom in images):
+    heights = page_heights(pdf_bytes)
+    if any(bottom > _LETTERHEAD_BOTTOM and not _is_signature_seal(words[page - 1], top * heights[page - 1], bottom * heights[page - 1])
+           for page, top, bottom in images):
         reason = "imagem-nao-verificada"
     elif _has_complex_table(cleaned, words, entries):
         reason = "tabela-nao-reproduzida"

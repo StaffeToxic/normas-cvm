@@ -13,7 +13,7 @@ from cvm_archive.convert.pdf_strikes import mark_struck
 from cvm_archive.models import DrawnTable
 from cvm_archive.normalize.text import reconstruct_pdf_paragraphs
 
-__all__ = ["UnreadableTable", "cell_words", "extent", "find_tables", "join_pages", "render_table", "table_cells", "table_text"]
+__all__ = ["UnreadableTable", "word_lines", "cell_words", "extent", "find_tables", "join_pages", "render_table", "table_cells", "table_text"]
 
 #: Lines closer than this, in points, are one border.
 _NEAR = 3.0
@@ -233,7 +233,7 @@ def join_pages(above: DrawnTable, texts: list[str], below: DrawnTable, more: lis
     return DrawnTable((*upper, *lower)), texts + more
 
 
-def _word_lines(words) -> list[list]:
+def word_lines(words) -> list[list]:
     lines: list[list] = []
     for word in sorted(words, key=lambda word: (word[1] + word[3]) / 2):
         middle = (word[1] + word[3]) / 2
@@ -246,7 +246,7 @@ def _word_lines(words) -> list[list]:
 
 def _cell_text(words) -> str:
     text, bottom = [], None
-    for line in _word_lines(words):
+    for line in word_lines(words):
         top = min(word[1] for word in line)
         if bottom is not None and top - bottom > 0.6 * (line[0][3] - line[0][1]):
             text.append("")
@@ -260,7 +260,7 @@ def _cell_text(words) -> str:
 
 def cell_words(cell, pages) -> list:
     """Return the words of a finished cell in reading order; ``pages`` has the words of the file."""
-    return [word for page, left, top, right, bottom in cell for line in _word_lines(
+    return [word for page, left, top, right, bottom in cell for line in word_lines(
         [word for word in pages[page - 1] if left <= (word[0] + word[2]) / 2 <= right and top <= (word[1] + word[3]) / 2 <= bottom])
         for word in line]
 

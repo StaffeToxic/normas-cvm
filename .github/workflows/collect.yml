@@ -10,7 +10,7 @@ on:
       categoria:
         description: Catalog category
         type: choice
-        options: [resolucoes, instrucoes, deliberacoes, pareceres-orientacao]
+        options: [resolucoes, instrucoes, deliberacoes, pareceres-orientacao, oficios-circulares]
         default: resolucoes
       documento:
         description: Optional official document page
@@ -47,7 +47,7 @@ jobs:
       max-parallel: 1
       fail-fast: false
       matrix:
-        categoria: ${{ fromJSON(inputs.categoria && format('["{0}"]', inputs.categoria) || '["resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao"]') }}
+        categoria: ${{ fromJSON(inputs.categoria && format('["{0}"]', inputs.categoria) || '["resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares"]') }}
     env:
       CVM_COLLECT_CATEGORY: ${{ matrix.categoria }}
     steps:

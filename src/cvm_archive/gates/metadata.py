@@ -64,8 +64,15 @@ def slug(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", ascii_text.lower()).strip("-")
 
 
-def confirmed_id(kind: str, number: str | None, act_date: str | None, unit: str | None = None) -> str:
+def confirmed_id(kind: str, number: str | None, act_date: str | None, unit: str | None = None, title: str = "") -> str:
     """No identity is invented when the official number or year is unknown."""
+    # A unit issues one unnumbered letter a year, and its title says so.
+    annual = re.search(r"\bAnual\s+(\d{4})\b", title, re.I)
+    if kind == "Ofício Circular":
+        if unit is None:
+            raise ValueError("a circular letter is identified by its unit")
+        if number is None and annual and valid_date(act_date) and annual[1] == act_date[:4]:
+            number = "anual"
     if (not isinstance(kind, str) or kind not in TYPES or not isinstance(number, str) or
             not number or not valid_date(act_date) or unit is not None and not isinstance(unit, str)):
         raise ValueError("identity needs an official type, number and date")
@@ -101,7 +108,7 @@ def validate_metadata(metadata: dict, artifact: Artifact | None = None, *, revoc
         errors.append("class-type")
     else:
         try:
-            expected = confirmed_id(kind, metadata["numero"], metadata["data"], metadata["unidade"])
+            expected = confirmed_id(kind, metadata["numero"], metadata["data"], metadata["unidade"], str(metadata["titulo"]))
             if metadata["id"] != expected:
                 errors.append("identity")
         except (ValueError, TypeError):
