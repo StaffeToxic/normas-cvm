@@ -85,7 +85,7 @@ class FamilyTests(unittest.TestCase):
             self.assertEqual(report(root, "cobertura")["categorias"][0]["tipo"], "Resolução")
             code, output, _ = run(root, client, "verify", "--root", str(root))
             self.assertEqual(code, 0)
-            self.assertEqual(sorted(row["tipo"] for row in json.loads(output)["categorias"]), sorted(KINDS.values()))
+            self.assertEqual(sorted(row["tipo"] for row in json.loads(output)["categorias"]), sorted(KINDS[category] for category in EPIGRAPHS))
 
     def test_verify_reports_a_problem_in_any_family(self):
         with TemporaryDirectory() as temporary:

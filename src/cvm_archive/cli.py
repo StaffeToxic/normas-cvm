@@ -228,10 +228,10 @@ def _metadata(page: dict, artifact: Artifact, source_page: str, version: str, so
     if kind is None:
         raise ValueError("unconfirmed official type")
     details = page["document_metadata"]
-    return {
-        "schema_versao": "1.0", "id": confirmed_id(kind, page["number"], page["date"]),
+    fields = {
+        "schema_versao": "1.0", "id": confirmed_id(kind, page["number"], page["date"], page["unit"], page["title"]),
         "classe": TYPES[kind][0], "tipo": kind, "titulo": page["title"],
-        "orgao": "Comissão de Valores Mobiliários", "unidade": None,
+        "orgao": "Comissão de Valores Mobiliários", "unidade": page["unit"],
         "numero": page["number"], "data": page["date"], "revogada": page["revoked"],
         "revogada_por": [_relation(row) for row in page["relations"]["revoked_by"]],
         "alterada_por": [_relation(row) for row in page["relations"]["altered_by"]],
@@ -242,6 +242,9 @@ def _metadata(page: dict, artifact: Artifact, source_page: str, version: str, so
         "sha256_fonte": artifact.sha256, "formato_fonte": source_format, "ocr": False,
         "baixado_em": artifact.fetched_at[:10], "anexos": [],
     }
+    if fields["classe"] == "orientação":
+        fields["natureza"] = None
+    return fields
 
 
 def _annex_candidate(artifact: dict) -> bool:
@@ -324,7 +327,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         identity = exc.identity
         try:
             kind = next(label for label, value in TYPES.items() if value[1] == identity["type"])
-            record["id"] = confirmed_id(kind, identity["number"], identity["date"])
+            record["id"] = confirmed_id(kind, identity["number"], identity["date"], identity["unit"])
         except (StopIteration, ValueError):
             pass
         record.update(estado="divergente", motivo="revogacao-conflitante")
@@ -340,7 +343,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     views[entry.url] = page
     try:
         kind = next(label for label, value in TYPES.items() if value[1] == page["type"])
-        record["id"] = confirmed_id(kind, page["number"], page["date"])
+        record["id"] = confirmed_id(kind, page["number"], page["date"], page["unit"], page["title"])
     except (StopIteration, ValueError):
         record["motivo"] = "identidade-nao-confirmada"
         return record, {}

@@ -13,7 +13,8 @@ from cvm_archive.models import CatalogEntry
 CATALOG_BASE = "https://conteudo.cvm.gov.br"
 CATALOG_PATH = "/legislacao/index.html"
 PAGE_SIZE = 50
-SUPPORTED_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao"})
+SUPPORTED_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao",
+                                  "oficios-circulares"})
 MAX_PAGES = 1000
 
 _ARTICLE_RE = re.compile(r"<article\b[^>]*>(.*?)</article>", re.IGNORECASE | re.DOTALL)
