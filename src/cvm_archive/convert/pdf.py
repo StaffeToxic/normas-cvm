@@ -4,8 +4,9 @@ The converter reads the Poppler layout text, leaves out only the letterhead,
 running titles and page numbers it reports in ``Conversion.edits``, rebuilds
 paragraphs without dropping any character and formats legal devices.
 
-Whatever plain text cannot represent stays pending (Constitution Principle II):
-pages without text (``ocr-pendente``), column gaps that suggest a table
+Tables with drawn borders are rebuilt cell by cell (``pdf_tables``). Whatever
+cannot be represented stays pending (Constitution Principle II): pages without
+text (``ocr-pendente``), other column gaps that suggest a table
 (``tabela-nao-reproduzida``) and images outside the letterhead area
 (``imagem-nao-verificada``). ``gates.pdf`` then reviews the result against the
 file itself.
@@ -13,8 +14,19 @@ file itself.
 
 from __future__ import annotations
 
+import math
 import re
+import statistics
 
+from cvm_archive.convert.pdf_tables import (
+    UnreadableTable,
+    extent,
+    find_tables,
+    join_pages,
+    render_table,
+    table_cells,
+    table_text,
+)
 from cvm_archive.models import Conversion
 from cvm_archive.normalize.text import (
     collapse_whitespace,
@@ -22,7 +34,15 @@ from cvm_archive.normalize.text import (
     reconstruct_pdf_paragraphs,
     strip_page_furniture,
 )
-from cvm_archive.poppler import PopplerError, find_tool, image_boxes, page_texts
+from cvm_archive.poppler import (
+    PopplerError,
+    find_tool,
+    image_boxes,
+    page_texts,
+    region_text,
+    rulings,
+    word_boxes,
+)
 
 __all__ = ["convert_pdf", "extract_pdf_pages_raw", "find_pdftotext"]
 
@@ -30,7 +50,10 @@ __all__ = ["convert_pdf", "extract_pdf_pages_raw", "find_pdftotext"]
 _LETTERHEAD_BOTTOM = 0.16
 
 _MARKER_GAP_RE = re.compile(
-    r"^\s*[“\"]?(?:Art\.\s*\S+|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|•|\d+(?:\.\d+)*[.)])\s+"
+    r"^\s*[“\"]?(?:Art\.\s*\S+|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
+    r"|(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]{1,2})(?:\.\d+)*[.)]"
+    # An item number without punctuation counts only before a long sentence.
+    r"|[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}(?=\s+[“\"]?[A-ZÀ-Ú].{45}))\s+"
 )
 _COLUMN_GAP_RE = re.compile(r"\S\s{3,}\S")
 
@@ -45,6 +68,38 @@ def extract_pdf_pages_raw(data: bytes) -> list[str]:
     return page_texts(data, "layout")
 
 
+#: An index line: a title and, in the right column, the items it covers.
+_INDEX_HEAD_RE = re.compile(r"\s*(?:Índice|Sumário|ÍNDICE|SUMÁRIO)\b(?:\s{3,}Ite(?:m|ns))?\s*")
+_INDEX_LINE_RE = re.compile(
+    r"\s*\S.*?\s{3,}(?:Ite(?:m|ns)|[A-Z]{0,3}\d+[A-Z]*(?:\s*(?:[-–,ae]|até)\s*[A-Z]{0,3}\d+[A-Z]*)*)\s*"
+)
+_FIELD_RE = re.compile(r"[^:]+:|[\[(]\s*[\])]\s*\S.*")
+
+
+def _separate_entries(pages: list[str]) -> tuple[list[str], set[str]]:
+    """Give a paragraph to each index line and to each line of form fields.
+
+    Both have wide gaps but read from left to right, one line at a time, so
+    they need no table. Return the pages and those lines, without spaces.
+    """
+    separated, entries, index = [], set(), False
+    for page in pages:
+        lines = []
+        for line in page.split("\n"):
+            index = index or bool(_INDEX_HEAD_RE.fullmatch(line))
+            fields = re.split(r"\s{3,}", line.strip())
+            single = len(fields) == 2 and bool(_INDEX_LINE_RE.fullmatch(line))
+            if (index and single) or (len(fields) > 1 and all(_FIELD_RE.fullmatch(field) for field in fields)):
+                entries.add("".join(line.split()))
+                lines += [line, ""]
+            else:
+                lines.append(line)
+        # An index is not longer than the page where it starts and the next one.
+        index = index and any(_INDEX_HEAD_RE.fullmatch(line) for line in page.split("\n"))
+        separated.append("\n".join(lines))
+    return separated, entries
+
+
 def _without_summary(page: str) -> str:
     """Leave out the summary between the act title and the enacting clause.
 
@@ -57,14 +112,81 @@ def _without_summary(page: str) -> str:
     return page
 
 
-def _has_complex_table(pages: list[str]) -> bool:
+def _justified_lines(words) -> set[str]:
+    """Return the lines whose wide gaps only spread the words over the column.
+
+    In a table some gaps are much wider than the others of the same line.
+    """
+    found, line = set(), []
+    for word in (*words, None):
+        if line and (word is None or word[0] < line[-1][0] or abs(word[3] - line[-1][3]) > 2):
+            gaps = [after[0] - before[2] for before, after in zip(line, line[1:])]
+            if len(gaps) >= 4 and max(gaps) <= 1.6 * statistics.median(gaps):
+                found.add("".join(item[4] for item in line))
+            line = []
+        if word is not None:
+            line.append(word)
+    return found
+
+
+def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
     """Suspect a table wherever a line has a column gap; doubts stay pending."""
     pages = [_without_summary(pages[0]), *pages[1:]] if pages else pages
-    return any(
-        "|" in line or _COLUMN_GAP_RE.search(_MARKER_GAP_RE.sub("", line, count=1).strip())
-        for page in pages
-        for line in page.split("\n")
-    )
+    for number, page in enumerate(pages):
+        suspects = ["".join(line.split()) for line in page.split("\n")
+                    if "|" in line or _COLUMN_GAP_RE.search(_MARKER_GAP_RE.sub("", line, count=1).strip())]
+        suspects = set(suspects) - known
+        if suspects and not (number < len(words) and suspects <= _justified_lines(words[number])):
+            return True
+    return False
+
+
+#: Stands for a rebuilt table while the text around it is formatted.
+_PLACEHOLDER = "\x00{}\x00"
+
+
+def _lift_tables(data: bytes, pages: list[str], words) -> tuple[list[str], list, list]:
+    """Replace every table drawn in the file with a placeholder line."""
+    drawn = rulings(data)
+    if len(drawn) != len(pages) or len(words) != len(pages):
+        raise PopplerError("the drawing and the text have different page counts")
+    lifted, tables, texts = [], [], []
+    for number, (page, lines) in enumerate(zip(pages, drawn), 1):
+        found = find_tables(number, lines)
+        if found:
+            cells, parts, top = table_cells(found, words[number - 1]), [], 0
+            for table, contents in zip(found, cells):
+                parts.append(region_text(data, number, top, math.floor(extent(table)[1])))
+                parts.append(_PLACEHOLDER.format(len(tables)))
+                tables.append(table)
+                texts.append(contents)
+                top = math.ceil(extent(table)[3])
+            parts.append(region_text(data, number, top, 10000))
+            page = "\n".join(parts)
+        lifted.append(page)
+    return lifted, tables, texts
+
+
+def _join_split_tables(paragraphs: list[str], tables: list, texts: list) -> tuple[list[str], list, list]:
+    """Join the parts of a table that only a page break separates."""
+    kept, joined, contents, previous = [], [], [], None
+    marks = {_PLACEHOLDER.format(index): index for index in range(len(tables))}
+    for paragraph in paragraphs:
+        index = marks.get(paragraph)
+        if index is None:
+            kept.append(paragraph)
+        else:
+            both = None
+            if previous is not None and tables[index].cells[0][0][0] == previous + 1:
+                both = join_pages(joined[-1], contents[-1], tables[index], texts[index])
+            if both:
+                joined[-1], contents[-1] = both
+            else:
+                kept.append(_PLACEHOLDER.format(len(joined)))
+                joined.append(tables[index])
+                contents.append(texts[index])
+        previous = None if index is None else tables[index].cells[0][0][0]
+    return kept, joined, contents
 
 
 def convert_pdf(
@@ -91,21 +213,35 @@ def convert_pdf(
         raise PopplerError("Poppler pdftotext not found; install poppler-utils or set POPPLER_PATH")
     try:
         pages = page_texts(pdf_bytes, "layout")
+        if not pages or any(not page.strip() for page in strip_page_furniture(pages)[0]):
+            return Conversion(source_text="", markdown="", pending_reason="ocr-pendente")
         images = image_boxes(pdf_bytes)
+        words = word_boxes(pdf_bytes)
+        lifted, tables, texts = _lift_tables(pdf_bytes, pages, words)
+    except UnreadableTable as exc:
+        return Conversion(source_text="", markdown="", warnings=(str(exc),), pending_reason="tabela-nao-reproduzida")
     except PopplerError as exc:
         return Conversion(source_text="", markdown="", warnings=(str(exc),), pending_reason="pdf-conversor-falha")
 
     raw_text = "\n\n".join(collapse_whitespace(page) for page in pages)
-    cleaned, edits = strip_page_furniture(pages)
+    cleaned, edits = strip_page_furniture(lifted)
+    cleaned, entries = _separate_entries(cleaned)
     reason = None
-    if not pages or any(not page.strip() for page in cleaned):
-        reason = "ocr-pendente"
-    elif any(bottom > _LETTERHEAD_BOTTOM for _, _, bottom in images):
+    if any(bottom > _LETTERHEAD_BOTTOM for _, _, bottom in images):
         reason = "imagem-nao-verificada"
-    elif _has_complex_table(cleaned):
+    elif _has_complex_table(cleaned, words, entries):
         reason = "tabela-nao-reproduzida"
     if reason:
         return Conversion(source_text=raw_text, markdown="", pending_reason=reason, edits=edits)
 
-    paragraphs = reconstruct_pdf_paragraphs(cleaned)
-    return Conversion(source_text="\n\n".join(paragraphs), markdown=format_pdf_blocks(paragraphs), edits=edits)
+    try:
+        paragraphs, tables, texts = _join_split_tables(reconstruct_pdf_paragraphs(cleaned), tables, texts)
+    except UnreadableTable as exc:
+        return Conversion(source_text=raw_text, markdown="", warnings=(str(exc),),
+                          pending_reason="tabela-nao-reproduzida", edits=edits)
+    source_text, markdown = "\n\n".join(paragraphs), format_pdf_blocks(paragraphs)
+    for index, (table, cells) in enumerate(zip(tables, texts)):
+        mark = _PLACEHOLDER.format(index)
+        source_text = source_text.replace(mark, table_text(table, cells))
+        markdown = markdown.replace(mark, render_table(table, cells))
+    return Conversion(source_text=source_text, markdown=markdown, edits=edits, tables=tuple(tables))

@@ -71,7 +71,7 @@ def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
 def embedded_annexes(source_text: str, source_url: str, source_hash: str, source_format: str) -> list[dict]:
     """An embedded annex points to the exact integral artifact containing it."""
     labels = [line.strip() for line in source_text.splitlines()
-              if re.match(r"^ANEXO\s+(?:NORMATIVO\s+)?(?:[A-Z]+|\d+)\b", line.strip())]
+              if re.match(r"^ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]+|\d+)\b", line.strip())]
     return [{"rotulo": label, "url": source_url, "sha256": source_hash, "formato": source_format} for label in labels]
 
 

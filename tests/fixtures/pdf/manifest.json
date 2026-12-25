@@ -55,6 +55,33 @@
       "sha256_origem": "24eb8b5a0808c547b8ca78c80b6c79d95509a8dbef63334715e08a642d3f71ef",
       "capturado_em": "2026-10-21",
       "notas": "PDF oficial com anexo incorporado; a mesma norma tem HTML oficial em ../html/resol249.htm."
+    },
+    {
+      "arquivo": "resol011.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol011.pdf",
+      "sha256": "ea045afd5dd81f0dcced5b370ca74fef8ff88a8c8284aecb4c582532fcedfffc",
+      "sha256_origem": "ea045afd5dd81f0dcced5b370ca74fef8ff88a8c8284aecb4c582532fcedfffc",
+      "capturado_em": "2026-12-23",
+      "notas": "PDF oficial com tabela de celulas mescladas."
+    },
+    {
+      "arquivo": "resol045.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol045.pdf",
+      "sha256": "4ca4495785e30aaa4888efa729e94b5829421ee86b3f6d9f55e5c52cddba00c4",
+      "sha256_origem": "4ca4495785e30aaa4888efa729e94b5829421ee86b3f6d9f55e5c52cddba00c4",
+      "capturado_em": "2026-12-23",
+      "notas": "PDF oficial com tabela dividida entre tres paginas, com linhas partidas pela quebra."
+    },
+    {
+      "arquivo": "resol070.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol070.pdf",
+      "sha256": "eb19d9574e51768eec12779d273ee4d038dce8c6de045ebb072f2f80faee2a94",
+      "sha256_origem": "eb19d9574e51768eec12779d273ee4d038dce8c6de045ebb072f2f80faee2a94",
+      "capturado_em": "2026-12-25",
+      "notas": "PDF oficial com linha nova iniciada em minuscula logo depois da quebra de pagina."
     }
   ]
 }
