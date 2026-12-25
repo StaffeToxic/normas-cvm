@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol078.html"
 sha256_fonte: "224b38724e124beb97e26b86166d65e1d76e2acf6446395dda246f922e9b2d0b"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-24"
+baixado_em: "2026-12-25"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 78, DE 29 DE MARÇO DE 2022", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol078.pdf", "sha256": "224b38724e124beb97e26b86166d65e1d76e2acf6446395dda246f922e9b2d0b", "formato": "pdf"}]
 ---
 # Resolução CVM 78
@@ -180,22 +180,15 @@ Presidente
 
 ## ANEXO A À RESOLUÇÃO CVM Nº 78, DE 29 DE MARÇO DE 2022
 
-1\. Identificação das sociedades envolvidas na operação e descrição sucinta das atividades por elas desempenhadas
-
-2\. Descrição e propósito da operação
-
-3\. Principais benefícios, custos e riscos da operação
-
-4\. Relação de substituição das ações
-
-5\. Critério de fixação da relação de substituição
-
-6\. Principais elementos ativos e passivos que formarão cada parcela do patrimônio, em caso de cisão
-
-7\. Se a operação foi ou será submetida à aprovação de autoridades brasileiras ou estrangeiras
-
-8\. Nas operações envolvendo sociedades controladoras, controladas ou sociedades sob controle comum, a relação de substituição de ações calculada de acordo com o art. 264 da Lei nº 6.404, de 1976
-
-9\. Aplicabilidade do direito de recesso e valor do reembolso
-
-10\. Outras informações relevantes
+<table>
+<tr><td>1. Identificação das sociedades envolvidas na operação e descrição sucinta das atividades por elas desempenhadas</td></tr>
+<tr><td>2. Descrição e propósito da operação</td></tr>
+<tr><td>3. Principais benefícios, custos e riscos da operação</td></tr>
+<tr><td>4. Relação de substituição das ações</td></tr>
+<tr><td>5. Critério de fixação da relação de substituição</td></tr>
+<tr><td>6. Principais elementos ativos e passivos que formarão cada parcela do patrimônio, em caso de cisão</td></tr>
+<tr><td>7. Se a operação foi ou será submetida à aprovação de autoridades brasileiras ou estrangeiras</td></tr>
+<tr><td>8. Nas operações envolvendo sociedades controladoras, controladas ou sociedades sob controle comum, a relação de substituição de ações calculada de acordo com o art. 264 da Lei nº 6.404, de 1976</td></tr>
+<tr><td>9. Aplicabilidade do direito de recesso e valor do reembolso</td></tr>
+<tr><td>10. Outras informações relevantes</td></tr>
+</table>
