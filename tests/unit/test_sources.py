@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 from types import SimpleNamespace
 
+from cvm_archive.gates.metadata import confirmed_id
 from cvm_archive.sources import (
     CatalogCountError,
     CatalogLoopError,
@@ -14,6 +15,7 @@ from cvm_archive.sources import (
     parse_catalog,
     parse_document_page,
 )
+from cvm_archive.sources.document import _letter_identity
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "sources"
 DOCUMENT_URL = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
@@ -62,7 +64,44 @@ class CatalogUrlTests(unittest.TestCase):
 
     def test_other_category_is_explicitly_unsupported(self):
         with self.assertRaisesRegex(UnsupportedCategoryError, "supported: deliberacoes, instrucoes"):
-            catalog_url("oficios-circulares", 1)
+            catalog_url("portarias", 1)
+
+
+class CircularLetterTests(unittest.TestCase):
+    """Titles copied from the official catalogue."""
+
+    def test_unit_number_and_year_from_official_titles(self):
+        for title, expected in (
+            ("Ofício Circular nº 4/2026/CVM/SMI", ("SMI", "4", "2026")),
+            ("Ofício Circular CVM/SEP 06/26", ("SEP", "06", "2026")),
+            ("Ofício-Circular CVM/SIN GIE 348/00", ("SIN/GIE", "348", "2000")),
+            ("Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/25", ("SNC/SSE/SIN", "01", "2025")),
+            ("Ofício-Circular-Conjunto CVM/SMI-SRE-SEP 01/22", ("SMI/SRE/SEP", "01", "2022")),
+            ("Ofício-Circular n. 1/2016/CVM/SOI/GOI-1", ("SOI/GOI-1", "1", "2016")),
+            ("Oficio Circular CVM SIN Nº 01 / 2016", ("SIN", "01", "2016")),
+            ("Ofício-Circular nº 1/2022-CVM/SSE", ("SSE", "1", "2022")),
+            ("Ofício Circular Anual 2026 CVM/SEP", ("SEP", None, "2026")),
+            ("Ofício Circular Conjunto CVM/SEP/SIN/SMI/SNC/SRE", (None, None, None)),
+            ("Ofício Circular sobre fundos 01/22", (None, None, None)),
+        ):
+            with self.subTest(title):
+                self.assertEqual(_letter_identity(title), expected)
+
+    def test_identity_needs_the_unit_and_the_year_of_the_title(self):
+        def page(title):
+            html = (f'<article class="contentTextoGeral"><h2>{title}</h2><section class="contentArticle">'
+                    "<p>Tue Oct 27 14:29:00 BRST 2026</p></section></article>")
+            return parse_document_page(html, "https://conteudo.cvm.gov.br/a.html", "oficios-circulares")
+        found = page("Ofício Circular nº 4/2026/CVM/SMI")
+        self.assertEqual((found["type"], found["unit"], found["number"]), ("oficio-circular", "SMI", "4"))
+        other_year = page("Ofício Circular nº 4/2025/CVM/SMI")
+        self.assertEqual((other_year["unit"], other_year["number"]), (None, None))
+        kind, day = "Ofício Circular", "2026-02-26"
+        self.assertEqual(confirmed_id(kind, "02", day, "SMI/SIN"), "cvm-oficio-circular-smi-sin-02-2026")
+        self.assertEqual(confirmed_id(kind, None, day, "SEP", "Ofício Circular Anual 2026 CVM/SEP"), "cvm-oficio-circular-sep-anual-2026")
+        for number, unit, title in (("02", None, ""), (None, "SEP", "Ofício Circular CVM/SEP"), (None, "SEP", "Ofício Circular Anual 2025 CVM/SEP")):
+            with self.subTest(title=title, unit=unit), self.assertRaises(ValueError):
+                confirmed_id(kind, number, day, unit, title)
 
 
 class CatalogParsingTests(unittest.TestCase):
@@ -150,7 +189,7 @@ class CatalogEnumerationTests(unittest.TestCase):
     def test_unsupported_category_never_fetches(self):
         client = _StubClient({})
         with self.assertRaises(UnsupportedCategoryError):
-            enumerate_catalog(client, "oficios-circulares")
+            enumerate_catalog(client, "portarias")
         self.assertEqual(client.calls, [])
 
 
