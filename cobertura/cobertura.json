@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-25T18:18:52.466549Z",
+  "gerado_em": "2026-12-25T18:28:33.176778Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 102,
+    "requisicoes": 99,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Resolução",
       "catalogo_total": 254,
       "catalogo_metodo": "enumeração",
-      "publicados": 88,
-      "pendentes": 166,
+      "publicados": 104,
+      "pendentes": 150,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -838,29 +838,33 @@
     },
     {
       "id": "cvm-resolucao-152-2022",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-152-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol152.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol152.html": "1ddfc24fa5152c968296a6f1b05526fca1c6ac54cea599150cb2363402386103",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol152.pdf": "2d3ceb10d467a24f997366c76e8e9404702b5170a084467769538ca872dc83db"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-153-2022",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-153-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol153.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol153.html": "64b13c46d221e4f198e39b96f241d61cb45896e16fef317fb73c926b563ddbf0",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol153.pdf": "574d3e6374b1a0c40dda2d4630bf76e0fb44bfe533dd15691cfeb165577e77ba"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-154-2022",
@@ -980,15 +984,17 @@
     {
       "id": "cvm-resolucao-161-2022",
       "estado": "pendente",
-      "motivo": "consolidada: tachado-nao-verificavel; publicação original: tabela-nao-reproduzida",
-      "arquivos": [],
+      "motivo": "consolidada: tachado-nao-verificavel",
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-161-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol161.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol161.html": "9ac3540a5a41a017cc143e1985890fefd625088b09a12a42873a46d794d03ff8",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol161.pdf": "e6e02af57efb4a6159791e2d030680e887aa94dd80a9f9afac2c485e5d6a2cf7"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-162-2022",
@@ -1033,64 +1039,76 @@
     },
     {
       "id": "cvm-resolucao-165-2022",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-165-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol165.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol165.html": "47ea1bff5e45098cc21f06913585de219ec1d5d13fbe4f3961682e7f4188f48d"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol165.html": "47ea1bff5e45098cc21f06913585de219ec1d5d13fbe4f3961682e7f4188f48d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol165.pdf": "9882387d2c2bf105bc4c5db65ad6990c1b05ee238b17f8d8b66ae2498916f06b"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-166-2022",
       "estado": "pendente",
-      "motivo": "consolidada: tachado-nao-verificavel; publicação original: integra-ambigua",
-      "arquivos": [],
+      "motivo": "consolidada: tachado-nao-verificavel",
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-166-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol166.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol166.html": "663786f00392763858e0cccd446cad3c476a1b524f8539802af20eb5c4b52302"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol166.html": "663786f00392763858e0cccd446cad3c476a1b524f8539802af20eb5c4b52302",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol166.pdf": "82a26a3984d02424157aa29d32d8f94a2fa8b27213c9754fa05abab60599e5a3"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-167-2022",
       "estado": "pendente",
-      "motivo": "integra-ambigua",
+      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol167.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol167.html": "c9fcd9f75fcb9f0e2fe8dcb2031c3b5a8975833355174c4ebb2ddfabad87ba6f"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol167.html": "c9fcd9f75fcb9f0e2fe8dcb2031c3b5a8975833355174c4ebb2ddfabad87ba6f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol167.pdf": "1381fa2f0c4642e3952dc3a8f8e4843fe1df584b3911b9cbbb91c14992a9a87c"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-168-2022",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: device-format",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-168-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol168.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol168.html": "db40b1fb015c9cf9de9981600d69426ec838b1ca0c2e90b0819e8a2f8801f80a",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol168.pdf": "e00f41c455df22e6e3c73626f90bfbb76bfadfc2e131eda78ca0e7d16323acd1"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-169-2022",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-169-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol169.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol169.html": "bb520802b22dbd549d9a847dac845aaf1a7dc5dfe4ee3d0e3bad589ca8d931f7"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol169.html": "bb520802b22dbd549d9a847dac845aaf1a7dc5dfe4ee3d0e3bad589ca8d931f7",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol169.pdf": "f5260a2ae306eb291a7b8c3dcfb64272612223c06b213cd8b64e0c10096eeb19"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-17-2021",
@@ -1109,51 +1127,61 @@
     },
     {
       "id": "cvm-resolucao-170-2022",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-170-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html": "27bdbba80e6ba244b2b7fcb34279a174e90e9be1941b708ed6a0413a4ff6921b"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html": "27bdbba80e6ba244b2b7fcb34279a174e90e9be1941b708ed6a0413a4ff6921b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol170.pdf": "72648b9351eeb192a60c8ee1de5606d8b316fa0860d73af26952a4ae22ba34bf"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-171-2022",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-171-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol171.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol171.html": "c2719249575197496fcd0b3681dec737310609f35cf8cb57d38bd3287f797288"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol171.html": "c2719249575197496fcd0b3681dec737310609f35cf8cb57d38bd3287f797288",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol171.pdf": "6e2c993f28ed72bd5531fb20e855af5c0bc7e98e1048d8392565c2eea7affffe"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-172-2022",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2022/cvm-resolucao-172-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol172.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol172.html": "df80054abdba204dde7efea74c4a1cd66fb7c5b79e904f34decf3da21a236bea"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol172.html": "df80054abdba204dde7efea74c4a1cd66fb7c5b79e904f34decf3da21a236bea",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol172.pdf": "8c8f7c8dd3f0f34ffc11b902ac3bf8a43572bce2a4cc279733f3a526434a33bd"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-173-2022",
       "estado": "pendente",
-      "motivo": "integra-ambigua",
+      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol173.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol173.html": "0d1b3be72213f32e191e4c8ce53c6c4a5dd5f1be170e7923d658221f2784f1ac"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol173.html": "0d1b3be72213f32e191e4c8ce53c6c4a5dd5f1be170e7923d658221f2784f1ac",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol173.pdf": "5437cfe700154ca0f467eb442e2922913ecf2f3e9e5ad9f2264cd93d6bc7831a"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-174-2022",
@@ -1198,15 +1226,18 @@
     },
     {
       "id": "cvm-resolucao-177-2023",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2023/cvm-resolucao-177-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol177.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol177.html": "4aaa74c2c7f2b78f881798bcb69bf37f7e00aa561ee0d01e9af7a4d6538ed519"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol177.html": "4aaa74c2c7f2b78f881798bcb69bf37f7e00aa561ee0d01e9af7a4d6538ed519",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/Resol177.pdf": "9a4ee53d94703e994e39590c58004bd4867f02ce21ffe6d365d3e8e48b01172b"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-178-2023",
@@ -1249,14 +1280,15 @@
     {
       "id": "cvm-resolucao-180-2023",
       "estado": "pendente",
-      "motivo": "integra-ambigua",
+      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol180.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol180.html": "2f17c0428ad36d87316cace6021110d99c284772dc825a1399231afffd56f826"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol180.html": "2f17c0428ad36d87316cace6021110d99c284772dc825a1399231afffd56f826",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol180.pdf": "2dded20e0bc31ffd29a075d8c82ccc966bb962574e7c5828135488f2611ff200"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-181-2023",
@@ -1312,20 +1344,23 @@
     },
     {
       "id": "cvm-resolucao-185-2023",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2023/cvm-resolucao-185-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol185.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol185.html": "4eb87b4373a94329541e4c2dc70be7c7aadef28aceaa301a389513f211078b58"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol185.html": "4eb87b4373a94329541e4c2dc70be7c7aadef28aceaa301a389513f211078b58",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol185.pdf": "ceb479b811118c1b1f6748f75db187d0c03afd65b034f510eba966f41317de84"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-186-2023",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: heading-format",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol186.html",
       "urls_alternativas": [],
@@ -1333,7 +1368,7 @@
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol186.html": "25872094e5253894dab8837c2d124fb7a1977ff3e7332c4660eae5c4337f039d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol186.pdf": "45d27452ab31485b55011c83a857d1453fad06a741942d841fd342691cfd7da0"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-187-2023",
@@ -1349,27 +1384,31 @@
     },
     {
       "id": "cvm-resolucao-188-2023",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2023/cvm-resolucao-188-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html": "db001450ff153fc54ce554b2d40a83ccecc6a54a65fb200e3455c3ba11b551dc"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html": "db001450ff153fc54ce554b2d40a83ccecc6a54a65fb200e3455c3ba11b551dc",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol188.pdf": "4ec84d157b988d988f302be63688023110ad85ddd21769e50985e402ba6653ef"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-189-2023",
       "estado": "pendente",
-      "motivo": "integra-ambigua",
+      "motivo": "imagem-nao-verificada",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html": "cedeb9e601d7a118ca68fd03cf37ab65df484f7c1cde517360976115597ea271"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html": "cedeb9e601d7a118ca68fd03cf37ab65df484f7c1cde517360976115597ea271",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol189.pdf": "312de51230774a364b32d7ff338ec5de94a9f8bf286f62cec1a9ecabdeae3ca1"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-19-2021",
@@ -1387,26 +1426,30 @@
     {
       "id": "cvm-resolucao-190-2023",
       "estado": "pendente",
-      "motivo": "integra-ambigua",
+      "motivo": "tabela-nao-reproduzida",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol190.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol190.html": "2a22546360c6bca445b56b8b7fffc9ab3f2272991347b844b6158441b5dbda35"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol190.html": "2a22546360c6bca445b56b8b7fffc9ab3f2272991347b844b6158441b5dbda35",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol190.pdf": "bc1535201d56b1aab1c1969b7d01c69f80e84843d75fb369355d9af0ba1b942c"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-191-2023",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2023/cvm-resolucao-191-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol191.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol191.html": "8a2aa45a422c327a178e8fab71099c80be02066bf168a7d2638b4792569b640b"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol191.html": "8a2aa45a422c327a178e8fab71099c80be02066bf168a7d2638b4792569b640b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol191.pdf": "444fab002d07c77515b489066881e289e804f2d2ac0adb75d5900b56aeec9713"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-192-2023",
@@ -1441,14 +1484,15 @@
     {
       "id": "cvm-resolucao-194-2023",
       "estado": "pendente",
-      "motivo": "integra-ambigua",
+      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol194.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol194.html": "f65e4ca00f9f7622a8d820840aa2bde922b7b626084c1b94c910264ae836381f"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol194.html": "f65e4ca00f9f7622a8d820840aa2bde922b7b626084c1b94c910264ae836381f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol194.pdf": "94f22fe00e438b2b78d7d1953cff927fa2f3bf7f807b7c3cb53dd2776e8bf60a"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-195-2023",
@@ -1467,51 +1511,61 @@
     },
     {
       "id": "cvm-resolucao-196-2023",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2023/cvm-resolucao-196-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol196.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol196.html": "44ea778d25c7c47bc0e851de93142f512f22f8673a596636718be0bb6f9d8d4a"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol196.html": "44ea778d25c7c47bc0e851de93142f512f22f8673a596636718be0bb6f9d8d4a",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol196.pdf": "51362e2f4dba7b542e63c268d8880717b53182d809ceedd1916c7a38824ce9a7"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-197-2023",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2023/cvm-resolucao-197-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html": "e26d115351e926f1748a81044ac65b6548218ed02402b8c74c43055860a567b5"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html": "e26d115351e926f1748a81044ac65b6548218ed02402b8c74c43055860a567b5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol197.pdf": "014a572304ca9915103da15aa131ff28f61d3b3bbb71c4ebd0183baff480fa38"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-198-2024",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2024/cvm-resolucao-198-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html": "21c8f8b89e341df3a0234c29b448cf59b0093807316ce2bc6588926f07d44190"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html": "21c8f8b89e341df3a0234c29b448cf59b0093807316ce2bc6588926f07d44190",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol198.pdf": "b282ec8c73203151f3f56dad767881829696e5589f85b0f78dd38e46c9659c14"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-199-2024",
       "estado": "pendente",
-      "motivo": "integra-ambigua",
+      "motivo": "tabela-nao-reproduzida",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html": "73ccc1c77b17ee676fa7d81307096b28698af76bda33f3988f55605e2138b301"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html": "73ccc1c77b17ee676fa7d81307096b28698af76bda33f3988f55605e2138b301",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol199.pdf": "fad5a1b6dd436ee4caaaefb1ad4a45a0379b586cb243cbc066df425b5ca9d414"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-2-2020",
@@ -1545,15 +1599,18 @@
     },
     {
       "id": "cvm-resolucao-200-2024",
-      "estado": "pendente",
-      "motivo": "integra-ambigua",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2024/cvm-resolucao-200-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html",
       "urls_alternativas": [],
       "sha256_fontes": {
-        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html": "7c2c1ee62cec6a0813944e253d30d5a030a4bc5ce35ef8451d9ff4a3556a080c"
+        "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html": "7c2c1ee62cec6a0813944e253d30d5a030a4bc5ce35ef8451d9ff4a3556a080c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol200.pdf": "0c389c9fd81824620028211dd0e7d71d6ab76beff6a5d78edd41c51c815c331f"
       },
-      "verificado_em": "2026-12-24"
+      "verificado_em": "2026-12-25"
     },
     {
       "id": "cvm-resolucao-201-2024",
