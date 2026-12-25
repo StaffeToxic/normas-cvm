@@ -18,7 +18,7 @@ from urllib.parse import urljoin, urlsplit
 from cvm_archive.convert.html import convert_html
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, FetchError, PoliteClient
-from cvm_archive.gates.fidelity import check_html_structure, read_html_text
+from cvm_archive.gates.fidelity import check_fidelity, check_html_structure, read_html_text
 from cvm_archive.gates.metadata import TYPES, confirmed_id, valid_date, valid_url, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, CatalogEntry, Conversion
@@ -121,7 +121,7 @@ def _cached_bytes(cache_dir: Path, digest: str) -> bytes | None:
 
 
 def _poppler_ready() -> bool:
-    return all(find_tool(name) for name in ("pdftotext", "pdftohtml"))
+    return all(find_tool(name) for name in ("pdftotext", "pdftohtml", "pdftocairo"))
 
 
 def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str, bytes | None] | None = None) -> dict:
@@ -418,6 +418,12 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
                 return convert_pdf(fetched[url].bytes, url).pending_reason not in waiting
+    if "portao-fidelidade" in str(old["motivo"]):
+        for url in old["sha256_fontes"]:
+            if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
+                conversion = convert_pdf(fetched[url].bytes, url)
+                return not (conversion.pending_reason or check_fidelity(conversion.source_text, conversion.markdown)
+                            or check_pdf(fetched[url].bytes, conversion))
     return False
 
 
@@ -605,7 +611,7 @@ def main(argv=None, *, client=None, now=None) -> int:
         if "https://github.com/StaffeToxic/normas-cvm" not in args.user_agent:
             raise ValueError("User-Agent must identify this repository")
         if args.command == "collect" and not _poppler_ready():
-            raise ValueError("Poppler (pdftotext, pdftohtml) not found; install poppler-utils or set POPPLER_PATH")
+            raise ValueError("Poppler (pdftotext, pdftohtml, pdftocairo) not found; install poppler-utils or set POPPLER_PATH")
         clock = now or (lambda: datetime.now(timezone.utc))
         stamp = clock().astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
         if client is None:

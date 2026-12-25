@@ -9,7 +9,7 @@ from unittest.mock import patch
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.gates import pdf as gate
 from cvm_archive.gates.pdf import check_pdf
-from cvm_archive.models import Edit
+from cvm_archive.models import DrawnTable, Edit
 
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "pdf"
@@ -108,6 +108,78 @@ class PdfGateTests(unittest.TestCase):
     def test_document_that_does_not_start_with_the_act_title(self):
         pages = {mode: ["Justificativa de dispensa\n" + texts[0], *texts[1:]] for mode, texts in self.pages.items()}
         self.assertIn("pdf-inicio-inesperado", self.check(self.good, pages))
+
+
+class TableGateTests(unittest.TestCase):
+    """A damaged table must be refused even when every word is still in the text."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = (FIXTURES / "resol011.pdf").read_bytes()
+        cls.good = convert_pdf(cls.data, "https://conteudo.cvm.gov.br/resol011.pdf")
+
+    def refuse(self, **changes):
+        self.assertIn("pdf-tabela", check_pdf(self.data, dataclasses.replace(self.good, **changes)))
+
+    def damage(self, old, new):
+        self.assertIn(old, self.good.markdown)
+        self.refuse(markdown=self.good.markdown.replace(old, new, 1))
+
+    def test_real_tables_pass(self):
+        self.assertEqual(check_pdf(self.data, self.good), ())
+        split = (FIXTURES / "resol045.pdf").read_bytes()
+        self.assertEqual(check_pdf(split, convert_pdf(split, "https://conteudo.cvm.gov.br/resol045.pdf")), ())
+
+    def test_word_in_the_wrong_cell(self):
+        self.damage("<td>Parte fixa</td><td></td>", "<td></td><td>Parte fixa</td>")
+
+    def test_changed_word_and_glued_word(self):
+        self.damage("<td>Parte fixa</td>", "<td>Parte fica</td>")
+        self.damage("<td>Parte fixa</td>", "<td>Partefixa</td>")
+
+    def test_changed_structure(self):
+        self.damage('<td colspan="2">DESPESAS', "<td>DESPESAS")
+        self.damage("<td>Parte fixa</td><td></td></tr>\n<tr>", "<td>Parte fixa</td><td></td>")
+
+    def test_text_between_cells(self):
+        self.damage("<td>Parte fixa</td>", "<td>Parte fixa</td>Nota")
+
+    def test_table_that_the_converter_did_not_report(self):
+        self.refuse(tables=())
+        self.refuse(markdown=self.good.markdown + "\n<table>\n<tr><td>x</td></tr>\n</table>\n")
+
+    def test_borders_that_the_file_does_not_draw(self):
+        cells = self.good.tables[0].cells
+        (page, left, top, right, bottom), = cells[0]
+        middle = (left + right) / 2
+        moved = ((page, left, top, middle, bottom),)
+        self.refuse(tables=(DrawnTable((moved, *cells[1:])),))
+        self.assertFalse(gate._is_drawn(moved[0], gate.rulings(self.data)[page - 1]))
+        whole = (page, left, top, right, cells[-1][0][4])
+        self.assertFalse(gate._is_drawn(whole, gate.rulings(self.data)[page - 1]))
+        self.assertTrue(gate._is_drawn(cells[0][0], gate.rulings(self.data)[page - 1]))
+
+    def test_column_border_in_another_place(self):
+        edge = self.good.tables[0].cells[0][0][3]
+        shift = {edge: edge + 12}
+        cells = tuple(tuple((page, shift.get(left, left), top, shift.get(right, right), bottom)
+                            for page, left, top, right, bottom in cell) for cell in self.good.tables[0].cells)
+        self.assertNotEqual(cells, self.good.tables[0].cells)
+        self.refuse(tables=(DrawnTable(cells), *self.good.tables[1:]))
+
+    def test_border_across_a_reported_cell(self):
+        frame = [(0, 0, 100, 0.5), (0, 40, 100, 40.5), (0, 0, 0.5, 40), (100, 0, 100.5, 40)]
+        cell = (1, 0, 0, 100, 40)
+        self.assertTrue(gate._is_drawn(cell, frame))
+        self.assertFalse(gate._is_drawn(cell, [*frame, (0, 20, 100, 20.5)]))
+        self.assertFalse(gate._is_drawn(cell, [*frame, (50, 0, 50.5, 40)]))
+        self.assertFalse(gate._is_drawn(cell, frame[:3]))
+
+    def test_order_inside_a_cell(self):
+        old = "PERCENTUAL EM RELAÇÃO AO"
+        damaged = self.good.markdown.replace(old, "RELAÇÃO EM PERCENTUAL AO", 1)
+        self.assertNotEqual(damaged, self.good.markdown)
+        self.assertIn("pdf-ordem-divergente", check_pdf(self.data, dataclasses.replace(self.good, markdown=damaged)))
 
 
 if __name__ == "__main__":

@@ -119,10 +119,11 @@ Comportamento por documento (FR-006 para o MVP):
   `formato_fonte: "pdf"`. O que não puder ser provado fica **pendente** com o motivo no relatório:
   `tabela-nao-reproduzida`, `imagem-nao-verificada`, `ocr-pendente`, `pdf-conversor-falha` ou
   `portao-fidelidade: …`. Consolidada só em PDF fica `tachado-nao-verificavel`, sem download.
-- `collect` exige Poppler (`pdftotext` e `pdftohtml`) no PATH ou em `POPPLER_PATH`. Sem ele, sai
+- `collect` exige Poppler (`pdftotext`, `pdftohtml` e `pdftocairo`) no PATH ou em `POPPLER_PATH`. Sem ele, sai
   com 2 antes de qualquer requisição. O Xpdf, que tem programas de mesmo nome, é recusado.
 - PDF inalterado é refeito quando o conversor atual dá outro resultado; se der o mesmo, nada muda.
-  Pendência antiga `pdf-conversor-pendente` é sempre reavaliada.
+  Pendência antiga `pdf-conversor-pendente` é sempre reavaliada, e `portao-fidelidade` quando o
+  conversor atual passa no portão. Tabelas com bordas são reconstruídas (feature 004).
 - Bytes baixados → cache → recomputação de SHA-256 → portões de fidelidade (FR-014, tokens +
   contagens) → só então publicação; falha de portão = `pendente` com motivo `portao-fidelidade`
   (nunca publicar silenciosamente; constituição II).

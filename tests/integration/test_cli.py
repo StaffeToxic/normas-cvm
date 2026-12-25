@@ -279,7 +279,10 @@ class CliTests(unittest.TestCase):
             return replace(good, markdown=good.markdown.replace("\n\nPresidente", " Presidente"))
         def blind(data, url):
             return replace(convert_pdf(data, url), markdown="", pending_reason="tabela-nao-reproduzida")
-        for name, converter, files in (("format", older, 1), ("pending", blind, 0)):
+        def refused(data, url):
+            good = convert_pdf(data, url)
+            return replace(good, markdown=good.markdown.replace("**Art. 2º**", "Art. 2º"))
+        for name, converter, files in (("format", older, 1), ("pending", blind, 0), ("refused", refused, 0)):
             with self.subTest(name), TemporaryDirectory() as temporary:
                 root = Path(temporary)
                 client = pdf_client(root)
@@ -289,6 +292,16 @@ class CliTests(unittest.TestCase):
                 self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 1)
                 text = next((root / "reguladores").rglob("*.md")).read_text(encoding="utf-8")
                 self.assertIn("\n\nPresidente em exercício\n", text)
+                self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
+
+    def test_document_the_gate_still_refuses_is_not_processed_again(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client = pdf_client(root)
+            with patch("cvm_archive.cli.check_pdf", return_value=("pdf-sequencia",)), patch(
+                    "cvm_archive.publish.markdown.check_pdf", return_value=("pdf-sequencia",)):
+                self.assertEqual(self.collect_pdf(root, client)[0], 0)
+                self.assertEqual(self.coverage(root)["documentos"][0]["motivo"], "portao-fidelidade: pdf-sequencia")
                 self.assertEqual(self.collect_pdf(root, client)[1]["processados"], 0)
 
     def test_consolidated_pdf_is_not_downloaded(self):

@@ -102,8 +102,8 @@ LEXICAL_HYPHEN_PREFIXES: frozenset[str] = frozenset(
 _WHITESPACE_RE = re.compile(r"\s+")
 _NON_BREAKING_SPACE = "\u00a0"
 
-_ARTICLE_MARKER_RE = re.compile(r"^Art\.\s*(?:\d+[º°]?|[IVXLCDM]+)\.?(?=\s|$)")
-_SECTION_MARKER_RE = re.compile(r"^§\s*(?:\d+[º°]?)?\.?(?=\s|$)")
+_ARTICLE_MARKER_RE = re.compile(r"^Art\.\s*(?:\d+[º°]*(?:-[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.]|$)")
+_SECTION_MARKER_RE = re.compile(r"^§\s*(?:\d+[º°]*(?:-[A-Z]+)?)?\.?(?=[\s.]|$)")
 _UNIQUE_PARAGRAPH_MARKER_RE = re.compile(
     r"^Par[áa]grafo\s+[úu]nico[.:]?(?=\s|$)", re.IGNORECASE
 )
@@ -124,7 +124,7 @@ _HEADING_RE = re.compile(
     r"\s+(?P<number>[IVXLCDM]+|\d+)\b",
     re.IGNORECASE,
 )
-_ANNEX_RE = re.compile(r"^ANEXO\s+(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b")
+_ANNEX_RE = re.compile(r"^ANEXO\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b")
 
 _LIST_MARKER_RE = re.compile(r"^(?P<marker>\d+[.)]|[*+-])(?=\s)")
 _URL_TOKEN_RE = re.compile(r"(?:[a-z][a-z0-9+.-]*://|www\.)\S+", re.IGNORECASE)
@@ -287,7 +287,7 @@ _PDF_BLOCK_START_RE = re.compile(
     r"|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]\s"
     r"|[a-z]\)\s"
     r"|(?:T[ÍI]TULO|T[íi]tulo|CAP[ÍI]TULO|Cap[íi]tulo|SE[ÇC][ÃA]O|Se[çc][ãa]o"
-    r"|SUBSE[ÇC][ÃA]O|Subse[çc][ãa]o|ANEXO|Anexo)\s+(?:[IVXLCDM\d]|[A-Z]\b)"
+    r"|SUBSE[ÇC][ÃA]O|Subse[çc][ãa]o|ANEXO|Anexo)\s+[“\"]?(?:[IVXLCDM\d]|[A-Z]\b)"
     r"|\d+\.\s+[A-ZÀ-Ú]"
     r"|\d+(?:\.\d+)+\.\s"
     r"|•\s"
@@ -454,6 +454,12 @@ def _starts_block(line: str, current: list[str]) -> bool:
         return True
     if previous.isupper() and re.match(r"(?:Presidente|Diretora?|Superintendente)\b", line) and len(line) < 60:
         return True
+    # The accounting standards attached to a resolution begin with the name of their committee.
+    if _ANNEX_RE.match(previous) and line.startswith("COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS"):
+        return True
+    # Word bullets come out as characters of the Symbol and Wingdings private range.
+    if re.match(r"[•▪●\uf000-\uf0ff]\s", line):
+        return True
     if not _PDF_BLOCK_START_RE.match(line):
         return False
     # The ordinal sign counts as lowercase, as in "ANEXO A À RESOLUÇÃO CVM Nº 20".
@@ -488,6 +494,12 @@ def reconstruct_pdf_paragraphs(pages: list[str]) -> list[str]:
                 blank = blank or not leading
                 continue
             leading = False
+            if stripped.startswith("\x00"):
+                # A rebuilt table is a block of its own.
+                flush()
+                paragraphs.append(stripped)
+                blank = False
+                continue
             if current:
                 unfinished = not _SENTENCE_END_RE.search(current[-1])
                 continues = unfinished and (
