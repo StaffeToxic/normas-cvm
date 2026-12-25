@@ -176,7 +176,7 @@ def verify_tree(root: Path, *, cache_dir: Path | None = None, updates: dict[str,
                         unverified.append(f"PDF text (Poppler not found): {fields['fonte']}")
                     else:
                         converted = convert_pdf(raw, fields["fonte"])
-                        published = Conversion(converted.source_text, body, edits=converted.edits)
+                        published = Conversion(converted.source_text, body, edits=converted.edits, tables=converted.tables)
                         errors.extend(f"{name}: {error}" for error in check_pdf(raw, published))
                         errors.extend(f"{name}: {error}" for error in check_identity(converted.source_text, fields))
                         errors.extend(f"{name}: {error}" for error in check_embedded_annexes(converted.source_text, fields))
