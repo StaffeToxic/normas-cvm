@@ -96,6 +96,20 @@ class PdfGateTests(unittest.TestCase):
         moved = {**self.pages, "raw": [self.pages["raw"][0], "\n".join(lines), *self.pages["raw"][2:]]}
         self.assertEqual(self.check(self.good, moved), ("pdf-ordem-divergente",))
 
+    def test_note_between_the_halves_of_a_sentence(self):
+        note = "1 Nota de rodapé."
+        for name, pages in (("next page goes on", [["Texto da página1", "que termina.", note], ["continua aqui."]]),
+                            ("text stops before the note", [["O texto da norma1 aplica-se à", note], ["Lei nº 6.404."]])):
+            with self.subTest(name):
+                self.assertTrue(gate._note_inside_sentence(pages))
+        for name, pages in (("whole sentences", [["Texto da norma1.", note], ["Outra frase."]]),
+                            ("number that is not a note", [["conforme a Resolução", "23 De 2020"], ["Outra frase."]]),
+                            ("sentence without a note", [["O texto da norma aplica-se"], ["ao fundo."]])):
+            with self.subTest(name):
+                self.assertFalse(gate._note_inside_sentence(pages))
+        with patch.object(gate, "_note_inside_sentence", return_value=True):
+            self.assertEqual(self.check(self.good), ("pdf-nota-no-meio",))
+
     def test_detached_superscript(self):
         pages = {mode: [texts[0] + "o\n", *texts[1:]] for mode, texts in self.pages.items()}
         self.assertIn("pdf-sobrescrito-isolado", self.check(self.good, pages))

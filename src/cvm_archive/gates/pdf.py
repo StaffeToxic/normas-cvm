@@ -107,6 +107,23 @@ def _repeated_edges(pages: list[list[str]]) -> bool:
     return any(count > 1 and count > len(pages) / 2 for count in counts.values())
 
 
+def _note_inside_sentence(pages: list[list[str]]) -> bool:
+    """Find a footnote placed between the two halves of a sentence that crosses a page break."""
+    for number, lines in enumerate(pages):
+        text = [line for line in lines if not isinstance(line, _Table)]
+        for before, line in zip(text, text[1:]):
+            note = re.match(r"(\d{1,2})\s+[A-ZÀ-Ú]", line)
+            # The mark of a note touches the word it follows.
+            if note and not re.search(r"[.:;]\d*$", before) and re.search(
+                    rf"[^\W\d][.,;:)”]*{note[1]}(?!\d)", " ".join(text)):
+                return True
+        following = pages[number + 1] if number + 1 < len(pages) else []
+        if (text and following and text[-1] == lines[-1] and re.search(r"\.$", text[-1])
+                and re.match(r"[a-zà-ú]{2,}\s", following[0])):
+            return True
+    return False
+
+
 def _has_wall(lines, across: int, position: float, start: float, end: float) -> bool:
     """Tell whether the lines of the file cover a side; ``across`` is the axis the side runs along."""
     spans = sorted((max(start, line[across]), min(end, line[across + 2])) for line in lines
@@ -250,6 +267,8 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         failures.append("pdf-inicio-inesperado")
     if any(_DETACHED.fullmatch(line) for lines in remaining for line in lines if not isinstance(line, _Table)):
         failures.append("pdf-sobrescrito-isolado")
+    if _note_inside_sentence(remaining):
+        failures.append("pdf-nota-no-meio")
     if _repeated_edges(remaining):
         failures.append("pdf-cabecalho-no-corpo")
     # A table split by a page break is published whole, where it begins.

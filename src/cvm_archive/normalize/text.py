@@ -501,7 +501,8 @@ def reconstruct_pdf_paragraphs(pages: list[str]) -> list[str]:
                 blank = False
                 continue
             if current:
-                unfinished = not _SENTENCE_END_RE.search(current[-1])
+                # A closing parenthesis or quote ends a sentence only if the next one opens another.
+                unfinished = not _SENTENCE_END_RE.search(current[-1]) or current[-1][-1] in ")”’\""
                 continues = unfinished and (
                     (stripped[0].islower() and not re.match(r"[a-z]\)\s", stripped))
                     or (current[-1].endswith(",") and stripped[0] in "§0123456789")

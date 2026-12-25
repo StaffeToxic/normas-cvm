@@ -400,6 +400,10 @@ class PageFurnitureTests(unittest.TestCase):
         page = "ANEXO “A”\nCOMITÊ DE PRONUNCIAMENTOS CONTÁBEIS\nPRONUNCIAMENTO TÉCNICO CPC 23"
         self.assertEqual(reconstruct_pdf_paragraphs([page])[0], "ANEXO “A”")
 
+    def test_sentence_goes_on_after_a_parenthesis_at_the_page_break(self):
+        pages = ["Art. 1º O ativo (por exemplo, uma aeronave)", "pode ser inspecionado."]
+        self.assertEqual(len(reconstruct_pdf_paragraphs(pages)), 1)
+
     def test_word_bullets_open_a_paragraph(self):
         page = "Referências\n\uf0b7 CPC 15 – Combinação\n\uf0b7 CPC 31 – Ativo"
         self.assertEqual(len(reconstruct_pdf_paragraphs([page])), 3)
