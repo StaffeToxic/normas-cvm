@@ -60,6 +60,13 @@ Corpus: 92 PDFs oficiais distintos da CVM, já baixados na pesquisa da feature 0
 - **Decision**: até duas repetições, com 30 e 60 s, só quando não há resposta HTTP.
 - **Rationale**: não contorna bloqueio, porque 401, 403, 429 e 5xx continuam parando. Mantém o Princípio III.
 
+## R-8 Justificativa de dispensa de AIR
+
+- **Decision**: não contar como texto integral o arquivo cujo rótulo começa com "Justificativa" e cita a análise de impacto regulatório. Norma parada por `integra-ambigua` é reavaliada quando a escolha fica única.
+- **Rationale**: é uma nota sobre o processo, não o ato. Na página da Resolução 202, era o único motivo da ambiguidade. O portão ainda exige que o arquivo escolhido comece pelo título do ato.
+- **UNVERIFIED**: se essa é a causa em todas as 24 normas com `integra-ambigua`; a coleta dirá.
+- **Alternatives**: escolher pelo nome do arquivo (varia); ficar com o primeiro link (sem garantia).
+
 ## R-7 Hífen no fim da linha
 
 - **Decision**: nunca remover. A junção de linhas só omite o espaço.
