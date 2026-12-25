@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 31
 
-PARECER DE ORIENTAÇÃO CVM Nº 31, DE 24 DE SETEMBRO DE 1999. Inteligência do art. 3º da Instrução CVM nº 301, de 16 de abril de 1999 ("Lavagem de Dinheiro"), no que se refere à manutenção e à atualização dos dados cadastrais de clientes.
+PARECER DE ORIENTAÇÃO CVM Nº 31, DE 24 DE SETEMBRO DE 1999.
+
+Inteligência do art. 3º da Instrução CVM nº 301, de 16 de abril de 1999 ("Lavagem de Dinheiro"), no que se refere à manutenção e à atualização dos dados cadastrais de clientes.
 
 1\. O presente parecer diz respeito à Instrução CVM nº 301, de 16 de abril de 1999, doravante denominada simplesmente Instrução, que consubstancia a disciplina, no âmbito da CVM, da Lei nº 9.613, de 3 de março de 1998, a qual dispõe sobre os crimes de "lavagem" ou ocultação de bens, direitos e valores. Versa o parecer, mais especificamente, sobre o art. 3º da Instrução.
 

@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 19
 
-PARECER DE ORIENTAÇÃO CVM Nº 19, DE 09 DE MAIO DE 1990. EMENTA: Inteligência do artigo 161, § 4º, letra " a" , da Lei nº 6.404, de 15 de dezembro de 1976, que trata das normas para constituição do Conselho Fiscal.
+PARECER DE ORIENTAÇÃO CVM Nº 19, DE 09 DE MAIO DE 1990.
+
+EMENTA: Inteligência do artigo 161, § 4º, letra " a" , da Lei nº 6.404, de 15 de dezembro de 1976, que trata das normas para constituição do Conselho Fiscal.
 
 1\. Estabeleceu a LEI Nº 6.404/76, no artigo 161, § 4º, letra " a" , que os titulares de ações preferenciais sem direito a voto ou com voto restrito terão direito de eleger, em votação em separado, um membro e respectivo suplente; igual direito terão os acionistas minoritários, desde que representem, em conjunto, dez por cento ou mais das ações com direito a voto.
 

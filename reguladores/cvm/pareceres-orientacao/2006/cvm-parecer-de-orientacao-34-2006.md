@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 34
 
-PARECER DE ORIENTAÇÃO CVM Nº 34, DE 18 DE AGOSTO DE 2006. Impedimento de voto em casos de benefício particular em operações de incorporação e incorporação de ações em que sejam atribuídos diferentes valores para as ações de emissão de companhia envolvida na operação, conforme sua espécie, classe ou titularidade. Interpretação do §1º do art. 115 da Lei 6.404/76. Objeto deste Parecer de Orientação
+PARECER DE ORIENTAÇÃO CVM Nº 34, DE 18 DE AGOSTO DE 2006.
+
+Impedimento de voto em casos de benefício particular em operações de incorporação e incorporação de ações em que sejam atribuídos diferentes valores para as ações de emissão de companhia envolvida na operação, conforme sua espécie, classe ou titularidade. Interpretação do §1º do art. 115 da Lei 6.404/76. Objeto deste Parecer de Orientação
 
 Freqüentemente, a Comissão de Valores Mobiliários – CVM tem sido chamada a pronunciar-se sobre os temas do conflito de interesses e do impedimento de voto em deliberações societárias. Tais temas vêm tratados no art. 115 (no tocante aos acionistas) e 156 (quanto aos administradores) da Lei 6.404/76. Assim, ao longo dos anos, esse assunto, por si só já complexo, e objeto de polêmica na doutrina jurídica, tem sido objeto de intensas discussões, variando as interpretações predominantes de acordo com a composição do Colegiado da CVM. A principal discussão diz respeito à existência, ou não, de uma proibição, que impeça o acionista de votar em questões em que possa existir conflito de interesses.
 

@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-25T22:45:12.310180Z",
+  "gerado_em": "2026-12-25T23:29:38.130022Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 85,
+    "requisicoes": 84,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Parecer de Orientação",
       "catalogo_total": 41,
       "catalogo_metodo": "enumeração",
-      "publicados": 26,
-      "pendentes": 15,
+      "publicados": 29,
+      "pendentes": 12,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -255,9 +255,11 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-24-1992",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/1992/cvm-parecer-de-orientacao-24-1992.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare024.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -281,9 +283,11 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-26-1992",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/1992/cvm-parecer-de-orientacao-26-1992.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare026.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -324,9 +328,11 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-29-1996",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/1996/cvm-parecer-de-orientacao-29-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare029.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -508,7 +514,7 @@
     {
       "id": "cvm-parecer-de-orientacao-40-2022",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare040.html",
       "urls_alternativas": [],

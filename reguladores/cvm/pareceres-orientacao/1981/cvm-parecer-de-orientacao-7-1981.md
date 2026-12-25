@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 7
 
-PARECER DE ORIENTAÇÃO CVM Nº 7, DE 5 DE MARÇO DE 1981. EMENTA: O IOF integra o custo de aquisição juntamente com o valor resultante da conversão da moeda estrangeira correspondente ao preço de aquisição do bem importado.
+PARECER DE ORIENTAÇÃO CVM Nº 7, DE 5 DE MARÇO DE 1981.
+
+EMENTA: O IOF integra o custo de aquisição juntamente com o valor resultante da conversão da moeda estrangeira correspondente ao preço de aquisição do bem importado.
 
 • Os ajustes posteriores do IOF em decorrência de alteração da taxa de câmbio não se agregam ao custo do bem importado, constituem despesa do exercício em que são incorridos.
 

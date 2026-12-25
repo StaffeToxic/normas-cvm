@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 4
 
-PARECER DE ORIENTAÇÃO CVM Nº 4, DE 01 DE OUTUBRO DE 1979. EMENTA: Aspectos da Lei nº 6.404 de 15 de dezembro de 1976 (Lei das Sociedades por Ações), aplicáveis à adequação das demonstrações financeiras de companhias abertas.
+PARECER DE ORIENTAÇÃO CVM Nº 4, DE 01 DE OUTUBRO DE 1979.
+
+EMENTA: Aspectos da Lei nº 6.404 de 15 de dezembro de 1976 (Lei das Sociedades por Ações), aplicáveis à adequação das demonstrações financeiras de companhias abertas.
 
 1\. A presente matéria diz respeito ao processo de adequação das demonstrações financeiras das companhias abertas à LEI Nº 6404/76 e contempla a interpretação de alguns de seus dispositivos.
 

@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 32
 
-PARECER DE ORIENTAÇÃO CVM Nº 32, DE 30 DE SETEMBRO DE 2005. Uso da Internet em ofertas de valores mobiliários e na intermediação de operações. O presente parecer de orientação tem por objetivo explicitar o entendimento da Comissão de Valores Mobiliários quanto à caracterização (i) de uma oferta de distribuição de valores mobiliários como pública, quando a Internet é utilizada como meio de comunicação, com base na interpretação do art. 19, §3º, III da Lei n.º 6.385/76, e (ii) de exercício de atividade sujeita à autorização da Comissão de Valores Mobiliários, quando a atividade é exercida por intermédio da Internet, nos termos do art. 16 da mesma lei.
+PARECER DE ORIENTAÇÃO CVM Nº 32, DE 30 DE SETEMBRO DE 2005.
+
+Uso da Internet em ofertas de valores mobiliários e na intermediação de operações. O presente parecer de orientação tem por objetivo explicitar o entendimento da Comissão de Valores Mobiliários quanto à caracterização (i) de uma oferta de distribuição de valores mobiliários como pública, quando a Internet é utilizada como meio de comunicação, com base na interpretação do art. 19, §3º, III da Lei n.º 6.385/76, e (ii) de exercício de atividade sujeita à autorização da Comissão de Valores Mobiliários, quando a atividade é exercida por intermédio da Internet, nos termos do art. 16 da mesma lei.
 
 O problema da utilização da Internet no mercado de valores mobiliários relaciona-se diretamente com a realização de oferta de valores mobiliários emitidos em outros países e a prestação de serviços de negociação de valores mobiliários junto a pessoas residentes no Brasil por intermediários estrangeiros. Além disso, a utilização da Internet também atinge ofertas e atividades no mercado de valores mobiliários efetuadas integralmente no Brasil, por agentes locais.
 

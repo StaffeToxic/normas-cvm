@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 22
 
-PARECER DE ORIENTAÇÃO CVM Nº 22, DE 16 DE JANEIRO DE 1991. EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes aplicáveis às demonstrações financeiras relativas aos exercícios sociais encerrados a partir de dezembro de 1990. Complementação do Parecer de Orientação CVM nº 21, de 27 de dezembro de 1990, sobre o mesmo assunto.
+PARECER DE ORIENTAÇÃO CVM Nº 22, DE 16 DE JANEIRO DE 1991.
+
+EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes aplicáveis às demonstrações financeiras relativas aos exercícios sociais encerrados a partir de dezembro de 1990. Complementação do Parecer de Orientação CVM nº 21, de 27 de dezembro de 1990, sobre o mesmo assunto.
 
 ## 1. INTRODUÇÃO
 

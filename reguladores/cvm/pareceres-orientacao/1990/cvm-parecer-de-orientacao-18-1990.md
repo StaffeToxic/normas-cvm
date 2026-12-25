@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 18
 
-PARECER DE ORIENTAÇÃO CVM Nº 18, DE 18 DE JANEIRO DE 1990. EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1989.
+PARECER DE ORIENTAÇÃO CVM Nº 18, DE 18 DE JANEIRO DE 1990.
+
+EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1989.
 
 ## 1. INTRODUÇÃO
 

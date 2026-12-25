@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 21
 
-PARECER DE ORIENTAÇÃO CVM Nº 21, DE 27 DE DEZEMBRO DE 1990. EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes aplicáveis às demonstrações financeiras relativas aos exercícios sociais encerrados a partir de dezembro de 1990.
+PARECER DE ORIENTAÇÃO CVM Nº 21, DE 27 DE DEZEMBRO DE 1990.
+
+EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes aplicáveis às demonstrações financeiras relativas aos exercícios sociais encerrados a partir de dezembro de 1990.
 
 ## 1. INTRODUÇÃO
 

@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 13
 
-PARECER DE ORIENTAÇÃO CVM Nº 13, DE 06 DE JULHO DE 1987. EMENTA: a aplicação dos procedimentos relativos à alteração da taxa de câmbio previstos pela DELIBERAÇÃO CVM Nº 08, de 08.01.80, vigorou exclusivamente em relação às alterações havidas no decorrer do exercício social que incluísse o mês de dezembro de 1979; os ajustes decorrentes de alterações na taxa de câmbio constituem receita ou despesa do período e integram a apuração do resultado, excetuando-se os encargos financeiros líquidos que se referirem a obrigações vinculadas ao financiamento de ativos em fase de formação ou pré-operacional.
+PARECER DE ORIENTAÇÃO CVM Nº 13, DE 06 DE JULHO DE 1987.
+
+EMENTA: a aplicação dos procedimentos relativos à alteração da taxa de câmbio previstos pela DELIBERAÇÃO CVM Nº 08, de 08.01.80, vigorou exclusivamente em relação às alterações havidas no decorrer do exercício social que incluísse o mês de dezembro de 1979; os ajustes decorrentes de alterações na taxa de câmbio constituem receita ou despesa do período e integram a apuração do resultado, excetuando-se os encargos financeiros líquidos que se referirem a obrigações vinculadas ao financiamento de ativos em fase de formação ou pré-operacional.
 
 1\. A Comissão de Valores Mobiliários, pelas suas funções de órgão regulador e fiscalizador do mercado, deve zelar para que a escrituração contábil das companhias abertas obedeça aos preceitos da legislação comercial e aos princípios fundamentais de contabilidade, observando métodos ou critérios contábeis uniformes no tempo e registrando as mutações patrimoniais segundo o regime de competência.
 

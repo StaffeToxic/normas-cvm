@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 15
 
-PARECER DE ORIENTAÇÃO CVM Nº 15, DE 28 DE DEZEMBRO DE 1987. EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras, do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1987.
+PARECER DE ORIENTAÇÃO CVM Nº 15, DE 28 DE DEZEMBRO DE 1987.
+
+EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras, do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1987.
 
 ## 1. INTRODUÇÃO
 

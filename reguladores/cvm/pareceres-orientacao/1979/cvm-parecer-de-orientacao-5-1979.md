@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 5
 
-PARECER DE ORIENTAÇÃO CVM Nº 5, DE 03 DE DEZEMBRO DE 1979. EMENTA: Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta. " Diluição justificada" da participação de acionistas. Inteligência do parágrafo 1º do artigo 170 da LEI Nº 6404, de 15.12.76.
+PARECER DE ORIENTAÇÃO CVM Nº 5, DE 03 DE DEZEMBRO DE 1979.
+
+EMENTA: Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta. " Diluição justificada" da participação de acionistas. Inteligência do parágrafo 1º do artigo 170 da LEI Nº 6404, de 15.12.76.
 
 1\. Em matéria de fixação do preço de emissão de ações em aumento de capital por subscrição, quando emitidas ações de diversas espécies, classes e/ou formas, a regra geral é a do estabelecimento de um único preço para todas as ações.
 

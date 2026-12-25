@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 27
 
-PARECER DE ORIENTAÇÃO CVM Nº 27, DE 27 DE JANEIRO DE 1994. EMENTA: Procedimentos a serem observados pelas Companhias Abertas na elaboração e divulgação das demonstrações financeiras em moeda de capacidade aquisitiva constante. INTRODUÇÃO:
+PARECER DE ORIENTAÇÃO CVM Nº 27, DE 27 DE JANEIRO DE 1994.
+
+EMENTA: Procedimentos a serem observados pelas Companhias Abertas na elaboração e divulgação das demonstrações financeiras em moeda de capacidade aquisitiva constante. INTRODUÇÃO:
 
 Dúvidas têm sido levantadas com relação à aplicação de alguns procedimentos previstos na INSTRUÇÃO CVM Nº 191, de 15 de julho de 1992. O presente Parecer tem por finalidade divulgar o entendimento desta Comissão a esse respeito, atualizando e consolidando as orientações incluídas nos PARECERES DE ORIENTAÇÃO Nº 14, de 14 de dezembro de 1987; 17, de 15 de fevereiro de 1989, 18, de 18 de janeiro de 1990; 21, de 27 de dezembro de 1990; e 24, de 15 de janeiro de 1992.
 

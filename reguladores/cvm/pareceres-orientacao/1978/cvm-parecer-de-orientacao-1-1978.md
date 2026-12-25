@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 1
 
-PARECER DE ORIENTAÇÃO CVM Nº 1, DE 27 DE SETEMBRO DE 1978. EMENTA: Inteligência do Artigo 170, Parágrafo 1º da LEI Nº 6.404, de 15 de dezembro de 1976 - (LEI DAS SOCIEDADES POR AÇÕES) - Preço de emissão de novas ações fixado em função do "valor econômico" da ação - hipótese de diluição "justificada" da participação dos antigos acionistas".
+PARECER DE ORIENTAÇÃO CVM Nº 1, DE 27 DE SETEMBRO DE 1978.
+
+EMENTA: Inteligência do Artigo 170, Parágrafo 1º da LEI Nº 6.404, de 15 de dezembro de 1976 - (LEI DAS SOCIEDADES POR AÇÕES) - Preço de emissão de novas ações fixado em função do "valor econômico" da ação - hipótese de diluição "justificada" da participação dos antigos acionistas".
 
 ## 1. Diz a matéria respeito à interpretação que deva ser dada ao Parágrafo 1º do Artigo 170 da LEI Nº 6.404.
 

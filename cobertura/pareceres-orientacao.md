@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-25T22:45:12.310180Z. Schema 2.0.
+Gerado em 2026-12-25T23:29:38.130022Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Parecer de Orientação | 41 | 26 | 15 | 0 | 0 | 0 |
+| Parecer de Orientação | 41 | 29 | 12 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -24,12 +24,12 @@ Gerado em 2026-12-25T22:45:12.310180Z. Schema 2.0.
 | cvm-parecer-de-orientacao-21-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare021.html | reguladores/cvm/pareceres-orientacao/1990/cvm-parecer-de-orientacao-21-1990.md |
 | cvm-parecer-de-orientacao-22-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare022.html | reguladores/cvm/pareceres-orientacao/1991/cvm-parecer-de-orientacao-22-1991.md |
 | cvm-parecer-de-orientacao-23-1991 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare023.html |  |
-| cvm-parecer-de-orientacao-24-1992 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare024.html |  |
+| cvm-parecer-de-orientacao-24-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare024.html | reguladores/cvm/pareceres-orientacao/1992/cvm-parecer-de-orientacao-24-1992.md |
 | cvm-parecer-de-orientacao-25-1992 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare025.html |  |
-| cvm-parecer-de-orientacao-26-1992 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare026.html |  |
+| cvm-parecer-de-orientacao-26-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare026.html | reguladores/cvm/pareceres-orientacao/1992/cvm-parecer-de-orientacao-26-1992.md |
 | cvm-parecer-de-orientacao-27-1994 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare027.html | reguladores/cvm/pareceres-orientacao/1994/cvm-parecer-de-orientacao-27-1994.md |
 | cvm-parecer-de-orientacao-28-1995 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare028.html | reguladores/cvm/pareceres-orientacao/1995/cvm-parecer-de-orientacao-28-1995.md |
-| cvm-parecer-de-orientacao-29-1996 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare029.html |  |
+| cvm-parecer-de-orientacao-29-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare029.html | reguladores/cvm/pareceres-orientacao/1996/cvm-parecer-de-orientacao-29-1996.md |
 | cvm-parecer-de-orientacao-3-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare003.html | reguladores/cvm/pareceres-orientacao/1979/cvm-parecer-de-orientacao-3-1979.md |
 | cvm-parecer-de-orientacao-30-1996 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare030.html |  |
 | cvm-parecer-de-orientacao-31-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare031.html | reguladores/cvm/pareceres-orientacao/1999/cvm-parecer-de-orientacao-31-1999.md |
@@ -42,7 +42,7 @@ Gerado em 2026-12-25T22:45:12.310180Z. Schema 2.0.
 | cvm-parecer-de-orientacao-38-2018 | pendente | portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare038.html |  |
 | cvm-parecer-de-orientacao-39-2021 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare039.html |  |
 | cvm-parecer-de-orientacao-4-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare004.html | reguladores/cvm/pareceres-orientacao/1979/cvm-parecer-de-orientacao-4-1979.md |
-| cvm-parecer-de-orientacao-40-2022 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare040.html |  |
+| cvm-parecer-de-orientacao-40-2022 | pendente | portao-fidelidade: pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare040.html |  |
 | cvm-parecer-de-orientacao-41-2023 | pendente | portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html |  |
 | cvm-parecer-de-orientacao-5-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare005.html | reguladores/cvm/pareceres-orientacao/1979/cvm-parecer-de-orientacao-5-1979.md |
 | cvm-parecer-de-orientacao-6-1980 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare006.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare006.doc: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare006.html |  |
@@ -52,7 +52,7 @@ Gerado em 2026-12-25T22:45:12.310180Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 85. Falhas HTTP: 0.
+Modo: completa. Requisições: 84. Falhas HTTP: 0.
 
 ## Divergências
 

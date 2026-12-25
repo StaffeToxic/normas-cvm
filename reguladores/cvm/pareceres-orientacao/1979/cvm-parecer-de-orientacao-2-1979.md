@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 2
 
-PARECER DE ORIENTAÇÃO CVM Nº 2, DE 15 DE FEVEREIRO DE 1979. EMENTA: Correção anual do valor nominal das ações de companhias abertas com base no produto da correção monetária do capital social: sua obrigatoriedade, mediante carimbo ou substituição dos certificados respectivos, ressalvada a hipótese excepcional do art. 297 da LEI Nº 6.404, de 15.12.76 (Lei das Sociedades por Ações). - Caráter transitório da reserva de capital formada com o produto da correção monetária do capital social. Competência da assembléia geral ordinária para o exame da matéria. Hipóteses em que ainda é legítima a distribuição de bonificações.
+PARECER DE ORIENTAÇÃO CVM Nº 2, DE 15 DE FEVEREIRO DE 1979.
+
+EMENTA: Correção anual do valor nominal das ações de companhias abertas com base no produto da correção monetária do capital social: sua obrigatoriedade, mediante carimbo ou substituição dos certificados respectivos, ressalvada a hipótese excepcional do art. 297 da LEI Nº 6.404, de 15.12.76 (Lei das Sociedades por Ações). - Caráter transitório da reserva de capital formada com o produto da correção monetária do capital social. Competência da assembléia geral ordinária para o exame da matéria. Hipóteses em que ainda é legítima a distribuição de bonificações.
 
 1\. Examinam-se no presente parecer as implicações da regra do art. 167 da LEI 6404/76, pelo qual a expressão monetária do capital social realizado deve ser anualmente atualizada ao ensejo da assembléia geral ordinária que aprovar o balanço, sem que por este motivo possa advir, na companhia aberta, modificação do número de ações emitidas.
 

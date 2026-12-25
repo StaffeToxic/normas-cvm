@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 16
 
-PARECER DE ORIENTAÇÃO CVM Nº 16, DE 17 DE NOVEMBRO DE 1988. EMENTA: Nas hipóteses em que o dividendo das ações preferenciais de companhia aberta é estabelecido como percentual sobre o valor nominal ou unitário (capital social), a sua base de cálculo deverá incluir a correção monetária do capital social. Correção do dividendo até o mês do seu efetivo pagamento.
+PARECER DE ORIENTAÇÃO CVM Nº 16, DE 17 DE NOVEMBRO DE 1988.
+
+EMENTA: Nas hipóteses em que o dividendo das ações preferenciais de companhia aberta é estabelecido como percentual sobre o valor nominal ou unitário (capital social), a sua base de cálculo deverá incluir a correção monetária do capital social. Correção do dividendo até o mês do seu efetivo pagamento.
 
 A LEI 6.404/76 determinou que, nas demonstrações financeiras, devem ser considerados os efeitos da modificação do poder de compra da moeda nacional sobre o valor dos elementos do patrimônio líquido e os resultados do exercício, com base nos índices de desvalorização reconhecidos pelas autoridades federais.
 

@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 3
 
-PARECER DE ORIENTAÇÃO CVM Nº 3, DE 15 DE MARÇO DE 1979. EMENTA: Inteligência do art. 297 da Lei nº 6.404 de 15.12.76 (Lei das Sociedades por Ações). Caráter de excepcionalidade do dispositivo.
+PARECER DE ORIENTAÇÃO CVM Nº 3, DE 15 DE MARÇO DE 1979.
+
+EMENTA: Inteligência do art. 297 da Lei nº 6.404 de 15.12.76 (Lei das Sociedades por Ações). Caráter de excepcionalidade do dispositivo.
 
 1\. Examinam-se, no presente Parecer, os fundamentos do art. 297 da LEI Nº 6.404, de 15 de dezembro de 1976, seu campo de aplicação e a forma pela qual as disposições dele constantes podem refletir-se sobre a situação dos acionistas de companhias abertas, matéria essa relacionada com os aumentos de capital oriundos da incorporação da reserva de correção monetária do capital de tais companhias.
 

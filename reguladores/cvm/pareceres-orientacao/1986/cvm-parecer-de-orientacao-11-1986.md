@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 11
 
-PARECER DE ORIENTAÇÃO CVM Nº 11, DE 15 DE SETEMBRO DE 1986. EMENTA: Procedimentos a serem observados pelas companhias abertas na elaboração das demonstrações financeiras relativas ao encerramento do exercício social a partir de 28.02.86. Inteligência de dispositivos das instruções Nos 48, 50, 52 e 53, de 20.03, 24.04, 18.06 e 01.07.86 respectivamente. Preenchimento dos formulários ITR e IDF, de que tratam as Instruções CVM Nos 32, 39 e 41, de 16.03 e 076.11.84 e de 03.01.85, respectivamente..
+PARECER DE ORIENTAÇÃO CVM Nº 11, DE 15 DE SETEMBRO DE 1986.
+
+EMENTA: Procedimentos a serem observados pelas companhias abertas na elaboração das demonstrações financeiras relativas ao encerramento do exercício social a partir de 28.02.86. Inteligência de dispositivos das instruções Nos 48, 50, 52 e 53, de 20.03, 24.04, 18.06 e 01.07.86 respectivamente. Preenchimento dos formulários ITR e IDF, de que tratam as Instruções CVM Nos 32, 39 e 41, de 16.03 e 076.11.84 e de 03.01.85, respectivamente..
 
 ## 1. INTRODUÇÃO
 

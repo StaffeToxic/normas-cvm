@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 28
 
-PARECER DE ORIENTAÇÃO CVM Nº 28, DE 04 DE JANEIRO DE 1995. Procedimentos a serem observados na adaptação da Instrução CVM nº 215, de 08 de junho de 1994, quando da elaboração de Regulamentos de fundos de investimento em ações - carteira livre, cuja política de investimentos seja direcionada para aplicações nos países do Mercosul. Foi trazida à CVM solicitação de adaptação de dispositivos da Instrução CVM nº 215, de 08 de junho de 1994, às necessidades de operacionalização de fundos a serem constituídos na modalidade prevista no Título III da referida Instrução e que se destinem principalmente a aplicações em ações emitidas por companhias com sede nos países signatários do Tratado de Assunção (MERCOSUL).
+PARECER DE ORIENTAÇÃO CVM Nº 28, DE 04 DE JANEIRO DE 1995.
+
+Procedimentos a serem observados na adaptação da Instrução CVM nº 215, de 08 de junho de 1994, quando da elaboração de Regulamentos de fundos de investimento em ações - carteira livre, cuja política de investimentos seja direcionada para aplicações nos países do Mercosul. Foi trazida à CVM solicitação de adaptação de dispositivos da Instrução CVM nº 215, de 08 de junho de 1994, às necessidades de operacionalização de fundos a serem constituídos na modalidade prevista no Título III da referida Instrução e que se destinem principalmente a aplicações em ações emitidas por companhias com sede nos países signatários do Tratado de Assunção (MERCOSUL).
 
 O presente parecer divulga o entendimento desta Comissão quanto à interpretação que pode ser dada aos dispositivos da referida Instrução CVM nº 215/94, a serem a seguir enumerados, sempre que se tratar de fundos nas condições acima descritas.
 

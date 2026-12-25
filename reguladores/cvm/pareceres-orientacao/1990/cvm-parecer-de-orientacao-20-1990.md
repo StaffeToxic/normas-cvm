@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 20
 
-PARECER DE ORIENTAÇÃO CVM Nº 20, DE 01 DE AGOSTO DE 1990. EMENTA: Procedimentos a serem observados pelas companhias abertas e respectivos auditores independentes na elaboração das Informações Trimestrais - ITR’ s.
+PARECER DE ORIENTAÇÃO CVM Nº 20, DE 01 DE AGOSTO DE 1990.
+
+EMENTA: Procedimentos a serem observados pelas companhias abertas e respectivos auditores independentes na elaboração das Informações Trimestrais - ITR’ s.
 
 ## 1. INTRODUÇÃO
 

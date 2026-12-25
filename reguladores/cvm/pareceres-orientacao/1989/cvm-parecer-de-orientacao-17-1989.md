@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 17
 
-PARECER DE ORIENTAÇÃO CVM Nº 17, DE 15 DE FEVEREIRO DE 1989. EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras, do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1988.
+PARECER DE ORIENTAÇÃO CVM Nº 17, DE 15 DE FEVEREIRO DE 1989.
+
+EMENTA: Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras, do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1988.
 
 ## 1. INTRODUÇÃO
 

@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 9
 
-PARECER DE ORIENTAÇÃO CVM Nº 9, DE 01 DE OUTUBRO DE 1981. EMENTA: A CVM, ao regular a garantia de acesso nos aumentos de capital por subscrição pública, visou traçar parâmetros dentro dos quais tornar-se-ia possível aumentar a base acionária da companhia aberta, assegurando, ao mesmo tempo, tratamento eqüitativo aos eventuais investidores (art. 4º c/c art. 32 da INSTRUÇÃO CVM Nº 13/80). Em consonância com esse objetivo, e para reforçá-lo, o DL nº 1841/80 admitiu a redução do Imposto de Renda devido, na base de 30%, quando aquela garantia de acesso for assegurada a um terço, no mínimo, da emissão (art. 2º, item III, letra " a").
+PARECER DE ORIENTAÇÃO CVM Nº 9, DE 01 DE OUTUBRO DE 1981.
+
+EMENTA: A CVM, ao regular a garantia de acesso nos aumentos de capital por subscrição pública, visou traçar parâmetros dentro dos quais tornar-se-ia possível aumentar a base acionária da companhia aberta, assegurando, ao mesmo tempo, tratamento eqüitativo aos eventuais investidores (art. 4º c/c art. 32 da INSTRUÇÃO CVM Nº 13/80). Em consonância com esse objetivo, e para reforçá-lo, o DL nº 1841/80 admitiu a redução do Imposto de Renda devido, na base de 30%, quando aquela garantia de acesso for assegurada a um terço, no mínimo, da emissão (art. 2º, item III, letra " a").
 
 A garantia de acesso, nos termos da INSTRUÇÃO CVM Nº 13/80, pressupõe especialmente que:
 

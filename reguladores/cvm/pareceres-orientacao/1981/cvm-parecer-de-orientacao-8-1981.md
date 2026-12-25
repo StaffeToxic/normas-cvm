@@ -26,7 +26,9 @@ anexos: []
 ---
 # Parecer de Orientação CVM 8
 
-PARECER DE ORIENTAÇÃO CVM Nº 8, DE 4 DE AGOSTO DE 1981. EMENTA: É inadmissível a homologação de aumento de capital em bases diversas das originalmente estipuladas por ocasião de sua autorização. A CVM considera inválido o aumento de capital sempre que não houver a colocação da totalidade dos títulos referidos na emissão (Políticas de Divulgação de Informações), cabendo, portanto, dar aos subscritores, o direito de rever sua decisão.
+PARECER DE ORIENTAÇÃO CVM Nº 8, DE 4 DE AGOSTO DE 1981.
+
+EMENTA: É inadmissível a homologação de aumento de capital em bases diversas das originalmente estipuladas por ocasião de sua autorização. A CVM considera inválido o aumento de capital sempre que não houver a colocação da totalidade dos títulos referidos na emissão (Políticas de Divulgação de Informações), cabendo, portanto, dar aos subscritores, o direito de rever sua decisão.
 
 Verificando-se a impossibilidade da subscrição integral do aumento de capital, tornar-se-á necessário adotar solução que assegure a manutenção da bilateralidade do negócio, através de deliberação societária, que garanta o direito de os subscritores reexaminarem sua decisão inicial de investimento, à vista das novas circunstâncias.
 
