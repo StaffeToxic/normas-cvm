@@ -67,6 +67,10 @@ class BlockedError(FetchError):
         super().__init__(reason, status=status)
 
 
+class DisallowedError(BlockedError):
+    """robots.txt excludes this one address, which was never requested."""
+
+
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         raise urllib.error.HTTPError(req.full_url, code, msg, headers, fp)
@@ -446,7 +450,7 @@ class PoliteClient:
         if not parser.can_fetch(self.user_agent, policy_url):
             state.failures += 1
             self._record({"event": "robots-blocked", "url": url, "reason": "disallowed-path"})
-            raise BlockedError("disallowed-by-robots", status=None)
+            raise DisallowedError("disallowed-by-robots", status=None)
 
     def _assert_api_allowed(self, url: str) -> None:
         parsed = _url_parts(url)

@@ -9,7 +9,7 @@ from datetime import datetime
 from html import escape
 from pathlib import PurePosixPath
 
-from cvm_archive.gates.metadata import valid_date, valid_hash, valid_url
+from cvm_archive.gates.metadata import TYPES, valid_date, valid_hash, valid_url
 from cvm_archive.models import CatalogEntry
 from .markdown import PublicationError, parse_document
 
@@ -19,6 +19,13 @@ STATES = {
     "divergente": "divergentes", "fora-de-escopo": "fora_de_escopo",
 }
 RECORD_FIELDS = {"id", "estado", "motivo", "arquivos", "fonte_cvm", "urls_alternativas", "sha256_fontes", "verificado_em"}
+
+
+def coverage_paths(category: str) -> tuple[str, str]:
+    """Name the machine and human reports of one family."""
+    if category == "resolucoes":
+        return "cobertura/cobertura.json", "cobertura/COBERTURA.md"
+    return f"cobertura/{category}.json", f"cobertura/{category}.md"
 
 
 def record_key(record: dict) -> tuple:
@@ -227,7 +234,7 @@ def validate_coverage(report: dict) -> tuple[str, ...]:
             errors.append("record-aliases")
     if valid_records and documents != sorted(documents, key=record_key):
         errors.append("record-order")
-    # The MVP has one category. A later multi-family writer must map each act explicitly.
+    # Each family has its own report, so a failure in one never blocks another.
     if len(categories) != 1:
         errors.append("unsupported-multicategory")
     for category in categories:
@@ -236,6 +243,10 @@ def validate_coverage(report: dict) -> tuple[str, ...]:
                 any(type(category[key]) is not int or category[key] < 0 for key in ("catalogo_total", *STATES.values()))):
             errors.append("category-schema")
             continue
+        if category["tipo"] not in TYPES:
+            errors.append("category-type")
+        elif any(not path.startswith(f"reguladores/cvm/{TYPES[category['tipo']][2]}/") for path in paths):
+            errors.append("record-family")
         if category["catalogo_total"] != len(documents) or any(category[key] != value for key, value in counts.items()):
             errors.append("category-counts")
     if not isinstance(report["divergencias"], list):
@@ -303,4 +314,5 @@ def coverage_files(report: dict) -> dict[str, bytes]:
         lines.append("| " + " | ".join(cell(value) for value in (
             record["id"] or record["fonte_cvm"], record["verificado_em"] or "não consultado",
             " ; ".join(record["urls_alternativas"]), " ; ".join(f"{url} : {digest}" for url, digest in sorted(record["sha256_fontes"].items())))) + " |")
-    return {"cobertura/cobertura.json": machine, "cobertura/COBERTURA.md": ("\n".join(lines) + "\n").encode("utf-8")}
+    machine_path, human_path = coverage_paths(TYPES[report["categorias"][0]["tipo"]][2])
+    return {machine_path: machine, human_path: ("\n".join(lines) + "\n").encode("utf-8")}
