@@ -26,7 +26,9 @@ anexos: []
 ---
 # Instrução CVM 5
 
-INSTRUÇÃO CVM Nº 5, DE 26 DE DEZEMBRO DE 1978. Dispõe sobre a admissão à negociação de valores mobiliários emitidos pelas companhias abertas nas Bolsas de Valores O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que, em sessão realizada nesta data, e de acordo com o disposto no artigo 8º, inciso I, da LEI Nº 6.385, de 07 de dezembro de 1976,
+INSTRUÇÃO CVM Nº 5, DE 26 DE DEZEMBRO DE 1978.
+
+Dispõe sobre a admissão à negociação de valores mobiliários emitidos pelas companhias abertas nas Bolsas de Valores O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que, em sessão realizada nesta data, e de acordo com o disposto no artigo 8º, inciso I, da LEI Nº 6.385, de 07 de dezembro de 1976,
 
 RESOLVEU:
 

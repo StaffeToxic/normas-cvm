@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 42
 
-INSTRUÇÃO CVM Nº 42, DE 28 DE FEVEREIRO DE 1985. Regulamenta a prestação de informações relativas às negociações com ações realizadas em mercado secundário de balcão. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, com base no artigo 18, item II, letras "a" e "c" , da LEI Nº 6.385, de 7 de dezembro de 1976, resolveu baixar a seguinte Instrução:
+INSTRUÇÃO CVM Nº 42, DE 28 DE FEVEREIRO DE 1985.
+
+Regulamenta a prestação de informações relativas às negociações com ações realizadas em mercado secundário de balcão.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, com base no artigo 18, item II, letras "a" e "c" , da LEI Nº 6.385, de 7 de dezembro de 1976, resolveu baixar a seguinte Instrução:
 
 NEGOCIAÇÃO EM MERCADO SECUNDÁRI0 DE BALCÃO
 

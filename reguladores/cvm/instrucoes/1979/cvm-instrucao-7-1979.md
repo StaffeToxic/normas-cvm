@@ -26,7 +26,9 @@ anexos: []
 ---
 # Instrução CVM 7
 
-INSTRUÇÃO CVM Nº 7, DE 21 DE SETEMBRO DE 1979. Dispõe sobre o uso da chancela mecânica pelas companhias abertas O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS, torna público que, em reunião realizada nesta data, e com fundamento no disposto no artigo 22, inciso VII da LEI Nº 6.385, de 7 de dezembro de 1976, combinado com o disposto no parágrafo 2º do artigo 24 da LEI Nº 6.404, de 15 de dezembro de 1976,
+INSTRUÇÃO CVM Nº 7, DE 21 DE SETEMBRO DE 1979.
+
+Dispõe sobre o uso da chancela mecânica pelas companhias abertas O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS, torna público que, em reunião realizada nesta data, e com fundamento no disposto no artigo 22, inciso VII da LEI Nº 6.385, de 7 de dezembro de 1976, combinado com o disposto no parágrafo 2º do artigo 24 da LEI Nº 6.404, de 15 de dezembro de 1976,
 
 RESOLVEU:
 

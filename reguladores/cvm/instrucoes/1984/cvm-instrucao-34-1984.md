@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 34
 
-INSTRUÇÃO CVM No 034 DE 31 DE MAIO DE 1984. Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de valores. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS, torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no art. 64 da Resolução nº 922 de 15 de maio de 1984 do Conselho Monetário Nacional, resolveu:
+INSTRUÇÃO CVM No 034 DE 31 DE MAIO DE 1984.
+
+Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de valores.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS, torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no art. 64 da Resolução nº 922 de 15 de maio de 1984 do Conselho Monetário Nacional, resolveu:
 
 I - Alterar a tabela de corretagens de que trata o item I da Instrução CVM nº26 de 24 de novembro de 1982, que passa a ser a seguinte:
 

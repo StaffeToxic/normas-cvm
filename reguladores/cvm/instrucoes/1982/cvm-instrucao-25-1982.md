@@ -26,7 +26,9 @@ anexos: []
 ---
 # Instrução CVM 25
 
-INSTRUÇÃO CVM Nº 25, DE 11 DE OUTUBRO DE 1982. Estabelece Limites Operacionais para Investidores e Corretoras nas Bolsas de Valores O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS, com fundamento no Art. 8º, combinado com o Art. 18, inciso II, alínea " a" , da LEI Nº 6.385, de 07 de dezembro de 1976, RESOLVEU:
+INSTRUÇÃO CVM Nº 25, DE 11 DE OUTUBRO DE 1982.
+
+Estabelece Limites Operacionais para Investidores e Corretoras nas Bolsas de Valores O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS, com fundamento no Art. 8º, combinado com o Art. 18, inciso II, alínea " a" , da LEI Nº 6.385, de 07 de dezembro de 1976, RESOLVEU:
 
 **Art. 1º** Nenhum investidor poderá deter, em cada Bolsa de Valores onde se realizem operações nos mercados de opções e a futuro, posições que representem, em conjunto, quantidade superior a 25 (vinte e cinco) milhões ou a 2% (dois por cento) de determinada espécie ou classe de ação do capital de companhia aberta, prevalecendo o menor limite.
 

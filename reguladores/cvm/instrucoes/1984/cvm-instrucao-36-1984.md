@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 36
 
-INSTRUÇÃO CVM Nº 36, DE 08 DE AGOSTO DE 1984. Dispõe sobre os mercados a futuro, a termo e de opções. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e tendo em vista o disposto nos artigos 8º, 17 e 18, item II, alínea "a" da LEI Nº 6.385, de 07.12.76, e no parágrafo único do artigo 21 do Regulamento anexo à Resolução CMN nº 922, de 15.05.84,
+INSTRUÇÃO CVM Nº 36, DE 08 DE AGOSTO DE 1984.
+
+Dispõe sobre os mercados a futuro, a termo e de opções.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e tendo em vista o disposto nos artigos 8º, 17 e 18, item II, alínea "a" da LEI Nº 6.385, de 07.12.76, e no parágrafo único do artigo 21 do Regulamento anexo à Resolução CMN nº 922, de 15.05.84,
 
 RESOLVEU:
 

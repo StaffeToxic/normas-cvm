@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 17
 
-INSTRUÇÃO CVM No 17, DE 26 DE MAIO DE 1981. Dispõe sobre a atualização da tabela de corretagens adotada pelos Membros das Bolsas de Valores. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no item II da Resolução no 536, de 16 de maio de 1979, do Conselho Monetário Nacional, resolveu:
+INSTRUÇÃO CVM No 17, DE 26 DE MAIO DE 1981.
+
+Dispõe sobre a atualização da tabela de corretagens adotada pelos Membros das Bolsas de Valores.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no item II da Resolução no 536, de 16 de maio de 1979, do Conselho Monetário Nacional, resolveu:
 
 I - Alterar a tabela de corretagens de que trata o item I da Instrução CVM nº 11 de 26 de maio de 1980, que passa a ser a seguinte:
 

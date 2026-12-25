@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 48
 
-INSTRUÇÃO CVM Nº 48, DE 20 DE MARÇO DE 1986. Dispõe sobre os procedimentos para elaboração de Demonstrações Financeiras Extraordinárias pelas companhias abertas com vistas à adaptação à nova unidade do sistema monetário instituída pelo DL nº 2284/86 e dá outras providências. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que o Colegiado, em sessão realizada em 20/03/86, tendo em vista o disposto no art. 3º, parágrafo único, do DECRETO-LEI Nº 2284, de 10 de março de 1986 e, com fundamento no artigo 22, parágrafo único, incisos I, II, IV e VI da LEI Nº 6385 de 7 de dezembro de 1976,
+INSTRUÇÃO CVM Nº 48, DE 20 DE MARÇO DE 1986.
+
+Dispõe sobre os procedimentos para elaboração de Demonstrações Financeiras Extraordinárias pelas companhias abertas com vistas à adaptação à nova unidade do sistema monetário instituída pelo DL nº 2284/86 e dá outras providências.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que o Colegiado, em sessão realizada em 20/03/86, tendo em vista o disposto no art. 3º, parágrafo único, do DECRETO-LEI Nº 2284, de 10 de março de 1986 e, com fundamento no artigo 22, parágrafo único, incisos I, II, IV e VI da LEI Nº 6385 de 7 de dezembro de 1976,
 
 RESOLVEU:
 

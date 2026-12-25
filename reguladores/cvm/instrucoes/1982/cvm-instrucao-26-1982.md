@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 26
 
-INSTRUÇÃO CVM No 026, DE 24 DE NOVEMBRO DE 1982. Dispõe sobre atualização da tabela de corretagens adotada pelos Membros das Bolsas de Valores. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no item II da Resolução nº 536 de 16 de maio de 1979 do Conselho Monetário Nacional, resolveu:
+INSTRUÇÃO CVM No 026, DE 24 DE NOVEMBRO DE 1982.
+
+Dispõe sobre atualização da tabela de corretagens adotada pelos Membros das Bolsas de Valores.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no item II da Resolução nº 536 de 16 de maio de 1979 do Conselho Monetário Nacional, resolveu:
 
 I – Alterar a tabela de corretagens de que trata o item I da Instrução/CVM /nº 17 de 26 de maio de 1981, que passa a ser a seguinte:
 

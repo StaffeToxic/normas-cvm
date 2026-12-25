@@ -26,7 +26,9 @@ anexos: []
 ---
 # Instrução CVM 18
 
-INSTRUÇÃO CVM Nº 18, DE 17 DE NOVEMBRO DE 1981. Dispõe sobre hipótese de infração grave, para efeito de aplicação das penalidades dos incisos I a VI do artigo II da Lei nº 6.385, de 7 de dezembro de 1976 O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que, em reunião realizada em 17 de novembro de 1981, tendo em vista o disposto nos artigos 4º, IV e 8º, III e IV da LEI Nº 6.385/76, bem como o disposto no artigo 11, § 3º da mesma Lei,
+INSTRUÇÃO CVM Nº 18, DE 17 DE NOVEMBRO DE 1981.
+
+Dispõe sobre hipótese de infração grave, para efeito de aplicação das penalidades dos incisos I a VI do artigo II da Lei nº 6.385, de 7 de dezembro de 1976 O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que, em reunião realizada em 17 de novembro de 1981, tendo em vista o disposto nos artigos 4º, IV e 8º, III e IV da LEI Nº 6.385/76, bem como o disposto no artigo 11, § 3º da mesma Lei,
 
 RESOLVEU:
 

@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 46
 
-INSTRUÇÃO CVM Nº 046, DE 02 DE DEZEMBRO DE 1985. Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no artigo 64 da Resolução nº 922, de 15 de maio de 1984, do Conselho Monetário Nacional, resolveu:
+INSTRUÇÃO CVM Nº 046, DE 02 DE DEZEMBRO DE 1985.
+
+Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no artigo 64 da Resolução nº 922, de 15 de maio de 1984, do Conselho Monetário Nacional, resolveu:
 
 I - Alterar a tabela de corretagens de que trata o item I da Instrução CVM nº 34, de 31 de maio de 1984, que passa a ser a seguinte:
 

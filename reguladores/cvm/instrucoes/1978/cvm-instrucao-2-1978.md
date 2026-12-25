@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 2
 
-INSTRUÇÃO CVM Nº 02 DE 04 DE MAIO DE 1978. Dispõe sobre o regime das publicações ordenadas pela Lei nº 6.404 de 15 de dezembro de 1976. O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS torna Público que, em reunião realizada nesta data, e com fundamento no disposto no Artigo 22, Inciso VII da Lei nº 6.385, de 07 de dezembro de 1976, combinado com o disposto no § 1º do Artigo 289 da Lei nº 6.404/76, resolveu:
+INSTRUÇÃO CVM Nº 02 DE 04 DE MAIO DE 1978.
+
+Dispõe sobre o regime das publicações ordenadas pela Lei nº 6.404 de 15 de dezembro de 1976.
+
+O COLEGIADO DA COMISSÃO DE VALORES MOBILIÁRIOS torna Público que, em reunião realizada nesta data, e com fundamento no disposto no Artigo 22, Inciso VII da Lei nº 6.385, de 07 de dezembro de 1976, combinado com o disposto no § 1º do Artigo 289 da Lei nº 6.404/76, resolveu:
 
 I - Além das publicações ordenadas pela Lei nº 6.404, de 15 de dezembro de 1976, e respeitadas as normas do Artigo 289 e seus §§ 2º e 5º da mesma Lei:
 

@@ -26,7 +26,11 @@ anexos: []
 ---
 # Instrução CVM 29
 
-INSTRUÇÃO CVM Nº 29, DE 13 DE JANEIRO DE 1984. Dispõe sobre o cancelamento de ofício do registro de companhia aberta. O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em reunião realizada em 05 de janeiro de 1984, tendo por fundamento o artigo 21, § 6º, inciso I, da LEI Nº 6.385, de 7 de dezembro de 1976, RESOLVEU:
+INSTRUÇÃO CVM Nº 29, DE 13 DE JANEIRO DE 1984.
+
+Dispõe sobre o cancelamento de ofício do registro de companhia aberta.
+
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em reunião realizada em 05 de janeiro de 1984, tendo por fundamento o artigo 21, § 6º, inciso I, da LEI Nº 6.385, de 7 de dezembro de 1976, RESOLVEU:
 
 **Art. 1º** Sem prejuízo do disposto na INSTRUÇÃO CVM Nº 03, de 17 de agosto de 1978, o cancelamento de registro de companhia aberta regular-se-á pela presente Instrução.
 
