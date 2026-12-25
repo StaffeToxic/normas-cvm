@@ -12,7 +12,7 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 
 from .catalog import UnsupportedCategoryError
 
-METADATA_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao"})
+METADATA_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares"})
 
 VERSION_ORIGINAL = "publicação original"
 VERSION_CONSOLIDATED = "consolidada"
@@ -53,7 +53,7 @@ _RELATION_STOP_RE = re.compile(
 _EPIGRAPH_TYPES = (
     ("parecer-de-orientacao", r"parecer\s+de\s+orientacao"),
     ("decisao-conjunta", r"decisao\s+conjunta"),
-    ("oficio-circular", r"oficio\s+circular"),
+    ("oficio-circular", r"oficio[\s-]+circular"),
     ("nota-explicativa", r"nota\s+explicativa"),
     ("resolucao", r"resolucao"),
     ("instrucao", r"instrucao"),
@@ -250,6 +250,29 @@ def _epigraph(epigraph: str) -> tuple[str, str | None]:
         number_match = _TYPE_NUMBER_RE.search(remainder)
         return name, number_match.group(1) if number_match is not None else None
     raise DocumentParseError(f"unrecognised document epigraph: {epigraph!r}")
+
+
+def letter_identity(epigraph: str) -> tuple[str | None, str | None, str | None]:
+    """Read the units, the number and the year of a circular letter; the number restarts every year in each unit.
+
+    Titles vary, as in "Ofício Circular CVM/SEP 06/26" and "Ofício-Circular nº 4/2026/CVM/SMI".
+    A title with anything else in it is not understood, and the letter stays without identity.
+    """
+    rest = re.sub(r"(?i)^of[íi]cio[\s-]*circular(?:[\s-]*conjunto)?", "", epigraph.strip())
+    number = re.search(r"(?<!\d)(\d{1,4})\s*/\s*(\d{4}|\d{2})(?!\d)", rest)
+    annual = re.search(r"(?i)\banual\s+(\d{4})\b", rest)
+    found = number or annual
+    if found is None or number and annual:
+        return None, None, None
+    rest = rest[:found.start()] + " " + rest[found.end():]
+    rest = re.sub(r"(?i)\bn\s*[.ºo°]+\s*(?=\s|$)|\bCVM\b", " ", rest)
+    units = [unit for unit in re.split(r"[\s/]+|-(?!\d)", rest) if unit]
+    if not units or any(re.fullmatch(r"[A-Z]{3,5}(?:-\d)?", unit) is None for unit in units):
+        return None, None, None
+    year = found[found.lastindex]
+    if len(year) == 2:
+        year = ("20" if int(year) < 70 else "19") + year
+    return "/".join(units), number[1] if number else None, year
 
 
 def _publication_date(publication: str | None) -> str | None:
@@ -451,6 +474,9 @@ def parse_document_page(html: str, url: str, category: str) -> dict[str, object]
     epigraph_text = _text(heading)
     doc_type, number = _epigraph(epigraph_text)
     title = _STATUS_SUFFIX_RE.sub("", epigraph_text).strip()
+    unit = None
+    if doc_type == "oficio-circular":
+        unit, number, letter_year = letter_identity(title)
     content = _find_first(article, "section", "contentArticle") or article
     content.attrs["_base"] = url
 
@@ -470,6 +496,9 @@ def parse_document_page(html: str, url: str, category: str) -> dict[str, object]
         if candidate is not None:
             date_text = candidate
             break
+
+    if unit is not None and date_text is not None and date_text[:4] != letter_year:
+        unit = number = None
 
     metadata = _parse_metadata(content, date_text)
     altered_by, revoked_by, explicit_evidence = _parse_relations(content)
@@ -493,7 +522,7 @@ def parse_document_page(html: str, url: str, category: str) -> dict[str, object]
             raise DocumentConflictError(
                 "conflicting explicit revocation evidence on official page", source_url=url,
                 claims=(revocation_evidence, negative_evidence),
-                identity={"type": doc_type, "number": number, "date": date_text},
+                identity={"type": doc_type, "number": number, "date": date_text, "unit": unit},
             )
         revoked = False
         revocation_evidence = negative_evidence
@@ -541,6 +570,7 @@ def parse_document_page(html: str, url: str, category: str) -> dict[str, object]
         "title": title,
         "type": doc_type,
         "number": number,
+        "unit": unit,
         "date": date_text,
         "revoked": revoked,
         "revocation_evidence": revocation_evidence,

@@ -11,6 +11,7 @@ from cvm_archive.gates.metadata import FIELDS, TYPES, slug, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, Conversion
 from cvm_archive.poppler import PopplerError
+from cvm_archive.sources.document import letter_identity
 
 
 OCR_NOTICE = "> Texto obtido por OCR a partir de PDF sem camada de texto; pode conter erros de reconhecimento."
@@ -49,7 +50,25 @@ def decode_html_bytes(data: bytes, content_type: str = "text/html") -> str:
     raise PublicationError("source-encoding")
 
 
+def _check_letter(source_text: str, metadata: dict) -> tuple[str, ...]:
+    """Compare the heading of a circular letter, and the date below it, with the metadata."""
+    lines = [line for line in source_text.splitlines() if line.strip()][:4]
+    months = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
+    date = re.search(r"\b(\d{1,2})[ºo°]?\s+de\s+(" + "|".join(months) + r")\s+de\s+(\d{4})\b", " ".join(lines), re.I)
+    heading = re.split(r"\s+(?:Rio de Janeiro|São Paulo|Brasília)\b", lines[0])[0] if lines else ""
+    unit, number, year = letter_identity(heading.rstrip(" ."))
+    errors = []
+    if (unit is None or sorted(unit.split("/")) != sorted(str(metadata["unidade"]).split("/")) or year != metadata["data"][:4]
+            or (number and str(int(number))) != (metadata["numero"] and str(int(metadata["numero"])))):
+        errors.append("artifact-identity")
+    if date and metadata["data"] != f"{date[3]}-{months.index(date[2].lower()) + 1:02d}-{int(date[1]):02d}":
+        errors.append("artifact-act-date")
+    return tuple(errors)
+
+
 def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
+    if metadata["tipo"] == "Ofício Circular":
+        return _check_letter(source_text, metadata)
     errors = []
     pattern = (r"^" + re.escape(metadata["tipo"]) +
                r"\s+(?:CVM\s+)?(?:N[º°o.]?\s*)?0*(\d+)\b")

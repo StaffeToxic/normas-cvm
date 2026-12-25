@@ -56,6 +56,11 @@ def _with_file(name: str, data: bytes, action):
             raise PopplerError(f"Poppler {name} failed: {exc}") from exc
 
 
+def _visible(output: bytes) -> str:
+    """Decode extracted text; some fonts name the hyphen they draw "soft hyphen", which is invisible elsewhere."""
+    return output.decode("utf-8", errors="replace").replace("\u00ad", "-")
+
+
 def page_texts(data: bytes, mode: str) -> list[str]:
     """Extract every page, including pages without text, as ``layout`` or ``raw``."""
     if mode not in ("layout", "raw"):
@@ -71,7 +76,7 @@ def _page_texts(data: bytes, mode: str) -> tuple[str, ...]:
         result = subprocess.run([executable, f"-{mode}", "-enc", "UTF-8", "-eol", "unix", str(source), "-"],
                                 capture_output=True, check=True, timeout=_TIMEOUT)
         # Each page ends with a form feed, so the last fragment is not a page.
-        return tuple(result.stdout.decode("utf-8", errors="replace").split("\f")[:-1])
+        return tuple(_visible(result.stdout).split("\f")[:-1])
 
     return _with_file("pdftotext", data, action)
 
@@ -104,7 +109,7 @@ def region_text(data: bytes, page: int, top: int, bottom: int) -> str:
                                  "-f", str(page), "-l", str(page), "-x", "0", "-y", str(top),
                                  "-W", "10000", "-H", str(bottom - top), str(source), "-"],
                                 capture_output=True, check=True, timeout=_TIMEOUT)
-        return result.stdout.decode("utf-8", errors="replace").replace("\f", "")
+        return _visible(result.stdout).replace("\f", "")
 
     return _with_file("pdftotext", data, action) if bottom > top else ""
 
@@ -118,21 +123,32 @@ def box_text(data: bytes, page: int, left: float, top: float, right: float, bott
         result = subprocess.run([executable, "-enc", "UTF-8", "-eol", "unix", "-r", "720", "-f", str(page), "-l", str(page),
                                  "-x", str(x), "-y", str(y), "-W", str(max(1, x2 - x)), "-H", str(max(1, y2 - y)), str(source), "-"],
                                 capture_output=True, check=True, timeout=_TIMEOUT)
-        return "".join(result.stdout.decode("utf-8", errors="replace").split())
+        return "".join(_visible(result.stdout).split())
 
     return _with_file("pdftotext", data, action)
 
 
 @functools.lru_cache(maxsize=2)
-def word_boxes(data: bytes) -> tuple[tuple[tuple[float, float, float, float, str], ...], ...]:
-    """Return ``(left, top, right, bottom, text)`` per word, page by page, in points."""
+def _boxes(data: bytes) -> str:
+    """Return the words of the file as Poppler reports them, with their positions."""
 
     def action(executable, source):
         result = subprocess.run([executable, "-bbox", "-enc", "UTF-8", str(source), "-"],
                                 capture_output=True, check=True, timeout=_TIMEOUT)
-        return result.stdout.decode("utf-8", errors="replace")
+        return _visible(result.stdout)
 
-    output = _with_file("pdftotext", data, action)
+    return _with_file("pdftotext", data, action)
+
+
+def page_heights(data: bytes) -> list[float]:
+    """Return the height of each page, in points."""
+    return [float(height) for height in re.findall(r'<page\b[^>]* height="([^"]+)"', _boxes(data))]
+
+
+@functools.lru_cache(maxsize=2)
+def word_boxes(data: bytes) -> tuple[tuple[tuple[float, float, float, float, str], ...], ...]:
+    """Return ``(left, top, right, bottom, text)`` per word, page by page, in points."""
+    output = _boxes(data)
     word = re.compile(r'<word xMin="([^"]+)" yMin="([^"]+)" xMax="([^"]+)" yMax="([^"]+)">(.*?)</word>', re.S)
     return tuple(tuple((*map(float, match.groups()[:4]), html.unescape(match[5])) for match in word.finditer(page))
                  for page in re.split(r"<page\b", output)[1:])

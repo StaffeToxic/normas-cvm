@@ -15,7 +15,7 @@ import os
 import unittest
 from unittest.mock import patch
 
-from cvm_archive.convert.pdf import _has_complex_table, _separate_entries, convert_pdf, find_pdftotext
+from cvm_archive.convert.pdf import _has_complex_table, _is_signature_seal, _separate_entries, convert_pdf, find_pdftotext
 from cvm_archive.convert.pdf_tables import UnreadableTable, find_tables, join_pages, render_table, table_cells
 from cvm_archive.gates.fidelity import _markdown_parts, _tokens, read_html_text
 from cvm_archive.normalize.text import (
@@ -344,6 +344,17 @@ class ColumnGapTests(unittest.TestCase):
         self.assertFalse(_has_complex_table([self.CLAUSE + "B3.3.6     Para a finalidade do item 3.3.2, os termos são diferentes se o valor"]))
         self.assertTrue(_has_complex_table([self.CLAUSE + "1     Superintendente     FCPE 101 4"]))
         self.assertTrue(_has_complex_table([self.CLAUSE + "Caixa     3.587     1.828"]))
+        long = "toda informação divulgada por qualquer meio,          na qual seja incluída referência à taxa"
+        self.assertFalse(_has_complex_table([self.CLAUSE + long]))
+        self.assertTrue(_has_complex_table([self.CLAUSE + long + "\n" + long.replace("toda", "outra")]))
+        self.assertTrue(_has_complex_table([self.CLAUSE + "Nome do participante     Taxa"]))
+
+    def test_signature_seal_is_recognized_by_the_text_beside_it(self):
+        text = [(60, 100, 90, 110, "Documento"), (92, 100, 120, 110, "assinado"), (122, 100, 180, 110, "eletronicamente"), (182, 100, 200, 110, "por")]
+        self.assertTrue(_is_signature_seal(text, 90, 150))
+        self.assertFalse(_is_signature_seal(text, 200, 250))
+        self.assertFalse(_is_signature_seal(text, 90, 400))
+        self.assertFalse(_is_signature_seal([(60, 100, 90, 110, "Gráfico")], 90, 150))
 
     def test_evenly_spread_line_is_justified_text(self):
         page = [self.CLAUSE + "um    dois    três    quatro    cinco    seis"]

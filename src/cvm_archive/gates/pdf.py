@@ -18,16 +18,18 @@ from cvm_archive.poppler import box_text, page_texts, region_text, rulings, word
 __all__ = ["check_pdf"]
 
 _LETTERHEAD = (
-    r"comiss[ãa]o de valores mobili[áa]rios",
+    r"comis ?s ?[ãa]o de valores mobili[áa]rios",
     r"rua sete de setembro, 111\b.*",
     r"rua cincinato braga, 340\b.*",
-    r"rua teixeira da silva, 217\b.*",
+    r"rua teixeira da silva, (?:nº )?217\b.*",
     r"scn q\. ?02\b.*",
-    r"2030/2031",
+    r"(?:3327-)?2030/2031",
+    r"3554-8686",
+    r"2000",
     r"tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br",
     r"(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?",
 )
-_ACT_TITLE = re.compile(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM\b", re.I)
+_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
 _EDGE = 3
 #: Superscripts extracted as a line of their own lost their place in the text.
@@ -55,6 +57,12 @@ def _justified(kind: str, text: str, page: int, total: int, title: str, leading:
         dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", title, re.I)
         same = _title_parts(dated[0] if dated else title)
         return leading and page > 1 and bool(_ACT_TITLE.match(title)) and _title_parts(text) in (same, [*same, str(page)])
+    if kind == "system-footer":
+        stamp = re.fullmatch(r"\D+\d+ \(\d+\) SEI [\d./-]+ / pg\. (\d+)|(?:https://)?sei\.cvm\.gov\.br/controlador\.php\S+ (\d+/\d+)"
+                             r"|https://sei\.cvm\.gov\.br/sei/controlador\.php\S+ (\d+/\d+)", text)
+        return not leading and stamp is not None and (stamp[1] or stamp[2] or stamp[3]) in (str(page), f"{page}/{total}")
+    if kind == "system-header":
+        return leading and bool(re.fullmatch(r"\d\d/\d\d/\d{4}( \d\d:\d\d)? SEI/CVM - \d+ - Ofício[^\d]*", text))
     if kind == "page-number":
         if leading:
             return page > 1 and text == str(page)
@@ -74,7 +82,7 @@ def _apply_edits(pages: list[list[str]], conversion: Conversion) -> list[list[st
     title = ""
     for number, lines in enumerate(remaining, 1):
         for edit in by_page[number]:
-            leading = edit.kind != "page-number" or edit.text == (lines[0] if lines else None)
+            leading = edit.kind not in ("page-number", "system-footer") or edit.text == (lines[0] if lines else None)
             position = 0 if leading else -1
             if (not lines or lines[position] != edit.text
                     or not _justified(edit.kind, edit.text, number, len(pages), title, leading)):
@@ -129,7 +137,7 @@ def _repeated_edges(pages: list[list[str]]) -> bool:
     for lines in pages:
         edges = {re.sub(r"\d+", "#", line) for line in (*lines[:_EDGE], *lines[-_EDGE:])}
         # An act with several signatures repeats these words above each name.
-        counts.update(edge for edge in edges if re.search(r"\w", edge) and edge not in ("Original assinado por", "Presidente"))
+        counts.update(edge for edge in edges if re.search(r"\w", edge) and edge not in ("Original assinado por", "Assinado digitalmente por", "Presidente"))
     return any(count > 1 and count > len(pages) / 2 for count in counts.values())
 
 

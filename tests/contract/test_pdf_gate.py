@@ -216,6 +216,22 @@ class OldActGateTests(unittest.TestCase):
                 self.assertIs(gate._justified("running-title", text, 2, 3, title, True), expected)
 
 
+class SystemStampTests(unittest.TestCase):
+    """Only the stamps of the document system, with the right page, may be taken off a letter."""
+
+    def test_stamps(self):
+        footer = "Ofício-Circular 2 (1684101) SEI 19957.009383/2021-43 / pg. 2"
+        address = "https://sei.cvm.gov.br/sei/controlador.php?acao=documento_imprimir_web&id=1… 2/3"
+        header = "04/08/2020 SEI/CVM - 1068365 - Ofício-Circular"
+        for kind, text, page, leading, expected in (
+                ("system-footer", footer, 2, False, True), ("system-footer", footer, 3, False, False),
+                ("system-footer", footer, 2, True, False), ("system-footer", address, 2, False, True),
+                ("system-footer", address, 1, False, False), ("system-footer", "Fica revogado 2", 2, False, False),
+                ("system-header", header, 2, True, True), ("system-header", header + " revoga 5", 2, True, False)):
+            with self.subTest(text=text, page=page, leading=leading):
+                self.assertIs(gate._justified(kind, text, page, 3, "", leading), expected)
+
+
 class StrikeGateTests(unittest.TestCase):
     """Revoked wording must never look like wording in force, nor the reverse."""
 
