@@ -54,10 +54,10 @@ from cvm_archive.poppler import (
 __all__ = ["convert_pdf", "extract_pdf_pages_raw", "find_pdftotext"]
 
 #: Letterhead images end above this fraction of the page height.
-_LETTERHEAD_BOTTOM = 0.16
+_LETTERHEAD_BOTTOM = 0.17
 
 _MARKER_GAP_RE = re.compile(
-    r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
+    r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|Objeto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
     r"|(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]{1,2})(?:\.\d+)*[.)]"
     # An item number without punctuation counts only before a long sentence.
     r"|(?:[A-Z]{2}\s)?[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}(?=\s+[“\"]?[A-ZÀ-Ú].{45}))\s+"
@@ -158,7 +158,8 @@ def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
         # A table has more than one line. A single gap between long halves of a lone line is spacing.
         if len(suspects) == 1 and len(lines) == 1:
             halves = re.split(r"\s{3,}", lines[0].strip())
-            if len(halves) == 2 and all(len(re.findall(r"[^\W\d]{2,}", half)) >= 4 for half in halves):
+            counts = [len(re.findall(r"[^\W\d]{2,}", half)) for half in halves]
+            if len(halves) == 2 and (min(counts) >= 4 or counts[0] >= 4 and re.search(r"[.;]$", halves[0]) and re.match(r"[A-ZÀ-Ú]", halves[1])):
                 continue
         if suspects and not (number < len(words) and suspects <= _justified_lines(words[number])):
             return True

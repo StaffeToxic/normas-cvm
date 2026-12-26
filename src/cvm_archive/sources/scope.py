@@ -1,4 +1,4 @@
-"""Which ordinances belong to the archive.
+"""Which acts of the catalogs are collected.
 
 The CVM lists its ordinances together. Only those that create a rule for the
 market or enact its rulemaking belong here (decision D-U9); staff, budget and
@@ -28,6 +28,8 @@ ADMINISTRATIVE = frozenset("""
 
 def scope_reason(entry: CatalogEntry) -> tuple[str, str] | None:
     """Return the state and the reason of an act that is not collected, or ``None``."""
+    if entry.url.startswith("https://www.gov.br/"):
+        return "pendente", "fonte-gov-br-revisao-manual"
     if entry.category != "portarias":
         return None
     found = re.search(r"\b0*(\d+)\s*/\s*(\d{4})\b", entry.title)

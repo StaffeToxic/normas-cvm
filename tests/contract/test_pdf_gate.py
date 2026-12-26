@@ -289,6 +289,19 @@ class SignerGateTests(unittest.TestCase):
         self.assertEqual(gate._signer_columns(["Ana Bia", "Presidente Diretora"], signed, []), ["Ana Presidente", "Bia Diretora"])
 
 
+class DraftTitleTests(unittest.TestCase):
+    """The title of a draft may leave the pages after the one that keeps it, and only inside a call for comments."""
+
+    def test_only_a_repeated_blank_title_of_a_call(self):
+        text, call = "RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE 2025", "EDITAL DE CONSULTA PÚBLICA SDM Nº 04/24"
+        self.assertTrue(gate._justified("draft-title", text, 3, 9, call, True, {text}))
+        numbered = "RESOLUÇÃO CVM Nº 45, DE 31 DE AGOSTO DE 2021"
+        for line, title, leading, kept in ((text, call, True, set()), (text, call, False, {text}), (text, "RESOLUÇÃO CVM Nº 45", True, {text}),
+                                           (numbered, call, True, {numbered})):
+            with self.subTest(line=line, title=title, leading=leading):
+                self.assertFalse(gate._justified("draft-title", line, 3, 9, title, leading, kept))
+
+
 class SystemStampTests(unittest.TestCase):
     """Only the stamps of the document system, with the right page, may be taken off a letter."""
 

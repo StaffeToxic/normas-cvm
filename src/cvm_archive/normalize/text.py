@@ -297,7 +297,7 @@ _PDF_BLOCK_START_RE = re.compile(
 #: A line ending like this closes a device, so the next marker opens another.
 _SENTENCE_END_RE = re.compile(r"(?:[.:;!?”\"’)…]|[;,]\s*(?:e|ou|e/ou))$")
 
-_SIGNATURE_RE = re.compile(r"Assinado (?:eletronicamente|digitalmente) por")
+_SIGNATURE_RE = re.compile(r"Assinado (?:eletronicamente|digitalmente) por|\(Assinado (?:eletronicamente|digitalmente) por\)")
 
 #: Institutional letterhead used in CVM files; matched only at the top of a page.
 _LETTERHEAD_RE = re.compile(
@@ -318,7 +318,7 @@ _TOPIC_HEADING_RE = re.compile(r"^\d+\.\s+[A-ZÀ-Ú]")
 _ACT_TITLE_RE = re.compile(
     r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR"
     r"|NOTA\s+EXPLICATIVA(?:\s+(?:[ÀA]|DA)\s+(?:RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O))?\s+CVM"
-    r"|(?:DECIS[ÃA]O|RESOLU[ÇC][ÃA]O|COMUNICADO)[\s-]+CONJUNT[AO]|PORTARIA[\s/]CVM/[A-Z]+)\b",
+    r"|(?:DECIS[ÃA]O|RESOLU[ÇC][ÃA]O|COMUNICADO)[\s-]+CONJUNT[AO]|PORTARIA[\s/]CVM/[A-Z]+|EDITAL\s+DE\s+(?:CONSULTA|AUDI[ÊE]NCIA)\s+P[ÚU]BLICA)\b",
     re.IGNORECASE,
 )
 
@@ -327,7 +327,8 @@ _ACT_TITLE_RE = re.compile(
 _OPENING_TITLE_RE = re.compile(
     r"^(?:(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO|NOTA EXPLICATIVA(?: (?:À|A|DA) (?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO))?) CVM"
     r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO](?: [A-Z]+/[A-Z]+)?) N[ºO°o.]*\s*|PORTARIA CVM/[A-Z]+/Nº )"
-    r"\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$|^NOTA EXPLICATIVA CVM Nº \d+(?:/\d{2})?\.?$")
+    r"\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$|^NOTA EXPLICATIVA CVM Nº \d+(?:/\d{2})?\.?$"
+    r"|^EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA [A-Z/]+ N[ºO°o.]*\s*\d+/\d{2,4}$")
 #: Older consolidated acts open with a banner before the title.
 _BANNER_RE = re.compile(r"^TEXTO INTEGRAL D[AO] ")
 
@@ -423,13 +424,17 @@ _SEI_FOOTER = (r"[^\W\d][\w -]* \d+ \(\d+\) SEI \d{{5}}\.\d{{6}}/\d{{4}}-\d{{2}}
 _SEI_HEADER = r"\d{2}/\d{2}/\d{4}(?: \d{2}:\d{2})? SEI/CVM - \d+ - Of[ií]cio[\w -]*"
 
 
+#: The draft inside a call for comments repeats its own title, with the number still blank, on each page.
+_DRAFT_TITLE_RE = re.compile(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO) CVM Nº \[[^\]\d]*\], DE \[[^\]\d]*\] DE \[[^\]\d]*\] DE \d{4}")
+
+
 def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]:
     """Remove letterheads, running titles and page numbers, reporting each line.
 
     The act title is kept on the first page. Anything not recognized stays in
     the text, where the publication gate can refuse it.
     """
-    title = None
+    title = draft = None
     cleaned: list[str] = []
     edits: list[Edit] = []
     for number, page in enumerate(pages, 1):
@@ -446,10 +451,14 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
                 kind = "system-header"
             elif number > 1 and title is not None and _title_key(collapsed) in (title, title + str(number)):
                 kind = "running-title"
+            elif draft is not None and collapsed == draft:
+                kind = "draft-title"
             elif number > 1 and collapsed == str(number):
                 kind = "page-number"
             else:
                 opening = [collapse_whitespace(text) for text in lines[index:] if text.strip()][:8] if number == 1 else []
+                if number > 1 and draft is None and _DRAFT_TITLE_RE.fullmatch(collapsed):
+                    draft = collapsed
                 if opening and _BANNER_RE.match(collapsed):
                     # Some have only the banner, which contains the title.
                     collapsed = next((text for text in opening if _ACT_TITLE_RE.match(text)), _BANNER_RE.sub("", collapsed))
@@ -488,7 +497,7 @@ def _title_key(text: str) -> str:
 def _starts_block(line: str, current: list[str]) -> bool:
     """Tell a new device from a reference that merely begins a physical line."""
     previous = current[-1]
-    if any(_SIGNATURE_RE.fullmatch(text) for text in (previous, line)):
+    if any(_SIGNATURE_RE.fullmatch(text) or _DRAFT_TITLE_RE.fullmatch(text) for text in (previous, line)):
         return True
     if previous.isupper() and re.match(r"(?:Presidente|Diretora?|Superintendente)\b", line) and len(line) < 60:
         return True
@@ -599,4 +608,6 @@ def format_pdf_blocks(paragraphs: list[str]) -> str:
 
 def _escape_inline(text: str) -> str:
     """Keep characters that Markdown would consume, such as masked digits."""
-    return re.sub(r"([\\`*_~])", r"\\\1", text)
+    text = re.sub(r"([\\`*_~])", r"\\\1", text)
+    # "<Documentos Enviados>" would be read as an HTML tag and disappear.
+    return re.sub(r"<(?=[A-Za-zÀ-ú/!?])", "&lt;", text)
