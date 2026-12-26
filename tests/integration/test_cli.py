@@ -14,7 +14,7 @@ from unittest.mock import patch
 
 from cvm_archive.cli import _is_supporting, main, verify_tree
 from cvm_archive.convert.pdf import convert_pdf
-from cvm_archive.fetch.client import BlockedError, FetchError
+from cvm_archive.fetch.client import BlockedError, FetchError, UnreachableError
 from cvm_archive.models import Artifact, CatalogEntry
 from cvm_archive.publish.coverage import coverage_files
 from cvm_archive.sources.catalog import catalog_url
@@ -430,6 +430,16 @@ class CliTests(unittest.TestCase):
             self.assertEqual(published, {"cvm-resolucao-1-2026", "cvm-resolucao-51-2026"})
             self.assertEqual(report["categorias"][0]["catalogo_total"], 60)
             self.assertNotIn(entries[1].url, client.calls)
+
+    def test_source_without_any_answer_has_its_own_exit_code(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client, entries = synthetic(root)
+            for error, expected in ((UnreachableError("transport-error"), 4), (FetchError("transport-error"), 2)):
+                with self.subTest(expected=expected):
+                    client.replies[entries[0].url] = error
+                    self.assertEqual(command(["collect", "--category", "resolucoes", "--output", str(root)], client)[0], expected)
+            self.assertFalse((root / "cobertura").exists())
 
     def test_pending_pass_requests_neither_published_nor_new_acts(self):
         with TemporaryDirectory() as temporary:
