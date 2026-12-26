@@ -14,7 +14,9 @@ CATALOG_BASE = "https://conteudo.cvm.gov.br"
 CATALOG_PATH = "/legislacao/index.html"
 PAGE_SIZE = 50
 SUPPORTED_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao",
-                                  "oficios-circulares"})
+                                  "oficios-circulares", "notas-explicativas", "decisoes-conjuntas", "portarias"})
+#: Folders that the source names in another way.
+_FOLDERS = {"decisoes-conjuntas": "decisoesconjuntas"}
 MAX_PAGES = 1000
 
 _ARTICLE_RE = re.compile(r"<article\b[^>]*>(.*?)</article>", re.IGNORECASE | re.DOTALL)
@@ -101,7 +103,7 @@ def catalog_url(category: str, page: int) -> str:
         raise ValueError("catalogue page must be a positive integer")
     return (
         f"{CATALOG_BASE}{CATALOG_PATH}?buscado=true&contCategoriasCheck=1"
-        f"&vimDaCategoria=/legislacao/{category}/&itensPagina={PAGE_SIZE}&searchPage={page}"
+        f"&vimDaCategoria=/legislacao/{_FOLDERS.get(category, category)}/&itensPagina={PAGE_SIZE}&searchPage={page}"
     )
 
 

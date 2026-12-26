@@ -5,9 +5,9 @@
 
 **As normas da Comissão de Valores Mobiliários (CVM) em Markdown versionado.**
 
-Resoluções, instruções, deliberações, pareceres de orientação e ofícios circulares da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
+Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos e portarias normativas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 399 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
+> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 411 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
 
 ---
 
@@ -35,8 +35,11 @@ Contagens do catálogo oficial da CVM consultado em 21/10/2026 comparadas ao ace
 | **Instruções** | 627 | 0 | 0 | 0 | Coletor pronto; carga pendente |
 | **Deliberações** | 907 | 0 | 0 | 0 | Coletor pronto; carga pendente |
 | **Pareceres de Orientação** | 41 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Ofícios Circulares** | 600 | 0 | 0 | 0 | Planejado (próxima fase) |
-| **Total** | **2.424** | **249** | **1** | **248** | **Fase 1 (Resoluções MVP) em andamento** |
+| **Ofícios Circulares** | 600 | 0 | 0 | 0 | Coletor pronto; carga pendente |
+| **Notas Explicativas** | 77 | 0 | 0 | 0 | Coletor pronto; carga pendente |
+| **Atos Conjuntos** | 34 | 0 | 0 | 0 | Coletor pronto; carga pendente |
+| **Portarias** | 65 | 0 | 0 | 0 | Coletor pronto; só as normativas entram |
+| **Total** | **2.600** | **249** | **1** | **248** | **Fase 1 (Resoluções MVP) em andamento** |
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes.
 
@@ -52,7 +55,10 @@ reguladores/cvm/
 ├── instrucoes/<ano>/
 ├── deliberacoes/<ano>/
 ├── pareceres-orientacao/<ano>/
-└── oficios-circulares/<ano>/
+├── oficios-circulares/<ano>/
+├── notas-explicativas/<ano>/
+├── decisoes-conjuntas/<ano>/
+└── portarias/<ano>/
 ```
 
 Cada documento é um `.md` com cabeçalho YAML, título e corpo:
