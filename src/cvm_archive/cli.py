@@ -15,19 +15,22 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
+from cvm_archive.convert.faq import convert_faq
 from cvm_archive.convert.html import convert_html
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, DisallowedError, FetchError, PoliteClient
-from cvm_archive.gates.fidelity import check_fidelity, check_html_structure, read_html_text
+from cvm_archive.gates.fidelity import check_fidelity, read_html_text
 from cvm_archive.gates.metadata import TYPES, confirmed_id, valid_date, valid_url, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, CatalogEntry, Conversion
 from cvm_archive.poppler import PopplerError, find_tool
 from cvm_archive.publish.coverage import aggregate_aliases, build_coverage, coverage_files, coverage_paths, pending_entry, validate_coverage
-from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, render_document
+from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_html_source, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, render_document
 from cvm_archive.publish.transaction import promote, safe_target
 from cvm_archive.sources import DocumentConflictError, DocumentParseError, enumerate_catalog, parse_document_page
 from cvm_archive.sources.catalog import SUPPORTED_CATEGORIES
+from cvm_archive.sources.consultations import parse_consultation_page
+from cvm_archive.sources.orientations import ORIENTATIONS, orientation_page
 from cvm_archive.sources.scope import scope_reason
 from cvm_archive.sources.feeds import FEED_URLS, incremental_urls, match_catalog, parse_feed
 
@@ -76,7 +79,10 @@ def _catalog_entries(catalog: dict, category: str) -> list[CatalogEntry]:
                 row["number"] is not None and not isinstance(row["number"], str) or
                 row["date"] is not None and not valid_date(row["date"])):
             raise ValueError("invalid catalog candidate")
-        if urlsplit(row["url"]).hostname != "conteudo.cvm.gov.br" or not urlsplit(row["url"]).path.startswith("/legislacao/"):
+        if category in ORIENTATIONS:
+            if row["url"] not in {url for url, _, _ in ORIENTATIONS[category]}:
+                raise ValueError("catalog candidate is outside the reviewed list")
+        elif urlsplit(row["url"]).hostname != "conteudo.cvm.gov.br" or not urlsplit(row["url"]).path.startswith(("/legislacao/", "/audiencias_publicas/")):
             raise ValueError("catalog candidate is outside the official source")
         entries.append(CatalogEntry(**row))
     urls = [entry.url for entry in entries]
@@ -91,7 +97,7 @@ def _enumerated_catalog(client, category: str, stamp: str, first_page_urls: list
     if first_page_urls is not None:
         first_page_urls.extend(entry.url for entry in first)
     catalog = {"schema_versao": "1.0", "gerado_em": stamp, "metodo": "enumeracao",
-               "contador_divulgado": len(entries), "total": len(entries), "registros": [asdict(entry) for entry in entries]}
+               "contador_divulgado": None if category in ORIENTATIONS else len(entries), "total": len(entries), "registros": [asdict(entry) for entry in entries]}
     _catalog_entries(catalog, category)
     return catalog
 
@@ -165,7 +171,7 @@ def verify_tree(root: Path, category: str = "resolucoes", *, cache_dir: Path | N
                 errors.extend(f"{name}: {error}" for error in validate_metadata(fields, require_evidence=False))
                 if fields["id"] != record["id"] or name != document_path(fields):
                     errors.append(f"{name}: coverage identity or document path mismatch")
-                if fields["fonte_cvm"] not in (record["fonte_cvm"], *record["urls_alternativas"]):
+                if (fields["fonte_cvm"] or fields["fonte"]) not in (record["fonte_cvm"], *record["urls_alternativas"]):
                     errors.append(f"{name}: source page mismatch")
                 if record["sha256_fontes"].get(fields["fonte"]) != fields["sha256_fonte"]:
                     errors.append(f"{name}: source digest missing from coverage index")
@@ -177,9 +183,9 @@ def verify_tree(root: Path, category: str = "resolucoes", *, cache_dir: Path | N
                     unverified.append(f"source bytes: {fields['fonte']}")
                 elif fields["formato_fonte"] == "html":
                     source = decode_html_bytes(raw)
-                    errors.extend(f"{name}: {error}" for error in check_html_structure(source, body, fields["fonte"]))
-                    errors.extend(f"{name}: {error}" for error in check_identity(read_html_text(source), fields))
-                    errors.extend(f"{name}: {error}" for error in check_embedded_annexes(read_html_text(source), fields))
+                    errors.extend(f"{name}: {error}" for error in check_html_source(source, body, fields))
+                    if fields["tipo"] != "Perguntas e Respostas":
+                        errors.extend(f"{name}: {error}" for error in check_identity(read_html_text(source), fields))
                 elif fields["formato_fonte"] == "pdf":
                     if not _poppler_ready():
                         unverified.append(f"PDF text (Poppler not found): {fields['fonte']}")
@@ -220,6 +226,15 @@ def verify_tree(root: Path, category: str = "resolucoes", *, cache_dir: Path | N
     return {"categorias": report["categorias"], "violacoes": sorted(set(errors)), "UNVERIFIED": sorted(set(unverified))}
 
 
+def _read_page(artifact: Artifact, entry: CatalogEntry) -> dict:
+    category = entry.category
+    if category in ORIENTATIONS:
+        return orientation_page(entry, artifact.url)
+    if category == "audiencias-publicas":
+        return parse_consultation_page(decode_html(artifact), artifact.url)
+    return parse_document_page(decode_html(artifact), artifact.url, category)
+
+
 def _relation(row: dict) -> dict:
     return {"id": None, "titulo": row["title"], "url": row["url"], "contexto": row["context"]}
 
@@ -252,6 +267,8 @@ def _metadata(page: dict, artifact: Artifact, source_page: str, version: str, so
         fields["orgao"] = f"{_PARTNERS.get(page['unit'], page['unit'])} / {fields['orgao']}"
     if fields["classe"] == "orientação":
         fields["natureza"] = None
+    if fields["classe"] == "minuta":
+        fields.update(fase=page["phase"], resultou_em=[_relation(row) for row in page["resulted_in"]], manifestacoes_url=page["submissions_url"])
     return fields
 
 
@@ -305,11 +322,12 @@ def _linked_annexes(html: str, base: str) -> list[str]:
     return parser.result
 
 
-def _same_publication(old: bytes, new: bytes) -> bool:
+def _same_publication(old: bytes, new: bytes, *, page_changes: bool = False) -> bool:
     previous, previous_body = parse_document(old)
     current, current_body = parse_document(new)
-    previous.pop("baixado_em")
-    current.pop("baixado_em")
+    for name in ("baixado_em", *(("sha256_fonte",) if page_changes else ())):
+        previous.pop(name)
+        current.pop(name)
     return previous == current and previous_body == current_body
 
 
@@ -343,7 +361,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     if page_artifact.url != entry.url:
         record["urls_alternativas"] = [page_artifact.url]
     try:
-        page = parse_document_page(decode_html(page_artifact), page_artifact.url, entry.category)
+        page = _read_page(page_artifact, entry)
     except DocumentConflictError as exc:
         identity = exc.identity
         try:
@@ -414,11 +432,15 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
             except PublicationError as exc:
                 pending.append((version, str(exc)))
                 continue
-            if _linked_annexes(source, artifact.url):
+            if entry.category == "perguntas-e-respostas":
+                conversion = convert_faq(source, artifact.url)
+                source_text = conversion.source_text
+            elif _linked_annexes(source, artifact.url):
                 pending.append((version, "anexo-revisao-manual"))
                 continue
-            conversion = convert_html(source, artifact.url)
-            source_text = read_html_text(source)
+            else:
+                conversion = convert_html(source, artifact.url)
+                source_text = read_html_text(source)
         else:
             conversion = convert_pdf(artifact.bytes, artifact.url)
             source_text = conversion.source_text
@@ -427,9 +449,20 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
             continue
         fields = _metadata(page, artifact, page_artifact.url, version, source_format)
         fields["anexos"] = embedded_annexes(source_text, artifact.url, artifact.sha256, source_format)
+        annexes = []
+        try:
+            # The report and the annexes of a consultation are cited with their hash, not copied.
+            for item in page.get("annexes", ()):
+                annexes.append(fetch(item["url"]))
+                fields["anexos"].append({"rotulo": item["label"], "url": annexes[-1].url, "sha256": annexes[-1].sha256, "formato": item["format"]})
+        except (DisallowedError, FetchError) as exc:
+            if not isinstance(exc, DisallowedError) and exc.status not in (404, 410):
+                raise
+            pending.append((version, "anexo-indisponivel"))
+            continue
         try:
             data = render_document(fields, artifact, conversion, discovered_annex_urls=tuple(annex["url"] for annex in fields["anexos"]),
-                                   revocation_evidence=page["revocation_evidence"])
+                                   revocation_evidence=page["revocation_evidence"], annex_artifacts=tuple(annexes))
         except PublicationError as exc:
             pending.append((version, "portao-fidelidade: " + str(exc)))
             continue
@@ -437,6 +470,10 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         previous = safe_target(root, name)
         if previous.is_file() and _same_publication(previous.read_bytes(), data):
             data = previous.read_bytes()
+        elif previous.is_file() and entry.category == "perguntas-e-respostas" and _same_publication(previous.read_bytes(), data, page_changes=True):
+            # The search form prints the time it took, so the bytes differ on every visit to the same questions.
+            data = previous.read_bytes()
+            record["sha256_fontes"][artifact.url] = parse_document(data)[0]["sha256_fonte"]
         files[name] = data
     record["arquivos"] = sorted(files)
     if pending:
@@ -466,7 +503,7 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
                 return convert_pdf(fetched[url].bytes, url).pending_reason not in waiting
     if "integra-ambigua" in str(old["motivo"]) and old["fonte_cvm"] in fetched:
         page = fetched[old["fonte_cvm"]]
-        return not _is_ambiguous(parse_document_page(decode_html(page), page.url, category))
+        return not _is_ambiguous(_read_page(page, CatalogEntry(old["fonte_cvm"], "", category, None, None)))
     if "portao-fidelidade" in str(old["motivo"]):
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):
@@ -539,8 +576,13 @@ def _collect(args, client, stamp: str) -> dict:
             break
         old = old_records.get(entry.url)
         fetched = {}
+        scope = scope_reason(entry)
+        if old and scope is not None and (old["estado"], old["motivo"]) == scope:
+            # What is out of scope is never requested, on the first visit or later.
+            handled_urls.add(entry.url)
+            continue
         unchanged = bool(old and old["sha256_fontes"])
-        if old:
+        if old and scope is None:
             try:
                 page = client.fetch(entry.url)
                 fetched[entry.url] = fetched[page.url] = page

@@ -7,6 +7,7 @@ import re
 from pathlib import PurePosixPath
 
 from cvm_archive.gates.fidelity import check_fidelity, check_html_structure, read_html_text
+from cvm_archive.gates.faq import check_faq, faq_subject
 from cvm_archive.gates.metadata import FIELDS, TYPES, slug, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, Conversion
@@ -54,7 +55,7 @@ _MONTHS = "janeiro fevereiro março abril maio junho julho agosto setembro outub
 
 
 def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
-    """Compare the title that opens a note, a joint act or an ordinance with the metadata."""
+    """Compare the title that opens a note, a joint act, an ordinance or a call with the metadata."""
     line = next((line.strip() for line in source_text.splitlines() if line.strip()), "")
     kind, number, unit = metadata["tipo"], str(metadata["numero"]), str(metadata["unidade"])
     if kind == "Nota Explicativa":
@@ -62,6 +63,10 @@ def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
         words = r"NOTA EXPLICATIVA " + (rf"(?:À|A|DA) {act} " if act else "") + r"CVM N[º°o.]*"
     elif kind == "Portaria":
         words = rf"PORTARIA[ /]CVM/{re.escape(unit)}/N[º°o.]*"
+    elif metadata.get("classe") == "minuta":
+        year = metadata["id"][-4:]
+        found = re.match(rf"EDITAL DE {kind} {re.escape(unit)} N[º°o.]*\s*0*(\d+)\s*/\s*(\d{{4}}|\d{{2}})\b", line, re.I)
+        return () if found and found[1] == number and found[2] in (year, year[2:]) else ("artifact-identity",)
     else:
         # Each body signs in its own order, and some titles name neither.
         words = (re.escape(str(metadata["titulo"]).split()[0]) + r"[ -]CONJUNT[AO] "
@@ -91,9 +96,12 @@ def _check_letter(source_text: str, metadata: dict) -> tuple[str, ...]:
 
 
 def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
+    if metadata["tipo"] in ("Perguntas e Respostas", "Manual", "Guia"):
+        opening = " ".join([line for line in source_text.splitlines() if line.strip()][:8])
+        return () if slug(opening).startswith(slug(metadata["titulo"])) else ("artifact-identity",)
     if metadata["tipo"] == "Ofício Circular":
         return _check_letter(source_text, metadata)
-    if metadata["tipo"] in ("Nota Explicativa", "Decisão Conjunta", "Portaria"):
+    if metadata.get("classe") == "minuta" or metadata["tipo"] in ("Nota Explicativa", "Decisão Conjunta", "Portaria"):
         return _check_opening(source_text, metadata)
     errors = []
     pattern = (r"^" + re.escape(metadata["tipo"]) +
@@ -129,13 +137,23 @@ def check_embedded_annexes(source_text: str, metadata: dict) -> tuple[str, ...]:
     return () if declared == expected else ("embedded-annex-provenance",)
 
 
+def check_html_source(source: str, body: str, metadata: dict) -> tuple[str, ...]:
+    """Compare a body with the HTML it came from; questions and answers have a page of another kind."""
+    if metadata["tipo"] == "Perguntas e Respostas":
+        named = faq_subject(source) == metadata["titulo"]
+        return (*check_faq(source, body, metadata["fonte"]), *(() if named else ("artifact-identity",)))
+    return (*check_html_structure(source, body, metadata["fonte"]), *check_embedded_annexes(read_html_text(source), metadata))
+
+
 def document_path(metadata: dict) -> str:
     """Use the official title slug only when that title includes its date."""
-    year = metadata["data"][:4] if metadata["data"] else "sem-data"
+    year = metadata["data"][:4] if metadata["data"] else metadata["id"][-4:] if metadata["classe"] == "minuta" else "sem-data"
     title_has_date = re.search(r"\b\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\b", metadata["titulo"], re.I)
     stem = slug(metadata["titulo"]) if title_has_date else metadata["id"]
     if metadata["versao_texto"] == "consolidada":
         stem += ".consolidada"
+    if metadata["tipo"] in ("Perguntas e Respostas", "Manual", "Guia"):
+        return str(PurePosixPath("reguladores", "cvm", TYPES[metadata["tipo"]][2], metadata["id"] + ".md"))
     return str(PurePosixPath("reguladores", "cvm", TYPES[metadata["tipo"]][2], year, stem + ".md"))
 
 
@@ -156,15 +174,15 @@ def render_document(metadata: dict, artifact: Artifact, conversion: Conversion, 
         exact_source = decode_html(artifact)
         if source_html is not None and exact_source != source_html:
             errors.append("source-text-does-not-match-artifact")
-        errors.extend(check_html_structure(exact_source, body, artifact.url))
-        errors.extend(check_embedded_annexes(read_html_text(exact_source), metadata))
+        errors.extend(check_html_source(exact_source, body, metadata))
     elif metadata.get("formato_fonte") == "pdf":
         try:
             errors.extend(check_pdf(artifact.bytes, conversion))
         except PopplerError:
             errors.append("pdf-conversor-falha")
         errors.extend(check_embedded_annexes(conversion.source_text, metadata))
-    errors.extend(check_identity(conversion.source_text, metadata))
+    if metadata["tipo"] != "Perguntas e Respostas" or metadata["formato_fonte"] != "html":
+        errors.extend(check_identity(conversion.source_text, metadata))
     if discovered_annex_urls is None:
         errors.append("annex-discovery-unverified")
     elif isinstance(metadata.get("anexos"), list):

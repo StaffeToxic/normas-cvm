@@ -76,7 +76,7 @@ Para anexo em arquivo separado, o hash exige os bytes próprios daquele artefato
 | orientação | `Manual` ou `Guia` / `manual`, `guia` | `reguladores/cvm/manuais/` |
 | minuta | `Audiência Pública` ou `Consulta Pública` / `audiencia-publica`, `consulta-publica` | `reguladores/cvm/audiencias-publicas/<ano>/` |
 
-`<ano>` é o ano de `data`; sem data, a pasta `sem-data/`.
+`<ano>` é o ano de `data`; em `minuta`, o do número oficial; sem data, a pasta `sem-data/`.
 
 ## Identidade e nome de arquivo
 
@@ -87,6 +87,14 @@ Para anexo em arquivo separado, o hash exige os bytes próprios daquele artefato
   código, como no catálogo da CVM; o `titulo` guarda o nome oficial.
 - Nota explicativa posterior a 1984 não tem número: a identidade é a do ato explicado
   (`cvm-nota-explicativa-instrucao-204-1993`).
+- Consulta ou audiência pública não tem data de ato: a página só informa o prazo para manifestação.
+  `data` fica `null`, e o ano da identidade e da pasta vem do número oficial no título
+  (`cvm-consulta-publica-sdm-4-2024`). O corpo é o edital, que contém a minuta. O relatório de análise
+  e os demais arquivos entram em `anexos`, só com endereço e hash.
+- Perguntas e respostas, manuais e guias não têm número nem data: a identidade é o título impresso no
+  próprio documento (`cvm-manual-de-envio-de-informacoes-periodicas-e-eventuais`), com `numero` e `data`
+  nulos e sem pasta de ano. Nova versão no mesmo endereço mantém o `id`; o histórico fica no Git.
+  Arquivo sem título próprio não recebe identidade e fica pendente.
 - Arquivo: slug do título no padrão de acervos existentes, sem sufixo de identificador do DOU:
   `resolucao-cvm-n-175-de-23-de-dezembro-de-2022.md`; o consolidado acrescenta `.consolidada`
   antes de `.md`. Sem data no título, usa-se `<id>.md`. O `id` fica no cabeçalho.

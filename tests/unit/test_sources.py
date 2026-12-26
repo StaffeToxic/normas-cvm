@@ -63,7 +63,7 @@ class CatalogUrlTests(unittest.TestCase):
                 catalog_url("resolucoes", value)  # type: ignore[arg-type]
 
     def test_other_category_is_explicitly_unsupported(self):
-        with self.assertRaisesRegex(UnsupportedCategoryError, "supported: decisoes-conjuntas, deliberacoes, instrucoes"):
+        with self.assertRaisesRegex(UnsupportedCategoryError, "supported: audiencias-publicas, decisoes-conjuntas, deliberacoes, instrucoes, manuais"):
             catalog_url("leis", 1)
 
 

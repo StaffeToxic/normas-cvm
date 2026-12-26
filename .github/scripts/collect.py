@@ -11,7 +11,8 @@ from pathlib import Path
 
 
 CATEGORIES = ("resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares",
-              "notas-explicativas", "decisoes-conjuntas", "portarias")
+              "notas-explicativas", "decisoes-conjuntas", "portarias", "audiencias-publicas",
+              "perguntas-e-respostas", "manuais")
 BRANCH = "data/coleta"
 DATA_PATHS = ("reguladores", "cobertura", "catalogo")
 BOT = {"GIT_AUTHOR_NAME": "github-actions[bot]", "GIT_COMMITTER_NAME": "github-actions[bot]",
