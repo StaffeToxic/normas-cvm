@@ -1,0 +1,693 @@
+{
+  "schema_versao": "2.0",
+  "gerado_em": "2026-12-26T00:56:06.532571Z",
+  "coleta": {
+    "modo": "completa",
+    "requisicoes": 15,
+    "falhas_http": 0
+  },
+  "categorias": [
+    {
+      "tipo": "Portaria",
+      "catalogo_total": 65,
+      "catalogo_metodo": "enumeração",
+      "publicados": 2,
+      "pendentes": 20,
+      "indisponiveis": 0,
+      "divergentes": 0,
+      "fora_de_escopo": 43
+    }
+  ],
+  "documentos": [
+    {
+      "id": "cvm-portaria-pte-102-2022",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_102.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_102.html": "54e293a37be53323470bb4bdfba03eef8fa3cb490ab30d064ee089f6860cf97f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2022_102.pdf": "c81fa3640491071e56a948889b8d0035e630814dd5e66924b5ce55e92e787fe3"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-portaria-pte-104-2020",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_104.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_104.html": "779c0a9d00ba360e07f9047f4d94d80201370c77e7441938a10ce357c56d0227",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2020_104_AposRetificacao.pdf": "6fc54cd72dc3d4541bc81580b4accf297059e89eb5f9c08fc86dbc96312da818"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-portaria-pte-108-2020",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: device-format",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_108.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_108.html": "8fc050b32556bef536e840edda9cd028ea0f1f97393cc1a2a40b89671d85c6db",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2020_108.pdf": "94953292fc86e225c61abf76de339d9f41e5ca4295d49dd3295c0245799bdebc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-portaria-pte-123-2022",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/portarias/2022/cvm-portaria-pte-123-2022.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_123.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_123.html": "82848fa6a22f33e5f51b3a6c20b4c3ae7aba6032485bd2533cdfa778d3c2a956",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2022_123.pdf": "dc126ff5fc739aec7d5332d37c11a2da1a3b0a3361fbb83eeaea820266f2e58e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-portaria-pte-138-2023",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/portarias/2023/cvm-portaria-pte-138-2023.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_138.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_138.html": "9945548fac43e0e8b37856e14673f78f8b4b86377b3037b9316af09fe953b69b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2023_138.pdf": "46a100b7f6f9ee7533aaef84d4462793f8762b4a22316334afff6fdce1110d42"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/Portaria2024_051.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/Portaria2025_012.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/Portaria2025_014.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2001_150.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2013_110.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2016_056.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_005.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_022.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_132.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2019_123.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_121.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_010.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_061.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "revisao-de-escopo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_101.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_114.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_126.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_155.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_156.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_157.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_158.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_159.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_160.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_161.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_163.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_164.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_172.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_173.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_188.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_211.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_212.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_216.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_004.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_051.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_060.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_063.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_071.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_091.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_100.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_101.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "revisao-de-escopo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_103.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_111.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_147.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_161.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_010.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_068.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_140.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_181.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_182.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_111.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_123.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_132.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_017.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_026.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_031.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_071.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_114.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_081.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_139.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_176.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "nao-processado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_177.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": null
+    }
+  ],
+  "divergencias": []
+}
