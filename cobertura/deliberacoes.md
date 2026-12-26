@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-26T18:11:42.217020Z. Schema 2.0.
+Gerado em 2026-12-26T18:20:52.990025Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 409 | 501 | 0 | 0 | 0 |
+| Deliberação | 910 | 449 | 461 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -399,12 +399,62 @@ Gerado em 2026-12-26T18:11:42.217020Z. Schema 2.0.
 | cvm-deliberacao-449-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli449.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-449-2002.md |
 | cvm-deliberacao-45-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli045.html | reguladores/cvm/deliberacoes/1987/cvm-deliberacao-45-1987.md |
 | cvm-deliberacao-450-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli450.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-450-2002.md |
+| cvm-deliberacao-451-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli451.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-451-2002.md |
+| cvm-deliberacao-452-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli452.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-452-2002.md |
+| cvm-deliberacao-453-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli453.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-453-2002.md |
+| cvm-deliberacao-454-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli454.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-454-2002.md |
+| cvm-deliberacao-455-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli455.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-455-2002.md |
+| cvm-deliberacao-456-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli456.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-456-2002.md |
+| cvm-deliberacao-457-2002 | pendente | publicação original: portao-fidelidade: pdf-edicao-nao-justificada, pdf-tachado, pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli457.html | reguladores/cvm/deliberacoes/2002/cvm-deliberacao-457-2002.consolidada.md |
+| cvm-deliberacao-458-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli458.html | reguladores/cvm/deliberacoes/2003/cvm-deliberacao-458-2003.md |
+| cvm-deliberacao-459-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli459.html | reguladores/cvm/deliberacoes/2003/cvm-deliberacao-459-2003.md |
 | cvm-deliberacao-46-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli046.html | reguladores/cvm/deliberacoes/1987/cvm-deliberacao-46-1987.md |
+| cvm-deliberacao-460-2003 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli460.html |  |
+| cvm-deliberacao-461-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli461.html | reguladores/cvm/deliberacoes/2003/cvm-deliberacao-461-2003.md |
+| cvm-deliberacao-462-2003 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli462.html |  |
+| cvm-deliberacao-463-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli463.html | reguladores/cvm/deliberacoes/2003/cvm-deliberacao-463-2003.consolidada.md, reguladores/cvm/deliberacoes/2003/cvm-deliberacao-463-2003.md |
+| cvm-deliberacao-464-2003 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli464.html |  |
+| cvm-deliberacao-465-2003 | pendente | portao-fidelidade: pdf-edicao-nao-justificada, pdf-sobrescrito-isolado, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli465.html |  |
+| cvm-deliberacao-466-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli466.html | reguladores/cvm/deliberacoes/2003/cvm-deliberacao-466-2003.md |
+| cvm-deliberacao-467-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli467.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-467-2004.md |
+| cvm-deliberacao-468-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli468.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-468-2004.md |
+| cvm-deliberacao-469-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli469.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-469-2004.md |
 | cvm-deliberacao-47-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli047.html | reguladores/cvm/deliberacoes/1987/cvm-deliberacao-47-1987.md |
+| cvm-deliberacao-470-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli470.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-470-2004.md |
+| cvm-deliberacao-471-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli471.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-471-2004.md |
+| cvm-deliberacao-472-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli472.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-472-2004.md |
+| cvm-deliberacao-473-2004 | pendente | ocr-pendente | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli473.html |  |
+| cvm-deliberacao-474-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli474.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-474-2004.md |
+| cvm-deliberacao-475-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli475.html | reguladores/cvm/deliberacoes/2004/cvm-deliberacao-475-2004.md |
+| cvm-deliberacao-476-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-476-2005.md |
+| cvm-deliberacao-477-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli477.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-477-2005.md |
+| cvm-deliberacao-478-2005 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli478.html |  |
+| cvm-deliberacao-479-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli479.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-479-2005.md |
 | cvm-deliberacao-48-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli048.html | reguladores/cvm/deliberacoes/1987/cvm-deliberacao-48-1987.md |
+| cvm-deliberacao-480-2005 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html |  |
+| cvm-deliberacao-481-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli481.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-481-2005.md |
+| cvm-deliberacao-482-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli482.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-482-2005.md |
+| cvm-deliberacao-483-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli483.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-483-2005.md |
+| cvm-deliberacao-484-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli484.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-484-2005.md |
+| cvm-deliberacao-485-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli485.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-485-2005.md |
+| cvm-deliberacao-486-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli486.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-486-2005.md |
+| cvm-deliberacao-487-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli487.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-487-2005.md |
+| cvm-deliberacao-488-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli488.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-488-2005.md |
+| cvm-deliberacao-489-2005 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli489.html |  |
 | cvm-deliberacao-49-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli049.html | reguladores/cvm/deliberacoes/1987/cvm-deliberacao-49-1987.md |
+| cvm-deliberacao-490-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli490.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-490-2005.md |
+| cvm-deliberacao-491-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli491.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-491-2005.md |
+| cvm-deliberacao-492-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli492.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-492-2005.md |
+| cvm-deliberacao-493-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli493.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-493-2005.md |
+| cvm-deliberacao-494-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli494.html | reguladores/cvm/deliberacoes/2005/cvm-deliberacao-494-2005.md |
+| cvm-deliberacao-495-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli495.html | reguladores/cvm/deliberacoes/2006/cvm-deliberacao-495-2006.md |
+| cvm-deliberacao-496-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli496.html | reguladores/cvm/deliberacoes/2006/cvm-deliberacao-496-2006.md |
+| cvm-deliberacao-497-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli497.html | reguladores/cvm/deliberacoes/2006/cvm-deliberacao-497-2006.md |
+| cvm-deliberacao-498-2006 | pendente | consolidada: tachado-ambiguo | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli498.html | reguladores/cvm/deliberacoes/2006/cvm-deliberacao-498-2006.md |
+| cvm-deliberacao-499-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli499.html | reguladores/cvm/deliberacoes/2006/cvm-deliberacao-499-2006.md |
 | cvm-deliberacao-5-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli005.html | reguladores/cvm/deliberacoes/1979/cvm-deliberacao-5-1979.md |
 | cvm-deliberacao-50-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli050.html | reguladores/cvm/deliberacoes/1987/cvm-deliberacao-50-1987.md |
+| cvm-deliberacao-500-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli500.html | reguladores/cvm/deliberacoes/2006/cvm-deliberacao-500-2006.md |
 | cvm-deliberacao-51-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli051.html | reguladores/cvm/deliberacoes/1987/cvm-deliberacao-51-1987.consolidada.md, reguladores/cvm/deliberacoes/1987/cvm-deliberacao-51-1987.md |
 | cvm-deliberacao-52-1987 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli052.html |  |
 | cvm-deliberacao-53-1987 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli053.html |  |
@@ -458,56 +508,6 @@ Gerado em 2026-12-26T18:11:42.217020Z. Schema 2.0.
 | cvm-deliberacao-97-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-97-1990.md |
 | cvm-deliberacao-98-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-98-1990.md |
 | cvm-deliberacao-99-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-99-1990.md |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli451.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli452.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli453.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli454.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli455.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli456.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli457.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli458.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli459.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli460.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli461.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli462.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli463.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli464.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli465.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli466.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli467.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli468.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli469.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli470.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli471.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli472.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli473.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli474.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli475.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli477.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli478.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli479.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli481.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli482.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli483.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli484.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli485.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli486.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli487.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli488.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli489.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli490.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli491.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli492.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli493.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli494.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli495.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli496.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli497.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli498.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli499.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli500.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli501.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli502.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli503.html |  |
@@ -1322,12 +1322,62 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-449-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli449.pdf : a6ff7e490a6f5c94d22fc08309f85fc82bc38c34d0a1ac65b802f04b45840d3a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli449.html : 5149c6cd29703cbec3e4bfc75e2199e6954bae54c5f96d265e6ddc562f92f089 |
 | cvm-deliberacao-45-1987 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli045.pdf : 03eb0e83cc6053a9e8df09340f6d0df6ad084a094ccbc2049d1201c5b6f268c8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli045.html : a3281c968038b175ad7941a4b8613598976523f01c765e93b86947bf893224e2 |
 | cvm-deliberacao-450-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli450.pdf : 83d361bad3ae41cf2aea4caf7d64345d77672fb18235dc2b7c71f6b7bf78fbd1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli450.html : e84b8f0c1c8f635d53db279c9daadb0eb42f8fe58bae71778b0b05ccfb546476 |
+| cvm-deliberacao-451-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli451.pdf : d3e5c16ccde03a0b71bd440436ae9d49244698cf03b42156d861ae4292eca2d3 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli451.html : 9d528137058f22a37f8eaa09f0b2b9c0393fe88fbfefdf782fcdca69fd0f1cdb |
+| cvm-deliberacao-452-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli452.pdf : fa34389782747f530f3fa0b28d8783d7f334ff238c28cda63f0acc10493af6bd ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli452.html : 7408a4f01620a313b63fe03e6327e5fbf7b5ef87049ae33d3035e6ffc6f2f614 |
+| cvm-deliberacao-453-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli453.pdf : 8d11ebc2ad63c99074f23188ef4ec07011a940ecdb998d1d4d785d7826b422ff ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli453.html : 5c7a6c7094414a1a33494f321e14ccc9150be7c9f749f61ace677b7b182c6a3e |
+| cvm-deliberacao-454-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli454.pdf : 5e463992c981eb58da5adb5b1af608db9b9c1a742cad8b583efbf7b9d7c6da70 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli454.html : f685352fa921c56bae74cc7a0303e3f5700fb889ae3118fa087c1390415ef485 |
+| cvm-deliberacao-455-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli455.pdf : 8c26100a36383eea1b373e84c54b1d4c959673f5b58bef149cbb3372899c6c56 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli455.html : 839f76cc510847c6c7b8a7748a925bfc366a1547773ee32012ad9fc3cabda4a9 |
+| cvm-deliberacao-456-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli456.pdf : de9c4d34c928a3a36c7084a7dadace10f8bca7fd53708c85d7aa2d729fffa596 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli456.html : 1be07a9649174bd015a99200bf7289eb1bec329e3424ecb6ad38af6791301b8a |
+| cvm-deliberacao-457-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli457.pdf : e89777eb2d30eba23a2cd08fe081f6bda3423089e850389734070fdb67b45097 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli457consolid.pdf : d5e0621ff25f91ec67b6ac186062a5baf5c71c32a6f9471faafd5fd75f7ab9fc ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli457.html : a34678f44f9accf750b032e48181c7ea3214d14045fee7eccf3aa37da0adbebf |
+| cvm-deliberacao-458-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli458.pdf : c623139baffde89859b7c0a772c121faddb7b0e9f40f2849a97f8ab64ed29319 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli458.html : 376612cb99fac4eb219211c932324cb5f25581eaffb2fb5afcac812cb2f9944d |
+| cvm-deliberacao-459-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli459.pdf : db0284a8f8b53e53cbb478afb91f8068dca29b0d69f78cf4c3c072ed7d87f925 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli459.html : 3186eaaa38e211260308b1faca6fbecb395fe1baae48641423cb6176cf25e460 |
 | cvm-deliberacao-46-1987 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli046.pdf : c92f646462672dfe1afa1e7bca15017c4a32ba1ac427ebd2d7c1c160dad74a1f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli046.html : cc60c63524a2ede28c7dfbc433a72670268d951a1ec387a78f9d4aec91d4ba67 |
+| cvm-deliberacao-460-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli460.pdf : 5fc4c5b40c4b6dbf5854076d0f69f6544e0eb1231ff519627feb6ea2eea4ddf3 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli460.html : 5dc2b85e4bdcbc0567b332aa7c5b9523baffa739c023241017443dfe9c2e015a |
+| cvm-deliberacao-461-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli461.pdf : 8fbc09be8e336d288a2d2c55b88b6155d3047668695321ecc565027e5e5de259 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli461.html : bb05480f6ff999ccf4b43b4a6e651475ddd7cdcc9d97408ec08165a0d1438079 |
+| cvm-deliberacao-462-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli462.pdf : a0762d165114b666bc97d7fa188efd4e6bf1099a55e7c1ecf8d76d3d3e0c0c41 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli462.html : 5aeaf61d33f26e3e5569cef517cabd292d842714c22dbc22ab651f62ba20ad02 |
+| cvm-deliberacao-463-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli463.pdf : c4415decf2822694e558a66d49c3b17a1f7836c8e472500874e2dc148c304b06 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli463consolid.pdf : 69df92110a6f21f66794757b4dda07a766b5294ae37c558c129941eb01e4b143 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli463.html : bb53e7b72c6687e5d9a02f8811a08e2c6401b4b3e100c66709fa2477e2f42c64 |
+| cvm-deliberacao-464-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli464.pdf : 01838e195d7de3c4abd0d1745a7b31d79ba0165c620ca97703b23225fc5f65a5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli464.html : 61c9a0a35555c7eaba2c227aef4046da4990390522cbafdf0184c9175b65a374 |
+| cvm-deliberacao-465-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli465.pdf : ee02b31559f544810bf4c630f426553dcee9564a288deecbc3bf10950999866d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli465.html : 2630e4c656cbc8fa62ad86d1ee57e19f275e865d5217fce54e6fefef285f655f |
+| cvm-deliberacao-466-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli466.pdf : e45b4878f9e376f98f623129f45f079969c3fd5147748fa52d7d83e98ac462f2 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli466.html : 6d32aca12ae71218088d72aef0e4e8bf09190f7ad664afdea0ba68c11e28b57f |
+| cvm-deliberacao-467-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli467.pdf : de8086873864c62fd6c46e0d358085c296cb883e1ed03b76730855216e227292 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli467.html : 179860402797f634ab6e16f97fdcf6eef93909a727f4580ae361b9879f611d21 |
+| cvm-deliberacao-468-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli468.pdf : daeb81dc87763f72b1da01b47b11a03879a1911cf1b53c7e5ab7e11faab8a4f8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli468.html : 9f5a0bf7674e03d46251e9eec4833d5c7a4f0b88866185604f89526bea613f2d |
+| cvm-deliberacao-469-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli469.pdf : 5c05af873cf7c1657dd3e0a82c2b665106f5bc9cddce53fa63ee29e548df79b6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli469.html : ec2d12e1a278daafca9b4ad3f3045196bdbc001eee70279549c153e2d3e64ba3 |
 | cvm-deliberacao-47-1987 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli047.pdf : aed927b912b4e0ace87897f4457e4542a0ddd9543ae3062c0b9837a30ff6317d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli047.html : df8218e1db17ee8be3b3f1a9028a279f45bf1f3c2c9cb58c027c827a13788aa0 |
+| cvm-deliberacao-470-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli470.pdf : ddef24ed9cae023ac2e953a14ae99550132d43d5cae14c3b34ab51b5a974404f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli470.html : 0518bee4dc5b56ef32759e433c6ea794c98290443a4b0de18c395306eec516c5 |
+| cvm-deliberacao-471-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli471.pdf : 73f1bc55f9dd6fed393f1af67a99fc39b3adad694edeca32d9855a13a3e61f52 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli471.html : 92ea3392e29351c2cb56047fb833b674bb2df0de82491da1b5b22fb177014626 |
+| cvm-deliberacao-472-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli472.pdf : 0e97a5790e6d8f563c760523826177ddd0b21aae91290fb47126bb9f85967fee ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli472.html : 951a87ce9e69b2243c1beccbab85aba4fe5880ecfd26e7687e9fc785642ca2e0 |
+| cvm-deliberacao-473-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli473.pdf : eb8001e0240e4aba1fc6fe3480a093ec801031bea3a13d757ec8f3bb30840f87 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli473.html : c9211290b5474da457efc4f083ff060b89b1e20c1944142cbdd67476a96aa74c |
+| cvm-deliberacao-474-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli474.pdf : 5eb591b83751396eaa7ff9f2ce72dd647a2d37686fa1392a47d9c03e9a6ba3f1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli474.html : 1ee10634a791f488a7340494b32a69953a4c320102ce91e9ce9d9794ed56cf27 |
+| cvm-deliberacao-475-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli475.pdf : 06c5896966bf31b1275d87d475844bfc012e5322e5a1e073a1cf3ccd7f8f99c1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli475.html : 53ab523d43d6eb6be8f45536ed77ae5975509ac12e9f655a624d8cdce5197f16 |
+| cvm-deliberacao-476-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli476.pdf : 31a6edbf94475840cdbaf11e090b63f4537fef2e521a55f6c57e3a893a1df5e5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html : fded98af802b72c2b736fa4c00d6ce5fc3f00645ffd01b38376fdb1a2023fa11 |
+| cvm-deliberacao-477-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli477.pdf : ea71c68c3d89d1d126ded192acf058e02702b6daa7ad9b975188653c467c89e3 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli477.html : 9dbc4a788525867eed18f5b66903fa7ddc665b3f3b58079f9723d8a02ebb22e4 |
+| cvm-deliberacao-478-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli478.pdf : 14955e2ac0a9f8fcc544d3b7447bc7015a294e2a52daa4d48178d1a380a68763 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli478.html : de0d68c66654e986696825bde7d1b0c7c4b27c697034d25fa942749e359a2128 |
+| cvm-deliberacao-479-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli479.pdf : 81fb50f482cb3dc4ae4f052513f27494e9af047b0fffef492e99cc990a95f6e6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli479.html : c508a9225b04f5cec113712a6540a34003d9e0257eca5aef9f02c5e45a4b811a |
 | cvm-deliberacao-48-1987 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli048.pdf : 100d2de4c8982e7228b1bb18735345e56e957eca2e12548abef1bdb6f935f376 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli048.html : 1ef04a7769974c91995620a3098aed67c36898ee1a4802d793502c7beb715748 |
+| cvm-deliberacao-480-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli480.pdf : db7e55180520a31e4e1f4d38360377d85171f8afcb04615d2375811b2890c62d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html : 47f4ea1e01e5ba5a63a8d0c8ed8c100c699412e13f0876cbd5cfd66976a89c8f |
+| cvm-deliberacao-481-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli481.pdf : 4ef0b867c88c1c08a4ed6536501412d1e6ff62b36bfda2dcbbb898f59b17ac8d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli481.html : 75de20b98d3c3076e291396cab03d9791c5c58b6e5bb510d633cfb6d4d181752 |
+| cvm-deliberacao-482-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli482.pdf : 5d6ab4598aba29de98e515f6ba1f71839ba853d5ad868c3fd11393afb7d76a7d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli482.html : 07cf6ae0fc2222b338dfe4f87f765027183be52c972c51158a692ffdbd087d78 |
+| cvm-deliberacao-483-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli483.pdf : fd1e2cb342d87539065fd38156b1c0867dac5c39fbf1ae0c53c3cc46de226c13 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli483.html : 2ae6b6ea65cfc7f8e89a555b3123f2fb3ea0f69812c1b53c644c57a7af603395 |
+| cvm-deliberacao-484-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli484.pdf : ff75e928a9d5235f3798448b0a745b5ea8860d5fc0f00b80a2c858651c0d8ae6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli484.html : 2764e63629945a597e790ba96d6c2d39ceac90d5d3e62a60d008a6d05392695d |
+| cvm-deliberacao-485-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli485.pdf : f4396800ac93d906b31473d7ab272447b06447ea478e7775844fa04c2b7df781 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli485.html : 52eed8072c6b642f979b58b53a40139ae32ac77c4b547d5df8d431c9a6057322 |
+| cvm-deliberacao-486-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli486.pdf : 95e6774b7d8631b2280d100e09016c4bc079c3c745a56784b55382c21e88bf1a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli486.html : 745081dfd4083e8d7561eda17f102374e0f388d2c3d4a17ffcb2cef122dd48ea |
+| cvm-deliberacao-487-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli487.pdf : 0fc0a3441e2673b3e3bb433eecb2e51b508f59dd4cb8b561714bb4b8c853bf43 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli487.html : ceee62816a36d9783ba59c59e1979f53a2b483aaa0110eb5759f507b7e61cc6c |
+| cvm-deliberacao-488-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli488.pdf : 001e2e6a36450aa16043f01da7fbdd67f06646ebbe4d9b8f25ffc53459bc037b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli488.html : c8f1e56399ddef96868b56f1ee5eed26488f4b9226e476716c8ad27f731f7e74 |
+| cvm-deliberacao-489-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli489.pdf : a96405b5ccc6dca8356b8923a73f0183f9b09b53c3dfaffc5c3d50020acfe577 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli489.html : 96aa638160ca433f0e256519f8e6724304ca7ffbe0ccfe73fdf4e692c254df7e |
 | cvm-deliberacao-49-1987 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli049.pdf : 081bf7f2d90ab91cf35695d7e9af29d6ba8ad211c66b8abd4ef40acf57570acc ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli049.html : 5f7aea9bf8caee4ba91a117b258c170a6fda35d372fdea7d8c73a108a0a4815e |
+| cvm-deliberacao-490-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli490.pdf : 01d1331336047337b5724feeaa257ce421bef5b9b6b1679ec1353fbef4c7f037 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli490.html : 8cb8dfefcea5640801a44007b76248ef5210e6dfa4a9c638a66fae6029e9ff43 |
+| cvm-deliberacao-491-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli491.pdf : 50b4ce92653ddaf78d00ca07c176e3994090de885cd112b11ffb9010526ecaf8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli491.html : 2f19fe47ae8115dc289d6c395bd540b1c96f701b0942d178dc667e3853efd6a2 |
+| cvm-deliberacao-492-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli492.pdf : 3dbef958a77493d20dd42ed627ac2c62502b41d3cb07bd068a75fc3e321eb093 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli492.html : c9bc51bac6c46917b6c7a27b3e3a4b9df70a4a20c8b738d37ab6969efb7aeeed |
+| cvm-deliberacao-493-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli493.pdf : 3c76bab8769dae69a974db0e418178feb3ff23da6b2fda39b9346ebe0b819d41 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli493.html : ac504a9a012a4d86a2ed0945ce321d300cf9d800b3b973058dfeb8f469b5289b |
+| cvm-deliberacao-494-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli494.pdf : 466b4a4f19029f811b458870d298af3977409f2a9c751b92a9c2aa69a6789aea ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli494.html : 0319043a3318006019b9b8e00b203c7765058d951f6fb8921cd4c84714e1a525 |
+| cvm-deliberacao-495-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli495.pdf : a55c2bd436128c0b182f735cf9a4ff5f87a2fe279265b3074ed89ef7319cc3c1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli495.html : 1fed5d859d35d121eeff08fc57b0f5647f4466c216658fe57f6b343b6507a4db |
+| cvm-deliberacao-496-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli496.pdf : d8e9f172708b0438fe3e8a6018cc3ba57433e23b1dd88e5387cc25d70e0decbd ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli496.html : 2f6c9ac8b4e07a16a4e7c6d773d1a4b195edc5e32c6bb9df0411a75e487ec37f |
+| cvm-deliberacao-497-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli497.pdf : 109b3eb78e43507c081377a39d7ccb9a0d90f2fa54a75d8a4e18597547741b55 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli497.html : 69fd840ce115c69b9dd81ac97c6d7f1aa55643022a55a96ec5342db247d92e88 |
+| cvm-deliberacao-498-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli498.pdf : ef2211c14773635e28d211bc6bd44b3900539d16ce0b3b6bada6787be8b1ee52 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli498consolid.pdf : 32f038a2ecc7e43620a7853b7d85cfe25ebc041362213d41dce26f657c1ecb4d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli498.html : ea677930fb9730eb5de4c6d8ca864394c47424096a5ed1538ab4a4037d2721f1 |
+| cvm-deliberacao-499-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli499.pdf : 0bb7eb8bdcb18fdf0aef647b428a6356a6e4bc3fb9ede87d193c4321beca0a1e ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli499.html : 53150b26eb31628948341721c83b9c868235ca89b881259b202d4e03cd85ba36 |
 | cvm-deliberacao-5-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli005.pdf : 125b03366f7bb483ae8388c029a0436bc2a1e9c9c307ad9e08ba8ae19f495954 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli005.html : d8e7e62afb6fce58210d2b3e2bd064e9d1cea372c781019969b13178ce2675ad |
 | cvm-deliberacao-50-1987 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli050.pdf : 31ef1293dd95291e094b5e97e05171deb37425c45d2257160a8f9ac71af29f65 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli050.html : fb766f50070c044dc84f550a95bf1c5b0f3c899a5bc00cdaa291e34dbf74f5d5 |
+| cvm-deliberacao-500-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli500.pdf : 355684c38019a70c4fee1c97441cbf673485dc53f0347693aa68f69e1676a534 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli500.html : 748f498fa2fe7f51034b2b39f71f408839b94311542aa684120a9cccc3414810 |
 | cvm-deliberacao-51-1987 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli051.pdf : 35a592f61f6da1f30f02577a2d3d8eb97b38f50f6c446fcf1b5c7565ef643589 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli051consolid.pdf : 25830484460f9e8ee978ba49bb943a71bb2472c2fbc3aa31dc754b7ba35c63a3 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli051.html : 2c6d9a291e9ad818908955d1ecde3f163643b1886168632545846b677e37ff82 |
 | cvm-deliberacao-52-1987 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli052.pdf : f2eade7a2d9bf1c9988b09394cbed1e90e2752dbcad875dd7f4689561ccc0565 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli052.html : 213497ce36966aed15edceffb9fc01b996bf0ed6d2584aa5b6e18aa4b76e9abe |
 | cvm-deliberacao-53-1987 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli053.pdf : b3e58af99642d3bb84aafc2c6f02888bf01c32f34f86da6c205a8a99d1854b98 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli053.html : a5e035abb6b6b1ec38bdc8bba0a2c5a85d7fb7a380a934e04971676098bc2ab6 |
@@ -1381,56 +1431,6 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-97-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli097.pdf : 87b2e3c4823770a54cb8a838b7e5e247aecef62d5624a716b386585a40532a7d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html : 463259cb856ef87e872076f0dd9c6ef847ee42d0c9dfa512e2a2bb1996d2ff6c |
 | cvm-deliberacao-98-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli098.pdf : 7f07b0b574a387e5284bdd7ad978982dfa05cc3b2da435c6231ce528a63b7bb4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html : 1735d5055f09c8bf5d47299a6503098a2ae96f98b4a90dcfcdeedeb698142fff |
 | cvm-deliberacao-99-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli099.pdf : ff05406fc03ebe5780fc8ff6ec8e7fe8d4786dd08148c6e0995a783d7965fa4a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html : 8946cff6481d6176ffc3aed0a5c6f067426fcd75b6163b3a1c82c09886db8673 |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli451.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli452.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli453.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli454.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli455.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli456.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli457.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli458.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli459.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli460.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli461.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli462.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli463.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli464.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli465.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli466.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli467.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli468.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli469.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli470.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli471.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli472.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli473.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli474.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli475.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli477.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli478.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli479.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli481.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli482.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli483.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli484.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli485.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli486.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli487.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli488.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli489.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli490.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli491.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli492.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli493.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli494.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli495.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli496.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli497.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli498.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli499.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli500.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli501.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli502.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli503.html | não consultado |  |  |
