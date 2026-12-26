@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol127.html"
 sha256_fonte: "45cc4bd0dbcf50a0b8835bbe553b1716a146de76ea8eca47c9da135a4a6d9c87"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol127.pdf", "sha256": "45cc4bd0dbcf50a0b8835bbe553b1716a146de76ea8eca47c9da135a4a6d9c87", "formato": "pdf"}]
 ---
 # Resolução CVM 127
@@ -66,21 +66,21 @@ Correlação às Normas Internacionais de Contabilidade – IFRIC 19
 
 Referências
 
- CPC 00 – Estrutura Conceitual para Relatório Financeiro
+• CPC 00 – Estrutura Conceitual para Relatório Financeiro
 
- CPC 10 – Pagamento Baseado em Ações
+• CPC 10 – Pagamento Baseado em Ações
 
- CPC 15 – Combinação de Negócios
+• CPC 15 – Combinação de Negócios
 
- CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+• CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
 
- CPC 26 – Apresentação das Demonstrações Contábeis
+• CPC 26 – Apresentação das Demonstrações Contábeis
 
- CPC 48 – Instrumentos Financeiros
+• CPC 48 – Instrumentos Financeiros
 
- CPC 39 – Instrumentos Financeiros: Apresentação
+• CPC 39 – Instrumentos Financeiros: Apresentação
 
- CPC 46 – Mensuração do Valor Justo Antecedentes
+• CPC 46 – Mensuração do Valor Justo Antecedentes
 
 1\. Um devedor e um credor podem renegociar os termos de um passivo financeiro mediante a emissão de instrumentos patrimoniais próprios do devedor para o credor, tendo como resultado a extinção parcial ou total desse passivo. Essas operações são muitas vezes denominadas “debt for equity swaps”.
 

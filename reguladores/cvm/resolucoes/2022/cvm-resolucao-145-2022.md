@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol145.html"
 sha256_fonte: "9c54409635b284f1ebdf850e72614f05f6257036254abfc931a310454f4927bf"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol145.pdf", "sha256": "9c54409635b284f1ebdf850e72614f05f6257036254abfc931a310454f4927bf", "formato": "pdf"}]
 ---
 # Resolução CVM 145
@@ -70,9 +70,9 @@ VIGÊNCIA 10
 
 Referências
 
- Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+• Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
 
- Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes Introdução IN1. A Interpretação IFRIC 6 foi emitida pelo International Accounting Standards Board (IASB) para uma situação específica da União Europeia. Ocorre que muitas empresas brasileiras que têm investimentos societários naquela região precisam aplicá-la, e suas investidoras no Brasil precisam reconhecer seus efeitos para fins de equivalência patrimonial e consolidação das demonstrações contábeis. Por isso o Comitê de Pronunciamentos Contábeis (CPC) deliberou emitir a presente Interpretação em total conformidade com sua versão original.
+• Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes Introdução IN1. A Interpretação IFRIC 6 foi emitida pelo International Accounting Standards Board (IASB) para uma situação específica da União Europeia. Ocorre que muitas empresas brasileiras que têm investimentos societários naquela região precisam aplicá-la, e suas investidoras no Brasil precisam reconhecer seus efeitos para fins de equivalência patrimonial e consolidação das demonstrações contábeis. Por isso o Comitê de Pronunciamentos Contábeis (CPC) deliberou emitir a presente Interpretação em total conformidade com sua versão original.
 
 IN2. Além do comentado no item anterior, podem ocorrer situações que se assemelhem a essas discutidas pela Interpretação em outras regiões, inclusive no Brasil. Os princípios básicos contidos nesta Interpretação também servem como fundamento para o registro contábil dessas situações.
 
@@ -92,11 +92,11 @@ Alcance 6. Esta Interpretação fornece orientação sobre o reconhecimento, nas
 
 Questão 8. A Interpretação foi elaborada para determinar, no contexto da desativação prevista na Diretiva da União Europeia sobre Resíduos de Equipamentos Eletroeletrônicos, o que constitui o fato gerador da obrigação, de acordo com o item 14(a) do Pronunciamento Técnico CPC 25, para o reconhecimento de provisão para custos de gerenciamento de resíduos:
 
- a fabricação ou venda de equipamentos domésticos históricos?
+• a fabricação ou venda de equipamentos domésticos históricos?
 
- a participação no mercado durante o período de mensuração?
+• a participação no mercado durante o período de mensuração?
 
- a não ocorrência de custos na realização de atividades de gerenciamento de resíduos?
+• a não ocorrência de custos na realização de atividades de gerenciamento de resíduos?
 
 Consenso 9. A participação no mercado durante o período de mensuração é o fato gerador da obrigação, de acordo com o item 14(a) do Pronunciamento Técnico CPC 25. Como consequência, o passivo por custos de gerenciamento de resíduos para equipamentos domésticos históricos não surge quando os produtos são fabricados ou vendidos. Como a obrigação por equipamentos domésticos históricos está vinculada à participação no mercado durante o período de mensuração e, não, à produção ou venda dos itens a serem alienados, não há nenhuma obrigação, exceto e até que exista uma participação de mercado durante o período de mensuração. A época do fato gerador também pode ser independente do período específico no qual as atividades para realizar o gerenciamento de resíduos são empreendidas e os custos relacionados incorridos.
 

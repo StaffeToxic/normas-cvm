@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html"
 sha256_fonte: "983bfbc3d6e2fa9ef1f749102cc4c5d92a7dc52bf0832932637fec23c3ca1ac9"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol121.pdf", "sha256": "983bfbc3d6e2fa9ef1f749102cc4c5d92a7dc52bf0832932637fec23c3ca1ac9", "formato": "pdf"}]
 ---
 # Resolução CVM 121
@@ -498,55 +498,55 @@ Outros riscos de preço são os riscos de o valor justo ou os fluxos de caixa fu
 
 Os seguintes termos são definidos no item 11 do CPC 39 – Instrumentos Financeiros: Apresentação, no item 9 do CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração, no Apêndice A do CPC 48 ou no Apêndice A do CPC 46, e utilizados neste pronunciamento com o mesmo sentido:
 
- custo amortizado de ativo financeiro ou de passivo financeiro
+• custo amortizado de ativo financeiro ou de passivo financeiro
 
- desreconhecimento
+• desreconhecimento
 
- derivativo
+• derivativo
 
- método de juros efetivos
+• método de juros efetivos
 
- instrumento patrimonial
+• instrumento patrimonial
 
- valor justo
+• valor justo
 
- ativo financeiro
+• ativo financeiro
 
- instrumento financeiro
+• instrumento financeiro
 
- passivo financeiro
+• passivo financeiro
 
- passivo financeiro mensurado pelo valor justo por meio do resultado
+• passivo financeiro mensurado pelo valor justo por meio do resultado
 
- contrato de garantia financeira
+• contrato de garantia financeira
 
- transação prevista
+• transação prevista
 
- instrumento de hedge
+• instrumento de hedge
 
- compra ou venda regular
+• compra ou venda regular
 
- ativo contratual
+• ativo contratual
 
- ativo financeiro com problema de recuperação de crédito
+• ativo financeiro com problema de recuperação de crédito
 
- ativo financeiro comprado ou originado com problemas de recuperação de crédito
+• ativo financeiro comprado ou originado com problemas de recuperação de crédito
 
- data de reclassificação
+• data de reclassificação
 
- dividendos
+• dividendos
 
- ganhos ou perdas por redução ao valor recuperável
+• ganhos ou perdas por redução ao valor recuperável
 
- mantido para negociação
+• mantido para negociação
 
- perdas de crédito esperadas
+• perdas de crédito esperadas
 
- provisão para perdas
+• provisão para perdas
 
- valor contábil bruto de ativo financeiro
+• valor contábil bruto de ativo financeiro
 
- vencido APÊNDICE B – GUIA DE APLICAÇÃO
+• vencido APÊNDICE B – GUIA DE APLICAÇÃO
 
 Este apêndice é parte integrante do pronunciamento.
 

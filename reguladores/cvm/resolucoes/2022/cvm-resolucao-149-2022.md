@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol149.html"
 sha256_fonte: "3a3c8e5e08b30d3185a5034cb0666ebdd8ef541b3a5ff0db8504d0ce206223f9"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol149.pdf", "sha256": "3a3c8e5e08b30d3185a5034cb0666ebdd8ef541b3a5ff0db8504d0ce206223f9", "formato": "pdf"}]
 ---
 # Resolução CVM 149
@@ -65,9 +65,9 @@ Correlação às Normas Internacionais de Contabilidade – IFRIC 7
 
 Referências
 
- CPC 32 – Tributos sobre o Lucro
+• CPC 32 – Tributos sobre o Lucro
 
- CPC 42 – Contabilidade em Economia Hiperinflacionária Contexto
+• CPC 42 – Contabilidade em Economia Hiperinflacionária Contexto
 
 1\. Esta Interpretação fornece orientação sobre como aplicar os requisitos do CPC 42 em período de relatório em que a entidade identifica1 a existência de hiperinflação na economia de sua moeda funcional, que não era hiperinflacionária no período anterior, e a entidade, portanto, atualiza monetariamente suas demonstrações contábeis de acordo com o CPC 42.
 

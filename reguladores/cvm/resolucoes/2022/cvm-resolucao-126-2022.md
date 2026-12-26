@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html"
 sha256_fonte: "5325d04b09395621c75aa381cce275d73c90733410237851d6677580f29fd0e6"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol126.pdf", "sha256": "5325d04b09395621c75aa381cce275d73c90733410237851d6677580f29fd0e6", "formato": "pdf"}]
 ---
 # Resolução CVM 126
@@ -74,17 +74,17 @@ VIGÊNCIA 14
 
 Referências
 
- CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+• CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
 
- CPC 36 – Demonstrações Consolidadas
+• CPC 36 – Demonstrações Consolidadas
 
- CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto
+• CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto
 
- CPC 19 – Negócios em Conjunto
+• CPC 19 – Negócios em Conjunto
 
- CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
+• CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
 
- CPC 48 – Instrumentos Financeiros Contexto
+• CPC 48 – Instrumentos Financeiros Contexto
 
 1\. A finalidade dos fundos de desativação, restauração e reabilitação ambiental, doravante referidos como “fundos de desativação” ou “fundos”, é segregar ativos para custear alguns ou todos os custos de desativação de fábricas (como usina nuclear) ou determinados equipamentos (como veículos) ou de reabilitação ambiental (como despoluição de águas ou restauração de terreno contaminado), referidos conjuntamente como “desativação”.
 

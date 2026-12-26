@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol130.html"
 sha256_fonte: "4bb4143434eaee8888919e4b279507eaf8528928182d6381099e530bfa4e7156"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol130.pdf", "sha256": "4bb4143434eaee8888919e4b279507eaf8528928182d6381099e530bfa4e7156", "formato": "pdf"}]
 ---
 # Resolução CVM 130
@@ -66,11 +66,11 @@ Correlação às Normas Internacionais de Contabilidade – IFRIC 22
 
 Referências
 
- CPC 00 – Estrutura Conceitual para Relatório Financeiro
+• CPC 00 – Estrutura Conceitual para Relatório Financeiro
 
- CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis
+• CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis
 
- CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro Contexto
+• CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro Contexto
 
 1\. O item 21 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis requer que a entidade registre a transação em moeda estrangeira, no reconhecimento inicial na sua moeda funcional, aplicando ao valor em moeda estrangeira a taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira (taxa de câmbio) na data da transação. O item 22 do CPC 02 estabelece que a data da transação é a data em que ela se qualifica, pela primeira vez, para reconhecimento de acordo com os pronunciamentos, interpretações e orientações.
 

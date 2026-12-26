@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol114.html"
 sha256_fonte: "bc9a41985eb6ea05027d9242bab3025a965dcac114422addc5394b96c5c7e1fd"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol114.pdf", "sha256": "bc9a41985eb6ea05027d9242bab3025a965dcac114422addc5394b96c5c7e1fd", "formato": "pdf"}]
 ---
 # Resolução CVM 114
@@ -226,41 +226,41 @@ Os itens B22 a B24 fornecem informações adicionais sobre entidades estruturada
 
 Os termos a seguir são definidos no Pronunciamento Técnico CPC 35, no Pronunciamento Técnico CPC 18, no Pronunciamento Técnico CPC 36 e no Pronunciamento Técnico CPC 19 – Negócios em Conjunto e são utilizados neste Pronunciamento com os significados especificados nesses documentos:
 
- coligada
+• coligada
 
- demonstrações consolidadas
+• demonstrações consolidadas
 
- controle de entidade
+• controle de entidade
 
- método da equivalência patrimonial
+• método da equivalência patrimonial
 
- grupo econômico
+• grupo econômico
 
- entidade de investimento
+• entidade de investimento
 
- negócio em conjunto
+• negócio em conjunto
 
- controle conjunto
+• controle conjunto
 
- operação em conjunto
+• operação em conjunto
 
- empreendimento controlado em conjunto (joint venture)
+• empreendimento controlado em conjunto (joint venture)
 
- participação de não controladores
+• participação de não controladores
 
- controladora
+• controladora
 
- direitos de proteção
+• direitos de proteção
 
- atividades relevantes
+• atividades relevantes
 
- demonstrações separadas
+• demonstrações separadas
 
- veículo separado
+• veículo separado
 
- influência significativa
+• influência significativa
 
- controlada.
+• controlada.
 
 Apêndice B – Guia de aplicação
 

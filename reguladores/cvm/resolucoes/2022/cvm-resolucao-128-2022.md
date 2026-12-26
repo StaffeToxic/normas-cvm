@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol128.html"
 sha256_fonte: "51d25a3da4cb14f6399226b117e19f4cb837bcc8a6c044227c680491852d2400"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol128.pdf", "sha256": "51d25a3da4cb14f6399226b117e19f4cb837bcc8a6c044227c680491852d2400", "formato": "pdf"}]
 ---
 # Resolução CVM 128
@@ -65,17 +65,17 @@ Correlação às Normas Internacionais de Contabilidade – SIC 29 (BV2011 BB)\*
 
 Referências
 
- CPC 26 - Apresentação das Demonstrações Contábeis
+• CPC 26 - Apresentação das Demonstrações Contábeis
 
- CPC 27 – Ativo Imobilizado
+• CPC 27 – Ativo Imobilizado
 
- CPC 06 – Arrendamentos
+• CPC 06 – Arrendamentos
 
- CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
+• CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
 
- CPC 04 – Ativo Intangível
+• CPC 04 – Ativo Intangível
 
- ICPC 01 – Contratos de Concessão
+• ICPC 01 – Contratos de Concessão
 
 Tópico
 

@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol129.html"
 sha256_fonte: "9bb8b1d09b6f379a0459d37b4bdb915dcf14bb9a7da431c78d18e402148c3e88"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol129.pdf", "sha256": "9bb8b1d09b6f379a0459d37b4bdb915dcf14bb9a7da431c78d18e402148c3e88", "formato": "pdf"}]
 ---
 # Resolução CVM 129
@@ -85,7 +85,9 @@ Alcance
 
 6\. Esta Interpretação deve ser aplicada aos custos de remoção de estéril, incorridos em mina de superfície durante a fase de produção da mina2 (custos de remoção de estéril e outros resíduos minerários na fase produtiva).
 
-1 Conforme salientado no documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC3, há uma diversidade de tratamento contábil para a matéria. Algumas entidades tratam os custos de remoção da fase produtiva como despesa do período (custo de produção); outras capitalizam parte ou a totalidade dos custos de remoção, com base na vida útil esperada da mina; outras ainda capitalizam tão somente os custos associados com alguma melhoria. 2 Ainda no documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, em seu item BC4, é ressaltado que a Interpretação se aplica à atividade de mineração de superfície (e não de subsolo - underground), contemplando a extração de todo e qualquer recurso natural, inclusive carvão. Contudo estão de fora as atividades de extração de óleo e gás natural.
+1 Conforme salientado no documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC3, há uma diversidade de tratamento contábil para a matéria. Algumas entidades tratam os custos de remoção da fase produtiva como despesa do período (custo de produção); outras capitalizam parte ou a totalidade dos custos de remoção, com base na vida útil esperada da mina; outras ainda capitalizam tão somente os custos associados com alguma melhoria.
+
+2 Ainda no documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, em seu item BC4, é ressaltado que a Interpretação se aplica à atividade de mineração de superfície (e não de subsolo - underground), contemplando a extração de todo e qualquer recurso natural, inclusive carvão. Contudo estão de fora as atividades de extração de óleo e gás natural.
 
 Assuntos tratados
 
@@ -103,7 +105,9 @@ Reconhecimento dos custos de remoção na fase produtiva como ativo
 
 11\. A classificação do ativo advindo da atividade de remoção deve seguir aquela do ativo existente, qual seja, ativo tangível ou ativo intangível. Em outras palavras, a natureza desse ativo existente irá determinar se a entidade deve classificar o ativo advindo da atividade de remoção como tangível ou intangível.
 
-3 De acordo com o documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC8, um ‘componente’ diz respeito a um volume específico da jazida de minério que se torna mais acessível por meio da atividade de remoção de estéril e outros resíduos. O componente será um subconjunto da jazida como um todo. A mina poderá ter uma série de componentes, os quais devem ser identificados durante o estágio de planejamento da mina. Assim como serve ao propósito de balizar as mensurações de custos com confiabilidade na fase de reconhecimento, a identificação dos componentes da jazida de minério é necessária para fins de depreciação e amortização subsequentes do ativo advindo da atividade de remoção, as quais terão início a partir do momento em que o componente identificado comece a ser extraído da mina. 4 No documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC10, o ativo advindo da atividade de remoção, na visão do comitê de interpretação do IASB (IFRIC), tem muito mais características de parte de ativo existente do que características de ativo próprio. O ativo advindo da atividade de remoção pode ser incorporado a uma variedade de ativos existentes, como por exemplo, o imobilizado, a própria jazida de minério, o direito de extrair o minério (intangível) ou o ativo originado na fase de desenvolvimento da mina.
+3 De acordo com o documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC8, um ‘componente’ diz respeito a um volume específico da jazida de minério que se torna mais acessível por meio da atividade de remoção de estéril e outros resíduos. O componente será um subconjunto da jazida como um todo. A mina poderá ter uma série de componentes, os quais devem ser identificados durante o estágio de planejamento da mina. Assim como serve ao propósito de balizar as mensurações de custos com confiabilidade na fase de reconhecimento, a identificação dos componentes da jazida de minério é necessária para fins de depreciação e amortização subsequentes do ativo advindo da atividade de remoção, as quais terão início a partir do momento em que o componente identificado comece a ser extraído da mina.
+
+4 No documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC10, o ativo advindo da atividade de remoção, na visão do comitê de interpretação do IASB (IFRIC), tem muito mais características de parte de ativo existente do que características de ativo próprio. O ativo advindo da atividade de remoção pode ser incorporado a uma variedade de ativos existentes, como por exemplo, o imobilizado, a própria jazida de minério, o direito de extrair o minério (intangível) ou o ativo originado na fase de desenvolvimento da mina.
 
 Mensuração inicial do ativo advindo da atividade de remoção de estéril
 
@@ -117,9 +121,13 @@ Mensuração subsequente do ativo advindo da atividade de remoção
 
 15\. O ativo advindo da atividade de remoção de estéril deve ser depreciado ou amortizado em base sistemática, ao longo da vida útil esperada de componente identificado da jazida de minério que se torna mais acessível como resultado da atividade de remoção de estéril. O método das unidades de produção deve ser aplicado a menos que outro método seja mais apropriado.
 
-5 Conforme o documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC12, um custo indireto alocável é o custo com o salário do supervisor da mina responsável por acompanhar o componente da mina, assim como a alocação de custos com aluguel de equipamentos, especificamente contratados para desempenhar a atividade de remoção. 6 Um exemplo dado pelo documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, em seu item BC13, é a operação incidental de construção de rodovia de acesso à área na qual a atividade de remoção será realizada. 7 Na visão do Comitê de interpretação do IASB (IFRIC), conforme mencionado no documento Basis for Conclusions da IFRIC
+5 Conforme o documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, item BC12, um custo indireto alocável é o custo com o salário do supervisor da mina responsável por acompanhar o componente da mina, assim como a alocação de custos com aluguel de equipamentos, especificamente contratados para desempenhar a atividade de remoção.
 
-20, em seu item BC16, uma medida de produção foi considerada um bom indicador da natureza dos benefícios gerados pela atividade de remoção sendo executada na área da mina. A medida de produção requer que a entidade identifique quando o nível de atividade chegar ao volume além do esperado para a produção de estoques no período e, dessa forma, pode dar margem ao acesso a futuros benefícios. 8 Quando não houver vedação legal no ordenamento jurídico brasileiro para o registro contábil da reavaliação.
+6 Um exemplo dado pelo documento emitido pelo IASB, Basis for Conclusions da IFRIC 20, em seu item BC13, é a operação incidental de construção de rodovia de acesso à área na qual a atividade de remoção será realizada.
+
+7 Na visão do Comitê de interpretação do IASB (IFRIC), conforme mencionado no documento Basis for Conclusions da IFRIC 20, em seu item BC16, uma medida de produção foi considerada um bom indicador da natureza dos benefícios gerados pela atividade de remoção sendo executada na área da mina. A medida de produção requer que a entidade identifique quando o nível de atividade chegar ao volume além do esperado para a produção de estoques no período e, dessa forma, pode dar margem ao acesso a futuros benefícios.
+
+8 Quando não houver vedação legal no ordenamento jurídico brasileiro para o registro contábil da reavaliação.
 
 16\. A vida útil esperada do componente identificado da jazida de minério, que é utilizada para depreciar ou amortizar o ativo advindo da atividade de remoção de estéril, será diferente da vida útil esperada que é utilizada para depreciar ou amortizar a mina e das vidas úteis dos ativos relacionados à mina. A exceção a tal fato são aquelas circunstâncias limitadas em que a atividade de remoção de estéril possibilite a melhoria de acesso a toda a jazida mineral remanescente. Por exemplo, isso pode ocorrer ao término da vida útil da mina quando o componente identificado representar a parte final da jazida de minério a ser extraída.
 

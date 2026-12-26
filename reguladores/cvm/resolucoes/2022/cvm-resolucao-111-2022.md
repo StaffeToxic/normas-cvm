@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html"
 sha256_fonte: "7b67627d492721e2ef98b905f40fd92eb18150ef8c2e04739b880cdab6e83e55"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol111.pdf", "sha256": "7b67627d492721e2ef98b905f40fd92eb18150ef8c2e04739b880cdab6e83e55", "formato": "pdf"}]
 ---
 # Resolução CVM 111
@@ -84,27 +84,27 @@ Demonstrações separadas são aquelas apresentadas por uma entidade, na qual a 
 
 5\. Os termos a seguir são definidos no Apêndice A do Pronunciamento Técnico CPC 36 – Demonstrações Consolidadas, Apêndice A do Pronunciamento Técnico CPC 19 – Negócios em Conjunto e no item 3 do Pronunciamento Técnico CPC 18:
 
- coligada
+• coligada
 
- método da equivalência patrimonial
+• método da equivalência patrimonial
 
- controle de investida
+• controle de investida
 
- grupo
+• grupo
 
- entidade de investimento
+• entidade de investimento
 
- controle conjunto
+• controle conjunto
 
- empreendimento controlado em conjunto
+• empreendimento controlado em conjunto
 
- empreendedor que exerce controle conjunto
+• empreendedor que exerce controle conjunto
 
- controlador
+• controlador
 
- influência significativa
+• influência significativa
 
- controlada.
+• controlada.
 
 6\. Demonstrações separadas são aquelas apresentadas adicionalmente às demonstrações consolidadas ou adicionalmente às demonstrações contábeis de investidor que não possui investimentos em controlada, mas possui investimentos em coligada ou em empreendimento controlado em conjunto em que os investimentos em coligada ou em empreendimento controlado em conjunto, conforme requeridopelo Pronunciamento Técnico CPC 18, devem ser contabilizados com base no método da equivalência patrimonial, exceto nas circunstâncias previstas nos itens 8 e 8A.
 

@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html"
 sha256_fonte: "ffef9202246d8bea5b0e8dd3f85236b61bc023f48ebc6319a2fd0d9321de7e9a"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol117.pdf", "sha256": "ffef9202246d8bea5b0e8dd3f85236b61bc023f48ebc6319a2fd0d9321de7e9a", "formato": "pdf"}]
 ---
 # Resolução CVM 117
@@ -147,35 +147,35 @@ Distribuição da riqueza
 
 Pessoal – valores apropriados ao custo e ao resultado do exercício na forma de:
 
- Remuneração direta - representada pelos valores relativos a salários, 13º salário, honorários da administração (inclusive os pagamentos baseados em ações), férias, comissões, horas extras, participação de empregados nos resultados, etc.
+• Remuneração direta - representada pelos valores relativos a salários, 13º salário, honorários da administração (inclusive os pagamentos baseados em ações), férias, comissões, horas extras, participação de empregados nos resultados, etc.
 
- Benefícios - representados pelos valores relativos a assistência médica, alimentação, transporte, planos de aposentadoria etc.
+▪ Benefícios - representados pelos valores relativos a assistência médica, alimentação, transporte, planos de aposentadoria etc.
 
- FGTS – representado pelos valores depositados em conta vinculada dos empregados.
+▪ FGTS – representado pelos valores depositados em conta vinculada dos empregados.
 
 Impostos, taxas e contribuições - valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições aos INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho) que sejam ônus do empregador, bem como os demais impostos e contribuições a que a empresa esteja sujeita. Para os impostos compensáveis, tais como ICMS, IPI, PIS e COFINS, devem ser considerados apenas os valores devidos ou já recolhidos, e representam a diferença entre os impostos e contribuições incidentes sobre as receitas e os respectivos valores incidentes sobre os itens considerados como “insumos adquiridos de terceiros”.
 
- Federais – inclui os tributos devidos à União, inclusive aqueles que são repassados no todo ou em parte aos Estados, Municípios, Autarquias etc., tais como: IRPJ, CSSL, IPI, CIDE, PIS, COFINS. Inclui também a contribuição sindical patronal.
+• Federais – inclui os tributos devidos à União, inclusive aqueles que são repassados no todo ou em parte aos Estados, Municípios, Autarquias etc., tais como: IRPJ, CSSL, IPI, CIDE, PIS, COFINS. Inclui também a contribuição sindical patronal.
 
- Estaduais – inclui os tributos devidos aos Estados, inclusive aqueles que são repassados no todo ou em parte aos Municípios, Autarquias etc., tais como o ICMS e o IPVA.
+• Estaduais – inclui os tributos devidos aos Estados, inclusive aqueles que são repassados no todo ou em parte aos Municípios, Autarquias etc., tais como o ICMS e o IPVA.
 
- Municipais – inclui os tributos devidos aos Municípios, inclusive aqueles que são repassados no todo ou em parte às Autarquias, ou quaisquer outras entidades, tais como o ISS e o IPTU.
+• Municipais – inclui os tributos devidos aos Municípios, inclusive aqueles que são repassados no todo ou em parte às Autarquias, ou quaisquer outras entidades, tais como o ISS e o IPTU.
 
 Remuneração de capitais de terceiros - valores pagos ou creditados aos financiadores externos de capital.
 
- Juros - inclui as despesas financeiras, inclusive as variações cambiais passivas, relativas a quaisquer tipos de empréstimos e financiamentos junto a instituições financeiras, empresas do grupo ou outras formas de obtenção de recursos. Inclui os valores que tenham sido capitalizados no período.
+• Juros - inclui as despesas financeiras, inclusive as variações cambiais passivas, relativas a quaisquer tipos de empréstimos e financiamentos junto a instituições financeiras, empresas do grupo ou outras formas de obtenção de recursos. Inclui os valores que tenham sido capitalizados no período.
 
- Aluguéis - inclui os aluguéis (inclusive as despesas com arrendamento operacional) pagos ou creditados a terceiros, inclusive os acrescidos aos ativos.
+• Aluguéis - inclui os aluguéis (inclusive as despesas com arrendamento operacional) pagos ou creditados a terceiros, inclusive os acrescidos aos ativos.
 
- Outras - inclui outras remunerações que configurem transferência de riqueza a terceiros, mesmo que originadas em capital intelectual, tais como royalties, franquia, direitos autorais, etc.
+• Outras - inclui outras remunerações que configurem transferência de riqueza a terceiros, mesmo que originadas em capital intelectual, tais como royalties, franquia, direitos autorais, etc.
 
 Remuneração de capitais próprios - valores relativos à remuneração atribuída aos sócios e acionistas.
 
- Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio exercício, desconsiderando-se os dividendos distribuídos com base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como “lucros retidos” no exercício em que foram gerados.
+• Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio exercício, desconsiderando-se os dividendos distribuídos com base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como “lucros retidos” no exercício em que foram gerados.
 
- Lucros retidos e prejuízos do exercício - inclui os valores relativos ao lucro do exercício destinados às reservas, inclusive os JCP quando tiverem esse tratamento; nos casos de prejuízo, esse valor deve ser incluído com sinal negativo.
+• Lucros retidos e prejuízos do exercício - inclui os valores relativos ao lucro do exercício destinados às reservas, inclusive os JCP quando tiverem esse tratamento; nos casos de prejuízo, esse valor deve ser incluído com sinal negativo.
 
- As quantias destinadas aos sócios e acionistas na forma de Juros sobre o Capital Próprio – JCP, independentemente de serem registradas como passivo (JCP a pagar) ou como reserva de lucros, devem ter o mesmo tratamento dado aos dividendos no que diz respeito ao exercício a que devem ser imputados.
+• As quantias destinadas aos sócios e acionistas na forma de Juros sobre o Capital Próprio – JCP, independentemente de serem registradas como passivo (JCP a pagar) ou como reserva de lucros, devem ter o mesmo tratamento dado aos dividendos no que diz respeito ao exercício a que devem ser imputados.
 
 Casos especiais - alguns exemplos
 
@@ -251,31 +251,31 @@ Distribuição da riqueza
 
 Pessoal – valores apropriados ao custo e ao resultado do exercício na forma de:
 
- Remuneração direta - valores relativos a salários, 13º salário, honorários da diretoria, férias, comissões, horas extras, participação de empregados nos resultados, etc.
+• Remuneração direta - valores relativos a salários, 13º salário, honorários da diretoria, férias, comissões, horas extras, participação de empregados nos resultados, etc.
 
- Benefícios - valores relativos à assistência médica, alimentação, transporte, planos de aposentadoria, etc.
+• Benefícios - valores relativos à assistência médica, alimentação, transporte, planos de aposentadoria, etc.
 
- FGTS - valores devidos aos empregados e que são depositados em conta vinculada. Impostos, taxas e contribuições - valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições aos INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho) que sejam ônus do empregador, bem como os demais impostos e contribuições a que a entidade esteja sujeita.
+• FGTS - valores devidos aos empregados e que são depositados em conta vinculada. Impostos, taxas e contribuições - valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições aos INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho) que sejam ônus do empregador, bem como os demais impostos e contribuições a que a entidade esteja sujeita.
 
- Federais - inclui os tributos devidos à União, inclusive aqueles que são repassados no todo ou em parte aos Estados, Municípios, Autarquias, etc., tais como: IRPJ, CSSL, etc. Inclui também a contribuição sindical patronal.
+• Federais - inclui os tributos devidos à União, inclusive aqueles que são repassados no todo ou em parte aos Estados, Municípios, Autarquias, etc., tais como: IRPJ, CSSL, etc. Inclui também a contribuição sindical patronal.
 
- Estaduais - inclui os tributos devidos aos Estados, inclusive aqueles que são repassados no todo ou em parte aos Municípios, Autarquias, etc., tais como o IPVA.
+• Estaduais - inclui os tributos devidos aos Estados, inclusive aqueles que são repassados no todo ou em parte aos Municípios, Autarquias, etc., tais como o IPVA.
 
- Municipais - inclui os tributos devidos aos Municípios, inclusive aqueles que são repassados no todo ou em parte a Autarquias ou quaisquer outras entidades, tais como o ISS e o IPTU.
+• Municipais - inclui os tributos devidos aos Municípios, inclusive aqueles que são repassados no todo ou em parte a Autarquias ou quaisquer outras entidades, tais como o ISS e o IPTU.
 
 Remuneração de capitais de terceiros - valores pagos ou creditados aos financiadores externos de capital.
 
- Aluguéis - valores de aluguéis (incluindo-se as despesas com arrendamento operacional) pagos ou creditados a terceiros, inclusive os acrescidos aos ativos.
+• Aluguéis - valores de aluguéis (incluindo-se as despesas com arrendamento operacional) pagos ou creditados a terceiros, inclusive os acrescidos aos ativos.
 
- Outras - valores de remunerações que configurem transferência de riqueza a terceiros, mesmo que originadas de capital intelectual, tais como royalties, franquia, direitos autorais, etc.
+• Outras - valores de remunerações que configurem transferência de riqueza a terceiros, mesmo que originadas de capital intelectual, tais como royalties, franquia, direitos autorais, etc.
 
 Remuneração de capitais próprios - valores relativos à remuneração atribuída aos sócios e acionistas.
 
- Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio período, desconsiderando-se os dividendos distribuídos com base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como “lucros retidos” no exercício em que foram gerados.
+• Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio período, desconsiderando-se os dividendos distribuídos com base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como “lucros retidos” no exercício em que foram gerados.
 
- Lucros retidos e prejuízos do exercício - inclui os valores relativos ao lucro do exercício destinados às reservas, inclusive os JCP quando tiverem esse tratamento; nos casos de prejuízo, esse valor deve ser incluído com sinal negativo.
+• Lucros retidos e prejuízos do exercício - inclui os valores relativos ao lucro do exercício destinados às reservas, inclusive os JCP quando tiverem esse tratamento; nos casos de prejuízo, esse valor deve ser incluído com sinal negativo.
 
- As quantias destinadas aos sócios e acionistas na forma de JCP, independentemente de serem registradas como passivo (JCP a pagar) ou como reserva de lucros, devem ter o mesmo tratamento dado aos dividendos no que diz respeito ao período a que devem ser imputados.
+• As quantias destinadas aos sócios e acionistas na forma de JCP, independentemente de serem registradas como passivo (JCP a pagar) ou como reserva de lucros, devem ter o mesmo tratamento dado aos dividendos no que diz respeito ao período a que devem ser imputados.
 
 Atividades de seguro e previdência
 
@@ -325,33 +325,33 @@ Distribuição da riqueza
 
 Pessoal – valores apropriados ao custo e ao resultado do exercício na forma de:
 
- Remuneração direta - valores relativos a salários, 13º salário, honorários da diretoria, férias, comissões, horas extras, participação de empregados nos resultados, etc.
+• Remuneração direta - valores relativos a salários, 13º salário, honorários da diretoria, férias, comissões, horas extras, participação de empregados nos resultados, etc.
 
- Benefícios - valores relativos a assistência médica, alimentação, transporte, planos de aposentadoria etc.
+• Benefícios - valores relativos a assistência médica, alimentação, transporte, planos de aposentadoria etc.
 
- FGTS - valores devidos aos empregados e que são depositados em conta vinculada.
+• FGTS - valores devidos aos empregados e que são depositados em conta vinculada.
 
 Impostos, taxas e contribuições - valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições aos INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho) que representem ônus do empregador, bem como os demais impostos e contribuições a que a entidade esteja sujeita.
 
- Federais – inclui os tributos devidos à União, inclusive aqueles que são repassados no todo ou em parte aos Estados, Municípios, Autarquias, etc., tais como: IRPJ, CSSL etc. Inclui também a contribuição sindical patronal.
+• Federais – inclui os tributos devidos à União, inclusive aqueles que são repassados no todo ou em parte aos Estados, Municípios, Autarquias, etc., tais como: IRPJ, CSSL etc. Inclui também a contribuição sindical patronal.
 
- Estaduais – inclui os tributos devidos aos Estados, inclusive aqueles que são repassados no todo ou em parte aos Municípios, Autarquias, etc., tais como o IPVA.
+• Estaduais – inclui os tributos devidos aos Estados, inclusive aqueles que são repassados no todo ou em parte aos Municípios, Autarquias, etc., tais como o IPVA.
 
- Municipais – inclui os tributos devidos aos Municípios, inclusive aqueles que são repassados no todo ou em parte a Autarquias ou quaisquer outras entidades, tais como o ISS e o IPTU.
+• Municipais – inclui os tributos devidos aos Municípios, inclusive aqueles que são repassados no todo ou em parte a Autarquias ou quaisquer outras entidades, tais como o ISS e o IPTU.
 
 Remuneração de capitais de terceiros - valores pagos ou creditados aos financiadores externos de capital.
 
- Juros - inclui as despesas financeiras relativas a qualquer tipo de empréstimo e financiamento junto a instituições financeiras, empresas do grupo ou outras formas de obtenção de recursos. Inclui os valores que tenham sido ativados no período.
+• Juros - inclui as despesas financeiras relativas a qualquer tipo de empréstimo e financiamento junto a instituições financeiras, empresas do grupo ou outras formas de obtenção de recursos. Inclui os valores que tenham sido ativados no período.
 
- Aluguéis - inclui os aluguéis (incluindo-se as despesas com arrendamento operacional) pagos ou creditados a terceiros, inclusive os acrescidos aos ativos.
+• Aluguéis - inclui os aluguéis (incluindo-se as despesas com arrendamento operacional) pagos ou creditados a terceiros, inclusive os acrescidos aos ativos.
 
- Outras - inclui outras remunerações que configurem transferência de riqueza a terceiros, mesmo que originadas em capital intelectual, tais como royalties, franquia, direitos autorais, etc. Remuneração de capitais próprios - valores relativos à remuneração atribuída aos sócios e acionistas.
+• Outras - inclui outras remunerações que configurem transferência de riqueza a terceiros, mesmo que originadas em capital intelectual, tais como royalties, franquia, direitos autorais, etc. Remuneração de capitais próprios - valores relativos à remuneração atribuída aos sócios e acionistas.
 
- Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio exercício, desconsiderando-se os dividendos distribuídos com base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como “lucros retidos” no exercício em que foram gerados.
+• Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio exercício, desconsiderando-se os dividendos distribuídos com base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como “lucros retidos” no exercício em que foram gerados.
 
- Lucros retidos e prejuízos do exercício - inclui os valores relativos ao lucro do exercício destinados às reservas, inclusive os JCP quando tiverem esse tratamento; nos casos de prejuízo, esse valor deve ser incluído com sinal negativo.
+• Lucros retidos e prejuízos do exercício - inclui os valores relativos ao lucro do exercício destinados às reservas, inclusive os JCP quando tiverem esse tratamento; nos casos de prejuízo, esse valor deve ser incluído com sinal negativo.
 
- As quantias destinadas aos sócios e acionistas na forma de JCP, independentemente de serem tratadas como passivo (JCP a pagar) ou como reserva de lucros, devem ter o mesmo tratamento dado aos dividendos no que diz respeito ao exercício a que devem ser imputados.
+• As quantias destinadas aos sócios e acionistas na forma de JCP, independentemente de serem tratadas como passivo (JCP a pagar) ou como reserva de lucros, devem ter o mesmo tratamento dado aos dividendos no que diz respeito ao exercício a que devem ser imputados.
 
 Os modelos a seguir apresentados devem ser entendidos como indicativos, e um maior detalhamento, em nome da maior transparência, poderá ser utilizado. MODELOS Modelo I - Demonstração do Valor Adicionado – EMPRESAS EM GERAL
 

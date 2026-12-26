@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html"
 sha256_fonte: "8e9392e747962d95c08ea2f11ba61791c44854c41cc3e89a9c541915b02b0ecd"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol112.pdf", "sha256": "8e9392e747962d95c08ea2f11ba61791c44854c41cc3e89a9c541915b02b0ecd", "formato": "pdf"}]
 ---
 # Resolução CVM 112
@@ -211,17 +211,17 @@ Direitos de destituição são direitos de privar o tomador de decisões de sua 
 
 Os termos a seguir são definidos nos Pronunciamentos Técnicos CPC 05 – Divulgação sobre Partes Relacionadas, CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto, CPC 19 – Negócios em Conjunto e CPC 45 - Divulgação de Participações em Outras Entidades e são usados neste Pronunciamento com os significados especificados nesses pronunciamentos:
 
- coligada
+• coligada
 
- participação em outra entidade
+• participação em outra entidade
 
- empreendimento controlado em conjunto (joint venture)
+• empreendimento controlado em conjunto (joint venture)
 
- pessoal-chave da administração
+• pessoal-chave da administração
 
- parte relacionada
+• parte relacionada
 
- influência significativa.
+• influência significativa.
 
 APÊNDICE B – GUIA DE APLICAÇÃO
 
