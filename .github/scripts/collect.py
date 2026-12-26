@@ -2,10 +2,8 @@
 
 from __future__ import annotations
 
-import errno
 import json
 import os
-import socket
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -16,6 +14,7 @@ CATEGORIES = ("resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao"
               "notas-explicativas", "decisoes-conjuntas", "portarias", "audiencias-publicas",
               "perguntas-e-respostas", "manuais")
 BRANCH = "data/coleta"
+UNREACHABLE = 4
 DATA_PATHS = ("reguladores", "cobertura", "catalogo")
 BOT = {"GIT_AUTHOR_NAME": "github-actions[bot]", "GIT_COMMITTER_NAME": "github-actions[bot]",
        "GIT_AUTHOR_EMAIL": "41898282+github-actions[bot]@users.noreply.github.com",
@@ -76,20 +75,6 @@ def parameters():
     return args, f"{category} {label}"
 
 
-def route():
-    """Report a machine without a route to the source; any other problem is left for the collector to report."""
-    reachable = True
-    try:
-        socket.create_connection(("conteudo.cvm.gov.br", 443), timeout=20).close()
-    except OSError as exc:
-        reachable = exc.errno not in (errno.ENETUNREACH, errno.EHOSTUNREACH)
-    if not reachable:
-        print(f"::warning::no route to the source; {parameters()[1]} was not collected")
-    with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as output:
-        output.write("route=" + str(reachable).lower() + "\n")
-    return 0
-
-
 def result_path():
     return Path(os.environ["RUNNER_TEMP"]) / "cvm-collection-result.json"
 
@@ -102,6 +87,10 @@ def collect():
     log.write_text(result.stdout + result.stderr, encoding="utf-8")
     print(result.stdout, end="")
     print(result.stderr, end="", file=sys.stderr)
+    if result.returncode == UNREACHABLE and os.environ.get("CVM_COLLECT_QUEUE") == "true":
+        # Some machines get no answer at all from the source. The next batch of the queue runs in another one.
+        print(f"::warning::the source did not answer this machine; {label} was not collected")
+        return 0
     if result.returncode:
         return result.returncode
     lines = [line for line in result.stdout.splitlines() if line.strip()]
@@ -143,13 +132,11 @@ def main(arguments=None):
         arguments = sys.argv[1:] if arguments is None else arguments
         if arguments == ["prepare"]:
             return prepare()
-        if arguments == ["route"]:
-            return route()
         if arguments == ["run"]:
             return collect()
         if arguments == ["commit"]:
             return commit()
-        raise ValueError("expected route, prepare, run or commit")
+        raise ValueError("expected prepare, run or commit")
     except subprocess.CalledProcessError as exc:
         print(exc.stderr, file=sys.stderr)
         return exc.returncode

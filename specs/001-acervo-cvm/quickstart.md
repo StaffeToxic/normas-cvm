@@ -90,7 +90,7 @@ gh workflow run collect --ref main -f limite=0 \
 ```
 
 Roda um lote por vez, cada um em sua máquina. A fila para na primeira falha, para não insistir com
-a fonte. Máquina sem rota até a CVM não faz pedido nenhum: o lote é pulado com um aviso no
+a fonte. Quando a CVM não responde a nenhum pedido da máquina, o lote é pulado com um aviso no
 resumo da execução e precisa ser pedido de novo.
 
 Depois de uma correção no conversor, `{"categoria":"instrucoes","lote":0,"pendentes":true}` (ou
@@ -128,8 +128,9 @@ com fixtures, sem novas coletas; execução incremental real permanece UNVERIFIE
 | `0` | sucesso (publicou algo, só registrou pendências ou nada mudou) | conferir cobertura |
 | `2` | erro de uso/programa/estado (inclui catálogo quebrado, lote inválido, flags inválidas) | corrigir e repetir |
 | `3` | **bloqueio da fonte** (401/403/429, caminho proibido por `robots.txt`) | parar; nunca contornar; aguardar e repetir depois |
+| `4` | a fonte não respondeu a nenhum pedido, nem para recusar | repetir depois, em outra rede ou máquina |
 
-Em `2` e `3` nada é gravado: a última cobertura válida permanece (o denominador preservado).
+Em `2`, `3` e `4` nada é gravado: a última cobertura válida permanece (o denominador preservado).
 
 ## Sincronização com o repositório
 
