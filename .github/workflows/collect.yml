@@ -39,7 +39,6 @@ concurrency:
 env:
   CVM_COLLECT_DOCUMENT: ${{ inputs.documento || '' }}
   CVM_COLLECT_LIMIT: ${{ github.event_name == 'schedule' && '10' || inputs.limite }}
-  CVM_COLLECT_MODE: ${{ github.event_name == 'schedule' && 'incremental' || 'batch' }}
 
 jobs:
   collect:
@@ -54,6 +53,7 @@ jobs:
     env:
       CVM_COLLECT_CATEGORY: ${{ matrix.categoria }}
       CVM_COLLECT_BATCH: ${{ matrix.lote || inputs.lote || 0 }}
+      CVM_COLLECT_MODE: ${{ github.event_name == 'schedule' && 'incremental' || matrix.pendentes && 'pending' || 'batch' }}
     steps:
       - uses: actions/checkout@v5
         with:

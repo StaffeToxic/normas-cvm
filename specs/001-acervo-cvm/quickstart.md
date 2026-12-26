@@ -93,6 +93,10 @@ Roda um lote por vez, cada um em sua máquina. A fila para na primeira falha, pa
 a fonte. Máquina sem rota até a CVM não faz pedido nenhum: o lote é pulado com um aviso no
 resumo da execução e precisa ser pedido de novo.
 
+Depois de uma correção no conversor, `{"categoria":"instrucoes","lote":0,"pendentes":true}` (ou
+`--pending` na linha de comando) pede só os atos já visitados que continuam pendentes. Como os
+publicados não são pedidos de novo, cada lote cobre 200 itens do catálogo em vez de 50.
+
 ## 3. Conferir o acervo
 
 ```bash

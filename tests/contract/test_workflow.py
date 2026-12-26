@@ -78,6 +78,14 @@ class WorkflowTests(unittest.TestCase):
             self.assertNotIn("--limit", args)
             self.assertEqual(label, "resolucoes incremental")
 
+    def test_queue_item_may_ask_only_for_the_pending_acts(self):
+        with TemporaryDirectory() as temporary, patch.dict(os.environ, {**self.environment(Path(temporary)), "CVM_COLLECT_MODE": "pending"}, clear=True):
+            args, label = WORKFLOW.parameters()
+            self.assertIn("--pending", args)
+            self.assertEqual((args[args.index("--batch") + 1], label), ("3", "resolucoes pending batch 3"))
+        source = (ROOT / ".github/workflows/collect.yml").read_text(encoding="utf-8")
+        self.assertIn("CVM_COLLECT_MODE: ${{ github.event_name == 'schedule' && 'incremental' || matrix.pendentes && 'pending' || 'batch' }}", source)
+
     def test_changed_string_or_missing_json_is_rejected(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)

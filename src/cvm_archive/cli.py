@@ -36,6 +36,8 @@ from cvm_archive.sources.feeds import FEED_URLS, incremental_urls, match_catalog
 
 
 BATCH_SIZE = 50
+#: A pass over the pending acts skips the published ones, so each batch covers more of the catalog.
+PENDING_BATCH_SIZE = 200
 KINDS = {category: next(kind for kind, value in TYPES.items() if value[2] == category) for category in SUPPORTED_CATEGORIES}
 RECORD_KEYS = {"url", "title", "category", "number", "date"}
 
@@ -562,9 +564,14 @@ def _collect(args, client, stamp: str) -> dict:
         if len(selected) != 1:
             raise ValueError("document URL must exist in the complete local catalog")
     else:
-        selected = entries[args.batch * BATCH_SIZE:(args.batch + 1) * BATCH_SIZE]
+        size = PENDING_BATCH_SIZE if args.pending else BATCH_SIZE
+        selected = entries[args.batch * size:(args.batch + 1) * size]
         if not selected and entries:
             raise ValueError("batch is outside the complete catalog")
+        if args.pending:
+            # The batch is cut from the catalog, which stays the same while acts leave the pending set.
+            selected = [entry for entry in selected if (old := old_records.get(entry.url)) and old["verificado_em"]
+                        and old["estado"] in ("pendente", "divergente")]
     updates, processed = {}, 0
     prepared, views = {}, {}
     handled_urls, processed_keys = set(), set()
@@ -690,6 +697,7 @@ def main(argv=None, *, client=None, now=None) -> int:
             command.add_argument("--document")
             command.add_argument("--incremental", action="store_true")
             command.add_argument("--batch", type=_nonnegative, default=0)
+            command.add_argument("--pending", action="store_true")
             command.add_argument("--limit", type=_positive)
     verify = commands.add_parser("verify")
     verify.add_argument("--root", required=True)
@@ -709,6 +717,8 @@ def main(argv=None, *, client=None, now=None) -> int:
             return 2 if result["violacoes"] else 0
         if args.command == "collect" and args.incremental and args.document:
             raise ValueError("--incremental and --document are mutually exclusive")
+        if args.command == "collect" and args.pending and (args.incremental or args.document):
+            raise ValueError("--pending needs a batch")
         if args.min_interval < 5 or not math.isfinite(args.min_interval):
             raise ValueError("minimum interval must be finite and at least five seconds")
         if "https://github.com/StaffeToxic/normas-cvm" not in args.user_agent:
