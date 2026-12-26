@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import PurePosixPath
 
@@ -54,13 +55,27 @@ def decode_html_bytes(data: bytes, content_type: str = "text/html") -> str:
 _MONTHS = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 
 
+def _same_date(day: str, month: str, year: str, date: str | None) -> bool:
+    """Compare a printed date with the metadata; the old acts misspell the month by one letter, as in "OUTUBR0"."""
+    if not date or (int(day), year) != (int(date[8:]), date[:4]):
+        return False
+    month, expected = month.lower(), _MONTHS[int(date[5:7]) - 1]
+    if month == expected:
+        return True
+    if month in _MONTHS or len(expected) < 5:
+        return False
+    # One letter missing, added or changed; no two names of months are this close.
+    prefix = len(os.path.commonprefix([month, expected]))
+    return any(month[prefix + drop:] == expected[prefix + skip:] for drop, skip in ((0, 1), (1, 0), (1, 1)))
+
+
 def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
     """Compare the title that opens a note, a joint act, an ordinance or a call with the metadata."""
     line = next((line.strip() for line in source_text.splitlines() if line.strip()), "")
     kind, number, unit = metadata["tipo"], str(metadata["numero"]), str(metadata["unidade"])
     if kind == "Nota Explicativa":
         act, _, number = number.rpartition(" ")
-        words = r"NOTA EXPLICATIVA " + (rf"(?:À|A|DA) {act} " if act else "") + r"CVM N[º°o.]*"
+        words = r"NOTA EXPLICATIVA " + (rf"(?:À|A|DA|DE) {act.replace('Instrução', 'Instru[çc]ão')} " if act else "") + r"CVM N[º°o.]*"
     elif kind == "Portaria":
         words = rf"PORTARIA[ /]CVM/{re.escape(unit)}/N[º°o.]*"
     elif metadata.get("classe") == "minuta":
@@ -74,8 +89,7 @@ def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
     found = re.match(rf"{words}\s*0*(\d+)\b", line, re.I)
     errors = [] if found and found[1] == number else ["artifact-identity"]
     date = re.search(r"\bDE\s+(\d{1,2})[ºo°]?\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line, re.I)
-    if date and (date[2].lower() not in _MONTHS
-                 or metadata["data"] != f"{date[3]}-{_MONTHS.index(date[2].lower()) + 1:02d}-{int(date[1]):02d}"):
+    if date and not _same_date(*date.groups(), metadata["data"]):
         errors.append("artifact-act-date")
     return tuple(errors)
 
@@ -104,7 +118,7 @@ def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
     if metadata.get("classe") == "minuta" or metadata["tipo"] in ("Nota Explicativa", "Decisão Conjunta", "Portaria"):
         return _check_opening(source_text, metadata)
     errors = []
-    pattern = (r"^" + re.escape(metadata["tipo"]) +
+    pattern = (r"^" + re.escape(metadata["tipo"]).replace("Instrução", "Instru[çc]ão") +
                r"\s+(?:CVM\s+)?(?:N[º°o.]?\s*)?0*(\d+)\b")
     epigraphs = [match[1] for line in source_text.splitlines()
                  if (match := re.match(pattern, line, re.I))]
@@ -118,8 +132,7 @@ def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
         if re.match(pattern, line, re.I):
             act_date = re.search(r"\bDE\s+(\d{1,2})\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line, re.I)
             if act_date:
-                month = act_date[2].lower()
-                if month not in _MONTHS or metadata["data"] != f"{act_date[3]}-{_MONTHS.index(month) + 1:02d}-{int(act_date[1]):02d}":
+                if not _same_date(*act_date.groups(), metadata["data"]):
                     errors.append("artifact-act-date")
     return tuple(errors)
 

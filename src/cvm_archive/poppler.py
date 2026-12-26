@@ -56,9 +56,13 @@ def _with_file(name: str, data: bytes, action):
             raise PopplerError(f"Poppler {name} failed: {exc}") from exc
 
 
+#: Signs of the Symbol and Wingdings fonts, which come out with private codes that no other font can draw.
+_SIGNS = str.maketrans({"\u00ad": "-", "\uf0b7": "•", "\uf0a7": "▪", "\uf02d": "−"})
+
+
 def _visible(output: bytes) -> str:
     """Decode extracted text; some fonts name the hyphen they draw "soft hyphen", which is invisible elsewhere."""
-    return output.decode("utf-8", errors="replace").replace("\u00ad", "-")
+    return output.decode("utf-8", errors="replace").translate(_SIGNS)
 
 
 def page_texts(data: bytes, mode: str) -> list[str]:

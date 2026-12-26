@@ -31,8 +31,8 @@ _LETTERHEAD = (
     r"tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br",
     r"(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?",
 )
-_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR"
-                        r"|NOTA EXPLICATIVA(?: (?:À|A|DA) (?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO))? CVM"
+_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM|PARECER DE ORIENTAÇÃO Nº|OF[ÍI]CIO[\s-]*CIRCULAR"
+                        r"|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))? CVM"
                         r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
 _EDGE = 3
@@ -50,6 +50,8 @@ def _compact(text: str) -> str:
 
 def _title_parts(text: str) -> list[str]:
     """Return the words of a title; the pages of one file write "Nº 8" and "No 08"."""
+    # The guidance opinions add "CVM" on some pages of the same file.
+    text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
     return [word.lstrip("0") for word in re.findall(r"\w+", re.sub(r"\b(n[oº°]?)[.\s]*(?=\d)", " ", text, flags=re.I).lower())]
 
 
@@ -184,9 +186,10 @@ def _repeated_edges(pages: list[list[str]]) -> bool:
     for lines in pages:
         # The same person may sign the call and the draft inside it.
         lines = [line for line, below in zip(lines, [*lines[1:], ""]) if not (below == "Presidente" and line.isupper())]
-        edges = {re.sub(r"\d+", "#", line) for line in (*lines[:_EDGE], *lines[-_EDGE:])}
+        # A header or footer keeps its side, and the dots of an omitted text are neither.
+        edges = {(side, re.sub(r"\d+", "#", line)) for side, zone in enumerate((lines[:_EDGE], lines[-_EDGE:])) for line in zone if "....." not in line}
         # An act with several signatures repeats these words above each name.
-        counts.update(edge for edge in edges if re.search(r"\w", edge) and edge not in ("Original assinado por", "Assinado digitalmente por", "Presidente"))
+        counts.update(edge for edge in edges if re.search(r"\w", edge[1]) and edge[1] not in ("Original assinado por", "Assinado digitalmente por", "Presidente"))
     return any(count > 1 and count > len(pages) / 2 for count in counts.values())
 
 
@@ -271,7 +274,7 @@ def _note_inside_sentence(pages: list[list[str]]) -> bool:
         for before, line in zip(text, text[1:]):
             note = re.match(r"(\d{1,2})\s+[A-ZÀ-Ú]", line)
             # A list item or a new device after the notes shows that the sentence before them had ended.
-            item = re.match(r"[a-z]\)\s|\d+(?:\.\d+)*\.\s|Art\. \d|§ \d|[IVXLC]+ [–-] |ANEXO ", following[0]) if following else None
+            item = re.match(r"\(?[a-z]+\)\s|\d+(?:\.\d+)*\.\s|Art\. \d|§ \d|[IVXLC]+ [–-] |ANEXO ", following[0]) if following else None
             # The mark of a note touches the word it follows.
             if note and not item and not re.search(r"(?:[.:;][”\"]?|\(NR\))\d*$", before) and re.search(
                     rf"[^\W\d][.,;:)”]*{note[1]}(?!\d)", " ".join(text)):
@@ -333,7 +336,7 @@ def _bands(word, lines) -> list[tuple[float, float]]:
              and abs((line[1] + line[3] - top - bottom) / 2) < 0.24 * (bottom - top)]
     # A line only under a raised ordinal, or only under a lone sign of a symbol font, is an underline.
     ordinal = text.rstrip(".,;:)").endswith(("º", "ª", "°")) and min((line[0] for line in along), default=0) > left + 0.35 * (right - left)
-    symbol = all("\ue000" <= character <= "\uf8ff" for character in text) and not any(
+    symbol = all("\ue000" <= character <= "\uf8ff" or character in "•▪−" for character in text) and not any(
         line[0] <= left - 2 or line[2] >= right + 2 for line in along)
     bands: list[tuple[float, float]] = []
     for start, end in sorted((max(left, line[0]), min(right, line[2])) for line in along if not ordinal and not symbol):
