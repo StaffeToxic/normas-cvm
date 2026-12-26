@@ -10,6 +10,7 @@
 - **FR-004**: Ato cujo tipo não corresponde à família do catálogo MUST ficar pendente.
 - **FR-005**: Endereço excluído pelo `robots.txt` MUST NOT ser requisitado; o ato fica pendente com `excluida-por-robots` e o lote continua. Recusa do servidor (401, 403, 429) MUST continuar parando a coleta.
 - **FR-006**: A coleta agendada MUST percorrer as famílias uma por vez.
+- **FR-007**: O "v" solto que algumas deliberações trazem ao lado do brasão MUST ser retirado só quando estiver sozinho na linha e logo acima do título do ato. A retirada fica registrada e o portão a confere.
 
 ## Decisões
 

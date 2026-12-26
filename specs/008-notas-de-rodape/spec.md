@@ -12,10 +12,11 @@ A marca da nota ("1") sai do PDF em linha própria, acima do texto da nota. Alé
 - **FR-002**: A marca MUST sair junto do texto da sua nota. Cada nota é um parágrafo.
 - **FR-003**: Nota que cortaria uma frase MUST ir para depois do parágrafo que continua na página seguinte. As outras ficam onde o arquivo as mostra.
 - **FR-004**: O portão MUST conferir por conta própria o filete, o tamanho e a sequência das marcas, a chamada de cada nota no texto e a posição final. Sem essas provas, o documento fica pendente.
-- **FR-005**: Em página com texto tachado a nota não é movida, porque o tachado é conferido na ordem do arquivo.
+- **FR-005**: Quando a nota muda de lugar em ato com texto tachado, as marcas de tachado MUST acompanhar cada caractere, e o portão MUST refazer a mudança e conferi-las uma a uma.
 
 ## Decisões
 
+- **Marca com até 85% da altura do texto.** Era 80%; a Resolução 116 usa 82%. O filete, a sequência e a chamada no texto continuam obrigatórios.
 - **Numeração sem pontuação abre parágrafo.** Em formulários, "5.1.1.3." e "b)" depois de "a)" começam um item mesmo que a linha anterior não termine com ponto.
 - **Tabela com canto vazio: não implementada.** O protótipo aceitou o canto sem borda, mas nenhuma das 13 resoluções testadas passou a ser publicada: todas têm também outra tabela sem borda ou um fluxograma.
 
