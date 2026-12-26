@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-26T19:35:47.767018Z. Schema 2.0.
+Gerado em 2026-12-26T19:44:52.398698Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 720 | 190 | 0 | 0 | 0 |
+| Deliberação | 910 | 721 | 189 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -899,7 +899,17 @@ Gerado em 2026-12-26T19:35:47.767018Z. Schema 2.0.
 | cvm-deliberacao-9-1980 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli009.html | reguladores/cvm/deliberacoes/1980/cvm-deliberacao-9-1980.md |
 | cvm-deliberacao-90-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli090.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-90-1990.md |
 | cvm-deliberacao-900-2025 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli900.html |  |
+| cvm-deliberacao-901-2025 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli901.html |  |
+| cvm-deliberacao-902-2025 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli902.html |  |
+| cvm-deliberacao-903-2025 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli903.html |  |
+| cvm-deliberacao-904-2025 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli904.html |  |
+| cvm-deliberacao-905-2025 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli905.html |  |
+| cvm-deliberacao-906-2026 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html |  |
+| cvm-deliberacao-907-2026 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html |  |
+| cvm-deliberacao-908-2026 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html |  |
+| cvm-deliberacao-909-2026 | pendente | corpo-normativo-nao-encontrado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html |  |
 | cvm-deliberacao-91-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli091.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-91-1990.md |
+| cvm-deliberacao-910-2026 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli910.html | reguladores/cvm/deliberacoes/2026/cvm-deliberacao-910-2026.md |
 | cvm-deliberacao-92-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli092.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-92-1990.md |
 | cvm-deliberacao-93-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli093.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-93-1990.md |
 | cvm-deliberacao-94-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli094.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-94-1990.md |
@@ -908,20 +918,10 @@ Gerado em 2026-12-26T19:35:47.767018Z. Schema 2.0.
 | cvm-deliberacao-97-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-97-1990.md |
 | cvm-deliberacao-98-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-98-1990.md |
 | cvm-deliberacao-99-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-99-1990.md |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli901.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli902.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli903.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli904.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli905.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli910.html |  |
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 104. Falhas HTTP: 0.
+Modo: completa. Requisições: 23. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -1822,7 +1822,17 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-9-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli009.pdf : bf05b9b96164774cd299c8afdefc1c85e14b50cd522f1ee0f54b7f664e0f6041 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli009.html : 9eaeac4fa134491a5bbe7f24a1c47ede1816413cc0a6ef4a26802c7ec73cabab |
 | cvm-deliberacao-90-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli090.pdf : eded9f924ffa4063b094857937f52ef37e858756682df72afdcf100953f4395d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli090.html : fd8a15adc776dd7271c2610fee702123265a28150e1b748f1ba091432ad517ea |
 | cvm-deliberacao-900-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli900.htm : 63cc5e05e3b41f8884b9e7543a5963841263ddafb15aea36dba0bc7035c41fa2 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli900.html : 1348d4d236dd6446fc1591e3188cbd379fe5212070d8fa7cfa53b8db47acbd15 |
+| cvm-deliberacao-901-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli901.htm : ce5abf6a72a0d89200fde3b2592ae367570736d518d0aad5a352a5f600e56084 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli901.html : 41ecd56d674e3506f9cee5addf809624c0bd4a632098f8960bac3f23b1421dd8 |
+| cvm-deliberacao-902-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli902.htm : f821a59fa5f670781c65856c23d676e46d166a5753cf1bf61f6c7f4a713476c1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli902.html : 553199ddff3ba90c24085bc310f3c9aef4faaf1737de13e55e08062d66df3b14 |
+| cvm-deliberacao-903-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli903.htm : 5d0ef315c9185411dd3231329e7a25a2a7010809cab012d78fa05b473ea4787d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli903.html : 121d0c68a42c2a562fe78ffbf073dea198d03d2bd99718cca8eb9db6292e88a3 |
+| cvm-deliberacao-904-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli904site.htm : 9309bb6932011ec5576d8b901d0b89349f94211a1150e51ed0f26e6cbcd3528b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli904.html : ca3185489cffc24589e845cf612f48152df6f41cb9d78bb2833ee6643e58643f |
+| cvm-deliberacao-905-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli905.htm : b299100871b71650bd69874a0e0b46adda637affd7a732dd4503c1a07238c474 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli905.html : 092c08411d2e2529b5cea487b40418132b5198d7fa94ddb76ecdae5ccdc10499 |
+| cvm-deliberacao-906-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli906.htm : abb1135985fc5fbc782d4fb9b1b5d7817e37ab1ed9b3e9a3c893ecabd5a1a1b3 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html : 4f52fb76ff728fa3b5599a4b3da75c17e89713594148e2ee396e662a8497a286 |
+| cvm-deliberacao-907-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli907site.htm : 7c73ce8031476bc29f208781834c26662c5405a2dab93483e14884cab0161c18 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html : eb7c11c16a48df19b997796210c74427574b0e28bddad0f7292f3724e96b2c68 |
+| cvm-deliberacao-908-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli908.htm : fddcf715f9f431cf487c97ab5ab186e997838153c4eb385554efc702d72817a2 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html : e2b292275d9a5bf5ab2688146d7994eb6a32cbc6857f53790319195358e4f466 |
+| cvm-deliberacao-909-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli909site.htm : 1bd9ab7a5ce02c8bf9a005a5846aadd6239ff7526bfd94e29d4a0081d41bd9c3 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html : 7448882af10ee422c4db5aff8919bb968dcfa4ecc07c4ef05d4590bd7b154896 |
 | cvm-deliberacao-91-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli091.pdf : 137009291262bf1e66932af64aea31feb944123d1da8231078b864e5b5dfe07a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli091.html : 729c24e4160c4bed9379792b2e431075750afaba8d56a2bdeffc54087e10c507 |
+| cvm-deliberacao-910-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0900/deli910.pdf : 9187d90313ff527634707fe341a6e172a21e5340510ee2ef31c304bfc3914176 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli910.html : ff78231d7b396ad15750cf9da4c8a64f6a88bc1dac206f0c525fcfd3bc15baa0 |
 | cvm-deliberacao-92-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli092.pdf : 4d4a1021c32dd72f561ba7d76f0cbaa8c794ac36748162d2d9748ea0890f9fa2 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli092.html : 15986eb7cf7a8466990a0187331fe4fa916e84d29eae689c8e0e715e99df8975 |
 | cvm-deliberacao-93-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli093.pdf : b216f25786275f1449db226b6baad7a836289427e5176c15a99a91ff218ca35e ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli093.html : 519944f0705d587fd6a3ecfbe19cbffbe758eae1084ad5efee2e8bcbe2db44ec |
 | cvm-deliberacao-94-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli094.pdf : 7369acf31d42f919b5496bd485577456127425b49ac2fe26ede44ad95a54e1a6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli094.html : da49fa554ea78f8871dd76fbb18115021897aea9fbcfd3edce8fe43d64297bb2 |
@@ -1831,13 +1841,3 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-97-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli097.pdf : 87b2e3c4823770a54cb8a838b7e5e247aecef62d5624a716b386585a40532a7d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html : 463259cb856ef87e872076f0dd9c6ef847ee42d0c9dfa512e2a2bb1996d2ff6c |
 | cvm-deliberacao-98-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli098.pdf : 7f07b0b574a387e5284bdd7ad978982dfa05cc3b2da435c6231ce528a63b7bb4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html : 1735d5055f09c8bf5d47299a6503098a2ae96f98b4a90dcfcdeedeb698142fff |
 | cvm-deliberacao-99-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli099.pdf : ff05406fc03ebe5780fc8ff6ec8e7fe8d4786dd08148c6e0995a783d7965fa4a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html : 8946cff6481d6176ffc3aed0a5c6f067426fcd75b6163b3a1c82c09886db8673 |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli901.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli902.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli903.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli904.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli905.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli910.html | não consultado |  |  |
