@@ -24,6 +24,10 @@ on:
         description: Maximum new work items, zero for unlimited
         type: number
         default: 10
+      fila:
+        description: 'Batches to collect one after the other, as JSON: [{"categoria":"instrucoes","lote":3}]'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -34,7 +38,6 @@ concurrency:
 
 env:
   CVM_COLLECT_DOCUMENT: ${{ inputs.documento || '' }}
-  CVM_COLLECT_BATCH: ${{ inputs.lote || 0 }}
   CVM_COLLECT_LIMIT: ${{ github.event_name == 'schedule' && '10' || inputs.limite }}
   CVM_COLLECT_MODE: ${{ github.event_name == 'schedule' && 'incremental' || 'batch' }}
 
@@ -45,11 +48,12 @@ jobs:
     strategy:
       # One family at a time: the source gets one request at a time, and each run pushes to the data branch.
       max-parallel: 1
-      fail-fast: false
-      matrix:
-        categoria: ${{ fromJSON(inputs.categoria && format('["{0}"]', inputs.categoria) || '["resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares", "notas-explicativas", "decisoes-conjuntas", "portarias", "audiencias-publicas", "perguntas-e-respostas", "manuais"]') }}
+      # A queue stops at the first failure, so that a refusal by the source is never followed by more requests.
+      fail-fast: ${{ inputs.fila != '' }}
+      matrix: ${{ fromJSON(inputs.fila && format('{{"include":{0}}}', inputs.fila) || inputs.categoria && format('{{"categoria":["{0}"]}}', inputs.categoria) || '{"categoria":["resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares", "notas-explicativas", "decisoes-conjuntas", "portarias", "audiencias-publicas", "perguntas-e-respostas", "manuais"]}') }}
     env:
       CVM_COLLECT_CATEGORY: ${{ matrix.categoria }}
+      CVM_COLLECT_BATCH: ${{ matrix.lote || inputs.lote || 0 }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -58,9 +62,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      # Some machines have no route to the source. In a queue, the batch is skipped with a warning.
+      - name: Check route
+        id: route
+        if: inputs.fila != ''
+        run: python .github/scripts/collect.py route
       - name: Prepare data branch
+        if: steps.route.outputs.route != 'false'
         run: python .github/scripts/collect.py prepare
       - name: Install tools
+        if: steps.route.outputs.route != 'false'
         run: |
           set -euo pipefail
           sudo apt-get update -qq
@@ -70,6 +81,7 @@ jobs:
           python -m pip install -e .
       - name: Collect
         id: collect
+        if: steps.route.outputs.route != 'false'
         run: python .github/scripts/collect.py run
       - name: Commit collected data
         if: steps.collect.outputs.changed == 'true'
