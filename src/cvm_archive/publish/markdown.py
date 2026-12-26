@@ -84,8 +84,9 @@ def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
         return () if found and found[1] == number and found[2] in (year, year[2:]) else ("artifact-identity",)
     else:
         # Each body signs in its own order, and some titles name neither.
-        words = (re.escape(str(metadata["titulo"]).split()[0]) + r"[ -]CONJUNT[AO] "
-                 rf"(?:(?:CVM/{re.escape(unit)}|{re.escape(unit)}/CVM) )?N[º°o.]*")
+        body = "(?:MINC|MC)" if unit == "MINC" else re.escape(unit)
+        words = (re.escape(str(metadata["titulo"]).split()[0]) + r"(?:[ -]| - )CONJUNT[AO] "
+                 rf"(?:(?:CVM/{body}|{body}/CVM) )?(?:N[º°o.]*)?")
     found = re.match(rf"{words}\s*0*(\d+)\b", line, re.I)
     errors = [] if found and found[1] == number else ["artifact-identity"]
     date = re.search(r"\bDE\s+(\d{1,2})[ºo°]?\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line, re.I)
@@ -126,7 +127,13 @@ def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
         # Some older consolidated acts have only a banner, which contains the title.
         pattern = r"^TEXTO INTEGRAL D[AO] " + pattern[1:]
         epigraphs = [match[1] for line in source_text.splitlines()[:1] if (match := re.match(pattern, line, re.I))]
-    if epigraphs != [metadata["numero"]]:
+    if not epigraphs:
+        # "N.º 287" only counts as the title at the very beginning; elsewhere it is a citation.
+        pattern = pattern.replace(r"^TEXTO INTEGRAL D[AO] ", "^").replace("(?:N[º°o.]?", "(?:N\\.º")
+        epigraphs = [match[1] for line in [line for line in source_text.splitlines() if line.strip()][:1]
+                     if (match := re.match(pattern, line, re.I))]
+    # Some acts print their title again below the banner.
+    if set(epigraphs) != {metadata["numero"]}:
         errors.append("artifact-identity")
     for line in source_text.splitlines():
         if re.match(pattern, line, re.I):
