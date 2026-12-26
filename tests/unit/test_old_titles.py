@@ -63,7 +63,7 @@ class OldTitleTests(unittest.TestCase):
         self.assertEqual(len(reconstruct_pdf_paragraphs(["Presidente", "ANEXO NORMATIVO I – FINANCIAMENTO"])), 2)
 
     def test_signs_of_symbol_fonts_become_readable(self):
-        self.assertEqual(_visible("\uf0b7 a \uf0a7 b \uf02d c \uf0fc".encode()), "• a ▪ b − c \uf0fc")
+        self.assertEqual(_visible("\uf0b7 a \uf0a7 b \uf02d c \uf0fc d \uf0e0\uf020e \uf06d".encode()), "• a ▪ b − c ✓ d → e \uf06d")
 
 
 if __name__ == "__main__":
