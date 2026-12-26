@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T20:32:31.989293Z",
+  "gerado_em": "2026-12-26T20:41:55.963469Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 109,
+    "requisicoes": 12,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Resolução",
       "catalogo_total": 254,
       "catalogo_metodo": "enumeração",
-      "publicados": 160,
-      "pendentes": 94,
+      "publicados": 161,
+      "pendentes": 93,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2451,9 +2451,12 @@
     },
     {
       "id": "cvm-resolucao-251-2026",
-      "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: device-format; publicação original: portao-fidelidade: device-format",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2026/cvm-resolucao-251-2026.consolidada.md",
+        "reguladores/cvm/resolucoes/2026/cvm-resolucao-251-2026.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol251.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2461,7 +2464,7 @@
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol251consolid.htm": "4763bd8f5cf08aea19db904601d00138d81a483d9280bd2a688faeed1aeb433f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol251.pdf": "c04409a5e75fc72436feb59501e4f4012a1698732e210fd6f58eb544c4d7d12c"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-26"
     },
     {
       "id": "cvm-resolucao-252-2026",
