@@ -301,7 +301,9 @@ _SIGNATURE_RE = re.compile(r"Assinado (?:eletronicamente|digitalmente) por")
 
 #: Institutional letterhead used in CVM files; matched only at the top of a page.
 _LETTERHEAD_RE = re.compile(
-    r"^(?:COMIS\s?S\s?[ÃA]O DE VALORES MOBILI[ÁA]RIOS"
+    r"^(?:COMIS\s?S\s?[ÃA]O DE VALORES MOBILI[ÁA]RIOS(?: - CVM)?"
+    r"|MINIST[ÉE]RIO DA ECONOMIA - ME"
+    r"|\(21\) ?3554-8245 - www\.cvm\.gov\.br"
     r"|Rua Sete de Setembro, 111\b.*"
     r"|Rua Cincinato Braga, 340\b.*"
     r"|Rua Teixeira da Silva, (?:nº )?217\b.*"
@@ -314,14 +316,18 @@ _LETTERHEAD_RE = re.compile(
 
 _TOPIC_HEADING_RE = re.compile(r"^\d+\.\s+[A-ZÀ-Ú]")
 _ACT_TITLE_RE = re.compile(
-    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR)\b",
+    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR"
+    r"|NOTA\s+EXPLICATIVA(?:\s+(?:[ÀA]|DA)\s+(?:RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O))?\s+CVM"
+    r"|(?:DECIS[ÃA]O|RESOLU[ÇC][ÃA]O|COMUNICADO)[\s-]+CONJUNT[AO]|PORTARIA[\s/]CVM/[A-Z]+)\b",
     re.IGNORECASE,
 )
 
 
 #: The whole title of an act on a line of its own, as it opens the document.
 _OPENING_TITLE_RE = re.compile(
-    r"^(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO) CVM N[ºO°o.]*\s*\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$")
+    r"^(?:(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO|NOTA EXPLICATIVA(?: (?:À|A|DA) (?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO))?) CVM"
+    r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO](?: [A-Z]+/[A-Z]+)?) N[ºO°o.]*\s*|PORTARIA CVM/[A-Z]+/Nº )"
+    r"\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$|^NOTA EXPLICATIVA CVM Nº \d+(?:/\d{2})?\.?$")
 #: Older consolidated acts open with a banner before the title.
 _BANNER_RE = re.compile(r"^TEXTO INTEGRAL D[AO] ")
 
@@ -501,6 +507,9 @@ def _starts_block(line: str, current: list[str]) -> bool:
         return True
     letter = re.match(r"([a-z])\)\s", line)
     if letter and re.match(r"\d+(?:\.\d+)+\.\s" if letter[1] == "a" else rf"{chr(ord(letter[1]) - 1)}\)\s", current[0]):
+        return True
+    item = re.match(r"(\d{1,2})\.\s", line)
+    if item and re.match(rf"{int(item[1]) - 1}\.\s", current[0]) and re.search(r";(?: (?:e|ou))?$", previous):
         return True
     if not _PDF_BLOCK_START_RE.match(line):
         return False

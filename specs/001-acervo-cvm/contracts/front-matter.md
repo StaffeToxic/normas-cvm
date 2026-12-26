@@ -28,8 +28,8 @@ termina com uma quebra de linha.
 | `tipo` | string | sim | rótulo legível da coluna `tipo` em "Tipos" (ex.: `"Resolução"`), compatível com acervos existentes |
 | `titulo` | string | sim | título como aparece na fonte, sem normalizar caixa |
 | `orgao` | string | sim | `"Comissão de Valores Mobiliários"`; em atos conjuntos, todos os órgãos separados por ` / ` |
-| `unidade` | string \| null | sim | superintendência emissora (`SEP`, `SIN`, `SNC/SSE`…) quando a fonte informar; senão `null` |
-| `numero` | string \| null | sim | como na fonte, sem zeros à esquerda (`"175"`, `"02/2024"` para ofícios) |
+| `unidade` | string \| null | sim | superintendência emissora (`SEP`, `SIN`, `SNC/SSE`…) quando a fonte informar; em ato conjunto, a sigla do outro órgão (`BACEN`, `SPC`…); em portaria, o gabinete (`PTE`); senão `null` |
+| `numero` | string \| null | sim | como na fonte, sem zeros à esquerda (`"175"`, `"02/2024"` para ofícios). Nota explicativa sem número próprio usa o ato que explica (`"Instrução 204"`) |
 | `data` | date \| null | sim | data do ato (`AAAA-MM-DD`), da epígrafe ou da página; `null` se ausente |
 | `revogada` | bool \| null | sim | `true`/`false` só com evidência na página oficial; senão `null` |
 | `revogada_por` | lista de Relação | sim | vazia se nenhuma encontrada na fonte |
@@ -82,6 +82,11 @@ Para anexo em arquivo separado, o hash exige os bytes próprios daquele artefato
 
 - `id` = `cvm-<tipo>-[<unidade>-]<numero>-<ano>`, minúsculo, ASCII, `-` como separador
   (ex.: `cvm-resolucao-175-2022`, `cvm-oficio-circular-sep-02-2024`).
+- Ato conjunto leva a sigla do outro órgão, porque cada par numera por conta própria
+  (`cvm-decisao-conjunta-spc-12-2008`). Resoluções e comunicados conjuntos usam o mesmo tipo e o mesmo
+  código, como no catálogo da CVM; o `titulo` guarda o nome oficial.
+- Nota explicativa posterior a 1984 não tem número: a identidade é a do ato explicado
+  (`cvm-nota-explicativa-instrucao-204-1993`).
 - Arquivo: slug do título no padrão de acervos existentes, sem sufixo de identificador do DOU:
   `resolucao-cvm-n-175-de-23-de-dezembro-de-2022.md`; o consolidado acrescenta `.consolidada`
   antes de `.md`. Sem data no título, usa-se `<id>.md`. O `id` fica no cabeçalho.

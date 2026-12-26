@@ -260,6 +260,35 @@ class NoteGateTests(unittest.TestCase):
         self.assertEqual(gate._place_notes(pages, [1, None], "o seu valor\n1 Nota.\nresidual."), pages)
 
 
+class SignerGateTests(unittest.TestCase):
+    """Two signatures side by side may only be read one signer at a time."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = (FIXTURES / "dcspcvm12.pdf").read_bytes()
+        cls.good = convert_pdf(cls.data, "https://conteudo.cvm.gov.br/dcspcvm12.pdf")
+
+    def refuse(self, before, after):
+        self.assertIn(before, self.good.markdown)
+        changed = dataclasses.replace(self.good, markdown=self.good.markdown.replace(before, after))
+        self.assertIn("pdf-sequencia", check_pdf(self.data, changed))
+
+    def test_real_file_passes(self):
+        self.assertEqual(check_pdf(self.data, self.good), ())
+
+    def test_offices_exchanged_or_names_read_across(self):
+        cvm, spc = "Presidente da Comissão de Valores Mobiliários", "Secretário de Previdência Complementar"
+        first, second = "MARIA HELENA DOS SANTOS FERNANDES DE SANTANA", "RICARDO PENA PINHEIRO"
+        self.refuse(f"{first}\n\n{cvm}", f"{first}\n\n{spc}")
+        self.refuse(f"{first}\n\n{cvm}\n\nOriginal assinado por\n\n{second}", f"Original assinado por\n\n{first}\n\n{second}\n\n{cvm}")
+
+    def test_columns_without_two_offices_stay_in_lines(self):
+        words = ((50, 700, 90, 710, "Ana"), (300, 700, 340, 710, "Bia"), (50, 712, 100, 722, "Presidente"), (300, 712, 340, 722, "Gerente"))
+        self.assertEqual(gate._signer_columns(["Ana Bia", "Presidente Gerente"], words, []), ["Ana Bia", "Presidente Gerente"])
+        signed = (*words[:3], (300, 712, 340, 722, "Diretora"))
+        self.assertEqual(gate._signer_columns(["Ana Bia", "Presidente Diretora"], signed, []), ["Ana Presidente", "Bia Diretora"])
+
+
 class SystemStampTests(unittest.TestCase):
     """Only the stamps of the document system, with the right page, may be taken off a letter."""
 

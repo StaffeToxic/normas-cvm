@@ -73,6 +73,8 @@ def confirmed_id(kind: str, number: str | None, act_date: str | None, unit: str 
             raise ValueError("a circular letter is identified by its unit")
         if number is None and annual and valid_date(act_date) and annual[1] == act_date[:4]:
             number = "anual"
+    if kind in ("Decisão Conjunta", "Portaria") and unit is None:
+        raise ValueError("a joint act is identified by the other body, and an ordinance by its office")
     if (not isinstance(kind, str) or kind not in TYPES or not isinstance(number, str) or
             not number or not valid_date(act_date) or unit is not None and not isinstance(unit, str)):
         raise ValueError("identity needs an official type, number and date")

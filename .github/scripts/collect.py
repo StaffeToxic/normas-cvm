@@ -10,7 +10,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-CATEGORIES = ("resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares")
+CATEGORIES = ("resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares",
+              "notas-explicativas", "decisoes-conjuntas", "portarias")
 BRANCH = "data/coleta"
 DATA_PATHS = ("reguladores", "cobertura", "catalogo")
 BOT = {"GIT_AUTHOR_NAME": "github-actions[bot]", "GIT_COMMITTER_NAME": "github-actions[bot]",

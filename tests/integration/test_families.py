@@ -71,15 +71,15 @@ def report(root, category):
 PDF_FIXTURES = Path(__file__).resolve().parents[1] / "fixtures/pdf"
 
 
-def add_letter(root, client, name, title, date, stamp):
-    """Catalog with one circular letter, published as its official PDF."""
-    page, pdf = f"{BASE}oficios-circulares/{name}.html", f"{BASE}oficios-circulares/anexos/{name}.pdf"
+def add_letter(root, client, name, title, date, stamp, category="oficios-circulares", label="[PDF]", summary="Ementa."):
+    """Catalog with one act, published as its official PDF."""
+    page, pdf = f"{BASE}{category}/{name}.html", f"{BASE}{category}/anexos/{name}.pdf"
     client.replies[page] = (f'<article class="contentTextoGeral"><h2>{title}</h2><section class="contentArticle"><p>{stamp}</p>'
-                            f'<p>Ementa.</p><p><a href="{pdf}">[PDF]</a></p></section></article>').encode()
+                            f'<p>{summary}</p><p><a href="{pdf}">{label}</a></p></section></article>').encode()
     client.replies[pdf] = (PDF_FIXTURES / f"{name}.pdf").read_bytes()
-    path = root / "catalogo/oficios-circulares.json"
+    path = root / f"catalogo/{category}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    entry = CatalogEntry(page, title, "oficios-circulares", None, date)
+    entry = CatalogEntry(page, title, category, None, date)
     path.write_text(json.dumps({"schema_versao": "1.0", "gerado_em": "2026-10-29T12:00:00Z", "metodo": "enumeracao",
                                 "contador_divulgado": 1, "total": 1, "registros": [asdict(entry)]}), encoding="utf-8")
 
@@ -112,6 +112,66 @@ class CircularLetterTests(unittest.TestCase):
             with self.subTest(change):
                 self.assertIn(failure, check_identity(text, {**good, **change}))
         self.assertIn("artifact-identity", check_identity("Manual de uso\n\n" + text, good))
+
+
+class SmallFamilyTests(unittest.TestCase):
+    """Explanatory notes, joint acts and ordinances, from their official files."""
+
+    def publish(self, category, *arguments, **options):
+        with TemporaryDirectory() as temporary:
+            root, client = Path(temporary), Client()
+            add_letter(root, client, *arguments, category=category, **options)
+            self.assertEqual(collect(root, client, category)[0], 0)
+            self.assertEqual(verify_tree(root, category)["violacoes"], [])
+            record = report(root, category)["documentos"][0]
+            texts = [(root / name).read_text(encoding="utf-8") for name in record["arquivos"]]
+            return record, "".join(texts), client
+
+    def test_note_is_identified_by_the_act_it_explains(self):
+        # The summary links the act, which must not be taken for the text of the note.
+        record, text, _ = self.publish(
+            "notas-explicativas", "nota204", "Nota Explicativa à Instrução CVM 204", "1993-12-07", "Tue Dec 07 12:00:00 BRST 1993",
+            label="Nota Explicativa referente à Instrução CVM 204 [PDF]",
+            summary='Referente à Instrução CVM <a href="/legislacao/instrucoes/anexos/200/inst204.pdf">204/93</a>')
+        self.assertEqual((record["id"], record["estado"]), ("cvm-nota-explicativa-instrucao-204-1993", "publicado"))
+        self.assertIn('classe: "orientação"', text)
+        self.assertEqual(text.count("NOTA EXPLICATIVA À INSTRUÇÃO CVM Nº 204"), 1)
+
+    def test_joint_act_names_both_bodies_and_keeps_each_signer_together(self):
+        record, text, _ = self.publish("decisoes-conjuntas", "dcspcvm12", "Decisão Conjunta SPC/CVM 12/08 (Revogada)", "2008-05-07",
+                                       "Wed May 07 12:00:00 BRT 2008", label="Decisão Conjunta SPC/CVM 12/08 [PDF]")
+        self.assertEqual((record["id"], record["estado"]), ("cvm-decisao-conjunta-spc-12-2008", "publicado"))
+        self.assertIn('orgao: "Secretaria de Previdência Complementar / Comissão de Valores Mobiliários"', text)
+        self.assertTrue(text.endswith("Original assinado por\n\nMARIA HELENA DOS SANTOS FERNANDES DE SANTANA\n\n"
+                                      "Presidente da Comissão de Valores Mobiliários\n\nOriginal assinado por\n\n"
+                                      "RICARDO PENA PINHEIRO\n\nSecretário de Previdência Complementar\n"))
+
+    def test_normative_ordinance_is_published(self):
+        record, text, _ = self.publish("portarias", "PortariaPTE2022_123", "Portaria CVM/PTE Nº 123/2022", "2022-08-30", "Tue Aug 30 12:00:00 BRT 2022")
+        self.assertEqual((record["id"], record["estado"]), ("cvm-portaria-pte-123-2022", "publicado"))
+        self.assertNotIn("MINISTÉRIO DA ECONOMIA - ME", text)
+
+    def test_other_ordinances_are_not_even_requested(self):
+        for number, state in (("177/2026", ("fora-de-escopo", "portaria-administrativa")), ("101/2021", ("pendente", "revisao-de-escopo")),
+                              ("999/2027", ("pendente", "revisao-de-escopo"))):
+            with self.subTest(number):
+                record, text, client = self.publish("portarias", "PortariaPTE2022_123", f"Portaria CVM/PTE Nº {number}", "2022-08-30", "")
+                self.assertEqual((record["estado"], record["motivo"], text, client.calls), (*state, "", []))
+
+    def test_title_of_another_act_is_refused(self):
+        cases = (("Nota Explicativa", None, "Instrução 204", "1993-12-07", "Nota Explicativa à Instrução CVM 204",
+                  "NOTA EXPLICATIVA À INSTRUÇÃO CVM Nº 204, DE 07 DE DEZEMBRO DE 1993."),
+                 ("Decisão Conjunta", "SPC", "1", "1996-12-19", "Decisão Conjunta SPC/CVM 01/96", "DECISÃO-CONJUNTA CVM/SPC Nº 01, DE 19 DE DEZEMBRO DE 1996."),
+                 ("Portaria", "PTE", "123", "2022-08-30", "Portaria CVM/PTE Nº 123/2022", "PORTARIA CVM/PTE/Nº 123, DE 30 DE AGOSTO DE 2022"))
+        for kind, unit, number, date, title, line in cases:
+            fields = {"tipo": kind, "unidade": unit, "numero": number, "data": date, "titulo": title}
+            with self.subTest(kind):
+                self.assertEqual(check_identity(line + "\n\nTexto", fields), ())
+                self.assertIn("artifact-act-date", check_identity(line, {**fields, "data": "2001-01-01"}))
+                self.assertIn("artifact-identity", check_identity(line, {**fields, "numero": number[:-1] + "9"}))
+                self.assertIn("artifact-identity", check_identity("Outro texto\n\n" + line, fields))
+        self.assertIn("artifact-identity", check_identity(cases[1][-1], {"tipo": "Decisão Conjunta", "unidade": "BACEN", "numero": "1", "data": "1996-12-19",
+                                                                         "titulo": "Decisão Conjunta BACEN/CVM 01/96"}))
 
 
 class FamilyTests(unittest.TestCase):

@@ -19,6 +19,7 @@ import re
 import statistics
 
 from cvm_archive.convert.pdf_notes import place_notes, split_notes
+from cvm_archive.convert.pdf_signers import split_signers
 from cvm_archive.convert.pdf_strikes import UnclearStrike, mark_struck, struck_characters, without_strikes
 from cvm_archive.convert.pdf_tables import (
     UnreadableTable,
@@ -81,6 +82,8 @@ _INDEX_LINE_RE = re.compile(
 )
 #: The document system prints these two references on one line.
 _REFERENCE_RE = re.compile(r"\s*Referência: Proces\s?s\s?o nº [\d./-]+\s+Documento SEI nº \d+\s*")
+#: The two bodies that issue a joint act are named side by side below its title.
+_BODIES_RE = re.compile(r"\s*(?:[A-ZÀ-Ú]+ )+\s{2,}COMISSÃO DE VALORES MOBILIÁRIOS\s*|\s*COMISSÃO DE VALORES MOBILIÁRIOS\s{3,}(?:[A-ZÀ-Ú]+ ?)+\s*")
 _FIELD_RE = re.compile(r"[^:]+:|[\[(]\s*[\])]\s*\S.*")
 
 
@@ -97,7 +100,7 @@ def _separate_entries(pages: list[str]) -> tuple[list[str], set[str]]:
             index = index or bool(_INDEX_HEAD_RE.fullmatch(line))
             fields = re.split(r"\s{3,}", line.strip())
             single = len(fields) == 2 and bool(_INDEX_LINE_RE.fullmatch(line))
-            if (index and single) or _REFERENCE_RE.fullmatch(line) or (len(fields) > 1 and all(_FIELD_RE.fullmatch(field) for field in fields)):
+            if (index and single) or _REFERENCE_RE.fullmatch(line) or _BODIES_RE.fullmatch(line) or (len(fields) > 1 and all(_FIELD_RE.fullmatch(field) for field in fields)):
                 entries.add("".join(line.split()))
                 lines += [line, ""]
             else:
@@ -301,6 +304,7 @@ def convert_pdf(
 
     raw_text = "\n\n".join(collapse_whitespace(page) for page in pages)
     cleaned, edits = strip_page_furniture(lifted)
+    cleaned[-1] = split_signers(cleaned[-1], words[-1], [edit.text for edit in edits if edit.page == len(pages)])
     cleaned, entries = _separate_entries(cleaned)
     reason = None
     heights = page_heights(pdf_bytes)

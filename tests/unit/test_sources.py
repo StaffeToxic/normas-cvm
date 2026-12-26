@@ -15,7 +15,7 @@ from cvm_archive.sources import (
     parse_catalog,
     parse_document_page,
 )
-from cvm_archive.sources.document import letter_identity
+from cvm_archive.sources.document import joint_identity, letter_identity, note_number, ordinance_identity
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "sources"
 DOCUMENT_URL = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
@@ -63,8 +63,8 @@ class CatalogUrlTests(unittest.TestCase):
                 catalog_url("resolucoes", value)  # type: ignore[arg-type]
 
     def test_other_category_is_explicitly_unsupported(self):
-        with self.assertRaisesRegex(UnsupportedCategoryError, "supported: deliberacoes, instrucoes"):
-            catalog_url("portarias", 1)
+        with self.assertRaisesRegex(UnsupportedCategoryError, "supported: decisoes-conjuntas, deliberacoes, instrucoes"):
+            catalog_url("leis", 1)
 
 
 class CircularLetterTests(unittest.TestCase):
@@ -103,6 +103,23 @@ class CircularLetterTests(unittest.TestCase):
         for number, unit, title in (("02", None, ""), (None, "SEP", "Ofício Circular CVM/SEP"), (None, "SEP", "Ofício Circular Anual 2025 CVM/SEP")):
             with self.subTest(title=title, unit=unit), self.assertRaises(ValueError):
                 confirmed_id(kind, number, day, unit, title)
+
+
+class SmallFamilyIdentityTests(unittest.TestCase):
+    def test_joint_acts_notes_and_ordinances(self):
+        for title, expected in (("Decisão Conjunta SPC/CVM 01/96", ("SPC", "1", "1996")), ("Resolução Conjunta BACEN/CVM 13/2024", ("BACEN", "13", "2024")),
+                                ("Comunicado Conjunto BACEN/CVM 40/91", ("BACEN", "40", "1991")), ("Decisão Conjunta 01/96", (None, None, None))):
+            with self.subTest(title):
+                self.assertEqual(joint_identity(title), expected)
+        for title, expected in (("Nota Explicativa CVM 01", "1"), ("Nota Explicativa à Instrução CVM 087", "Instrução 87"),
+                                ("Nota Explicativa sobre fundos", None)):
+            with self.subTest(title):
+                self.assertEqual(note_number(title), expected)
+        self.assertEqual(ordinance_identity("Portaria CVM/PTE Nº 123/2022"), ("PTE", "123", "2022"))
+        self.assertEqual(ordinance_identity("Portaria nº 123/2022"), (None, None, None))
+        for kind in ("Decisão Conjunta", "Portaria"):
+            with self.subTest(kind), self.assertRaises(ValueError):
+                confirmed_id(kind, "1", "1996-12-19")
 
 
 class CatalogParsingTests(unittest.TestCase):
@@ -190,7 +207,7 @@ class CatalogEnumerationTests(unittest.TestCase):
     def test_unsupported_category_never_fetches(self):
         client = _StubClient({})
         with self.assertRaises(UnsupportedCategoryError):
-            enumerate_catalog(client, "portarias")
+            enumerate_catalog(client, "leis")
         self.assertEqual(client.calls, [])
 
 
