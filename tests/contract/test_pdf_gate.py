@@ -283,8 +283,8 @@ class SignerGateTests(unittest.TestCase):
         self.refuse(f"{first}\n\n{cvm}\n\nOriginal assinado por\n\n{second}", f"Original assinado por\n\n{first}\n\n{second}\n\n{cvm}")
 
     def test_columns_without_two_offices_stay_in_lines(self):
-        words = ((50, 700, 90, 710, "Ana"), (300, 700, 340, 710, "Bia"), (50, 712, 100, 722, "Presidente"), (300, 712, 340, 722, "Gerente"))
-        self.assertEqual(gate._signer_columns(["Ana Bia", "Presidente Gerente"], words, []), ["Ana Bia", "Presidente Gerente"])
+        words = ((50, 700, 90, 710, "Ana"), (300, 700, 340, 710, "Bia"), (50, 712, 100, 722, "Presidente"), (300, 712, 340, 722, "Analista"))
+        self.assertEqual(gate._signer_columns(["Ana Bia", "Presidente Analista"], words, []), ["Ana Bia", "Presidente Analista"])
         signed = (*words[:3], (300, 712, 340, 722, "Diretora"))
         self.assertEqual(gate._signer_columns(["Ana Bia", "Presidente Diretora"], signed, []), ["Ana Presidente", "Bia Diretora"])
 
@@ -313,6 +313,11 @@ class SystemStampTests(unittest.TestCase):
                 ("system-footer", footer, 2, False, True), ("system-footer", footer, 3, False, False),
                 ("system-footer", footer, 2, True, False), ("system-footer", address, 2, False, True),
                 ("system-footer", address, 1, False, False), ("system-footer", "Fica revogado 2", 2, False, False),
+                ("system-footer", "2 of 3 21/12/2022 16:24", 2, False, True), ("system-footer", "1 of 3 21/12/2022 16:24", 2, False, False),
+                ("system-header", "26/03/26, 17:22 SEI/CVM - 2632939 - Ofício-Circular", 2, True, True),
+                ("system-header", "24/01/2017 :: SEI / CVM \u00ad 0213027 \u00ad Ofício\u00adCircular ::", 2, True, True),
+                ("system-header", "SEI/CVM - 1665530 - Ofício-Circular https://super.cvm.gov.br/sei/x", 2, True, True),
+                ("system-header", "SEI/CVM - 1665530 - Ofício-Circular revoga outro", 2, True, False),
                 ("system-header", header, 2, True, True), ("system-header", header + " revoga 5", 2, True, False)):
             with self.subTest(text=text, page=page, leading=leading):
                 self.assertIs(gate._justified(kind, text, page, 3, "", leading), expected)

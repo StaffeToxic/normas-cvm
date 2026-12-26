@@ -14,6 +14,7 @@ file itself.
 
 from __future__ import annotations
 
+import itertools
 import math
 import re
 import statistics
@@ -53,8 +54,12 @@ from cvm_archive.poppler import (
 
 __all__ = ["convert_pdf", "extract_pdf_pages_raw", "find_pdftotext"]
 
-#: Letterhead images end above this fraction of the page height.
-_LETTERHEAD_BOTTOM = 0.17
+#: Letterhead images end above the first fraction of the page height, and the band with the addresses starts below the second.
+_LETTERHEAD_BOTTOM, _ADDRESSES_TOP = 0.17, 0.9
+
+_CLOSING_RE = re.compile(r"(?:Atenciosamente|Cordialmente|Respeitosamente),?\.?", re.I)
+_NAME_RE = re.compile(r"[A-ZÀ-Ú][\w.'’]*(?: (?:d[aeo]s?|e|[A-ZÀ-Ú][\w.'’]*))+")
+_OFFICE_RE = re.compile(r"(?:Presidente|Diretora?|Superintendente|Gerente|Chefe|Coordenadora?|Procuradora?)\b", re.I)
 
 _MARKER_GAP_RE = re.compile(
     r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|Objeto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
@@ -81,7 +86,7 @@ _INDEX_LINE_RE = re.compile(
     r"\s*\S.*?\s{3,}(?:Ite(?:m|ns)|[A-Z]{0,3}\d+[A-Z]*(?:\s*(?:[-–,ae]|até)\s*[A-Z]{0,3}\d+[A-Z]*)*)\s*"
 )
 #: The document system prints these two references on one line.
-_REFERENCE_RE = re.compile(r"\s*Referência: Proces\s?s\s?o nº [\d./-]+\s+Documento SEI nº \d+\s*")
+_REFERENCE_RE = re.compile(r"\s*Ref ?erência: Proces\s?s\s?o nº (?:[\d./‐-]+|Of[íi]cios-[Cc]irculares [A-Z]+ \d{4})\s+Documento SEI nº \d+\s*")
 #: The two bodies that issue a joint act are named side by side below its title.
 _BODIES_RE = re.compile(r"\s*(?:[A-ZÀ-Ú]+ )+\s{2,}COMISSÃO DE VALORES MOBILIÁRIOS\s*|\s*COMISSÃO DE VALORES MOBILIÁRIOS\s{3,}(?:[A-ZÀ-Ú]+ ?)+\s*")
 _FIELD_RE = re.compile(r"[^:]+:|[\[(]\s*[\])]\s*\S.*")
@@ -146,6 +151,63 @@ def _is_signature_seal(words, top: float, bottom: float) -> bool:
     """Recognize the seal and the code printed beside the text of an electronic signature."""
     beside = " ".join(word[4] for word in words if top - 3 <= (word[1] + word[3]) / 2 <= bottom + 3)
     return bottom - top < 90 and bool(re.search(r"assinado eletronicamente por|autenticidade do documento|código verificador", beside))
+
+
+_MARKS_RE = re.compile(r"\s*(?:[ºª°oa]s?|\d{1,2})(?:\s+(?:[ºª°oa]s?|\d{1,2}))*\s*")
+
+
+def _attach_marks(page: str, words) -> str:
+    """Put the raised marks that the extraction left on a line of their own ("n" + "o") after the word they touch."""
+    lines = page.split("\n")
+    for index in range(len(lines) - 2, -1, -1):
+        below = next((number for number in range(index + 1, len(lines)) if lines[number].strip()), None)
+        if below is None or not _MARKS_RE.fullmatch(lines[index]):
+            continue
+        marks, text = lines[index].split(), "".join(lines[below].split())
+        for line in word_lines(words):
+            row = sorted(line)
+            raised = [number for number, (before, mark) in enumerate(zip(row, row[1:]), 1)
+                      if abs(mark[0] - before[2]) < 1.5 and mark[1] < before[1] < mark[3] < before[3]
+                      and mark[3] - mark[1] < 0.8 * (before[3] - before[1])]
+            # Some marks of the line may already be in their place.
+            taken = [chosen for chosen in itertools.combinations(raised, len(marks)) if [row[number][4] for number in chosen] == marks
+                     and "".join(word[4] for number, word in enumerate(row) if number not in chosen) == text]
+            if len(taken) != 1:
+                continue
+            places = {len("".join(word[4] for number, word in enumerate(row[:mark]) if number not in taken[0])): row[mark][4] for mark in taken[0]}
+            count, written = 0, []
+            for character in lines[below]:
+                written.append(character)
+                if not character.isspace():
+                    count += 1
+                    written.append(places.pop(count, ""))
+            lines[below] = "".join(written)
+            # An empty line here would divide the paragraph.
+            del lines[index]
+            break
+    return "\n".join(lines)
+
+
+def _is_drawn_signature(words, top: float, bottom: float) -> bool:
+    """Recognize the drawing of a signature by its place: after the closing words, over the name and the office.
+
+    The name of the signer is text in the file, so the drawing adds no word.
+    """
+    lines = [(" ".join(word[4] for word in line), min(word[1] for word in line), max(word[3] for word in line))
+             for line in map(sorted, word_lines(words))]
+    for (closing, start, _), (name, _, _), (office, _, end) in zip(lines, lines[1:], lines[2:]):
+        if _CLOSING_RE.fullmatch(closing) and _NAME_RE.fullmatch(name) and _OFFICE_RE.match(office):
+            return bottom - top < 110 and start - 8 <= top and bottom <= end + 3
+    return False
+
+
+def _is_known_image(words, height: float, top: float, bottom: float) -> bool:
+    """Accept only the images whose place shows that they carry no text of the act."""
+    if bottom <= _LETTERHEAD_BOTTOM:
+        return True
+    top, bottom = top * height, bottom * height
+    addresses = top >= _ADDRESSES_TOP * height and all(word[3] <= top + 3 for word in words)
+    return addresses or _is_signature_seal(words, top, bottom) or _is_drawn_signature(words, top, bottom)
 
 
 def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
@@ -304,13 +366,12 @@ def convert_pdf(
         return Conversion(source_text="", markdown="", warnings=(str(exc),), pending_reason="pdf-conversor-falha")
 
     raw_text = "\n\n".join(collapse_whitespace(page) for page in pages)
-    cleaned, edits = strip_page_furniture(lifted)
+    cleaned, edits = strip_page_furniture([_attach_marks(*page) for page in zip(lifted, words)])
     cleaned[-1] = split_signers(cleaned[-1], words[-1], [edit.text for edit in edits if edit.page == len(pages)])
     cleaned, entries = _separate_entries(cleaned)
     reason = None
     heights = page_heights(pdf_bytes)
-    if any(bottom > _LETTERHEAD_BOTTOM and not _is_signature_seal(words[page - 1], top * heights[page - 1], bottom * heights[page - 1])
-           for page, top, bottom in images):
+    if not all(_is_known_image(words[page - 1], heights[page - 1], top, bottom) for page, top, bottom in images):
         reason = "imagem-nao-verificada"
     elif _has_complex_table(cleaned, words, entries):
         reason = "tabela-nao-reproduzida"
