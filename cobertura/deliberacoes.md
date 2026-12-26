@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-26T18:39:33.796510Z. Schema 2.0.
+Gerado em 2026-12-26T18:49:02.480484Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 512 | 398 | 0 | 0 | 0 |
+| Deliberação | 910 | 538 | 372 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -566,11 +566,61 @@ Gerado em 2026-12-26T18:39:33.796510Z. Schema 2.0.
 | cvm-deliberacao-6-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli006.html | reguladores/cvm/deliberacoes/1979/cvm-deliberacao-6-1979.md |
 | cvm-deliberacao-60-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli060.html | reguladores/cvm/deliberacoes/1988/cvm-deliberacao-60-1988.md |
 | cvm-deliberacao-600-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli600.html |  |
+| cvm-deliberacao-601-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli601.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-601-2009.md |
+| cvm-deliberacao-602-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli602.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-602-2009.md |
+| cvm-deliberacao-603-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli603.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-603-2009.consolidada.md, reguladores/cvm/deliberacoes/2009/cvm-deliberacao-603-2009.md |
+| cvm-deliberacao-604-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli604.html |  |
+| cvm-deliberacao-605-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli605.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-605-2009.md |
+| cvm-deliberacao-606-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli606.html |  |
+| cvm-deliberacao-607-2009 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli607.html |  |
+| cvm-deliberacao-608-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli608.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-608-2009.consolidada.md, reguladores/cvm/deliberacoes/2009/cvm-deliberacao-608-2009.md |
+| cvm-deliberacao-609-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html |  |
 | cvm-deliberacao-61-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli061.html | reguladores/cvm/deliberacoes/1988/cvm-deliberacao-61-1988.consolidada.md, reguladores/cvm/deliberacoes/1988/cvm-deliberacao-61-1988.md |
+| cvm-deliberacao-610-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli610.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-610-2009.md |
+| cvm-deliberacao-611-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli611.html |  |
+| cvm-deliberacao-612-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli612.html |  |
+| cvm-deliberacao-613-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html |  |
+| cvm-deliberacao-614-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli614.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-614-2009.md |
+| cvm-deliberacao-615-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html |  |
+| cvm-deliberacao-616-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli616.html |  |
+| cvm-deliberacao-617-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli617.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-617-2009.md |
+| cvm-deliberacao-618-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli618.html |  |
+| cvm-deliberacao-619-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli619.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-619-2009.md |
 | cvm-deliberacao-62-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli062.html | reguladores/cvm/deliberacoes/1988/cvm-deliberacao-62-1988.md |
+| cvm-deliberacao-620-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli620.html | reguladores/cvm/deliberacoes/2009/cvm-deliberacao-620-2009.md |
+| cvm-deliberacao-621-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli621.html |  |
+| cvm-deliberacao-622-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli622.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-622-2010.md |
+| cvm-deliberacao-623-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli623.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-623-2010.md |
+| cvm-deliberacao-624-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli624.html |  |
+| cvm-deliberacao-625-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli625.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-625-2010.md |
+| cvm-deliberacao-626-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli626.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-626-2010.md |
+| cvm-deliberacao-627-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli627.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-627-2010.md |
+| cvm-deliberacao-628-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli628.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-628-2010.md |
+| cvm-deliberacao-629-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli629.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-629-2010.md |
 | cvm-deliberacao-63-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli063.html | reguladores/cvm/deliberacoes/1988/cvm-deliberacao-63-1988.md |
+| cvm-deliberacao-630-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli630.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-630-2010.md |
+| cvm-deliberacao-631-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli631.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-631-2010.md |
+| cvm-deliberacao-632-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli632.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-632-2010.md |
+| cvm-deliberacao-633-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli633.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-633-2010.md |
+| cvm-deliberacao-634-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli634.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-634-2010.md |
+| cvm-deliberacao-635-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli635.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-635-2010.md |
+| cvm-deliberacao-636-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html |  |
+| cvm-deliberacao-637-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli637.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-637-2010.md |
+| cvm-deliberacao-638-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli638.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-638-2010.md |
+| cvm-deliberacao-639-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html |  |
 | cvm-deliberacao-64-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli064.html | reguladores/cvm/deliberacoes/1988/cvm-deliberacao-64-1988.md |
+| cvm-deliberacao-640-2010 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli640.html |  |
+| cvm-deliberacao-641-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html |  |
+| cvm-deliberacao-642-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli642.html |  |
+| cvm-deliberacao-643-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli643.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-643-2010.md |
+| cvm-deliberacao-644-2010 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli644.html |  |
+| cvm-deliberacao-645-2010 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli645.html |  |
+| cvm-deliberacao-646-2010 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html |  |
+| cvm-deliberacao-647-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html |  |
+| cvm-deliberacao-648-2010 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html |  |
+| cvm-deliberacao-649-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html |  |
 | cvm-deliberacao-65-1988 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli065.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli065.doc: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli065.html |  |
+| cvm-deliberacao-650-2010 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli650.html |  |
 | cvm-deliberacao-66-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli066.html | reguladores/cvm/deliberacoes/1988/cvm-deliberacao-66-1988.md |
 | cvm-deliberacao-67-1988 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli067.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli067.doc: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli067.html |  |
 | cvm-deliberacao-68-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli068.html | reguladores/cvm/deliberacoes/1988/cvm-deliberacao-68-1988.md |
@@ -608,56 +658,6 @@ Gerado em 2026-12-26T18:39:33.796510Z. Schema 2.0.
 | cvm-deliberacao-97-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-97-1990.md |
 | cvm-deliberacao-98-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-98-1990.md |
 | cvm-deliberacao-99-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-99-1990.md |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli601.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli602.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli603.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli604.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli605.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli606.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli607.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli608.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli610.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli611.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli612.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli614.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli616.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli617.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli618.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli619.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli620.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli621.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli622.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli623.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli624.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli625.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli626.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli627.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli628.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli629.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli630.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli631.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli632.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli633.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli634.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli635.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli637.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli638.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli640.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli642.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli643.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli644.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli645.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli650.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli651.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli652.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli653.html |  |
@@ -921,7 +921,7 @@ Gerado em 2026-12-26T18:39:33.796510Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 107. Falhas HTTP: 0.
+Modo: completa. Requisições: 105. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -1489,11 +1489,61 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-6-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli006.pdf : 5de1b06120df644551d812169d3d4306b435e42b6344b9b8a5466bbe6be2996a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli006.html : 62d77d6133911eaa4fab10410fb7dce879b335086e04ff189f7cc923369f7a60 |
 | cvm-deliberacao-60-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli060.pdf : e992be230c67fa8ba3df6cfc2b04716aac868b31de8ceda1057957c523f109cc ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli060.html : 675ebed928a04517495f8f5b8a95101602561dc62250cbdf99b1c70b11a006b2 |
 | cvm-deliberacao-600-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli600.pdf : 6e482927f7c6c3071b18df8dcae9f3df55b62d09f6f63291b71ccd05d9d99ea9 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli600.html : fc6d19b140d4c1467481b162b589939f8f1c75fa826fe6340fb0d25fb5271e4b |
+| cvm-deliberacao-601-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli601.pdf : 964c724d32e2f5b8619346afc4d8318e90cfe4d8c26918d436186b35178027fb ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli601.html : ecb6943defc239a10df48a9a2bae02254a8183f6786cc2a8d1d0703c2d7811d9 |
+| cvm-deliberacao-602-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli602.pdf : 27fb6d9590eeae6352886787904622e5dc93971abb41450f213fb2eba9a92cef ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli602.html : f045bf314227310f6e30d61b37aaebcf730ac6c390508bbf4aea5c38efb7bdd2 |
+| cvm-deliberacao-603-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli603.pdf : 7a1eca27af6e6780cccfb049c5ed91e60375020b8a5fd55f6b3cc47d3c5ac5bc ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli603consolid.pdf : 7d3a7f25f6a7dc8b9239ebd9e8a53bc0ee1a577f5fcef45f0027174f7a574070 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli603.html : 2f4aba416c25c1836bfa59671abe8ec5bc222f08d144e29900d1e82b84162439 |
+| cvm-deliberacao-604-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli604.pdf : f31bc2da090f1762ca750bc4825969b1a8df7c8cda0870561711f992718d3388 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli604.html : 4144647adc53a860a39507cead21a12bbc116c429940a851e19b31843a7b318a |
+| cvm-deliberacao-605-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli605.pdf : 66b275e219a78ae9acb8636caf22630bac1410fcf1d897eb8776191e017dfb46 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli605.html : f3d4b2d605e99386dbe43c4c60ba72afbf014409af2b5a7f77e9b4994ce27ee1 |
+| cvm-deliberacao-606-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli606.pdf : 5a1809c410f239ce7a057509f2935c5fa2d01daf351fe75b41a71341f087bf1c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli606.html : e89fe6300210ce928bc7322c5ba4075cdc4f1d33d3e96220d7afefb5fa15672c |
+| cvm-deliberacao-607-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli607.pdf : 7c968ef1443c2ca3bb3ffaa5e09b1c7d7883faf29081a171ebe72ae1b9742dd9 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli607.html : ca3678ac2d403ef3b489fdc3c50a2245a2ab872ca0ff105669a8da3612b05240 |
+| cvm-deliberacao-608-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli608.pdf : f414e27b715cd4042806940689ed0eace1564bfc8ea3e8906d3dd3a8fdef232e ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli608consolid.pdf : ed1ca2c6d008d9ecc4f70156a9dfe1a068901efdd306062474f1c528e21a096f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli608.html : ba38d7725baf04593bc92675122ba53124c03804139550384d0182b053f86df3 |
+| cvm-deliberacao-609-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli609.pdf : d5b5a00da489a9a9356d682a1c9f6ded487196ccb45df696022091cc809a4d63 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html : fe2ba019b21744d1399800411d46b4e379be3e9b66e865d3443c88ad7f0dca8d |
 | cvm-deliberacao-61-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli061.pdf : 065b10b9af1fee4a930fae0b5bb9dafd15c3f598ba926283c7fbeb0c3b6ae0e9 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli061consolid.pdf : a663631cc9f608829083d4c90c0a3dc76bed7cd68b77587d4c83e85eb2c56a1f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli061.html : 7585af18f5c72daa0398f966d79456e07b2a5da86597dc33f27840c4bb5f32cf |
+| cvm-deliberacao-610-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli610.pdf : 961d4e98fcf6ab350ec3d22d0753d7d4e788f963afaa260591168de0463ca05a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli610.html : cbc51f513e65528d02f1ef488c40c092cfcf03281b216b9b66d7699ba5cf6741 |
+| cvm-deliberacao-611-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli611.pdf : 218bdd0ebf13b414e142683a9ba7ce91ed3c7e53850d8353771d10d8413b8f85 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli611.html : 62092586504f745030ec6583065ecd8082ae91b4e43746307d8dd6424bb8b612 |
+| cvm-deliberacao-612-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli612.pdf : 6f627b2120bcc3e13a077cd74d75bbe44c41ac587e2bce884467d6056f0170c1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli612.html : 577820196bdb3ad2b7fbf49e1aefe215c7a45c6932d326d13eb203c0f373cbe5 |
+| cvm-deliberacao-613-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli613.pdf : 24ac6ba57bd8c32f9134119e63462b9bde5ec218b3f676a998fd79ea03cf5426 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html : 63d48c596574dca3f7749b93f81bfb0d3259040d34f244f64c57dcb1e8ee7a30 |
+| cvm-deliberacao-614-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli614.pdf : 4cf1031fcc6a5195648cddaa8580766403dd1c2dcef84b2aada04dc939b060df ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli614.html : 815265c1710de9dd9af213be12431bb9157e4b19ccf17b314354fca26a625597 |
+| cvm-deliberacao-615-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli615.pdf : d5d5c3727ce6a7604ca0f0014602fbb73a0f62e5e7019ae1b8b022d0b48201b8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html : a3f43a98e42faefaa14201776b45a216b7f425db5f41f8cf10478ed55c1b896e |
+| cvm-deliberacao-616-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli616.pdf : 44a03ba98c5729b9c5fcc0aa3b18618537c9955ce78c3077f2453051c413b54d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli616.html : ee4f1a01c44458b8ce046e7eba709ce5e51d1de86b2a24286dd39de8a3a9c4e0 |
+| cvm-deliberacao-617-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli617.pdf : 343e630308d51148e69c97f5ee54ebf0fb030bf57882fe22ddb375899d769b75 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli617.html : 5b2ef1d6f2507adcf730e2823cdff97677529c1e591f70c179100076bfef8e66 |
+| cvm-deliberacao-618-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli618.pdf : 054e3914d135f7dae4ec26a6db63f61661ce126af7e8ecc563c2b4d9b6656576 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli618.html : f966c74de41ff8afc088ca2cdf18ddf6e65f7e1af8b641f0c439864ad36bc3e3 |
+| cvm-deliberacao-619-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli619.pdf : 28bc9d295321058014f2470964c22977f8a1f914d376b66de4ec647d87027455 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli619.html : 87cba9260a5b6251d563928c243b842a604ba4d1aaf163621b49c96d0b9f7ab4 |
 | cvm-deliberacao-62-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli062.pdf : 7d3f72321bdb4ffad994895c1e713393831db71f6979f0d8a1fd36d9415d9469 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli062.html : cb698515c681e809f0ee9ff56c90dbed131aabb8cea67a9bad1760327c129b52 |
+| cvm-deliberacao-620-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli620.pdf : 986856a2085f8dbdc71540436ccde2166dc174f39649241cf4a13432ea363517 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli620.html : b6ff43c7e52fec44ef442a4e0e6ad8c0e4c79f5522b92f127bbe94f67cb484f0 |
+| cvm-deliberacao-621-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli621.pdf : dc22a9d946f4c136026011367c842f1d5a6126dc923e826b59d9cf99f94afc8c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli621.html : b51008a34ec7e4d76a24a2b2d2d50b62f90516674115dc26976f65c66d2cfdb9 |
+| cvm-deliberacao-622-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli622.pdf : 7833a8a373199abd00a4c77e2173eebca5180596e81e53d4cd856ddb1058f751 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli622.html : 721bcf6e9ce58ab3abaf402755f3eddb3985c364dba63c17e637cae7af7ca89c |
+| cvm-deliberacao-623-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli623.pdf : 7703800527161404769ff364bb7e14d600d2e9094036d1736c8522e8efc945be ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli623.html : b6288fe023bee3faa937f4f92aacface1e717c3c5daa3303351fbe11d9e9c3e0 |
+| cvm-deliberacao-624-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli624.pdf : ca9652f8da92d0a7fb4191e1065a68ecd3a1b3466ade676b83ba05caa409ce9f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli624.html : 103660c4ebc84f54386d901de8179ae9e883dea2011f18d164c9ddd027abb4ed |
+| cvm-deliberacao-625-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli625.pdf : d69f8f9dcc7e5453dee1fd23a69d355dfbcd778ee4089db2163b60206247c75f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli625.html : e6c3420c88a75eb7006f69504f1a01cd8a48e6174e54cb764b7cdb69a28cde1c |
+| cvm-deliberacao-626-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli626.pdf : e98f23e2a56589bd5d3396230e8d200a27de2d4ac01fbd00e93e4d26f9f6fc83 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli626.html : 74c9ce5e0c40b0aca7a39a04ce7bce57ae91d5eaa0ee4b353e03c7d1e7ef9336 |
+| cvm-deliberacao-627-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli627.pdf : 993dc1db0ca906df0304ebd97240077301687b5b03ad7a2fa467f1f2c47d3af8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli627.html : 7efd6726a4ab1a77ba72cf5497db91753c5c8fc2fc8afd111e99dafc1f363e15 |
+| cvm-deliberacao-628-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli628.pdf : e0869cf27883d69936d3e72440d6f44ad6046d0d26b276f62ff0fe37ab2d2b5e ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli628.html : 899bf1be7cf60a23a9c3501a81d1e0ed5a1f0c781e93ff7e64f59d1d3bbfaccd |
+| cvm-deliberacao-629-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli629.pdf : 484d7752bbd12fb1f328db2c6d9df17664f3ddb3eb972c705bcd501a5f298312 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli629.html : deee44a4c2da42f33c1d940902a7ebdc1745779ad9c76342c8cd34f0c97274ae |
 | cvm-deliberacao-63-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli063.pdf : d0ff92f779088ae60125b595b1118c027bd53cfdb776677e4071223829817660 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli063.html : 5cafb804ab5c488173226f7a093f05db1f8d7ce980068407adbd712f1c466116 |
+| cvm-deliberacao-630-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli630.pdf : 07efbfa6e1c0fda272b97ff6dc655eed84039585610a2eb986f8d77ed2233ecd ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli630.html : 0c974e3c34bde8756430e5db063d2f52935699e02d24b4f2f63e45fb2d63de10 |
+| cvm-deliberacao-631-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli631.pdf : 87561d1b4b22606737920a72b93a84d28f88f8eb2c0cc3ebd203b26a04464ff7 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli631.html : cc4bc5dc934b8edf6d596f3f11d866fde086314eaf9fb287a0f0c00c17f09aab |
+| cvm-deliberacao-632-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli632.pdf : 43af3d6d1239f262b8c2927193cf3f0ca8f7ec4389a572b38929e085c82e7158 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli632.html : 18d6aadcccebd41e0a9b3b3c921b1cdc4f7b35fcb79ee07192d454b2436d75ff |
+| cvm-deliberacao-633-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli633.pdf : aa226b18faca5b97fc66b9d8c4f94730c6681b7f4fcc7e0b48ab9fb020891335 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli633.html : 71c59e1a10ecb2125d76905ff1a3ce591cc85a3ce2571b83a141e18744292ccb |
+| cvm-deliberacao-634-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli634.pdf : 8034d59a367c166ef7e3239876fc9a5a279fa0ac92777c4da4b06c6a0d7f6794 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli634.html : 1ee9a4e3c4cfefa2cc158f10a4309f440c4b43bc7dfcaeaad236be5856bb3728 |
+| cvm-deliberacao-635-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli635.pdf : ca48c1b8272b1f45e6d12a5b0e3212793d97f83ca3fa7e45adb1e28ee41edb8a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli635.html : 642966f71d9182b3646b2340bdc6fc2839d762c1f868f59b644be7c474085c40 |
+| cvm-deliberacao-636-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli636.pdf : bfb79b3868528c40c1111c34d6d802283f4020e026c4ca1876079d9b6212ffea ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html : 049463d137c54a9a5baaed6c7d71eaf4d327329eba3ca7b6ba408c934189fc93 |
+| cvm-deliberacao-637-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli637.pdf : a2087a77fff1e0fa09323917aca612a91670b0996586ed7a56c8735dd001f298 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli637.html : e06f91be0f26f6f88ae9433294f718a6a5d9ccd7aeeb7a52491cc386187d7b34 |
+| cvm-deliberacao-638-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli638.pdf : e92a4a7f1888cdd97f1a6b911ee1cfab6c7cadd44f25ebf0affb69002513fd34 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli638.html : 282ce169d03c91f616b74120ecf8be14e48e270fd1a92e65cc0334cc0fd0cf64 |
+| cvm-deliberacao-639-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli639.pdf : facc85ad919bd50942733602733e7e8862e421b3925ea5114e11f6eb56969c06 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html : 89d326ce16250f2601b54933366f521d247c6f8d63feec134ef553c1fd9d0f37 |
 | cvm-deliberacao-64-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli064.pdf : 9f5a5e4a350d2c26887fc894f4d0679100d46fd779d2366a1f8ec9166554d0ce ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli064.html : c6a45f185aff0e7f316a2114ce3b09f196f9238ea33c4331f686043bbfc54ccd |
+| cvm-deliberacao-640-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli640.pdf : 858f0ee58aa1ddc5673dc6d4e55becaaf1b9089e340d8e5bd2d6578ed8ab81b5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli640.html : bf2ad502017fbc31e1d8a2db321e66b63588e78b9da36716e14100fc350ca9ec |
+| cvm-deliberacao-641-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli641.pdf : e31bff9d5ae44fbc4f5f5f4e871c672d8992bec1e7d89430521c4df9e917eee8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html : 4ef4992d955d3da5d39f3ebaf93654e807f4e1493aba3616656ae87874304841 |
+| cvm-deliberacao-642-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli642.pdf : f7a6eb93e7a3139ec519ecc460419acc794b17bc44cfea5baa7f185f4ecdef5a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli642.html : 337aea0930140cd8cfbbf6c04d849a3eda2eafdc14fb23fb0161410eda751676 |
+| cvm-deliberacao-643-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli643.pdf : d800c50ed210f4e73e0435d5920359454bddd3f069107c157945c820a9544fb7 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli643.html : a779678b763fcacfc14065603af43c70ea9e5d9a56eb220d227772b543da9cb4 |
+| cvm-deliberacao-644-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli644.pdf : 37f250e157f7c0039ec9378c6ddedff22d6491d27311035cbd69a01455b8fae7 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli644.html : 33811a85d7531941347138015dfd7d6077d53951c2e288c0cb20ac47196517ab |
+| cvm-deliberacao-645-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli645.pdf : 097afcfbeca2d6f6b44e1bb30195c7cfbde7450cdcec72dfa435362fd7d4dd0b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli645.html : 619f60908f378ee60cbb711a8c4d71939cf8118c6606aeb7f174f31403646f4d |
+| cvm-deliberacao-646-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli646.pdf : baad739698a78fa21b4c3d9452a0ac4273001f1c803a2d127b53ed4e9cf36ee8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html : aba80744358473cc0d65e23f0b4a31834894e6fdf1f02ae9eb63d557e084b756 |
+| cvm-deliberacao-647-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli647.pdf : 9eb01c3000ef099e27aadfd3c3fc49bf3dcdb8c91d4e1ae46ac3bba88d870c89 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html : 701bdbe7827bf2aaa343cd0863b32bd003b55aa23d6076f79f7b8783fe3bdf35 |
+| cvm-deliberacao-648-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli648.pdf : e63c293250694c69fce3cfc2b70762f4f3a20fb5dc3f9407c7d51356ad4942b6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html : 857322dca0c31dfc0349ab5f169df8e0189a07218a699199ff90c5f7a68370ab |
+| cvm-deliberacao-649-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli649.pdf : e734337f234665d716caf8618d0b2e76b6aa65bd652c24cff0b2b2ae270e4cff ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html : 306468b318b3a1d126e1befd7ae3a5b9c2095ef801c6e28a0e9cd6d383f91a57 |
 | cvm-deliberacao-65-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli065.html : b4b09dabd3a581e277dcd99a9178af43bf094058d839b4ee213db3e82e865e5f |
+| cvm-deliberacao-650-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli650.pdf : bfa542243eb0db11aaaa93ff0e8acda0f57a30f39719a8582a90b0e743d1901a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli650.html : 6260dc72e1ec9f04427f2be80a1cbae27badcc8be2848456c1576eb31c0101e5 |
 | cvm-deliberacao-66-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli066.pdf : 5dfab916e0888ddd0cd7cc1682c2a099a7d3a69d6e9aa94ad67fc05a402fb128 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli066.html : dbb3484db2383c977d8d5a0cbb2edc895fee81e7caff73d14939b1bd95db5911 |
 | cvm-deliberacao-67-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli067.html : ed2f750234060e645725f2562dbf5bf44d79484409aee7469dd136d5f305565b |
 | cvm-deliberacao-68-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli068.pdf : 344e4efa2370e7b79853be8c93eca817bd1116f1035fef9b8203f7be3d5b689a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli068.html : 8c50d0ad44e1a6c4938e0ee8b910d990b21dffd0cc73d5f6b321b126ece0fc37 |
@@ -1531,56 +1581,6 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-97-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli097.pdf : 87b2e3c4823770a54cb8a838b7e5e247aecef62d5624a716b386585a40532a7d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html : 463259cb856ef87e872076f0dd9c6ef847ee42d0c9dfa512e2a2bb1996d2ff6c |
 | cvm-deliberacao-98-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli098.pdf : 7f07b0b574a387e5284bdd7ad978982dfa05cc3b2da435c6231ce528a63b7bb4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html : 1735d5055f09c8bf5d47299a6503098a2ae96f98b4a90dcfcdeedeb698142fff |
 | cvm-deliberacao-99-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli099.pdf : ff05406fc03ebe5780fc8ff6ec8e7fe8d4786dd08148c6e0995a783d7965fa4a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html : 8946cff6481d6176ffc3aed0a5c6f067426fcd75b6163b3a1c82c09886db8673 |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli601.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli602.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli603.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli604.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli605.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli606.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli607.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli608.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli610.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli611.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli612.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli614.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli616.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli617.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli618.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli619.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli620.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli621.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli622.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli623.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli624.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli625.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli626.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli627.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli628.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli629.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli630.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli631.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli632.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli633.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli634.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli635.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli637.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli638.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli640.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli642.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli643.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli644.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli645.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli650.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli651.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli652.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli653.html | não consultado |  |  |
