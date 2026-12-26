@@ -6,18 +6,24 @@ import html as html_module
 import re
 from datetime import date as calendar_date
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import urlencode, urljoin, urlsplit, urlunsplit
 
 from cvm_archive.models import CatalogEntry
+from .orientations import ORIENTATIONS, orientation_entries
 
 CATALOG_BASE = "https://conteudo.cvm.gov.br"
 CATALOG_PATH = "/legislacao/index.html"
 PAGE_SIZE = 50
 SUPPORTED_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao",
-                                  "oficios-circulares", "notas-explicativas", "decisoes-conjuntas", "portarias"})
+                                  "oficios-circulares", "notas-explicativas", "decisoes-conjuntas", "portarias", "audiencias-publicas",
+                                  "perguntas-e-respostas", "manuais"})
 #: Folders that the source names in another way.
 _FOLDERS = {"decisoes-conjuntas": "decisoesconjuntas"}
 MAX_PAGES = 1000
+#: The consultations have a search of their own, limited by phase and by the last day for comments.
+CONSULTATIONS_PATH = "/system/modules/br.com.squadra.principal/elements/resultadoAudienciaPublica.jsp"
+_CONSULTATION_PHASES = '"Aberta para manifestações" OR "Em análise" OR "Norma publicada" OR "Encerrada sem edição de norma"'
+_CONSULTATION_RE = re.compile(r'''<a\s([^>]*href="/audiencias_publicas/ap_[^>]*)>(.*?)</a>''', re.IGNORECASE | re.DOTALL)
 
 _ARTICLE_RE = re.compile(r"<article\b[^>]*>(.*?)</article>", re.IGNORECASE | re.DOTALL)
 _HEADING_RE = re.compile(
@@ -101,6 +107,14 @@ def catalog_url(category: str, page: int) -> str:
     _require_category(category)
     if isinstance(page, bool) or not isinstance(page, int) or page < 1:
         raise ValueError("catalogue page must be a positive integer")
+    if category in ORIENTATIONS:
+        raise UnsupportedCategoryError(f"no official search lists {category!r}")
+    if category == "audiencias-publicas":
+        # A consultation opened this year may still take comments in the next one.
+        query = {"searchPage": page, "contCategoriasCheck": 0, "dataInicio": "", "dataFim": "", "itensPagina": PAGE_SIZE,
+                 "dataInicioBound": "01/01/2000", "dataFimBound": f"12/31/{calendar_date.today().year + 1}",
+                 "listaBuscaArea": "", "listaBuscaFase": _CONSULTATION_PHASES}
+        return f"{CATALOG_BASE}{CONSULTATIONS_PATH}?{urlencode(query)}"
     return (
         f"{CATALOG_BASE}{CATALOG_PATH}?buscado=true&contCategoriasCheck=1"
         f"&vimDaCategoria=/legislacao/{_FOLDERS.get(category, category)}/&itensPagina={PAGE_SIZE}&searchPage={page}"
@@ -119,6 +133,12 @@ def parse_catalog(html: str, base_url: str, category: str) -> tuple[list[Catalog
     declared = (
         int(counter_match.group(1).replace(".", "")) if counter_match is not None else None
     )
+
+    if category == "audiencias-publicas":
+        # Titles have a number and a year, but the only date is the last day for comments.
+        found = {_canonical_url(urljoin(base_url, html_module.unescape(_HREF_RE.search(attributes)[1]).strip())): _text(label)
+                 for attributes, label in _CONSULTATION_RE.findall(scope)}
+        return [CatalogEntry(url=url, title=title, category=category, number=None, date=None) for url, title in found.items() if title], declared
 
     entries: list[CatalogEntry] = []
     seen: set[str] = set()
@@ -191,6 +211,12 @@ def _decode(data: bytes) -> str:
 def enumerate_catalog(client: object, category: str, *, first_page: list[CatalogEntry] | None = None) -> list[CatalogEntry]:
     """Fetch every result page and return stable, de-duplicated entries."""
     _require_category(category)
+    if category in ORIENTATIONS:
+        # No official search lists these; the short list is checked whole every time.
+        listed = orientation_entries(category)
+        if first_page is not None:
+            first_page.extend(listed)
+        return listed
     entries: list[CatalogEntry] = []
     seen: set[str] = set()
     declared: int | None = None

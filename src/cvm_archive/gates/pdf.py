@@ -33,7 +33,7 @@ _LETTERHEAD = (
 )
 _ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR"
                         r"|NOTA EXPLICATIVA(?: (?:À|A|DA) (?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO))? CVM"
-                        r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+)\b", re.I)
+                        r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
 _EDGE = 3
 #: Superscripts extracted as a line of their own lost their place in the text.
@@ -53,7 +53,11 @@ def _title_parts(text: str) -> list[str]:
     return [word.lstrip("0") for word in re.findall(r"\w+", re.sub(r"\b(n[oº°]?)[.\s]*(?=\d)", " ", text, flags=re.I).lower())]
 
 
-def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool) -> bool:
+def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool, kept: set[str] = frozenset()) -> bool:
+    if kind == "draft-title":
+        # The draft of an act, inside a call for comments, has blanks for its number; the first title stays.
+        return leading and title.upper().startswith("EDITAL ") and text in kept and bool(
+            re.fullmatch(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO) CVM Nº (?:\[\W*\],? DE ){2}\[\W*\] DE \d{4}", text))
     if kind == "letterhead":
         return leading and any(re.fullmatch(pattern, text, re.I) for pattern in _LETTERHEAD)
     if kind == "running-title":
@@ -83,17 +87,18 @@ def _apply_edits(pages: list[list[str]], conversion: Conversion) -> list[list[st
     if any(not 1 <= number <= len(pages) for number in by_page):
         return None
     remaining = [list(lines) for lines in pages]
-    title = ""
+    title, kept = "", set()
     for number, lines in enumerate(remaining, 1):
         for edit in by_page[number]:
             leading = edit.kind not in ("page-number", "system-footer") or edit.text == (lines[0] if lines else None)
             position = 0 if leading else -1
             if (not lines or lines[position] != edit.text
-                    or not _justified(edit.kind, edit.text, number, len(pages), title, leading)):
+                    or not _justified(edit.kind, edit.text, number, len(pages), title, leading, kept)):
                 return None
             del lines[position]
         if number == 1 and lines:
             title = _opening_title(lines)
+        kept.update(lines[:1])
     return remaining
 
 
@@ -177,6 +182,8 @@ def _repeated_edges(pages: list[list[str]]) -> bool:
     """Find an unreported header or footer: the same edge line on most pages."""
     counts = collections.Counter()
     for lines in pages:
+        # The same person may sign the call and the draft inside it.
+        lines = [line for line, below in zip(lines, [*lines[1:], ""]) if not (below == "Presidente" and line.isupper())]
         edges = {re.sub(r"\d+", "#", line) for line in (*lines[:_EDGE], *lines[-_EDGE:])}
         # An act with several signatures repeats these words above each name.
         counts.update(edge for edge in edges if re.search(r"\w", edge) and edge not in ("Original assinado por", "Assinado digitalmente por", "Presidente"))

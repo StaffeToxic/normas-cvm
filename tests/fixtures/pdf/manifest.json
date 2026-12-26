@@ -172,6 +172,24 @@
       "sha256_origem": "dc126ff5fc739aec7d5332d37c11a2da1a3b0a3361fbb83eeaea820266f2e58e",
       "capturado_em": "2026-12-25",
       "notas": "Portaria normativa com timbre do Ministerio da Economia e codigo do SEI."
+    },
+    {
+      "arquivo": "consulta-sdm-0424.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2024/Edital_de_Consulta_Publica_SDM_n_04_24.pdf",
+      "sha256": "c1b2ddb21c6e2554926072e135d16fca44b51190f7684c05bc096e62b6f8356c",
+      "sha256_origem": "c1b2ddb21c6e2554926072e135d16fca44b51190f7684c05bc096e62b6f8356c",
+      "capturado_em": "2026-12-25",
+      "notas": "Edital com a minuta dentro: titulo da minuta repetido em cada pagina, numero em branco."
+    },
+    {
+      "arquivo": "Fundo157-FAQ.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/investidor/fundo157/Fundo157-FAQ.pdf",
+      "sha256": "496a4a5a1b3e76e66be110ab3a0767a8651d4a60aa309d6acae79c6a7ee0688e",
+      "sha256_origem": "496a4a5a1b3e76e66be110ab3a0767a8651d4a60aa309d6acae79c6a7ee0688e",
+      "capturado_em": "2026-12-26",
+      "notas": "Perguntas frequentes sem numero nem data, identificadas pelo titulo."
     }
   ]
 }

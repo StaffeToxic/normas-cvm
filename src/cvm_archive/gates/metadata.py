@@ -75,6 +75,18 @@ def confirmed_id(kind: str, number: str | None, act_date: str | None, unit: str 
             number = "anual"
     if kind in ("Decisão Conjunta", "Portaria") and unit is None:
         raise ValueError("a joint act is identified by the other body, and an ordinance by its office")
+    if kind in ("Perguntas e Respostas", "Manual", "Guia"):
+        # These have neither number nor date: the title they print is their only identity.
+        if number is not None or act_date is not None or unit is not None or not slug(title):
+            raise ValueError("this guidance is identified by its title")
+        code = TYPES[kind][1]
+        return f"cvm-{code}-{slug(title).removeprefix(code + '-')}"
+    if isinstance(kind, str) and kind in TYPES and TYPES[kind][0] == "minuta":
+        # The page of a consultation has no date but the last day for comments; the year is in the title.
+        year = re.search(r"/(\d{4}|\d{2})$", title)
+        if not year or not unit or not number or act_date is not None:
+            raise ValueError("a consultation is identified by its unit, number and year")
+        return f"cvm-{TYPES[kind][1]}-{slug(unit)}-{slug(number)}-{year[1] if len(year[1]) == 4 else '20' + year[1]}"
     if (not isinstance(kind, str) or kind not in TYPES or not isinstance(number, str) or
             not number or not valid_date(act_date) or unit is not None and not isinstance(unit, str)):
         raise ValueError("identity needs an official type, number and date")
