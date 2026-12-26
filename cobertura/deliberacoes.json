@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-25T23:02:35.619325Z",
+  "gerado_em": "2026-12-26T05:02:34.826810Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 122,
+    "requisicoes": 103,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 45,
-      "pendentes": 865,
+      "publicados": 46,
+      "pendentes": 864,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -291,16 +291,18 @@
     },
     {
       "id": "cvm-deliberacao-26-1986",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1986/cvm-deliberacao-26-1986.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli026.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli026.html": "c4eb5b6e6acd2da04f42ec0e5f9860bf2a17137e8876ac48ea7674a8ea377635",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli026.pdf": "00d866aef9bce254ace8a599b1e5d682e4c418739cf1a1a277df594f0153be6c"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-26"
     },
     {
       "id": "cvm-deliberacao-27-1986",

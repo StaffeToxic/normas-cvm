@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-25T23:02:35.619325Z. Schema 2.0.
+Gerado em 2026-12-26T05:02:34.826810Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 45 | 865 | 0 | 0 | 0 |
+| Deliberação | 910 | 46 | 864 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Gerado em 2026-12-25T23:02:35.619325Z. Schema 2.0.
 | cvm-deliberacao-23-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli023.html | reguladores/cvm/deliberacoes/1985/cvm-deliberacao-23-1985.md |
 | cvm-deliberacao-24-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli024.html | reguladores/cvm/deliberacoes/1985/cvm-deliberacao-24-1985.md |
 | cvm-deliberacao-25-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli025.html | reguladores/cvm/deliberacoes/1985/cvm-deliberacao-25-1985.md |
-| cvm-deliberacao-26-1986 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli026.html |  |
+| cvm-deliberacao-26-1986 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli026.html | reguladores/cvm/deliberacoes/1986/cvm-deliberacao-26-1986.md |
 | cvm-deliberacao-27-1986 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli027.html | reguladores/cvm/deliberacoes/1986/cvm-deliberacao-27-1986.md |
 | cvm-deliberacao-28-1986 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli028.html | reguladores/cvm/deliberacoes/1986/cvm-deliberacao-28-1986.md |
 | cvm-deliberacao-29-1986 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli029.html |  |
@@ -921,7 +921,7 @@ Gerado em 2026-12-25T23:02:35.619325Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 122. Falhas HTTP: 0.
+Modo: completa. Requisições: 103. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -949,7 +949,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-23-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli023.pdf : ef89371401928a43682b1b0d57032511a19bb0548c0e6c7cffb355cd9a331dac ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli023.html : 28ce05c005028f459db6624a63b10ae5fb44c540e65a4dadc2748ccda52e3499 |
 | cvm-deliberacao-24-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli024.pdf : 709f3da56428ba2d14baea1c248c1245cc72b4d879dd5bb9e272ccf24dd2f7ed ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli024.html : 864bf19a498d1e3088814e7d413e0290802e51730ca54fef368d48e77468d085 |
 | cvm-deliberacao-25-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli025.pdf : 928751e0df092431cec64915f65cb8f38aa9371fb9aba73503e23c671f3d953f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli025.html : 0a1f99ac6fc4088807e6e868eb9566d44f940f7588899631bcf816297338d4c3 |
-| cvm-deliberacao-26-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli026.pdf : 00d866aef9bce254ace8a599b1e5d682e4c418739cf1a1a277df594f0153be6c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli026.html : c4eb5b6e6acd2da04f42ec0e5f9860bf2a17137e8876ac48ea7674a8ea377635 |
+| cvm-deliberacao-26-1986 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli026.pdf : 00d866aef9bce254ace8a599b1e5d682e4c418739cf1a1a277df594f0153be6c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli026.html : c4eb5b6e6acd2da04f42ec0e5f9860bf2a17137e8876ac48ea7674a8ea377635 |
 | cvm-deliberacao-27-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli027.pdf : dca40dcb1e5d1c5ed9f3a017b77414e766786dc8153093912fd7ed07f1dda446 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli027.html : 4f035045f8814f82d2bb1f77dcde3c1339ad342d62d7e11cc574d90c45dc37dc |
 | cvm-deliberacao-28-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli028.pdf : 6173ce211506445d6f42384f7a42a07381d9bab72d53dd3177717571bebc5815 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli028.html : c5f493b97161c76ec1be3c546519ba0c709cae2dea454c24f610d11199d40976 |
 | cvm-deliberacao-29-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli029.pdf : b4b490c36d6902e252005205473cc5dde867f34b7a1334faf9b009dcb86995a6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli029.html : d06f35b5693353fd4081e534e647d23bc7775b4e7f076a3170c7171b4c7e8680 |
