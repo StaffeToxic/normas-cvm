@@ -1,5 +1,6 @@
 """Exercise the full MVP command boundary, including failure preservation."""
 
+import collections
 import io
 import hashlib
 import json
@@ -429,6 +430,27 @@ class CliTests(unittest.TestCase):
             self.assertEqual(published, {"cvm-resolucao-1-2026", "cvm-resolucao-51-2026"})
             self.assertEqual(report["categorias"][0]["catalogo_total"], 60)
             self.assertNotIn(entries[1].url, client.calls)
+
+    def test_pending_pass_requests_neither_published_nor_new_acts(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client, entries = synthetic(root, count=3)
+            args = ["collect", "--category", "resolucoes", "--output", str(root)]
+            page = client.replies[entries[1].url]
+            client.replies[entries[1].url] = b"<html><body>sem o ato</body></html>"
+            self.assertEqual(command([*args, "--limit", "2"], client)[0], 0)
+            states = lambda: [row["estado"] for row in json.loads((root / "cobertura/cobertura.json").read_bytes())["documentos"]]
+            before = collections.Counter(states())
+            client.replies[entries[1].url] = page
+            client.calls.clear()
+            code, _, error = command([*args, "--pending"], client)
+            self.assertEqual((code, error), (0, ""))
+            self.assertEqual((before["publicado"], collections.Counter(states())["publicado"]), (1, 2))
+            self.assertIn(entries[1].url, client.calls)
+            self.assertFalse({entries[0].url, entries[2].url} & set(client.calls))
+            for extra in (["--incremental"], ["--document", entries[0].url], ["--batch", "1"]):
+                with self.subTest(extra=extra):
+                    self.assertEqual(command([*args, "--pending", *extra], client)[0], 2)
 
     def test_unchanged_pending_does_not_consume_the_next_limit(self):
         with TemporaryDirectory() as temporary:

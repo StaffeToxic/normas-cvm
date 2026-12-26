@@ -55,7 +55,7 @@ def parameters():
     batch = int(os.environ.get("CVM_COLLECT_BATCH", "0"))
     limit = int(os.environ.get("CVM_COLLECT_LIMIT", "10"))
     mode = os.environ.get("CVM_COLLECT_MODE", "batch")
-    if category not in CATEGORIES or batch < 0 or limit < 0 or mode not in ("batch", "incremental"):
+    if category not in CATEGORIES or batch < 0 or limit < 0 or mode not in ("batch", "incremental", "pending"):
         raise ValueError("invalid collection parameters")
     args = ["collect", "--category", category, "--output", ".", "--batch", str(batch),
             "--cache-dir", str(Path(os.environ["RUNNER_TEMP"]) / "cvm-cache"), "--min-interval", "5",
@@ -66,6 +66,9 @@ def parameters():
     elif mode == "incremental":
         args.append("--incremental")
         label = "incremental"
+    elif mode == "pending":
+        args.append("--pending")
+        label = f"pending batch {batch}"
     else:
         label = f"batch {batch}"
     if limit:
