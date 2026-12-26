@@ -31,9 +31,9 @@ _LETTERHEAD = (
     r"tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br",
     r"(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?",
 )
-_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM|PARECER DE ORIENTAÇÃO Nº|OF[ÍI]CIO[\s-]*CIRCULAR"
+_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s*CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO) Nº|OF[ÍI]CIO[\s-]*CIRCULAR"
                         r"|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))? CVM"
-                        r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
+                        r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)(?:[ -]| - )CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
 _EDGE = 3
 #: Superscripts extracted as a line of their own lost their place in the text.

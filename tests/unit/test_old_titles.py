@@ -34,6 +34,21 @@ class OldTitleTests(unittest.TestCase):
         self.assertTrue(_justified("running-title", running, 2, 2, first, True))
         self.assertFalse(_justified("running-title", running.replace("40", "41"), 2, 2, first, True))
 
+    def test_other_forms_of_the_number(self):
+        for title in ("INSTRUÇÃO CVM N.º 287, DE 7 DE AGOSTO DE 1998.", "INSTRUÇÃO Nº 287, DE 7 DE AGOSTO DE 1998.",
+                      "INSTRUÇÃO CVM Nº 287, DE 7 DE AGOSTO DE 1998\n\nINSTRUÇÃO CVM Nº 287, DE 07 DE AGOSTO DE 1998"):
+            with self.subTest(title):
+                self.assertEqual(check_identity(title, act("Instrução", "287", "1998-08-07")), ())
+                self.assertEqual(check_identity(title, act("Instrução", "288", "1998-08-07")), ("artifact-identity",))
+        cited = "Disposição\n\nInstrução CVM n.º 287, de 7 de agosto de 1998"
+        self.assertEqual(check_identity(cited, act("Instrução", "287", "1998-08-07")), ("artifact-identity",))
+        joint = {"tipo": "Decisão Conjunta", "numero": "10", "data": "2002-05-02", "titulo": "Decisão Conjunta BACEN 10", "unidade": "BACEN"}
+        for title in ("DECISÃO-CONJUNTA 10", "DECISÃO - CONJUNTA CVM/BACEN Nº 010, DE 2 DE MAIO DE 2002"):
+            self.assertEqual(check_identity(title, joint), ())
+        for title in ("DECISÃO-CONJUNTA 11", "DECISÃO-CONJUNTA CVM/SPC Nº 10"):
+            self.assertEqual(check_identity(title, joint), ("artifact-identity",))
+        self.assertTrue(_ACT_TITLE.match("INSTRUÇÃOCVM Nº 249, DE 11 DE ABRIL DE 1996"))
+
     def test_header_repeats_on_the_same_side_of_the_page(self):
         body = ["a", "b", "c", "d", "e", "f"]
         self.assertTrue(_repeated_edges([["Boletim", *body], ["Boletim", *body[::-1]]]))
