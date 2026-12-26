@@ -1,0 +1,548 @@
+{
+  "schema_versao": "1.0",
+  "gerado_em": "2026-12-26T00:14:04.179857Z",
+  "metodo": "enumeracao",
+  "contador_divulgado": 77,
+  "total": 77,
+  "registros": [
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota001.html",
+      "title": "Nota Explicativa CVM 01",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1977-07-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota002.html",
+      "title": "Nota Explicativa CVM 02",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1977-07-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota003.html",
+      "title": "Nota Explicativa CVM 03",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1977-12-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html",
+      "title": "Nota Explicativa CVM 04",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1977-12-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html",
+      "title": "Nota Explicativa CVM 05",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1978-02-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota006.html",
+      "title": "Nota Explicativa CVM 06",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1978-02-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html",
+      "title": "Nota Explicativa CVM 07",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1978-05-15"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html",
+      "title": "Nota Explicativa CVM 08",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1978-08-17"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota009.html",
+      "title": "Nota Explicativa CVM 09",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1978-10-24"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota010.html",
+      "title": "Nota Explicativa CVM 10",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1978-12-29"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota011.html",
+      "title": "Nota Explicativa CVM 11",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1979-01-20"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota012.html",
+      "title": "Nota Explicativa CVM 12",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1979-02-19"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota013.html",
+      "title": "Nota Explicativa CVM 13",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1979-03-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota014.html",
+      "title": "Nota Explicativa CVM 14",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1979-10-08"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota015.html",
+      "title": "Nota Explicativa CVM 15",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1979-10-11"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota016.html",
+      "title": "Nota Explicativa CVM 16",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1980-02-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota017.html",
+      "title": "Nota Explicativa CVM 17",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1980-04-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota018.html",
+      "title": "Nota Explicativa CVM 18",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1980-09-04"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota019.html",
+      "title": "Nota Explicativa CVM 19",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1980-09-30"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota020.html",
+      "title": "Nota Explicativa CVM 20",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1980-10-17"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota021.html",
+      "title": "Nota Explicativa CVM 21",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1980-11-03"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota022.html",
+      "title": "Nota Explicativa CVM 22",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1980-11-10"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota023.html",
+      "title": "Nota Explicativa CVM 23",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1981-02-10"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota024.html",
+      "title": "Nota Explicativa CVM 24 (Revogada)",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1981-11-27"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota025.html",
+      "title": "Nota Explicativa CVM 25",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1982-01-29"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota026.html",
+      "title": "Nota Explicativa CVM 26",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1982-04-15"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota027.html",
+      "title": "Nota Explicativa CVM 27",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1983-11-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota028.html",
+      "title": "Nota Explicativa CVM 28",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1984-02-08"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota029.html",
+      "title": "Nota Explicativa CVM 29",
+      "category": "notas-explicativas",
+      "number": null,
+      "date": "1984-03-26"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota038.html",
+      "title": "Nota Explicativa à Instrução CVM 038",
+      "category": "notas-explicativas",
+      "number": "38",
+      "date": "1984-09-13"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota050.html",
+      "title": "Nota Explicativa à Instrução CVM 050",
+      "category": "notas-explicativas",
+      "number": "50",
+      "date": "1986-04-24"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota052.html",
+      "title": "Nota Explicativa à Instrução CVM 052",
+      "category": "notas-explicativas",
+      "number": "52",
+      "date": "1986-06-18"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota056.html",
+      "title": "Nota Explicativa à Instrução CVM 056",
+      "category": "notas-explicativas",
+      "number": "56",
+      "date": "1986-12-01"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota057.html",
+      "title": "Nota Explicativa à Instrução CVM 057",
+      "category": "notas-explicativas",
+      "number": "57",
+      "date": "1986-12-17"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota058.html",
+      "title": "Nota Explicativa à Instrução CVM 058",
+      "category": "notas-explicativas",
+      "number": "58",
+      "date": "1986-12-17"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota059.html",
+      "title": "Nota Explicativa à Instrução CVM 059",
+      "category": "notas-explicativas",
+      "number": "59",
+      "date": "1986-12-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota060.html",
+      "title": "Nota Explicativa à Instrução CVM 060",
+      "category": "notas-explicativas",
+      "number": "60",
+      "date": "1987-01-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota064.html",
+      "title": "Nota Explicativa à Instrução CVM 064",
+      "category": "notas-explicativas",
+      "number": "64",
+      "date": "1987-05-19"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota072.html",
+      "title": "Nota Explicativa à Instrução CVM 072",
+      "category": "notas-explicativas",
+      "number": "72",
+      "date": "1987-11-30"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota073.html",
+      "title": "Nota Explicativa à Instrução CVM 073",
+      "category": "notas-explicativas",
+      "number": "73",
+      "date": "1987-12-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota077.html",
+      "title": "Nota Explicativa à Instrução CVM 077",
+      "category": "notas-explicativas",
+      "number": "77",
+      "date": "1988-05-11"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota080.html",
+      "title": "Nota Explicativa à Instrução CVM 080",
+      "category": "notas-explicativas",
+      "number": "80",
+      "date": "1988-06-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota082.html",
+      "title": "Nota Explicativa à Instrução CVM 082",
+      "category": "notas-explicativas",
+      "number": "82",
+      "date": "1988-09-19"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota084.html",
+      "title": "Nota Explicativa à Instrução CVM 084",
+      "category": "notas-explicativas",
+      "number": "84",
+      "date": "1988-09-21"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota087.html",
+      "title": "Nota Explicativa à Instrução CVM 087",
+      "category": "notas-explicativas",
+      "number": "87",
+      "date": "1988-11-03"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota088.html",
+      "title": "Nota Explicativa à Instrução CVM 088",
+      "category": "notas-explicativas",
+      "number": "88",
+      "date": "1988-11-03"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota091.html",
+      "title": "Nota Explicativa à Instrução CVM 091",
+      "category": "notas-explicativas",
+      "number": "91",
+      "date": "1988-12-06"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota092.html",
+      "title": "Nota Explicativa à Instrução CVM 092",
+      "category": "notas-explicativas",
+      "number": "92",
+      "date": "1988-12-08"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota097.html",
+      "title": "Nota Explicativa à Instrução CVM 097",
+      "category": "notas-explicativas",
+      "number": "97",
+      "date": "1989-04-27"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota104.html",
+      "title": "Nota Explicativa à Instrução CVM 104",
+      "category": "notas-explicativas",
+      "number": "104",
+      "date": "1989-10-26"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota108.html",
+      "title": "Nota Explicativa à Instrução CVM 108",
+      "category": "notas-explicativas",
+      "number": "108",
+      "date": "1989-12-04"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota118.html",
+      "title": "Nota Explicativa à Instrução CVM 118",
+      "category": "notas-explicativas",
+      "number": "118",
+      "date": "1990-05-07"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota134.html",
+      "title": "Nota Explicativa à Instrução CVM 134",
+      "category": "notas-explicativas",
+      "number": "134",
+      "date": "1990-11-01"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota155.html",
+      "title": "Nota Explicativa à Instrução CVM 155",
+      "category": "notas-explicativas",
+      "number": "155",
+      "date": "1991-08-07"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota160.html",
+      "title": "Nota Explicativa à Instrução CVM 160",
+      "category": "notas-explicativas",
+      "number": "160",
+      "date": "1991-08-21"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota189.html",
+      "title": "Nota Explicativa à Instrução CVM 189",
+      "category": "notas-explicativas",
+      "number": "189",
+      "date": "1992-06-25"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html",
+      "title": "Nota Explicativa à Instrução CVM 191",
+      "category": "notas-explicativas",
+      "number": "191",
+      "date": "1992-07-15"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota192.html",
+      "title": "Nota Explicativa à Instrução CVM 192",
+      "category": "notas-explicativas",
+      "number": "192",
+      "date": "1992-07-15"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota204.html",
+      "title": "Nota Explicativa à Instrução CVM 204",
+      "category": "notas-explicativas",
+      "number": "204",
+      "date": "1993-12-07"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html",
+      "title": "Nota Explicativa à Instrução CVM 206",
+      "category": "notas-explicativas",
+      "number": "206",
+      "date": "1994-01-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota235.html",
+      "title": "Nota Explicativa à Instrução CVM 235",
+      "category": "notas-explicativas",
+      "number": "235",
+      "date": "1995-03-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota237.html",
+      "title": "Nota Explicativa à Instrução CVM 237",
+      "category": "notas-explicativas",
+      "number": "237",
+      "date": "1995-07-27"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html",
+      "title": "Nota Explicativa à Instrução CVM 247",
+      "category": "notas-explicativas",
+      "number": "247",
+      "date": "1996-04-11"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota308.html",
+      "title": "Nota Explicativa à Instrução CVM 308",
+      "category": "notas-explicativas",
+      "number": "308",
+      "date": "1999-05-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota315.html",
+      "title": "Nota Explicativa à Instrução CVM 315",
+      "category": "notas-explicativas",
+      "number": "315",
+      "date": "1999-09-27"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota346.html",
+      "title": "Nota Explicativa à Instrução CVM 346",
+      "category": "notas-explicativas",
+      "number": "346",
+      "date": "2000-09-29"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota349.html",
+      "title": "Nota Explicativa à Instrução CVM 349",
+      "category": "notas-explicativas",
+      "number": "349",
+      "date": "2001-03-06"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota404.html",
+      "title": "Nota Explicativa à Instrução CVM 404",
+      "category": "notas-explicativas",
+      "number": "404",
+      "date": "2004-02-13"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota408.html",
+      "title": "Nota Explicativa à Instrução CVM 408",
+      "category": "notas-explicativas",
+      "number": "408",
+      "date": "2004-08-18"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota469.html",
+      "title": "Nota Explicativa à Instrução CVM 469",
+      "category": "notas-explicativas",
+      "number": "469",
+      "date": "2008-05-02"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota475.html",
+      "title": "Nota Explicativa à Instrução CVM 475",
+      "category": "notas-explicativas",
+      "number": "475",
+      "date": "2008-12-17"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota489.html",
+      "title": "Nota Explicativa à Instrução CVM 489",
+      "category": "notas-explicativas",
+      "number": "489",
+      "date": "2011-01-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota502.html",
+      "title": "Nota Explicativa à Instrução CVM 502",
+      "category": "notas-explicativas",
+      "number": "502",
+      "date": "2011-09-01"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota527.html",
+      "title": "Nota Explicativa à Instrução CVM 527",
+      "category": "notas-explicativas",
+      "number": "527",
+      "date": "2012-10-04"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota617.html",
+      "title": "Nota Explicativa à Instrução CVM 617",
+      "category": "notas-explicativas",
+      "number": "617",
+      "date": "2019-12-05"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota_resol050.html",
+      "title": "Nota Explicativa à Resolução CVM 50",
+      "category": "notas-explicativas",
+      "number": "50",
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota_resol156.html",
+      "title": "Nota Explicativa à Resolução CVM 156",
+      "category": "notas-explicativas",
+      "number": "156",
+      "date": "2022-06-23"
+    }
+  ]
+}
