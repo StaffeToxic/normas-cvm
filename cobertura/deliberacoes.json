@@ -1,6 +1,6 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T06:17:24.444550Z",
+  "gerado_em": "2026-12-26T18:00:11.314344Z",
   "coleta": {
     "modo": "completa",
     "requisicoes": 103,
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 318,
-      "pendentes": 592,
+      "publicados": 365,
+      "pendentes": 545,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -4173,6 +4173,141 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-deliberacao-351-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-351-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli351.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli351.html": "549dbfe3a53c1b5a903119b483ab40c1d6028de632dc6a11e22b1b735940d9aa",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli351.pdf": "d15355db64f51c7a98487fc6c0c134e20ff380ffe17d2b293170cf259e9134dc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-352-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-352-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli352.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli352.html": "9e70442c8e7adb87b866a68af0cce49744816542d1be99da19e7e181d43f9041",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli352.pdf": "dfd0cf7ca334afd077003997bdf6d966b4c68c4596f84a4f332e4677a0619d27"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-353-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-353-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli353.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli353.html": "9f5b4916ca5afe9a60d8d3929f21dff0c5c73e8866402585799f1f00207a19f5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli353.pdf": "fb16db571ae5a7889d19584884fe7a4476867a230bdaff32d278d48d27468559"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-354-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-354-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli354.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli354.html": "4177e598f56c2da2b8d71523364a91bda29392eed3aa5babcfbd862d8d075366",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli354.pdf": "8c2c5a57f785d9811b9e07472cf096dbf27469ef6791262517dbfada34b67ddd"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-355-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-355-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli355.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli355.html": "0526246d043e0fd25172910a14998d75e13ab8b5dc1626d9edc30bee969551af",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli355.pdf": "85f4bd6c843283af2cba600c5c772c94027025a5876dae02b13dddcaa57aab9f"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-356-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-356-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli356.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli356.html": "a0a66f9f8635faef1908643c238301b5842cef3d679b14c5631cd8b9b0df76fe",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli356.pdf": "2ff4086b9d9cd63246ae077b4c8f57b7339ff2159054e97956ca65c69d7ab513"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-357-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-357-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli357.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli357.html": "9e93ed8e55ff3cd9be5721fa1c433ca6beca6249693939502b0c796abb7a8ff2",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli357.pdf": "203ebace2c2763cb8da1da1133b9808518ffb6476ebdd75caec6285d39df9476"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-358-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-358-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli358.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli358.html": "245ef5f6c8847f931e0bdac1121ae758e21b2f5ac0e7a9b8edb25ed9fcab690e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli358.pdf": "4640d2c02809ae6024bffd5f8f853fe3c67f714bfdbaee82b1830056543a8973"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-359-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-359-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli359.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli359.html": "110239baf86e4a69105450e8279fc62eafcbb324d652a20a9cc8d21290bac87d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli359.pdf": "6e20dc501f47f84d485a5b2f1f2744b78672491c8c19852f7b3e99c2578fcf04"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-deliberacao-36-1986",
       "estado": "publicado",
       "motivo": null,
@@ -4186,6 +4321,153 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli036.pdf": "507a557b0ea5a0ad50d38aafb23a8b1c17ed387ca832e607bbb5964828325770"
       },
       "verificado_em": "2026-12-25"
+    },
+    {
+      "id": "cvm-deliberacao-360-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-360-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli360.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli360.html": "388b37539b85a967ac3bc102074a1f998b4f05e2c47a2f4ae476ee653935753b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli360.pdf": "a65f3358c5b8e25084fdcb95269cd81ac5fbc99b9b352522f3037f551b27653e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-361-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-361-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli361.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli361.html": "054fbac5593be13b74db7982535a3a16bf5b2b33124f2a395a158bb2c317d4ae",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli361.pdf": "cc61063f8ce5165301d24adc578fca9ea99b1239baa9182af9052a3c9173b0a6"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-362-2000",
+      "estado": "pendente",
+      "motivo": "artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli362.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli362.doc: republicacao-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli362.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli362.html": "7b7fd2aaac5dc41834079829f120f6a5b4411a124d41626534ad3103b3630d86"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-363-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-363-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli363.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli363.html": "cade85acff307335c602f8d9bc8542d07f3e78677ed0cdaa192a5b3024283884",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli363.pdf": "725b614a667d3d31f46815d4d01beb9405fd22e27e143e038e494bfbe12b398b"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-364-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-364-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli364.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli364.html": "33e42fd21f186bbb920e47ca9180a9818d71260a79369f39594d86216ecc23f6",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli364.pdf": "3c1ce1f578b70bc2eb956ac3cdb154bc4ae3ff1dcd8b798e000d3bec02b6bded"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-365-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-365-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli365.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli365.html": "5ec8e3f49acb4c5559efd9eeaf02dd12e8ce0e31c2077db17aaa2b08665d39a6",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli365.pdf": "53e6056c33a470381b170c13dd32ffff4cfe66d5bc50e4add7d9e5e2c1830a56"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-366-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-366-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli366.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli366.html": "be3e4ac8664bf5f9871ec1110e306a1545044299fcd8b04c8b0d00220106a0d6",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli366.pdf": "ad37e53a3c7e3870d77f1041c8e26c33a31a61f8a8922b5879dc12f056a7531b"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-367-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-367-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli367.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli367.html": "49930f8916de8d44609f5432b0b5b26d9a75ef2d43725482c20a417067fbcf85",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli367.pdf": "4cbb1289ad664c702cf44bd391ddaf5e4996b28dbc0899b9d67c6da7ff4901d6"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-368-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-368-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli368.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli368.html": "00c23fc94a1b27aaf6dc12bec4d9996a2f53eb620bf2c9dcbb49eaa814a8e1ff",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli368.pdf": "141282f5c1112c91a25165d3db96bd64dc732234d1657089cf919fe225388955"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-369-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-369-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli369.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli369.html": "8fdb6f24da3f66fef2a5e5699e0437379070cd50289c77bc297b6102bb84e0c3",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli369.pdf": "13e16197bdd0aab0c774e6c2986cb5298178a8d93c97871541de4a8ef00f5092"
+      },
+      "verificado_em": "2026-12-26"
     },
     {
       "id": "cvm-deliberacao-37-1986",
@@ -4203,6 +4485,154 @@
       "verificado_em": "2026-12-25"
     },
     {
+      "id": "cvm-deliberacao-370-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2000/cvm-deliberacao-370-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli370.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli370.html": "0d83f429facd23c432d623f4611da2fca8f1dd226acda2e5309a1cde0190de1f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli370.pdf": "6b4f439f2e3e751a71ef54778eed2fff0e751e32b9ff56b2081df8033727349a"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-371-2000",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli371.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli371.html": "76f129a5a09bd42f81a0d567fe1485400e2206db9fc576260c8b9f9e57a3cd3f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli371.pdf": "2267d0eb8a139e76e2ea6d71db61bc6f166448c019da403cc67c88f267aba1de"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-372-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-372-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli372.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli372.html": "743cea89ee4e0beacd3bc2463ac0ea25b2acc8de604c78e103ecbe75e24bcd92",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli372.pdf": "432cbfa9a86bad85df3c1524ed2e643bc811a15ced5b62ed80eacd852fb7637e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-373-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-373-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli373.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli373.html": "e00ebd620a9c65a3f5fb2541a640145c1ce1915a3b09498b459b6d5a531a9dbe",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli373.pdf": "ab910ba17adb95e2954ebe7fc53d1e0402a6144cd289e57841cec43ac3ce3f14"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-374-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-374-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli374.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli374.html": "671eedc98558f35a49a997f3766ac074ad26e6f3f5eb51f396a7cc75070b9c2c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli374.pdf": "f03beb833c4a718a17344d5cc665841cf031337fe0976510e0a0cf148bba81b7"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-375-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-375-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli375.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli375.html": "22295e27fb81bc51ca1842acfb6ba516704792804063b4a483cec1f65f268b80",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli375.pdf": "88cee6cacc7cf5b227d897c44e16318ce072f76681d7b3b744e3f60d3b40eb33"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-376-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-376-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli376.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli376.html": "2d5b20f67ffcd8ee4a13a0e5719c21b23940a89e50a8c0c9c3d7e5f65f5335dc",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli376.pdf": "0ee8bd972caae24e9666f0cfd65fa0e8e034e94cdacfd246d5a0d884aa9a5ae5"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-377-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-377-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli377.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli377.html": "f6754314e613847c47b934f6d46a9799135d3a492a8988aec6647ea1d9db2a27",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli377.pdf": "4f7f95c3a229e78e99be141d0428732e113e58f8b0af828644cbb88b052f5259"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-378-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-378-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli378.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli378.html": "3dd286574eb946f62a98b49e8e73b38c72b8f77ff35a3cb4a1f2266080619857",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli378.pdf": "c3ea613f16533dc763f352e8962f010795f51516d1bb1cf8c561ae440c440fa3"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-379-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-379-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli379.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli379.html": "e541e693b31f50cf4e3f7310abd58a6c814ccaafb007f3e0735457768f61bf95",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli379.pdf": "f0f07658b6c1bc32693b342a8623136ce5d8261f4e4657f43d917468f447a0b3"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-deliberacao-38-1986",
       "estado": "publicado",
       "motivo": null,
@@ -4218,6 +4648,156 @@
       "verificado_em": "2026-12-25"
     },
     {
+      "id": "cvm-deliberacao-380-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-380-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli380.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli380.html": "f8d9ce476237e807a101b6cd4d961559ebfc2157f29f0f5fa1888c203e450b68",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli380.pdf": "1e3f13ebda08a2a42777a55ab100a3fd121b4e3870c85e0c1ceb8dbb5d4111bb"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-381-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-381-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli381.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli381.html": "18237066371f5ff0838ae56f3ba87b560eaee5df415b67898ac89f408c1b2b97",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli381.pdf": "3f68a0fa217c97069879ee25439f457f593118ab6ada06669c153410575e04ac"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-382-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-382-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli382.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli382.html": "9c322908d6de7852a2b1823793e840d02b34351b96c46901c67ab5fffe2a8870",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli382.pdf": "5388c34ead2e48415883add577bc0ffe8ebd2252b55b2443f11e1aa5f6cc1812"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-383-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-383-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli383.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli383.html": "2a3bf61105ee5ac49b83f91a62f98c5aaf39d25848dac137871826e442e5c316",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli383.pdf": "3852ec51d420d112efd292da246a7b9e55bebb07399b6a59ccc52bb171f6ae80"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-384-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-384-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli384.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli384.html": "baa4a0bfae8343d1d6dcd872cb51ca3a0e7eddc403bd0bcc2443c8705b86c3c5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli384.pdf": "0d6a9608a2ec048516ea904ee3d11d6c95a387c47956fb120270b231094c312f"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-385-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-385-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli385.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli385.html": "67b73fcc8fb5a05f1caa35bec7d6d2da9b305f965fb6f119352c33407f6d7e48",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli385.pdf": "5805c3a6862131b2cf7b23b7ce6be1a53dafeb5873e59a34cae4d29fb8fdbaf9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-386-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-386-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli386.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli386.html": "e98661d5eb9311302f6d6949f53b4249b62741ae8bbb1545d45eaecaa83a725b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli386.pdf": "32e14768464ca40758e3dfeacf01af0245189c32db5f721ce7afed8ad544af27"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-387-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-387-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli387.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli387.html": "cf10e4921258042f721ff2ffc29704f4e0b4429f8ea7cac9750829e45aee263d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli387.pdf": "2be86de52e38ef8a3f82dee8b6adf903f7134a98550561a019d6b751bf81dedc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-388-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-388-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli388.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli388.html": "0256e39e5f42d6ccb583126853dc6c44e7e177b3f58e55c945311714fa282dd9",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli388.pdf": "fcf6214c273e1117b651395c022ee29d9637571c2f5a18cdbb67464be3ca92d2"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-389-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-389-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli389.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli389.html": "ecaf202dae93923f21472411b4248f81d4d6024410f8971c8a8ffbb1af801330",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli389.pdf": "9cf38fb4578206da2cb572acf1c4ffbca26f3493ab84da09e4788eac1263fc94"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-deliberacao-39-1986",
       "estado": "publicado",
       "motivo": null,
@@ -4231,6 +4811,157 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli039.pdf": "6fe691b8fa0d02907887acb4dcf003734dc27254a713f0fe366b37aaa26ee2cf"
       },
       "verificado_em": "2026-12-25"
+    },
+    {
+      "id": "cvm-deliberacao-390-2001",
+      "estado": "pendente",
+      "motivo": "consolidada: imagem-nao-verificada",
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-390-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli390.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli390.html": "7fb9a6150c36864a286419f7431da13776684336a6d4f6f3a0ca466e6e5e34f8",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli390consolid.pdf": "d1495154d6813dff6fea9d8bde54f4a8da3694f093a1525799f8d6eacaec451b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli390.pdf": "48d2f9fd2b5dd225ce403cc76ba303e58ed5d1723684636f7053d5c6dc6797f7"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-391-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-391-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli391.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli391.html": "c9ee3930d640636cf25bf9346c68d916602e0f6025d9e3dadd13bcb6244d520b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli391.pdf": "5bee496573ca4f8f2dd7cbb708262a871e84ca08b56d90abd2be188226788343"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-392-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-392-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli392.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli392.html": "7d889ec2e99b92a4712db1f9dc860cd43c2571b723ce36a5243027d96f8207cc",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli392.pdf": "fb5aee0890b56180c95ac31904c24926ccce7008608674463fc0edb7289b5f79"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-393-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-393-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli393.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli393.html": "57954f380924fb36be06570792916ff7bcc6c4831f091e3145276575f14fef89",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli393.pdf": "211d2692c36b0e3bcb778142237b525abb312281ee77207430cf298c035a1586"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-394-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-394-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli394.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli394.html": "15387e603ebf953b450e7a90d71e3fc6a22265eee9de9986281e0820a5aab128",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli394.pdf": "5e4bc06844c8da71302afaa529ca9a7c46d3958db20f4f099ab3f86783c63670"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-395-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-395-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli395.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli395.html": "c405402367bc6b4bb214ffbbb97dfb840c0d5c1f92a3b60ce096a321e441bee2",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli395.pdf": "1d8ca22f3a65a85828ab5564bd38b4ad3e0787d7f17bb858474d6b6293fd30ab"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-396-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-396-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli396.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli396.html": "6dd06f3596cef7ae4165f2f1acfe6970dc43614cc26e0a824c6fdd192c571187",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli396.pdf": "875f7646058cbcecc41bc1725ff7432067878b65263983ff5091088df28e9596"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-397-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-397-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli397.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli397.html": "6f5a5158f6d884489454188dbb5d33d3deef119a3a004678454a29a8988ff286",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli397.pdf": "7e1d08963181609e1be695a0a2c33a9f3ef154770c0a0543a32742e56679479a"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-398-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-398-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli398.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli398.html": "513c5ad5122aa918269b87fbc21a2d454face5d0f9e497c223f053deda09819c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli398.pdf": "0195718873c5641f197aeb41e6cbddcf2b1328f69adb877470c34acb3b466ed2"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-399-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-399-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli399.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli399.html": "34c31735fdf82f7cecea02a76469f691059ce79bab172ac4f1c8459ae28d687b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli399.pdf": "ab1dada23b5dbf7a49a6b4c9f77f9427eecaab5f78a06b4d377292c573f15c8a"
+      },
+      "verificado_em": "2026-12-26"
     },
     {
       "id": "cvm-deliberacao-4-1979",
@@ -4259,6 +4990,21 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli040.pdf": "a78d1fa6b6c20ad7d632e1e3beb76fcc4f05a8642336b871adb8f8d2b5966f8d"
       },
       "verificado_em": "2026-12-25"
+    },
+    {
+      "id": "cvm-deliberacao-400-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-400-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli400.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli400.html": "f4a3bf4731fb6b9cd5906f5bede36d9f543a0aa9fe031d39d9118f3b87997a42",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli400.pdf": "fd93e3e243998f85d2571d065ec28227f5f2c30ac5aebc038145fb6e784565e7"
+      },
+      "verificado_em": "2026-12-26"
     },
     {
       "id": "cvm-deliberacao-41-1986",
@@ -5207,506 +5953,6 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli099.pdf": "ff05406fc03ebe5780fc8ff6ec8e7fe8d4786dd08148c6e0995a783d7965fa4a"
       },
       "verificado_em": "2026-12-26"
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli351.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli352.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli353.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli354.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli355.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli356.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli357.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli358.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli359.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli360.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli361.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli362.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli363.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli364.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli365.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli366.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli367.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli368.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli369.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli370.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli371.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli372.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli373.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli374.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli375.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli376.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli377.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli378.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli379.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli380.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli381.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli382.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli383.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli384.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli385.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli386.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli387.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli388.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli389.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli390.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli391.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli392.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli393.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli394.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli395.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli396.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli397.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli398.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli399.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli400.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
     },
     {
       "id": null,
