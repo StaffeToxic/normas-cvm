@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-26T03:16:19.656745Z. Schema 2.0.
+Gerado em 2026-12-26T03:26:06.446778Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Ofício Circular | 605 | 50 | 555 | 0 | 0 | 0 |
+| Ofício Circular | 605 | 74 | 531 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -96,6 +96,40 @@ Gerado em 2026-12-26T03:16:19.656745Z. Schema 2.0.
 | cvm-oficio-circular-sep-05-2012 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0512.html | reguladores/cvm/oficios-circulares/2012/cvm-oficio-circular-sep-05-2012.md |
 | cvm-oficio-circular-sep-05-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0518.html | reguladores/cvm/oficios-circulares/2018/cvm-oficio-circular-sep-05-2018.md |
 | cvm-oficio-circular-sep-05-2019 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0519.html |  |
+| cvm-oficio-circular-sep-05-2020 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0520.html |  |
+| cvm-oficio-circular-sep-05-2021 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0521.html |  |
+| cvm-oficio-circular-sep-05-2022 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0522.html |  |
+| cvm-oficio-circular-sep-05-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0524.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sep-05-2024.md |
+| cvm-oficio-circular-sep-05-2025 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0525.html |  |
+| cvm-oficio-circular-sep-05-2026 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0526.html | reguladores/cvm/oficios-circulares/2026/cvm-oficio-circular-sep-05-2026.md |
+| cvm-oficio-circular-sep-06-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0610.html |  |
+| cvm-oficio-circular-sep-06-2011 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0611.html | reguladores/cvm/oficios-circulares/2011/cvm-oficio-circular-sep-06-2011.md |
+| cvm-oficio-circular-sep-06-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0618.html | reguladores/cvm/oficios-circulares/2018/cvm-oficio-circular-sep-06-2018.md |
+| cvm-oficio-circular-sep-06-2019 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0619.html |  |
+| cvm-oficio-circular-sep-06-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html | reguladores/cvm/oficios-circulares/2020/cvm-oficio-circular-sep-06-2020.md |
+| cvm-oficio-circular-sep-06-2021 | pendente | ocr-pendente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0621.html |  |
+| cvm-oficio-circular-sep-06-2022 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0622.html | reguladores/cvm/oficios-circulares/2022/cvm-oficio-circular-sep-06-2022.md |
+| cvm-oficio-circular-sep-06-2024 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0624.html |  |
+| cvm-oficio-circular-sep-06-2025 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0625.html | reguladores/cvm/oficios-circulares/2025/cvm-oficio-circular-sep-06-2025.md |
+| cvm-oficio-circular-sep-06-2026 | pendente | ocr-pendente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0626.html |  |
+| cvm-oficio-circular-sep-07-2011 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0711.html | reguladores/cvm/oficios-circulares/2011/cvm-oficio-circular-sep-07-2011.md |
+| cvm-oficio-circular-sep-07-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0718.html | reguladores/cvm/oficios-circulares/2018/cvm-oficio-circular-sep-07-2018.md |
+| cvm-oficio-circular-sep-07-2019 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0719.html |  |
+| cvm-oficio-circular-sep-07-2020 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0720.html |  |
+| cvm-oficio-circular-sep-07-2021 | pendente | ocr-pendente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0721.html |  |
+| cvm-oficio-circular-sep-07-2022 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0722.html | reguladores/cvm/oficios-circulares/2022/cvm-oficio-circular-sep-07-2022.md |
+| cvm-oficio-circular-sep-07-2024 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0724.html |  |
+| cvm-oficio-circular-sep-07-2025 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0725.html | reguladores/cvm/oficios-circulares/2025/cvm-oficio-circular-sep-07-2025.md |
+| cvm-oficio-circular-sep-07-2026 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0726.html | reguladores/cvm/oficios-circulares/2026/cvm-oficio-circular-sep-07-2026.md |
+| cvm-oficio-circular-sep-08-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0818.html | reguladores/cvm/oficios-circulares/2018/cvm-oficio-circular-sep-08-2018.md |
+| cvm-oficio-circular-sep-08-2020 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0820.html |  |
+| cvm-oficio-circular-sep-08-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0824.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sep-08-2024.md |
+| cvm-oficio-circular-sep-08-2026 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0826.html | reguladores/cvm/oficios-circulares/2026/cvm-oficio-circular-sep-08-2026.md |
+| cvm-oficio-circular-sep-09-2018 | pendente | portao-fidelidade: artifact-identity, artifact-act-date | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0918.html |  |
+| cvm-oficio-circular-sep-09-2020 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0920.html |  |
+| cvm-oficio-circular-sep-10-2018 | pendente | ocr-pendente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1018.html |  |
+| cvm-oficio-circular-sep-10-2020 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1020.html |  |
+| cvm-oficio-circular-sep-11-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1118.html | reguladores/cvm/oficios-circulares/2018/cvm-oficio-circular-sep-11-2018.md |
 | cvm-oficio-circular-sep-anual-2022 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-anual-sep-2022.html |  |
 | cvm-oficio-circular-sep-anual-2023 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-anual-sep-2023.html |  |
 | cvm-oficio-circular-sep-anual-2024 | pendente | tachado-ambiguo | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-anual-sep-2024.html |  |
@@ -106,58 +140,24 @@ Gerado em 2026-12-26T03:16:19.656745Z. Schema 2.0.
 | cvm-oficio-circular-sep-sre-01-2019 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep-sre/occ_sep_sre_01_19.html |  |
 | cvm-oficio-circular-sep-sre-01-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep-sre/oc-sep-sre-n-1-20.html | reguladores/cvm/oficios-circulares/2020/cvm-oficio-circular-sep-sre-01-2020.md |
 | cvm-oficio-circular-sep-sre-01-2023 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep-sre/oc-sep-sre-0123.html |  |
+| cvm-oficio-circular-sge-01-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0102.html | reguladores/cvm/oficios-circulares/2002/cvm-oficio-circular-sge-01-2002.md |
+| cvm-oficio-circular-sge-01-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0103.html | reguladores/cvm/oficios-circulares/2003/cvm-oficio-circular-sge-01-2003.md |
+| cvm-oficio-circular-sge-02-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0202.html | reguladores/cvm/oficios-circulares/2002/cvm-oficio-circular-sge-02-2002.md |
+| cvm-oficio-circular-sin-sep-01-2012 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sep/oc-sin-sep-0112.html | reguladores/cvm/oficios-circulares/2012/cvm-oficio-circular-sin-sep-01-2012.md |
+| cvm-oficio-circular-sin-snc-01-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0196.html | reguladores/cvm/oficios-circulares/1996/cvm-oficio-circular-sin-snc-01-1996.md |
+| cvm-oficio-circular-sin-snc-01-2011 | pendente | portao-fidelidade: pdf-ordem-divergente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0111.html |  |
+| cvm-oficio-circular-sin-snc-01-2012 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0112.html |  |
+| cvm-oficio-circular-sin-snc-01-2013 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0113.html |  |
+| cvm-oficio-circular-sin-snc-01-2014 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0114.html |  |
+| cvm-oficio-circular-sin-snc-01-2015 | pendente | anexo-revisao-manual | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0115.html |  |
+| cvm-oficio-circular-sin-snc-01-2017 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0117.html | reguladores/cvm/oficios-circulares/2017/cvm-oficio-circular-sin-snc-01-2017.md |
+| cvm-oficio-circular-sin-snc-01-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0119.html | reguladores/cvm/oficios-circulares/2019/cvm-oficio-circular-sin-snc-01-2019.md |
+| cvm-oficio-circular-sin-snc-02-2013 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0213.html |  |
+| cvm-oficio-circular-sin-snc-02-2015 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0215.html | reguladores/cvm/oficios-circulares/2015/cvm-oficio-circular-sin-snc-02-2015.md |
+| cvm-oficio-circular-sin-snc-02-2019 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0219.html |  |
+| cvm-oficio-circular-sin-snc-03-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0309.html |  |
 | cvm-oficio-circular-snc-sse-sin-01-2025 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html |  |
 | não confirmado | pendente | identidade-nao-confirmada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/conjunto/occ-sep-sin-smi-snc-sre-0119.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0520.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0521.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0522.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0524.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0525.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0526.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0610.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0611.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0618.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0619.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0621.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0622.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0624.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0625.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0626.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0711.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0718.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0719.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0720.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0721.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0722.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0724.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0725.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0726.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0818.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0820.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0824.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0826.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0918.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0920.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1018.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1020.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1118.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0102.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0103.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0202.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sep/oc-sin-sep-0112.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0111.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0112.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0113.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0114.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0115.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0117.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0196.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0213.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0215.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0309.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0119.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0219.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-soi/oc-sin-soi-0118.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sprev/oc-sin-sprev-03-2019.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sprev/oc-sin-sse-sprev-0521.html |  |
@@ -616,7 +616,7 @@ Gerado em 2026-12-26T03:16:19.656745Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 103. Falhas HTTP: 0.
+Modo: completa. Requisições: 102. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -714,6 +714,40 @@ Nenhuma divergência registrada neste relatório.
 | cvm-oficio-circular-sep-05-2012 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0512.pdf : dae37e4397708cad6fe1793965da5009f6a0ed83f8d8468acc084e71581834cb ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0512.html : 95247a5b6214ae4d2ba51c927013f7fc8e902db39af45b33b613ebc184d3a16f |
 | cvm-oficio-circular-sep-05-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0518.pdf : 70f3b2f8ff84349bff0597b0cb3d2d0df6c812015a3fdf4dffa05fd962ef2a13 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0518.html : f95cddaa34397afe5780abc775dec368cd771f14051075623c5af5a4671d36b8 |
 | cvm-oficio-circular-sep-05-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0519.pdf : 6d0588d02158346ec2c2f369e79c408cdf2ffa81a185229e77e1f93ceda9a91c ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0519.html : e520fcdceee0bb7d1eed96a5ffe0c52071d9790ebc80f5e8cb54b6610deda731 |
+| cvm-oficio-circular-sep-05-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0520.pdf : 231ad7533c253546c65dc40eda5614bbed64366b7f837e901ae2e852a744da40 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0520.html : 0a0f461cab3920cc2c78e8d4aa7b114a27701fae2355b67759de2a2094c72c16 |
+| cvm-oficio-circular-sep-05-2021 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0521.pdf : 850a6cdfed4e39cf0c52d1ae4a84b3427f1511b884dd6a740533e8d859b03062 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0521.html : bd56d48f5feb5fbb657a89cba80aac93818220a994a25bfc2f968ce9262b9379 |
+| cvm-oficio-circular-sep-05-2022 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0522.pdf : 9d770eadc7b616e32feeb2d321fd5f4ad5649f2e287861dbea9bce14ac6b65f5 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0522.html : 0d85e3ffd8e39b816e75b2707c2806b5b1182c2f754ca41cceb1e635148cad4c |
+| cvm-oficio-circular-sep-05-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0524.pdf : c29e9a559acf74370aab896e752df1414c908af35b2c31d74bfb457743aabd1d ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0524.html : 6d97665542d6eaabd99047d643e78493551047fb24c9899ec00a8752ef738c97 |
+| cvm-oficio-circular-sep-05-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/ocsep-0525.pdf : 1867f167809e0021b9dba3494c678707ed8644731299fdae44bca6f39b5f6b45 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0525.html : b51022d0062f5b54d5f68d8d2ade273c77e1862d102484609769d1afe4208b40 |
+| cvm-oficio-circular-sep-05-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0526.pdf : 24213c5a9cf635572f21ab0bbea980085d1ec152091c2456b61147705283fffc ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0526.html : c740237d3515dbec882b20d4b31ab9571c06292ab6d5c002a0f884a47faef096 |
+| cvm-oficio-circular-sep-06-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0610.pdf : faae260395fa73eaaa3318a3dfdbb8149bb53e193cce3d3952304926409ae172 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0610.html : 85534a506d5e21a5ef1890c2af0e3f320eff3fd51d253e828613d8baeea19858 |
+| cvm-oficio-circular-sep-06-2011 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0611.pdf : 722003582c60c34d4ff7d0ea32f7029ff5eec0567702dbdd6bc3448ca1bbfca7 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0611.html : 2c63901eacf540516fa343c6bbcb03cd0d337b8f473055ff0dc7cae010be1bad |
+| cvm-oficio-circular-sep-06-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0618.pdf : c1bc6c16b33cd708729ae345d47c8fb352c35fb454911895d01314dd5f05d213 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0618.html : 3ed08227a71f0b44c15dfcf4054029d1b28fec521ca7bbb148ff99a44c803cee |
+| cvm-oficio-circular-sep-06-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0619.pdf : eba8aff3334e597cb8afb259456d786f62a25ea2531ba8c63eb701d64bd88126 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0619.html : 0cefb89c2c88f132ba2e6a3f720c758ff3335a0568f93208d0a1dd607699f99f |
+| cvm-oficio-circular-sep-06-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0620.pdf : cba451ee402dd371e626b465e6eecc5d4a67cd1fcbbc62fe6b5eec47c37e7702 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html : 161ca884c769de0544387289d9d86d92eee133d7c7bc3c41761c514c99acedce |
+| cvm-oficio-circular-sep-06-2021 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0621.pdf : 213ce412d447f5bdb2fa420e8f6bac3725f8dada5a5936cc3a9c7abdc8ada51c ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0621.html : 21783aaedfcb1e25e9b52a5d26f9acda958f8a34261dbdd2a2e1a80b2aac0880 |
+| cvm-oficio-circular-sep-06-2022 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0622.pdf : a0bbbc6b00b5d7580d7f33e48c4f0fba855fae30bb42f62ce41fa6444c727087 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0622.html : 484f9e1619540ca3cc2f14205f3609b1f173f73bab3b073e32a9911f632dce36 |
+| cvm-oficio-circular-sep-06-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0624.pdf : 3369c95aa301a3e7c0982be29c8d85c317d1929d58c903f68e1844ce69e1a65f ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0624.html : 402d934745a145d05bec8ca32ceba76237302c5cd8344682a017da0e9fa5d4de |
+| cvm-oficio-circular-sep-06-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0625.pdf : 702976a2fe7857eb69f7b625b5bb073edb62b7299fe8f6df8f59028452ea8954 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0625.html : 3f9ecf8d3f5ee62f0c1a98340a8dacdfb7497a3c545bb3940915057307add07d |
+| cvm-oficio-circular-sep-06-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0626.pdf : bb40e1d44ba15831d1722780137371c0260e4f91f56afa6f36b7d8896f00601f ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0626.html : c66ffb7af4dde43cb28629ad32507046f0683b0e93d97695e0c99b1d7736cefb |
+| cvm-oficio-circular-sep-07-2011 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0711.pdf : d69ad6bdea5c2bd05b75e98f2efa47cda7b3e3da7be32a9f71559d16589dd8a0 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0711.html : 1b2bb33c831753d5c62cb1d3628b296836d71cd86699523bb8c0816a6caf9a29 |
+| cvm-oficio-circular-sep-07-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0718.pdf : bb5e9ac504bf934e490f1c381ce63ec78fb2b42953e1c0b6c9e0d3794653f267 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0718.html : 1885f01ef489b30693454e8fba89c24a0a6bdbb998fb728643a4aeef867ccc93 |
+| cvm-oficio-circular-sep-07-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0719.pdf : 80e218e387e6f3563a8bfcaf118b736d975c2e2351b62f67622f9aa84e40ed73 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0719.html : 4a3b93fee2533f2efb0b3785cad3335f3a5394095add9264c48b7df66f18db45 |
+| cvm-oficio-circular-sep-07-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0720.pdf : b1882a487c2df906c90afe0843797ca2337fb6d53f79586e1dd2d4d0b25e0faf ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0720.html : 89b50ecaf88df0c8279b737560df8b02e4cc876f070eaf764dd2d3fe7f360e16 |
+| cvm-oficio-circular-sep-07-2021 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0721.pdf : 9706079d3779c275f5b12e471ab524c546a7daf2be718c1df9edfeea0b581b0e ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0721.html : c32e9c18b7724a9c786712fd2818ac7fb6f11dcfe17fc81cc2dea9198fcadc66 |
+| cvm-oficio-circular-sep-07-2022 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0722.pdf : 80f8f616bca1f21f58b6e246e3abff0a36ff85f922483737fdb04b6261e92cba ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0722.html : 6a2062564bf86e1bae3eb89549db783986ca095550b65bc1add24ce54591e3bd |
+| cvm-oficio-circular-sep-07-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0724.pdf : b7cbcc3616b74380e4067c5e1050837b63c3c900002c314a4df39a39750bee3b ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0724.html : 7821822499c590ded9b30bea0a0f3af755790a65f51ddf2179e9a56f6d0e053f |
+| cvm-oficio-circular-sep-07-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0725.pdf : 2107bd35d325677e7eabd2c71f16fee2dbfadb7ffa4e49bd8134e86167e3931b ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0725.html : 5c6968dc95e602b96c6c670346b82c217e28a785621e2e4e20cd25d3161304c8 |
+| cvm-oficio-circular-sep-07-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0726.pdf : f5caa794a8b583b580e1aa11deb99a1d858863b67fca7e3a48fc7b853fe227de ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0726.html : eb4759459889d2e6309733b5ee65457d25663abe2713867254cb74bf5ca54d30 |
+| cvm-oficio-circular-sep-08-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0818.pdf : 386a4fa8973834db407773623740192ba6d8bb4a987215e5a61a2ace4f852521 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0818.html : e3c0e3e8c108d8c19dda5cfd33d65e17b8e8af4c8b8f0c7e3c0b68dfa0a034a2 |
+| cvm-oficio-circular-sep-08-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0820.pdf : 9432c49b3ae6351bfe59528232b853bc2fca75a2eb5c9f7c36dc9a628b5e38a5 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0820.html : 3855ac1504870f34ac3ee4c0d948122be8fe3d7aedd8737271a350b319d0c7d8 |
+| cvm-oficio-circular-sep-08-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0824.pdf : 55b347549e689359b6656e935d8855812fb0f4b1be42e3f9450def0bf72c7ef0 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0824.html : 99b76dc98f2ffd75b255a7bb2c51c23c8440b7d2e5b98883b818aef6fe797662 |
+| cvm-oficio-circular-sep-08-2026 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0826.pdf : 4f5abfa42a6660efbc7a3bc05b1d3f9b55b6dcc457e0d334d3a674c07cc013c5 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0826.html : 79950c29563a955fe242228a017d583d83b868aeb64cbeedf9de3cac7c0a2d3b |
+| cvm-oficio-circular-sep-09-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0918.pdf : fbdd480bcd75065f9f90a96e55d0cecac8ff0fb2f6ab8c0dfe3f2832d97ecbfa ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0918.html : f896a0e3f6be1556a5e3f94276c400ce42ada8b000a9c01da955f6edb5eb4c85 |
+| cvm-oficio-circular-sep-09-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0920.pdf : 7af04c606751429d34f2264af8f9a61f587272660efb9ead00632a8be439b449 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0920.html : de3f77afd38eb78606daaf9952c97c9cf7f9578b7750614c0a65251ca3223a10 |
+| cvm-oficio-circular-sep-10-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-1018.pdf : 32650a6c1f9e66de3c423e59ff62421cf64a2e9695174e58bc67ef458374b62f ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1018.html : 24083e7af9e0562b2a057ceb2a25d5d4b0ad78552d0049a960892817113f49b5 |
+| cvm-oficio-circular-sep-10-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-1020.pdf : 95d321c1c88dad27847a46457862c0b939c51005e1d3f08a886d4049158cb81b ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1020.html : 827c6b7b591bf8ad4b3417861b37286713dd9d7c0bc1cbcc70a71d3de2feaf29 |
+| cvm-oficio-circular-sep-11-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-1118.pdf : 1490597238549b9e27d97fe2897c9765b6c91120c82ef583a1b8030fa45ce626 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1118.html : 0c29049a5ed7f716048369f2eb221277559c676816cf9fd02bd966846a1f34a3 |
 | cvm-oficio-circular-sep-anual-2022 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-anual-sep-2022.pdf : 5a694855c36d9049a9cbcb14b859a21c93be0a0dccc8558fbe81c8cbe19a1af4 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-anual-sep-2022.html : 703ad107f339c7ee6e6e65b64ab04b02ffe7f7aa2cc55c428361006b3bd84762 |
 | cvm-oficio-circular-sep-anual-2023 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-anual-sep-2023.pdf : 3ab90812e1f849df07a61c3ed113d998421d663a0cc15171ce1c5ea6c7d52e33 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-anual-sep-2023.html : f34f30234d2ab58c0c1036f8cd206208d926cb1a96aaff2045b529154f028af9 |
 | cvm-oficio-circular-sep-anual-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-anual-sep-2024.pdf : 52d3ba61abe3ec820a035040e73409db16a478ad4b7f92b966aa0f3867a40dad ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-anual-sep-2024.html : 734fb3497d88485daf22c61bfe0b117df6a5bb67e5076bf2a6dd50b7f1e7f3a1 |
@@ -724,58 +758,24 @@ Nenhuma divergência registrada neste relatório.
 | cvm-oficio-circular-sep-sre-01-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep-sre/anexos/occ_sep_sre_01_19.pdf : 7e9b7ed5d947aba05d5603b5efc43831341b9edb9d85df257c6b5fa1e8279dbb ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep-sre/occ_sep_sre_01_19.html : ff0a04d6870db02580c688040092a465d90e894e9cbc071062f68647026d50ce |
 | cvm-oficio-circular-sep-sre-01-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep-sre/anexos/OFICIO_CIRCULAR_SEP_SRE_1_2020.pdf : ea689374050f9718640995ba333cc0ac862294a9decc6720d0e43b9f046c2064 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep-sre/oc-sep-sre-n-1-20.html : 98c3425c506b858ae458af9cce85caed7741d4523a40f870cbdcb798f44ebb02 |
 | cvm-oficio-circular-sep-sre-01-2023 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep-sre/anexos/oc-sep-sre-0123.pdf : 8e0191b38fda91ef074a777cb97aa4b4d9ca84691c598b8c5fc21c056699045d ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep-sre/oc-sep-sre-0123.html : becc2b8d47a456323d4236d0de0e93bb6dbd6e3bd9014bc3780dbb0e3b4dfe48 |
+| cvm-oficio-circular-sge-01-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sge/anexos/oc-sge-0102.pdf : 939738522fefa1a355a341c7860fda72107447228142fd94e5c6cbc5e7eb4b28 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0102.html : a20f6072849f937462b6b78ff86675928b8d38d1fa466bc90cbde93708b20c4b |
+| cvm-oficio-circular-sge-01-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sge/anexos/oc-sge-0103.pdf : f66e52b8313421580617b249bf2bfba48e4ecf6a89a2660c10a844340e44ab25 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0103.html : c3f73ab9299216b92adf1f384e89f99a08f53c527609b691346b139b69e9936b |
+| cvm-oficio-circular-sge-02-2002 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sge/anexos/oc-sge-0202.pdf : 7f0baa251fe428116ea093c488f0735415cda5ed01c240fb823b473a6fbe97e3 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0202.html : 39959ccd85c7b6c49d7bb31ebd4f08d011c5571c8d078f7cf1fe2121df9bd366 |
+| cvm-oficio-circular-sin-sep-01-2012 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-sep/anexos/oc-sin-sep-0112.pdf : 9b6e699b477d07e21c57d999d85727a4b4f7bbf153c0f8549e944a1d83c9b211 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sep/oc-sin-sep-0112.html : c1e0a989476fa8088bfd45a586d4f85be77f95dcac98a588dd63ef853701cf1a |
+| cvm-oficio-circular-sin-snc-01-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0196.pdf : 18263cc5e1ae32a27ce4b07cc0a50eb74d4b4045ca51d4db31c4450e81de7e02 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0196.html : 206ac6f3c60df3d0c0a8c822e1e96dd9628859d00a8fca3ca96e744d4153e312 |
+| cvm-oficio-circular-sin-snc-01-2011 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0111.pdf : 59c2838f97db7b8bbca73241e766ed5b9a9ea5c4a8e1e9261a8d84d2fcd6436a ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0111.html : 5e33365114d8e3dd58ce911bb977656d8220cdf76fbf1d908a07f1edf267980e |
+| cvm-oficio-circular-sin-snc-01-2012 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0112.pdf : 23b67a98c8f250bb0a4654bc495cb67629dc0da4579208df2f478837697bf9c2 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0112.html : 5b45e94ddc0eb2698ad8457d733d3f26cf35c362fb948d9520b384c262165135 |
+| cvm-oficio-circular-sin-snc-01-2013 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0113.pdf : 7e717e1f961cdcd6affdc315c36cb1212a55d058e7843586c61515d28a13adaa ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0113.html : 7370acb160214652a5138ea3493e4bb9ee857ec8061e25c6b8a6343046f333c0 |
+| cvm-oficio-circular-sin-snc-01-2014 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0114.pdf : 614396166b2a435aac1ba2635d5194987fbed2a6763d151902d787d1d698b5c2 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0114.html : 7e5455b992151cbdde711e9da12a7cd483f7cec9e7b4c36b96d6fc2f21b07bdb |
+| cvm-oficio-circular-sin-snc-01-2015 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0115.html : ecb7e3deb0ea685ea229a25a74b73b4866e5cc9f8c77972fd0fe7ab85af4b3be |
+| cvm-oficio-circular-sin-snc-01-2017 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0117.pdf : 1c9730920d01433e101a192dd05a0fbe486eab20887cee65a68a0cd5c8aadce3 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0117.html : fbbc585f56329a8a8ef0fa28782d63d70e229b31f80b8d882a0614f1cbe7509e |
+| cvm-oficio-circular-sin-snc-01-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/occ-sin-snc-0119.pdf : 99e90c987f19bf55f6d76216203be37f80a3dfb48d5b21ce784ffb785afa171c ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0119.html : e89c5c36d1236b6692ae18b01e402c030091e94332722c9a3fcc08ddfc2692cc |
+| cvm-oficio-circular-sin-snc-02-2013 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0213.pdf : 5c4afd160a1210413f6b981b5e3be4de17032fb86644fd89f0b6074e69f2dc38 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0213.html : a2e5685cadf9a493e8104e8762561c4b4f704ebd119ed924742124567aaa2b2b |
+| cvm-oficio-circular-sin-snc-02-2015 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0215.pdf : e9c72d196c9e906a7226b7ea81d2bfbbfdfb835a4629df3b475119b44d9c5127 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0215.html : 952dfba2c6f9ca89c6e23f37ebe0661741d509b4fcfc00ba396aac7fe367311c |
+| cvm-oficio-circular-sin-snc-02-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/occ-sin-snc-0219.pdf : 030a861a41f3d65d4d6de07cb0feb7841c73d0c6249d75e2575382b4cd501950 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0219.html : c5d6d7dc48eeaff5a0d6f80724441ef36d854a6d6e7b9abb5af65d3b6f1c7d9b |
+| cvm-oficio-circular-sin-snc-03-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/oc-sin-snc-0309.pdf : d0599b1e6c34fb34826096aa2b1a3fa400a78711caf5b8fe6d7810835365ad90 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0309.html : dcd959aeb59d709088754518042b276b3bfeb60d6cf10da7cb10eb98f3dbd8f6 |
 | cvm-oficio-circular-snc-sse-sin-01-2025 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/old-sse-sin-snc/anexos/oc-snc-sse-sin-0125.pdf : e559c34fa5ad0db2f598654abc471d2a143237347cba5b58d529c308f6748378 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html : b557e095cef1e868e2471a026cd85b155726aba0f2a554fc7a77428c0aa9ee15 |
 | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/conjunto/occ-sep-sin-smi-snc-sre-0119.html | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/conjunto/occ-sep-sin-smi-snc-sre-0119.html : d180630c6d2c492d5f2db4bce7496453ed02ffc5fd793f1b8559501126e40c07 |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0520.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0521.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0522.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0524.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0525.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0526.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0610.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0611.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0618.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0619.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0621.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0622.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0624.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0625.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0626.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0711.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0718.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0719.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0720.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0721.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0722.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0724.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0725.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0726.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0818.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0820.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0824.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0826.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0918.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0920.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1018.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1020.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-1118.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0102.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0103.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sge/oc-sge-0202.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sep/oc-sin-sep-0112.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0111.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0112.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0113.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0114.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0115.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0117.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0196.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0213.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0215.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/oc-sin-snc-0309.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0119.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0219.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-soi/oc-sin-soi-0118.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sprev/oc-sin-sprev-03-2019.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-sprev/oc-sin-sse-sprev-0521.html | não consultado |  |  |
