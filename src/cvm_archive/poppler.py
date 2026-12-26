@@ -57,7 +57,7 @@ def _with_file(name: str, data: bytes, action):
 
 
 #: Signs of the Symbol and Wingdings fonts, which come out with private codes that no other font can draw.
-_SIGNS = str.maketrans({"\u00ad": "-", "\uf0b7": "•", "\uf0a7": "▪", "\uf02d": "−"})
+_SIGNS = str.maketrans({"\u00ad": "-", "\uf0b7": "•", "\uf0a7": "▪", "\uf02d": "−", "\uf0e0": "→", "\uf0fc": "✓", "\uf020": " "})
 
 
 def _visible(output: bytes) -> str:
