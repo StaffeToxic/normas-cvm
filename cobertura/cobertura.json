@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T20:23:04.961188Z",
+  "gerado_em": "2026-12-26T20:32:31.989293Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 105,
+    "requisicoes": 109,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Resolução",
       "catalogo_total": 254,
       "catalogo_metodo": "enumeração",
-      "publicados": 159,
-      "pendentes": 95,
+      "publicados": 160,
+      "pendentes": 94,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -1702,18 +1702,20 @@
     },
     {
       "id": "cvm-resolucao-203-2024",
-      "estado": "pendente",
-      "motivo": "consolidada: tachado-nao-verificavel",
+      "estado": "publicado",
+      "motivo": null,
       "arquivos": [
+        "reguladores/cvm/resolucoes/2024/cvm-resolucao-203-2024.consolidada.md",
         "reguladores/cvm/resolucoes/2024/cvm-resolucao-203-2024.md"
       ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol203.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol203.html": "4a7e8e50d7209b6646bd78e7c25f8eae6417527a8075993dd3ce698e22aca443",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol203consolid.pdf": "f13ca796acec8aa0dbd737d47548b06dc50b0cbc7ed7cc8ded007a5860d33fdb",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol203.pdf": "20786b9ff2a6130a6b3baabbd8ec0b192790a23632b18524b11dd45b9be90cde"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-26"
     },
     {
       "id": "cvm-resolucao-204-2024",
@@ -2157,8 +2159,10 @@
     {
       "id": "cvm-resolucao-232-2025",
       "estado": "pendente",
-      "motivo": "consolidada: estilo-textual-nao-suportado: CSS requer verificacao; publicação original: portao-fidelidade: pdf-sobrescrito-isolado",
-      "arquivos": [],
+      "motivo": "consolidada: estilo-textual-nao-suportado: CSS requer verificacao",
+      "arquivos": [
+        "reguladores/cvm/resolucoes/2025/cvm-resolucao-232-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol232.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2166,7 +2170,7 @@
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol232consolid.htm": "5fa1ccb6d100d2e72d69fa5a9f522d4f9149bd6f9efb221e229435d0f8c5334b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol232.pdf": "41b41d58af35c14056d36959b66e45afe3f98afb74c2342bda73ff1a235aa585"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-26"
     },
     {
       "id": "cvm-resolucao-233-2025",
