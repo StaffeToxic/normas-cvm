@@ -16,7 +16,7 @@ from urllib.parse import SplitResult, unquote, urljoin, urlsplit, urlunsplit
 
 from cvm_archive.models import Artifact
 
-__all__ = ["DEFAULT_USER_AGENT", "BlockedError", "FetchError", "PoliteClient"]
+__all__ = ["DEFAULT_USER_AGENT", "BlockedError", "FetchError", "PoliteClient", "UnreachableError"]
 
 DEFAULT_USER_AGENT = (
     "NormasCVMResearch/0.5 (+https://github.com/StaffeToxic/normas-cvm; polite collection)"
@@ -54,6 +54,10 @@ class FetchError(Exception):
         super().__init__(f"HTTP {status}: {reason}" if status is not None else reason)
         self.reason = reason
         self.status = status
+
+
+class UnreachableError(FetchError):
+    """No host answered any request of this client, not even with a refusal."""
 
 
 class _TransportError(FetchError):
@@ -225,6 +229,7 @@ class PoliteClient:
         self._opener = opener if opener is not None else _default_opener()
         self._clock = clock if clock is not None else _default_clock
         self._monotonic = monotonic if monotonic is not None else time.monotonic
+        self._answered = False
         self._sleep = sleep if sleep is not None else time.sleep
         self._states: dict[str, _HostState] = {}
         self._robots: dict[str, object] = {}
@@ -314,7 +319,12 @@ class PoliteClient:
             except _TransportError:
                 self._record({"event": "retry", "kind": kind, "url": url, "seconds": seconds})
                 self._sleep(seconds)
-        return self._send_once(kind, url)
+        try:
+            return self._send_once(kind, url)
+        except _TransportError as error:
+            if self._answered:
+                raise
+            raise UnreachableError(f"{error} ({url})") from error
 
     def _send_once(self, kind: str, url: str) -> _ResponseView:
         self._assert_api_allowed(url)
@@ -330,12 +340,14 @@ class PoliteClient:
         try:
             raw = self._opener.open(request, timeout=self.timeout)
         except urllib.error.HTTPError as error:
+            self._answered = True
             return _error_view(error, url)
         except OSError as error:
             detail = getattr(error, "reason", error)
             state.failures += 1
             self._record({"event": "transport-failure", "kind": kind, "url": url, "reason": str(detail)})
             raise _TransportError(f"transport-error: {detail}") from error
+        self._answered = True
         try:
             payload = raw.read()
             return _response_view(raw, url, payload)

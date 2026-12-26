@@ -10,7 +10,7 @@ import urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from cvm_archive.fetch.client import BlockedError, FetchError, PoliteClient
+from cvm_archive.fetch.client import BlockedError, FetchError, PoliteClient, UnreachableError
 
 USER_AGENT = "FetchDriver/1.0 (+https://github.com/StaffeToxic/normas-cvm; unit-tests)"
 T0 = datetime(2026, 10, 22, 0, 0, tzinfo=timezone.utc)
@@ -324,9 +324,15 @@ class TransportRetryTests(FetchTestCase):
         client, opener, _ = self.client(self.routes(TimeoutError("timed out")))
         with self.assertRaisesRegex(FetchError, "^transport-error: timed out$") as caught:
             client.fetch(self.PAGE)
-        self.assertNotIsInstance(caught.exception, BlockedError)
+        self.assertNotIsInstance(caught.exception, (BlockedError, UnreachableError))
         self.assertIsNone(caught.exception.status)
         self.assertEqual(opener.sent_urls().count(self.PAGE), 3)
+
+    def test_source_that_never_answers_is_told_apart(self):
+        client, opener, _ = self.client(self.routes((200, {}, b"doc", "OK"), robots=TimeoutError("timed out")))
+        with self.assertRaisesRegex(UnreachableError, "timed out .*robots.txt"):
+            client.fetch(self.PAGE)
+        self.assertEqual(opener.sent_urls(), [self.ROBOTS] * 3)
 
     def test_http_answers_are_never_retried(self):
         for status in (401, 403, 404, 429, 500, 503):

@@ -18,7 +18,7 @@ from urllib.parse import urljoin, urlsplit
 from cvm_archive.convert.faq import convert_faq
 from cvm_archive.convert.html import convert_html
 from cvm_archive.convert.pdf import convert_pdf
-from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, DisallowedError, FetchError, PoliteClient
+from cvm_archive.fetch.client import DEFAULT_USER_AGENT, BlockedError, DisallowedError, FetchError, PoliteClient, UnreachableError
 from cvm_archive.gates.fidelity import check_fidelity, read_html_text
 from cvm_archive.gates.metadata import TYPES, confirmed_id, valid_date, valid_url, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
@@ -753,6 +753,9 @@ def main(argv=None, *, client=None, now=None) -> int:
     except BlockedError as exc:
         print(f"blocked: {exc}", file=sys.stderr)
         return 3
+    except UnreachableError as exc:
+        print(f"unreachable: {exc}", file=sys.stderr)
+        return 4
     except (FetchError, OSError, ValueError, TypeError, KeyError, PopplerError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

@@ -1,6 +1,5 @@
 """Workflow orchestration must preserve failures and restrict every data push."""
 
-import errno
 import importlib.util
 import io
 import json
@@ -57,19 +56,19 @@ class WorkflowTests(unittest.TestCase):
                 self.assertEqual(args[args.index("--min-interval") + 1], "5")
                 self.assertEqual((root / "outputs").read_text(), "changed=false\n")
 
-    def test_only_a_missing_route_skips_a_batch(self):
-        for error, expected in ((None, "true"), (OSError(errno.ENETUNREACH, "unreachable"), "false"), (OSError(errno.ECONNREFUSED, "refused"), "true"),
-                                (TimeoutError("slow"), "true")):
-            with self.subTest(error=error), TemporaryDirectory() as temporary, patch.dict(os.environ, self.environment(Path(temporary)), clear=True), \
-                    patch.object(WORKFLOW.socket, "create_connection", side_effect=error):
-                self.assertEqual(self.call("route"), 0)
-                self.assertEqual((Path(temporary) / "outputs").read_text(), f"route={expected}\n")
+    def test_only_a_source_without_any_answer_skips_a_batch(self):
+        for queue, code, expected in (("true", 4, 0), ("true", 2, 2), ("true", 3, 3), ("false", 4, 4)):
+            with self.subTest(queue=queue, code=code), TemporaryDirectory() as temporary, \
+                    patch.dict(os.environ, {**self.environment(Path(temporary)), "CVM_COLLECT_QUEUE": queue}, clear=True), \
+                    patch.object(WORKFLOW, "guard_branch"), patch.object(WORKFLOW.subprocess, "run", return_value=SimpleNamespace(returncode=code, stdout="", stderr="")):
+                self.assertEqual(self.call("run"), expected)
+                self.assertFalse((Path(temporary) / "outputs").exists())
 
     def test_a_queue_stops_at_the_first_failure(self):
         source = (ROOT / ".github/workflows/collect.yml").read_text(encoding="utf-8")
         self.assertIn("fail-fast: ${{ inputs.fila != '' }}", source)
         self.assertIn("CVM_COLLECT_BATCH: ${{ matrix.lote || inputs.lote || 0 }}", source)
-        self.assertEqual(source.count("if: steps.route.outputs.route != 'false'"), 3)
+        self.assertIn("CVM_COLLECT_QUEUE: ${{ inputs.fila != '' }}", source)
 
     def test_schedule_uses_incremental_and_zero_limit_remains_unlimited(self):
         with TemporaryDirectory() as temporary, patch.dict(os.environ, {**self.environment(Path(temporary)), "CVM_COLLECT_MODE": "incremental", "CVM_COLLECT_LIMIT": "0"}, clear=True):

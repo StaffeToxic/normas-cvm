@@ -213,12 +213,13 @@ violações (nenhum arquivo é modificado por `verify`).
 | `0` | sucesso, inclusive coleta com pendências e/ou zero mudanças | pendências registradas; `changed: false` |
 | `2` | erro de uso/programa/estado | flags inválidas; catálogo/dados indecifráveis ou incoerentes; parse/normalização impossível; violação em `verify` |
 | `3` | **bloqueio do acesso à fonte** | 401/403/429; caminho proibido por `robots.txt`; recuo acionado (FR-004) |
+| `4` | a fonte não respondeu a nenhum pedido da execução, nem para recusar | máquina sem conexão com a fonte |
 
 Falha sem resposta HTTP (tempo esgotado, conexão recusada ou interrompida) é repetida até duas vezes,
-após 30 e 60 segundos. Persistindo, a CLI sai com 2 e informa a causa em `transport-error: <causa>`.
+após 30 e 60 segundos. Persistindo, a CLI sai com 2 (ou 4, se nenhum pedido teve resposta) e informa a causa em `transport-error: <causa>`.
 Qualquer resposta HTTP, inclusive 401, 403, 429 e 5xx, é definitiva e nunca é repetida.
 
-Regras de atomicidade: nos códigos 2 e 3 a CLI **não** grava `cobertura/` novo nem move arquivos
+Regras de atomicidade: nos códigos 2, 3 e 4 a CLI **não** grava `cobertura/` novo nem move arquivos
 publicados — a última cobertura válida permanece. A retentativa após bloqueio/erro é decisão de
 quem invoca (a política de recuo fica no coletor; o workflow, ver `contracts/workflow.md`, não
 reaproveita run parcial).
