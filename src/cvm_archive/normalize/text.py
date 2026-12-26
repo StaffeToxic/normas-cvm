@@ -102,7 +102,7 @@ LEXICAL_HYPHEN_PREFIXES: frozenset[str] = frozenset(
 _WHITESPACE_RE = re.compile(r"\s+")
 _NON_BREAKING_SPACE = "\u00a0"
 
-_ARTICLE_MARKER_RE = re.compile(r"^Art\.?\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:[-–]?[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.,]|$)")
+_ARTICLE_MARKER_RE = re.compile(r"^Art\.?\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:[-–]?[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.,–-]|$)")
 _SECTION_MARKER_RE = re.compile(r"^§\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?)?\.?(?=[\s.]|$)")
 _UNIQUE_PARAGRAPH_MARKER_RE = re.compile(
     r"^Par[áa]grafo\s+[úu]nico(?:[.:]?(?=\s|$)|(?=\.{4}))", re.IGNORECASE
@@ -327,7 +327,7 @@ _ADDRESS_FOOTER_RE = re.compile(
 
 _TOPIC_HEADING_RE = re.compile(r"^\d+\.\s+[A-ZÀ-Ú]")
 _ACT_TITLE_RE = re.compile(
-    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s*CVM|(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|INSTRUÇÃO)\s+N[ºo°]|OF[ÍI]CIO[\s/\u00ad-]*CIRCULAR"
+    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s*CVM|(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|INSTRUÇÃO|DELIBERAÇÃO)\s+N[ºo°]|OF[ÍI]CIO[\s/\u00ad-]*CIRCULAR"
     r"|NOTA\s+EXPLICATIVA(?:\s+(?:[ÀA]|DA|DE)\s+(?:RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O))?\s+CVM"
     r"|(?:DECIS[ÃA]O|RESOLU[ÇC][ÃA]O|COMUNICADO)[\s-]+CONJUNT[AO]|PORTARIA[\s/]CVM/[A-Z]+|EDITAL\s+DE\s+(?:CONSULTA|AUDI[ÊE]NCIA)\s+P[ÚU]BLICA)\b",
     re.IGNORECASE,
@@ -460,6 +460,9 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
             # "2000" is the end of a telephone number that did not fit in the address line.
             if _LETTERHEAD_RE.match(collapsed) or (collapsed == "2000" and edits and edits[-1].kind == "letterhead" and edits[-1].page == number):
                 kind = "letterhead"
+            # Some deliberations have a lone "v" typed beside the emblem, above the title.
+            elif collapsed == "v" and _ACT_TITLE_RE.match(collapse_whitespace(next((text for text in lines[index + 1:] if text.strip()), ""))):
+                kind = "stray-letter"
             elif re.fullmatch(_SEI_HEADER, collapsed):
                 kind = "system-header"
             elif number > 1 and title is not None and _title_key(collapsed) in (title, title + str(number)):

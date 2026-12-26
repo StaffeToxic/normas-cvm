@@ -27,7 +27,7 @@ def _marks(words) -> list[int]:
         beside = [other for other in words if other is not word and other[1] < word[3] and other[3] > word[1]]
         after = min((other for other in beside if other[0] >= word[2] - 1), key=lambda other: other[0], default=None)
         if (after and after[0] - word[2] < 12 and not any(other[0] < word[0] for other in beside)
-                and word[3] - word[1] < 0.8 * (after[3] - after[1])):
+                and word[3] - word[1] < 0.85 * (after[3] - after[1])):
             marks.append((word[1], int(word[4])))
     return [number for _, number in sorted(marks)]
 
@@ -65,8 +65,11 @@ def split_notes(page: str, words, lines, edits) -> tuple[str, list[str]]:
     return "\n".join(text[:start]), ["\n".join(note) for note in notes]
 
 
-def place_notes(paragraphs: list[str], pages: list[str], notes: list[list[str]]) -> list[str] | None:
-    """Put the notes of each page after the paragraph that ends it, or return ``None`` if it is not clear."""
+def place_notes(paragraphs: list[str], pages: list[str], notes: list[list[str]]) -> list[tuple[str, bool]] | None:
+    """Put the notes of each page after the paragraph that ends it, or return ``None`` if it is not clear.
+
+    Each text comes with whether it is a note.
+    """
     if "".join("".join(paragraphs).split()) != "".join("".join(pages).split()):
         return None
     ends, total = [], 0
@@ -82,4 +85,4 @@ def place_notes(paragraphs: list[str], pages: list[str], notes: list[list[str]])
             while paragraphs[index].startswith("\x00") and paragraphs[index + 1:] and paragraphs[index + 1].startswith("\x00"):
                 index += 1
             after[index] += texts
-    return [text for index, paragraph in enumerate(paragraphs) for text in (paragraph, *after[index])]
+    return [text for index, paragraph in enumerate(paragraphs) for text in ((paragraph, False), *((note, True) for note in after[index]))]

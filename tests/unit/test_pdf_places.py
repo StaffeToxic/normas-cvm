@@ -2,11 +2,11 @@
 
 import unittest
 
-from cvm_archive.convert.pdf import _attach_marks, _is_known_image
+from cvm_archive.convert.pdf import _attach_marks, _is_known_image, _join_wrapped_entry, _separate_entries
 from cvm_archive.convert.pdf_signers import split_signers
 from cvm_archive.gates import pdf as gate
-from cvm_archive.models import Conversion
-from cvm_archive.normalize.text import strip_page_furniture
+from cvm_archive.models import Conversion, Edit
+from cvm_archive.normalize.text import bold_device_markers, strip_page_furniture
 from cvm_archive.sources.document import letter_identity
 
 
@@ -95,9 +95,61 @@ class PageEdgeTests(unittest.TestCase):
                 self.assertTrue(gate._justified("letterhead", text, 1, 1, "", True))
         self.assertFalse(gate._justified("letterhead", "(21) 3554-8686 para dúvidas", 1, 1, "", True))
 
+    def test_dash_after_the_article_number(self):
+        self.assertEqual(bold_device_markers("Art. 1°- As companhias"), "**Art. 1°**- As companhias")
+        self.assertEqual(bold_device_markers("Art. 65-A. As companhias"), "**Art. 65-A.** As companhias")
+
+    def test_running_title_without_a_space(self):
+        title = "DELIBERAÇÃO CVM Nº 170, DE 12 DE JULHO DE 1994."
+        self.assertTrue(gate._justified("running-title", title.replace("12 DE", "12DE"), 2, 3, title, True))
+        for other in ("DELIBERAÇÃO CVM Nº 170, DE 1 2DE JULHO DE 1994.", title.replace("12 DE", "13DE")):
+            self.assertFalse(gate._justified("running-title", other, 2, 3, title, True))
+
     def test_letter_title_with_slashes(self):
         self.assertEqual(letter_identity("OFÍCIO/CIRCULAR/CVM/SEP/Nº 01/00"), ("SEP", "01", "2000"))
         self.assertEqual(letter_identity("Ofício\u00adCircular nº 1/2017/CVM/SMI"), ("SMI", "1", "2017"))
+
+
+class StrayLetterTests(unittest.TestCase):
+    TITLE = "DELIBERAÇÃO Nº 116, DE 26 DE ABRIL DE 1991."
+
+    def test_only_a_lone_v_above_the_title_is_taken_off(self):
+        pages, edits = strip_page_furniture([f"   v\n\n   {self.TITLE}\nTexto."])
+        self.assertEqual(([edit.kind for edit in edits], pages[0].strip().split("\n")[0]), (["stray-letter"], self.TITLE))
+        for text in (f"x\n{self.TITLE}", "v\nTexto.", f"{self.TITLE}\nv"):
+            with self.subTest(text=text):
+                self.assertNotIn("stray-letter", [edit.kind for edit in strip_page_furniture([text])[1]])
+
+    def test_gate_checks_the_line_below(self):
+        def apply(lines, text="v", page=1):
+            pages = [["Texto."]] * (page - 1) + [lines]
+            return gate._apply_edits(pages, Conversion("", "", edits=(Edit(page, "stray-letter", text),)))
+
+        self.assertEqual(apply(["v", self.TITLE]), [[self.TITLE]])
+        self.assertEqual(apply(["v", self.TITLE], page=2), [["Texto."], [self.TITLE]])
+        for arguments in ((["v", "Texto."],), (["x", self.TITLE], "x"), (["v"],)):
+            with self.subTest(arguments=arguments):
+                self.assertIsNone(apply(*arguments))
+
+
+class IndexEntryTests(unittest.TestCase):
+    def test_number_goes_after_the_whole_title(self):
+        self.assertEqual(_join_wrapped_entry("  Liquidação da   14", ["  obrigação", "Apresentação   15 – 17"]), ("  Liquidação da obrigação   14", 1))
+        self.assertEqual(_join_wrapped_entry("      44 – 48", ["investimento", ""]), (" investimento   44 – 48", 1))
+        for line, below in (("Alcance   1", "Definições   2"), ("Alcance   1", "definições   2"), ("Alcance", "definições"), ("45   48", "definições")):
+            with self.subTest(line=line, below=below):
+                self.assertEqual(_join_wrapped_entry(line, [below]), (line, 0))
+
+    def test_text_far_from_the_index_is_not_an_entry(self):
+        page = "Índice   Item\nAlcance   1\n" + "Texto do item.\n" * 5 + "segundo o Pronunciamento 15\na partir de janeiro"
+        self.assertIn("segundo o Pronunciamento 15\na partir de janeiro", _separate_entries([page])[0][0])
+
+    def test_gate_moves_the_number_only_as_the_other_extraction_does(self):
+        lines = ["Liquidação da 14", "obrigação", "Apresentação 15"]
+        moved = ["Liquidação da", "obrigação 14", "Apresentação 15"]
+        self.assertEqual(gate._join_index_entries(lines, "Liquidação da\nobrigação\n14\nApresentação 15"), moved)
+        self.assertEqual(gate._join_index_entries(lines, "Liquidação da 14\nobrigação\nApresentação 15"), lines)
+        self.assertEqual(gate._join_index_entries(lines, "Liquidação da\nobrigação\n41\nApresentação 15"), lines)
 
 
 class StoredSignerTests(unittest.TestCase):
