@@ -12,7 +12,8 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 
 from .catalog import UnsupportedCategoryError
 
-METADATA_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares"})
+METADATA_CATEGORIES = frozenset({"resolucoes", "instrucoes", "deliberacoes", "pareceres-orientacao", "oficios-circulares",
+                                 "notas-explicativas", "decisoes-conjuntas", "portarias"})
 
 VERSION_ORIGINAL = "publicação original"
 VERSION_CONSOLIDATED = "consolidada"
@@ -52,7 +53,8 @@ _RELATION_STOP_RE = re.compile(
 )
 _EPIGRAPH_TYPES = (
     ("parecer-de-orientacao", r"parecer\s+de\s+orientacao"),
-    ("decisao-conjunta", r"decisao\s+conjunta"),
+    # Joint resolutions and notices are listed, and numbered, with the joint decisions.
+    ("decisao-conjunta", r"(?:decisao|resolucao|comunicado)\s+conjunt[ao]"),
     ("oficio-circular", r"oficio[\s-]+circular"),
     ("nota-explicativa", r"nota\s+explicativa"),
     ("resolucao", r"resolucao"),
@@ -269,10 +271,28 @@ def letter_identity(epigraph: str) -> tuple[str | None, str | None, str | None]:
     units = [unit for unit in re.split(r"[\s/]+|-(?!\d)", rest) if unit]
     if not units or any(re.fullmatch(r"[A-Z]{3,5}(?:-\d)?", unit) is None for unit in units):
         return None, None, None
-    year = found[found.lastindex]
-    if len(year) == 2:
-        year = ("20" if int(year) < 70 else "19") + year
-    return "/".join(units), number[1] if number else None, year
+    return "/".join(units), number[1] if number else None, _full_year(found[found.lastindex])
+
+
+def joint_identity(title: str) -> tuple[str | None, str | None, str | None]:
+    """Read the other body, the number and the year of a joint act; each body has its own numbers."""
+    found = re.fullmatch(r"(?i:(?:decis[ãa]o|resolu[çc][ãa]o|comunicado)\s+conjunt[ao])\s+([A-Z]+)/CVM\s+(\d{1,3})/(\d{4}|\d{2})", title.strip())
+    return (found[1], str(int(found[2])), _full_year(found[3])) if found else (None, None, None)
+
+
+def note_number(title: str) -> str | None:
+    """Return the number of an explanatory note, or the act it explains: notes since 1984 have no number of their own."""
+    found = re.fullmatch(r"(?i:nota\s+explicativa)(?:\s+[àa]\s+(Instrução|Resolução|Deliberação))?\s+CVM\s+(\d+)", title.strip())
+    return (f"{found[1]} " if found[1] else "") + str(int(found[2])) if found else None
+
+
+def ordinance_identity(title: str) -> tuple[str | None, str | None, str | None]:
+    found = re.fullmatch(r"(?i:portaria)\s+CVM/([A-Z]+)\s+N[º°o.]*\s*(\d+)/(\d{4})", title.strip())
+    return (found[1], str(int(found[2])), found[3]) if found else (None, None, None)
+
+
+def _full_year(year: str) -> str:
+    return year if len(year) == 4 else ("20" if int(year) < 70 else "19") + year
 
 
 def _publication_date(publication: str | None) -> str | None:
@@ -319,7 +339,8 @@ def _matches_own_number(url: str, number: str | None) -> bool:
     match = re.search(r"(?:resol|inst|deli|pare|oc)[-_]?0*(\d{1,4})", stem)
     if match is None:
         return True
-    return match.group(1).lstrip("0") == number.lstrip("0")
+    # The number of an explanatory note may name the act it explains, as in "Instrução 617".
+    return match.group(1).lstrip("0") == re.sub(r"\D", "", number).lstrip("0")
 
 
 def _inside_relation(anchor: _Node, content: _Node) -> bool:
@@ -475,8 +496,11 @@ def parse_document_page(html: str, url: str, category: str) -> dict[str, object]
     doc_type, number = _epigraph(epigraph_text)
     title = _STATUS_SUFFIX_RE.sub("", epigraph_text).strip()
     unit = None
-    if doc_type == "oficio-circular":
-        unit, number, letter_year = letter_identity(title)
+    readers = {"oficio-circular": letter_identity, "decisao-conjunta": joint_identity, "portaria": ordinance_identity}
+    if doc_type in readers:
+        unit, number, title_year = readers[doc_type](title)
+    elif doc_type == "nota-explicativa":
+        number = note_number(title)
     content = _find_first(article, "section", "contentArticle") or article
     content.attrs["_base"] = url
 
@@ -497,7 +521,7 @@ def parse_document_page(html: str, url: str, category: str) -> dict[str, object]
             date_text = candidate
             break
 
-    if unit is not None and date_text is not None and date_text[:4] != letter_year:
+    if unit is not None and date_text is not None and date_text[:4] != title_year:
         unit = number = None
 
     metadata = _parse_metadata(content, date_text)

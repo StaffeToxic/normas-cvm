@@ -145,6 +145,33 @@
       "sha256_origem": "41b41d58af35c14056d36959b66e45afe3f98afb74c2342bda73ff1a235aa585",
       "capturado_em": "2026-10-29",
       "notas": "Doze notas de rodape: a marca sai em linha propria, acima do texto da nota."
+    },
+    {
+      "arquivo": "nota204.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota204.pdf",
+      "sha256": "9be5051fb4915d83618d30924bdf9ab5d17b06a812652b85eb0a392cd7ee170d",
+      "sha256_origem": "9be5051fb4915d83618d30924bdf9ab5d17b06a812652b85eb0a392cd7ee170d",
+      "capturado_em": "2026-12-25",
+      "notas": "Nota explicativa de uma instrucao: titulo com o ato explicado e titulo corrido."
+    },
+    {
+      "arquivo": "dcspcvm12.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm12.pdf",
+      "sha256": "23051a19dc2258c6f0c401e83f2e7d2503da1cc9ab44387d43e01d22606d3445",
+      "sha256_origem": "23051a19dc2258c6f0c401e83f2e7d2503da1cc9ab44387d43e01d22606d3445",
+      "capturado_em": "2026-12-25",
+      "notas": "Decisao conjunta com as duas assinaturas lado a lado."
+    },
+    {
+      "arquivo": "PortariaPTE2022_123.pdf",
+      "origem": "oficial",
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2022_123.pdf",
+      "sha256": "dc126ff5fc739aec7d5332d37c11a2da1a3b0a3361fbb83eeaea820266f2e58e",
+      "sha256_origem": "dc126ff5fc739aec7d5332d37c11a2da1a3b0a3361fbb83eeaea820266f2e58e",
+      "capturado_em": "2026-12-25",
+      "notas": "Portaria normativa com timbre do Ministerio da Economia e codigo do SEI."
     }
   ]
 }

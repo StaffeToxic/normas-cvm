@@ -28,6 +28,7 @@ from cvm_archive.publish.markdown import PublicationError, check_embedded_annexe
 from cvm_archive.publish.transaction import promote, safe_target
 from cvm_archive.sources import DocumentConflictError, DocumentParseError, enumerate_catalog, parse_document_page
 from cvm_archive.sources.catalog import SUPPORTED_CATEGORIES
+from cvm_archive.sources.scope import scope_reason
 from cvm_archive.sources.feeds import FEED_URLS, incremental_urls, match_catalog, parse_feed
 
 
@@ -223,6 +224,11 @@ def _relation(row: dict) -> dict:
     return {"id": None, "titulo": row["title"], "url": row["url"], "contexto": row["context"]}
 
 
+#: Bodies that sign acts together with the CVM, by the acronym in the title.
+_PARTNERS = {"BACEN": "Banco Central do Brasil", "SPC": "Secretaria de Previdência Complementar",
+             "MINC": "Ministério da Cultura", "ANCINE": "Agência Nacional do Cinema"}
+
+
 def _metadata(page: dict, artifact: Artifact, source_page: str, version: str, source_format: str) -> dict:
     kind = next((label for label, value in TYPES.items() if value[1] == page["type"]), None)
     if kind is None:
@@ -242,6 +248,8 @@ def _metadata(page: dict, artifact: Artifact, source_page: str, version: str, so
         "sha256_fonte": artifact.sha256, "formato_fonte": source_format, "ocr": False,
         "baixado_em": artifact.fetched_at[:10], "anexos": [],
     }
+    if kind == "Decisão Conjunta":
+        fields["orgao"] = f"{_PARTNERS.get(page['unit'], page['unit'])} / {fields['orgao']}"
     if fields["classe"] == "orientação":
         fields["natureza"] = None
     return fields
@@ -257,9 +265,18 @@ def _is_supporting(artifact: dict) -> bool:
     return bool(re.match(r"\s*(?:Justificativa\b.*\b(?:An[áa]lise\s+de\s+Impacto|AIR)|Nota\s+Explicativa|Ato\s+Declarat[óo]rio)\b", artifact["label"], re.I | re.S))
 
 
-def _is_ambiguous(artifacts: list[dict]) -> bool:
+def _own_artifacts(page: dict) -> list[dict]:
+    """Return the files that may be the text of the act."""
+    # The summaries of these acts link other acts by their number alone, as in "204/93".
+    named = {"nota-explicativa": r"\s*Nota\s+Explicativa\b", "decisao-conjunta": r"\s*(?:Decisão|Resolução|Comunicado)\s+Conjunt[ao]\b"}
+    if page["type"] in named:
+        return [item for item in page["artifacts"] if re.match(named[page["type"]], item["label"], re.I)]
+    return [item for item in page["artifacts"] if not _is_supporting(item)]
+
+
+def _is_ambiguous(page: dict) -> bool:
     """Tell whether some version still offers two files of the preferred format."""
-    formats = [(item["version"], item["format"]) for item in artifacts if not _is_supporting(item)]
+    formats = [(item["version"], item["format"]) for item in _own_artifacts(page)]
     return any(formats.count((version, "html" if (version, "html") in formats else "pdf")) > 1
                for version in {version for version, _ in formats} - {None})
 
@@ -299,6 +316,10 @@ def _same_publication(old: bytes, new: bytes) -> bool:
 def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifact], root: Path, old: dict | None, *, findings: list[dict], views: dict[str, dict]) -> tuple[dict, dict[str, bytes]]:
     record = pending_entry(entry)
     record["verificado_em"] = stamp[:10]
+    scope = scope_reason(entry)
+    if scope is not None:
+        record["estado"], record["motivo"] = scope
+        return record, {}
     def fetch(url):
         if url not in fetched:
             fetched[url] = client.fetch(url)
@@ -350,7 +371,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     if TYPES[kind][2] != entry.category:
         record["motivo"] = "tipo-de-outra-familia"
         return record, {}
-    artifacts = [item for item in page["artifacts"] if not _is_supporting(item)]
+    artifacts = _own_artifacts(page)
     if not artifacts:
         record["motivo"] = "integra-nao-encontrada"
         return record, {}
@@ -445,7 +466,7 @@ def _pdf_needs_conversion(old: dict | None, fetched: dict[str, Artifact], root: 
                 return convert_pdf(fetched[url].bytes, url).pending_reason not in waiting
     if "integra-ambigua" in str(old["motivo"]) and old["fonte_cvm"] in fetched:
         page = fetched[old["fonte_cvm"]]
-        return not _is_ambiguous(parse_document_page(decode_html(page), page.url, category)["artifacts"])
+        return not _is_ambiguous(parse_document_page(decode_html(page), page.url, category))
     if "portao-fidelidade" in str(old["motivo"]):
         for url in old["sha256_fontes"]:
             if url in fetched and fetched[url].bytes.startswith(b"%PDF"):

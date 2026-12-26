@@ -50,18 +50,42 @@ def decode_html_bytes(data: bytes, content_type: str = "text/html") -> str:
     raise PublicationError("source-encoding")
 
 
+_MONTHS = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
+
+
+def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
+    """Compare the title that opens a note, a joint act or an ordinance with the metadata."""
+    line = next((line.strip() for line in source_text.splitlines() if line.strip()), "")
+    kind, number, unit = metadata["tipo"], str(metadata["numero"]), str(metadata["unidade"])
+    if kind == "Nota Explicativa":
+        act, _, number = number.rpartition(" ")
+        words = r"NOTA EXPLICATIVA " + (rf"(?:À|A|DA) {act} " if act else "") + r"CVM N[º°o.]*"
+    elif kind == "Portaria":
+        words = rf"PORTARIA[ /]CVM/{re.escape(unit)}/N[º°o.]*"
+    else:
+        # Each body signs in its own order, and some titles name neither.
+        words = (re.escape(str(metadata["titulo"]).split()[0]) + r"[ -]CONJUNT[AO] "
+                 rf"(?:(?:CVM/{re.escape(unit)}|{re.escape(unit)}/CVM) )?N[º°o.]*")
+    found = re.match(rf"{words}\s*0*(\d+)\b", line, re.I)
+    errors = [] if found and found[1] == number else ["artifact-identity"]
+    date = re.search(r"\bDE\s+(\d{1,2})[ºo°]?\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line, re.I)
+    if date and (date[2].lower() not in _MONTHS
+                 or metadata["data"] != f"{date[3]}-{_MONTHS.index(date[2].lower()) + 1:02d}-{int(date[1]):02d}"):
+        errors.append("artifact-act-date")
+    return tuple(errors)
+
+
 def _check_letter(source_text: str, metadata: dict) -> tuple[str, ...]:
     """Compare the heading of a circular letter, and the date below it, with the metadata."""
     lines = [line for line in source_text.splitlines() if line.strip()][:4]
-    months = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
-    date = re.search(r"\b(\d{1,2})[ºo°]?\s+de\s+(" + "|".join(months) + r")\s+de\s+(\d{4})\b", " ".join(lines), re.I)
+    date = re.search(r"\b(\d{1,2})[ºo°]?\s+de\s+(" + "|".join(_MONTHS) + r")\s+de\s+(\d{4})\b", " ".join(lines), re.I)
     heading = re.split(r"\s+(?:Rio de Janeiro|São Paulo|Brasília)\b", lines[0])[0] if lines else ""
     unit, number, year = letter_identity(heading.rstrip(" ."))
     errors = []
     if (unit is None or sorted(unit.split("/")) != sorted(str(metadata["unidade"]).split("/")) or year != metadata["data"][:4]
             or (number and str(int(number))) != (metadata["numero"] and str(int(metadata["numero"])))):
         errors.append("artifact-identity")
-    if date and metadata["data"] != f"{date[3]}-{months.index(date[2].lower()) + 1:02d}-{int(date[1]):02d}":
+    if date and metadata["data"] != f"{date[3]}-{_MONTHS.index(date[2].lower()) + 1:02d}-{int(date[1]):02d}":
         errors.append("artifact-act-date")
     return tuple(errors)
 
@@ -69,6 +93,8 @@ def _check_letter(source_text: str, metadata: dict) -> tuple[str, ...]:
 def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
     if metadata["tipo"] == "Ofício Circular":
         return _check_letter(source_text, metadata)
+    if metadata["tipo"] in ("Nota Explicativa", "Decisão Conjunta", "Portaria"):
+        return _check_opening(source_text, metadata)
     errors = []
     pattern = (r"^" + re.escape(metadata["tipo"]) +
                r"\s+(?:CVM\s+)?(?:N[º°o.]?\s*)?0*(\d+)\b")
@@ -80,13 +106,12 @@ def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
         epigraphs = [match[1] for line in source_text.splitlines()[:1] if (match := re.match(pattern, line, re.I))]
     if epigraphs != [metadata["numero"]]:
         errors.append("artifact-identity")
-    months = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro")
     for line in source_text.splitlines():
         if re.match(pattern, line, re.I):
             act_date = re.search(r"\bDE\s+(\d{1,2})\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line, re.I)
             if act_date:
                 month = act_date[2].lower()
-                if month not in months or metadata["data"] != f"{act_date[3]}-{months.index(month) + 1:02d}-{int(act_date[1]):02d}":
+                if month not in _MONTHS or metadata["data"] != f"{act_date[3]}-{_MONTHS.index(month) + 1:02d}-{int(act_date[1]):02d}":
                     errors.append("artifact-act-date")
     return tuple(errors)
 

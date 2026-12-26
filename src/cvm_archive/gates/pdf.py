@@ -18,7 +18,9 @@ from cvm_archive.poppler import box_text, page_texts, region_text, rulings, word
 __all__ = ["check_pdf"]
 
 _LETTERHEAD = (
-    r"comis ?s ?[ãa]o de valores mobili[áa]rios",
+    r"comis ?s ?[ãa]o de valores mobili[áa]rios(?: - cvm)?",
+    r"minist[ée]rio da economia - me",
+    r"\(21\) ?3554-8245 - www\.cvm\.gov\.br",
     r"rua sete de setembro, 111\b.*",
     r"rua cincinato braga, 340\b.*",
     r"rua teixeira da silva, (?:nº )?217\b.*",
@@ -29,7 +31,9 @@ _LETTERHEAD = (
     r"tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br",
     r"(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?",
 )
-_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR)\b", re.I)
+_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR"
+                        r"|NOTA EXPLICATIVA(?: (?:À|A|DA) (?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO))? CVM"
+                        r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
 _EDGE = 3
 #: Superscripts extracted as a line of their own lost their place in the text.
@@ -129,6 +133,44 @@ def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversi
         if "".join(found) != _compact("".join(lines)):
             return False
     return True
+
+
+def _signer_columns(lines: list[str], words, edits) -> list[str]:
+    """Read two signatures at the end of the file one after the other, if a clear space divides them.
+
+    ``lines`` come back unchanged when the position of the words does not prove it.
+    """
+    taken = {edit.text for edit in edits}
+    rows: list[list] = []
+    for word in sorted(words, key=lambda word: word[3]):
+        if rows and abs(word[3] - rows[-1][-1][3]) < 4:
+            rows[-1].append(word)
+        else:
+            rows.append([word])
+    rows = [sorted(row) for row in rows]
+    while rows and " ".join(word[4] for word in rows[-1]) in taken:
+        rows.pop()
+    office = re.compile(r"\b(?:presidente|diretora?|ministr[oa]|secret[áa]ri[oa]|superintendente)\b", re.I)
+    for start in range(max(0, len(rows) - 6), len(rows) - 1):
+        block = rows[start:]
+        spans = sorted((word[0], word[2]) for row in block for word in row)
+        reach, widest, left = spans[0][1], 0, 0
+        for begin, end in spans[1:]:
+            if begin - reach > widest:
+                widest, left = begin - reach, begin
+            reach = max(reach, end)
+        if widest < 9 or not block[0][0][0] < left <= block[0][-1][0]:
+            continue
+        sides = [[[word[4] for word in row if (word[0] >= left) is side] for row in block] for side in (False, True)]
+        texts = [" ".join(word for row in side for word in row) for side in sides]
+        size = len(_compact("".join(texts)))
+        kept, tail = list(lines), ""
+        while kept and len(tail) < size:
+            tail = _compact(kept.pop()) + tail
+        if (all(sum(map(bool, side)) > 1 and office.search(text) for side, text in zip(sides, texts))
+                and not re.search(r"\d", tail) and _characters(tail) == _characters("".join(texts))):
+            return [*kept, *texts]
+    return lines
 
 
 def _repeated_edges(pages: list[list[str]]) -> bool:
@@ -467,8 +509,13 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     if remaining is None:
         failures.append("pdf-edicao-nao-justificada")
         remaining = pages
-    elif not _same_order(remaining, raw, conversion):
-        failures.append("pdf-ordem-divergente")
+    else:
+        rows = list(remaining)
+        if remaining and remaining[-1]:
+            remaining[-1] = _signer_columns(remaining[-1], word_boxes(data)[-1], [edit for edit in conversion.edits if edit.page == len(pages)])
+        # The file may store the two signatures by line or by column.
+        if not _same_order(remaining, raw, conversion) and not _same_order(rows, raw, conversion):
+            failures.append("pdf-ordem-divergente")
     if not remaining or not remaining[0] or not _ACT_TITLE.match(_opening_title(remaining[0])):
         failures.append("pdf-inicio-inesperado")
     if not _strikes_match(data, remaining, conversion):
