@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol006.html"
 sha256_fonte: "3fcf2f90eeeab075c0106caa21319b5b192f3e0c877b7591c0ffa008f8603b73"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A” À RESOLUÇÃO CVM Nº 6, DE 14 DE SETEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol006consolid.pdf", "sha256": "3fcf2f90eeeab075c0106caa21319b5b192f3e0c877b7591c0ffa008f8603b73", "formato": "pdf"}, {"rotulo": "ANEXO “B” À RESOLUÇÃO CVM Nº 6, DE 14 DE SETEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol006consolid.pdf", "sha256": "3fcf2f90eeeab075c0106caa21319b5b192f3e0c877b7591c0ffa008f8603b73", "formato": "pdf"}, {"rotulo": "ANEXO “C” À RESOLUÇÃO CVM Nº 6, DE 14 DE SETEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol006consolid.pdf", "sha256": "3fcf2f90eeeab075c0106caa21319b5b192f3e0c877b7591c0ffa008f8603b73", "formato": "pdf"}]
 ---
 # Resolução CVM 6
@@ -38,7 +38,7 @@ O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o C
 
 **Art. 1º** A oferta pública de distribuição de certificados de investimento que caracterizem quotas representativas de direitos de comercialização de obras e projetos específicos da área audiovisual cinematográfica brasileira de produção independente, bem como os de exibição, distribuição e infraestrutura técnica, apresentados por empresa brasileira de capital nacional (“Certificados de Investimento Audiovisual” ou “CAV”), não está sujeita a registro na CVM, observados os termos desta Resolução.
 
- Caput com redação dada pela Resolução CVM nº 61, de 27 de dezembro de 2021.
+• Caput com redação dada pela Resolução CVM nº 61, de 27 de dezembro de 2021.
 
 **Parágrafo único.** A totalidade de Certificados de Investimento Audiovisual distribuídos é representativa de percentual sobre os direitos de comercialização de obras e projetos, durante o prazo e nas condições fixadas pela empresa emissora.
 
@@ -78,7 +78,7 @@ XIII – assinatura autorizada do responsável pela empresa emissora.
 
 **Art. 4º** A oferta pública de distribuição de Certificados de Investimento Audiovisual realizada nos termos desta Resolução deve ser realizada por instituições intermediárias habilitadas a atuar como integrantes do sistema de distribuição de valores mobiliários.
 
- Art. 4º com redação dada pela Resolução CVM nº 61, de 27 de dezembro de 2021.
+• Art. 4º com redação dada pela Resolução CVM nº 61, de 27 de dezembro de 2021.
 
 **Art. 5º** A empresa emissora e o intermediário líder devem disponibilizar ao público em geral uma página na rede mundial de computadores, em língua portuguesa, onde devem ser divulgadas informações mínimas sobre os CAV, nos termos do art. 9º, além de outros documentos e informações exigidas nesta Resolução.
 
@@ -160,7 +160,7 @@ XII – indicação dos meios que a serem utilizados para a veiculação das inf
 
 **Parágrafo único.** O DIE deve conter advertência com os seguintes dizeres: “A presente oferta não está sujeita a registro na Comissão de Valores Mobiliários – CVM. A distribuição de Certificados de Investimentos Audiovisual para a produção, distribuição, exibição e infraestrutura técnica de obras audiovisuais cinematográficas brasileiras não implica, por parte dos órgãos reguladores, garantia de veracidade das informações prestadas ou de adequação do certificado à legislação vigente ou julgamento sobre a qualidade da empresa emissora ou da instituição intermediária.
 
- Parágrafo único com redação dada pela Resolução CVM nº 61, de 27 de dezembro de 2021.
+• Parágrafo único com redação dada pela Resolução CVM nº 61, de 27 de dezembro de 2021.
 
 ### CAPÍTULO V – MATERIAL PUBLICITÁRIO
 

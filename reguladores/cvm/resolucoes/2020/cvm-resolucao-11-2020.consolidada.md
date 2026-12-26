@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol011.html"
 sha256_fonte: "875c22d3e6b40cba93741f4dd021cb72a24f6b6061c5bc689532b4f7dc39c035"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 11, DE 18 DE NOVEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol011consolid.pdf", "sha256": "875c22d3e6b40cba93741f4dd021cb72a24f6b6061c5bc689532b4f7dc39c035", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 11, DE 18 DE NOVEMBRO DE 2020", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol011consolid.pdf", "sha256": "875c22d3e6b40cba93741f4dd021cb72a24f6b6061c5bc689532b4f7dc39c035", "formato": "pdf"}]
 ---
 # Resolução CVM 11
@@ -184,7 +184,7 @@ VI – a alteração do estatuto.
 
 **Parágrafo único.** As vedações constantes do caput não se aplicam aos Clubes formados exclusivamente por sócios, diretores, empregados, prepostos e assessores de investimento do administrador ou do gestor contratado ou de empresas a eles ligadas.
 
- Art. 17 com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
+• Art. 17 com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
 
 **Art. 18.** Incumbe à entidade administradora de mercado organizado regulamentar:
 
@@ -218,7 +218,7 @@ III – por um ou mais cotistas, eleitos pela assembleia geral, observado o disp
 
 **§ 1º** É vedada a gestão da carteira do Clube por assessor de investimento, ainda que seja cotista.
 
- § 1º com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
+• § 1º com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
 
 **§ 2º** Em caso de gestão por cotista, é vedado a este:
 

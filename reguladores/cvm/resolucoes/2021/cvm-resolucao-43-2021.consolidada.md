@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol043.html"
 sha256_fonte: "fa40f0262ddf2dadd5d4021185b78b4f0c2f918f6cedbf23064bbb2b3a8b055b"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 43, DE 17 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol043consolid.pdf", "sha256": "fa40f0262ddf2dadd5d4021185b78b4f0c2f918f6cedbf23064bbb2b3a8b055b", "formato": "pdf"}]
 ---
 # Resolução CVM 43
@@ -64,7 +64,7 @@ II – às entidades de compensação e liquidação.
 
 **§ 2º** As Ouvidorias das instituições de que trata o inciso I do caput devem atender às demandas relacionadas aos assessores de investimento contratados por tais instituições.
 
- § 2º com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
+• § 2º com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
 
 **§ 3º** As instituições a que se referem os incisos I ao IV do caput devem dar ampla divulgação sobre a existência da Ouvidoria e seus canais de atendimento, bem como fornecer informações completas acerca da sua finalidade e forma de utilização.
 

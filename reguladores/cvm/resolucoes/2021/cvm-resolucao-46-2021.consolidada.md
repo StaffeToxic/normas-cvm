@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol046.html"
 sha256_fonte: "230a9bb509417be0d72ab7b09fd36f899f8c3b95e6c96ca4b98effca1b0caee3"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: []
 ---
 # Resolução CVM 46
@@ -104,7 +104,7 @@ III – pedido de ressarcimento formulado junto a mecanismo de ressarcimento de 
 
 **§ 2º** O membro do Colegiado que realizar pedido de vista deve solicitar nova inclusão do processo em pauta em até 60 (sessenta) dias úteis contados do pedido de vista.
 
- Art. 18-A incluído pela Resolução CVM nº 65, de 10 de fevereiro de 2022.
+• Art. 18-A incluído pela Resolução CVM nº 65, de 10 de fevereiro de 2022.
 
 ### CAPÍTULO IV – DISPOSIÇÕES FINAIS
 

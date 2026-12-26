@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol030.html"
 sha256_fonte: "354452b6662b1a2e5408085a27ada235ee638738315d581d2cbe09f4d5437091"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol030consolid.pdf", "sha256": "354452b6662b1a2e5408085a27ada235ee638738315d581d2cbe09f4d5437091", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 30, DE 11 DE MAIO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol030consolid.pdf", "sha256": "354452b6662b1a2e5408085a27ada235ee638738315d581d2cbe09f4d5437091", "formato": "pdf"}]
 ---
 # Resolução CVM 30
@@ -184,21 +184,21 @@ VI – clubes de investimento, desde que tenham a carteira gerida por administra
 
 ~~VII – agentes autônomos de investimento, administradores de carteira de valores mobiliários, analistas de valores mobiliários e consultores de valores mobiliários autorizados pela CVM, em relação a seus recursos próprios;~~
 
- ~~Incisos VII com redação dada pela Resolução CVM nº 162, de 13 de julho de 2022.~~
+• ~~Incisos VII com redação dada pela Resolução CVM nº 162, de 13 de julho de 2022.~~
 
 VII – assessores de investimento, administradores de carteira de valores mobiliários, analistas de valores mobiliários e consultores de valores mobiliários autorizados pela CVM, em relação a seus recursos próprios; e
 
- Inciso VII com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
+• Inciso VII com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
 
 ~~VIII – investidores não residentes.~~
 
 VIII – investidores não residentes; e
 
- Inciso VIII com redação dada pela Resolução CVM nº 162, de 13 de julho de 2022.
+• Inciso VIII com redação dada pela Resolução CVM nº 162, de 13 de julho de 2022.
 
 IX – fundos patrimoniais.
 
- Inciso IX incluído pela Resolução CVM nº 162, de 13 de julho de 2022.
+• Inciso IX incluído pela Resolução CVM nº 162, de 13 de julho de 2022.
 
 **Art. 12.** São considerados investidores qualificados:
 
@@ -210,7 +210,7 @@ II – pessoas naturais ou jurídicas que possuam investimentos financeiros em v
 
 III – as pessoas naturais que tenham sido aprovadas em exames de qualificação técnica ou possuam certificações aprovadas pela CVM como requisitos para o registro de assessores de investimento, administradores de carteira de valores mobiliários, analistas de valores mobiliários e consultores de valores mobiliários, em relação a seus recursos próprios; e
 
- Inciso III com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
+• Inciso III com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.
 
 IV – clubes de investimento, desde que tenham a carteira gerida por um ou mais cotistas, que sejam investidores qualificados.
 

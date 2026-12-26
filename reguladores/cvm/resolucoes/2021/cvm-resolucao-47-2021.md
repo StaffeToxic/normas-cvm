@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol047.html"
 sha256_fonte: "d3838e2a669a4df21ca210103df11148b1f56b85a8de4c0e616af3d36c6bdc5c"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 47, DE 31 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol047.pdf", "sha256": "d3838e2a669a4df21ca210103df11148b1f56b85a8de4c0e616af3d36c6bdc5c", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 47, DE 31 DE AGOSTO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol047.pdf", "sha256": "d3838e2a669a4df21ca210103df11148b1f56b85a8de4c0e616af3d36c6bdc5c", "formato": "pdf"}]
 ---
 # Resolução CVM 47
@@ -274,6 +274,6 @@ Valor diário da multa extraordinária de que trata o art. 2º, inciso II, fixad
 
 <table>
 <tr><td>Objeto da Deliberação</td><td>Valor</td></tr>
-<tr><td> Proibição do exercício irregular de administração de carteiras<br> Proibição de colocação irregular de valores mobiliários</td><td>a) R$ 100.000,00 (cem mil reais); ou<br>b) 0,001 (um milésimo) do valor do faturamento total individual ou consolidado do grupo econômico, obtido no exercício anterior à aplicação da multa, nos casos em que for possível apurar.</td></tr>
-<tr><td> Proibição do exercício irregular de outras atividades sujeitas à prévia autorização da CVM<br> Proibição da prática de outros atos que especificar</td><td>a) R$ 50.000,00 (cinquenta mil reais); ou<br>b) 0,0005 (cinco décimos de milésimo) do valor do faturamento total individual ou consolidado do grupo econômico, obtido no exercício anterior à aplicação da multa, nos casos em que for possível apurar.</td></tr>
+<tr><td>• Proibição do exercício irregular de administração de carteiras<br>• Proibição de colocação irregular de valores mobiliários</td><td>a) R$ 100.000,00 (cem mil reais); ou<br>b) 0,001 (um milésimo) do valor do faturamento total individual ou consolidado do grupo econômico, obtido no exercício anterior à aplicação da multa, nos casos em que for possível apurar.</td></tr>
+<tr><td>• Proibição do exercício irregular de outras atividades sujeitas à prévia autorização da CVM<br>• Proibição da prática de outros atos que especificar</td><td>a) R$ 50.000,00 (cinquenta mil reais); ou<br>b) 0,0005 (cinco décimos de milésimo) do valor do faturamento total individual ou consolidado do grupo econômico, obtido no exercício anterior à aplicação da multa, nos casos em que for possível apurar.</td></tr>
 </table>
