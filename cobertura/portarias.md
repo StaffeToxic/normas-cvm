@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-26T00:56:06.532571Z. Schema 2.0.
+Gerado em 2026-12-26T00:59:50.854420Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Portaria | 65 | 2 | 20 | 0 | 0 | 43 |
+| Portaria | 65 | 2 | 5 | 0 | 0 | 58 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -58,25 +58,25 @@ Gerado em 2026-12-26T00:56:06.532571Z. Schema 2.0.
 | não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_161.html |  |
 | não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_010.html |  |
 | não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_068.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_140.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_181.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_182.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_111.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_123.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_132.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_017.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_026.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_031.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_071.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_114.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_081.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_139.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_176.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_177.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_140.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_181.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_182.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_111.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_123.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_132.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_017.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_026.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_031.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_071.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_114.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_081.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_139.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_176.html |  |
+| não confirmado | fora-de-escopo | portaria-administrativa | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_177.html |  |
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 15. Falhas HTTP: 0.
+Modo: completa. Requisições: 0. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -136,18 +136,18 @@ Nenhuma divergência registrada neste relatório.
 | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_161.html | 2026-12-26 |  |  |
 | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_010.html | 2026-12-26 |  |  |
 | https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_068.html | 2026-12-26 |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_140.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_181.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_182.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_111.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_123.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_132.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_017.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_026.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_031.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_071.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_114.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_081.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_139.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_176.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_177.html | não consultado |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_140.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_181.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_182.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_111.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_123.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_132.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_017.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_026.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_031.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_071.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_114.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_081.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_139.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_176.html | 2026-12-26 |  |  |
+| https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_177.html | 2026-12-26 |  |  |
