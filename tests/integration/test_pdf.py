@@ -338,7 +338,7 @@ class ColumnGapTests(unittest.TestCase):
     CLAUSE = "RESOLUÇÃO CVM Nº 1, DE 1º DE JANEIRO DE 2021\nO PRESIDENTE torna público\n"
 
     def test_item_labels_are_not_columns(self):
-        for label in ("vii.", "(f)", "A1.", "39AG.", "\uf0b7"):
+        for label in ("vii.", "(f)", "A1.", "39AG.", "•", "▪"):
             with self.subTest(label):
                 self.assertFalse(_has_complex_table([self.CLAUSE + f"{label}     A entidade deve"]))
         self.assertFalse(_has_complex_table([self.CLAUSE + "B3.3.6     Para a finalidade do item 3.3.2, os termos são diferentes se o valor"]))

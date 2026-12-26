@@ -32,7 +32,7 @@ def _spans(word, lines) -> list[list[float]]:
     # The raised ordinal of "Nº" is underlined at this height, and so are the signs of symbol fonts.
     if re.search(r"[ºª°]\W*$", text) and all(line[0] > left + 0.35 * (right - left) for line in lines):
         return []
-    if re.fullmatch(r"[\ue000-\uf8ff]+", text) and all(line[0] > left - 2 and line[2] < right + 2 for line in lines):
+    if re.fullmatch(r"[\ue000-\uf8ff•▪−]+", text) and all(line[0] > left - 2 and line[2] < right + 2 for line in lines):
         return []
     spans: list[list[float]] = []
     for start, end in sorted((max(left, line[0]), min(right, line[2])) for line in lines):
