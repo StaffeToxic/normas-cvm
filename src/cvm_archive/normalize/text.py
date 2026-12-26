@@ -318,7 +318,7 @@ _LETTERHEAD_RE = re.compile(
 
 _TOPIC_HEADING_RE = re.compile(r"^\d+\.\s+[A-ZÀ-Ú]")
 _ACT_TITLE_RE = re.compile(
-    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM|PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O\s+N[ºo°]|OF[ÍI]CIO[\s-]*CIRCULAR"
+    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s*CVM|(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|INSTRUÇÃO)\s+N[ºo°]|OF[ÍI]CIO[\s-]*CIRCULAR"
     r"|NOTA\s+EXPLICATIVA(?:\s+(?:[ÀA]|DA|DE)\s+(?:RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O))?\s+CVM"
     r"|(?:DECIS[ÃA]O|RESOLU[ÇC][ÃA]O|COMUNICADO)[\s-]+CONJUNT[AO]|PORTARIA[\s/]CVM/[A-Z]+|EDITAL\s+DE\s+(?:CONSULTA|AUDI[ÊE]NCIA)\s+P[ÚU]BLICA)\b",
     re.IGNORECASE,
@@ -327,8 +327,8 @@ _ACT_TITLE_RE = re.compile(
 
 #: The whole title of an act on a line of its own, as it opens the document.
 _OPENING_TITLE_RE = re.compile(
-    r"^(?:(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))?) CVM|PARECER DE ORIENTAÇÃO(?= N)"
-    r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO](?: [A-Z]+/[A-Z]+)?) N[ºO°o.]*\s*|PORTARIA CVM/[A-Z]+/Nº )"
+    r"^(?:(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))?) CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO)(?= N)"
+    r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)(?:[ -]| - )CONJUNT[AO](?: [A-Z]+/[A-Z]+)?) N[ºO°o.]*\s*|PORTARIA CVM/[A-Z]+/Nº )"
     r"\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$|^NOTA EXPLICATIVA CVM Nº \d+(?:/\d{2})?\.?$"
     r"|^EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA [A-Z/]+ N[ºO°o.]*\s*\d+/\d{2,4}$")
 #: Older consolidated acts open with a banner before the title.
