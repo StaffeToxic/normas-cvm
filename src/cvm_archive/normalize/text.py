@@ -102,7 +102,7 @@ LEXICAL_HYPHEN_PREFIXES: frozenset[str] = frozenset(
 _WHITESPACE_RE = re.compile(r"\s+")
 _NON_BREAKING_SPACE = "\u00a0"
 
-_ARTICLE_MARKER_RE = re.compile(r"^Art\.?\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.,]|$)")
+_ARTICLE_MARKER_RE = re.compile(r"^Art\.?\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:[-–]?[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.,]|$)")
 _SECTION_MARKER_RE = re.compile(r"^§\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?)?\.?(?=[\s.]|$)")
 _UNIQUE_PARAGRAPH_MARKER_RE = re.compile(
     r"^Par[áa]grafo\s+[úu]nico(?:[.:]?(?=\s|$)|(?=\.{4}))", re.IGNORECASE
@@ -310,15 +310,24 @@ _LETTERHEAD_RE = re.compile(
     r"|Rua Cincinato Braga, 340\b.*"
     r"|Rua Teixeira da Silva, (?:nº )?217\b.*"
     r"|SCN Q\. ?02\b.*"
-    r"|3554-8686|(?:3327-)?2030/2031"
-    r"|Tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br"
+    r"|SUPERINTEND[ÊE]NCIA DE REGISTRO DE VALORES MOBILI[ÁA]RIOS"
+    # The ends of the address lines, when they do not fit in one line.
+    r"|(?:\(21\) ?)?3554-8686|(?:\(11\) ?)?2146-2000|(?:(?:\(61\) ?)?3327-)?2030/2031|901 – Brasil"
+    r"|Tel(?:\.|efone): ?\(21\) ?3554[-‐]\d{4} [-‐] www\.cvm\.gov\.br"
     r"|(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?)$",
+    re.IGNORECASE,
+)
+
+#: Some letterheads print the addresses at the bottom of the page.
+_ADDRESS_FOOTER_RE = re.compile(
+    r"(?:(?:Sede|(?:Superintendência )?Regional d[ea] (?:São Paulo|Brasília)): *)?"
+    r"(?:Rua Sete de Setembro, *111|Rua Cincinato Braga, *340|SCN *Q)\b.*\bCEP: *\d.*\bTel\.: *\(\d.*",
     re.IGNORECASE,
 )
 
 _TOPIC_HEADING_RE = re.compile(r"^\d+\.\s+[A-ZÀ-Ú]")
 _ACT_TITLE_RE = re.compile(
-    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s*CVM|(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|INSTRUÇÃO)\s+N[ºo°]|OF[ÍI]CIO[\s-]*CIRCULAR"
+    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s*CVM|(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|INSTRUÇÃO)\s+N[ºo°]|OF[ÍI]CIO[\s/\u00ad-]*CIRCULAR"
     r"|NOTA\s+EXPLICATIVA(?:\s+(?:[ÀA]|DA|DE)\s+(?:RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O))?\s+CVM"
     r"|(?:DECIS[ÃA]O|RESOLU[ÇC][ÃA]O|COMUNICADO)[\s-]+CONJUNT[AO]|PORTARIA[\s/]CVM/[A-Z]+|EDITAL\s+DE\s+(?:CONSULTA|AUDI[ÊE]NCIA)\s+P[ÚU]BLICA)\b",
     re.IGNORECASE,
@@ -422,8 +431,10 @@ def join_pdf_lines(lines: list[str]) -> str:
 
 #: The document system stamps this below each page of the letters it issues.
 _SEI_FOOTER = (r"[^\W\d][\w -]* \d+ \(\d+\) SEI \d{{5}}\.\d{{6}}/\d{{4}}-\d{{2}} / pg\. {page}"
-               r"|(?:https://)?sei\.cvm\.gov\.br/\S+ {page}/{total}")
-_SEI_HEADER = r"\d{2}/\d{2}/\d{4}(?: \d{2}:\d{2})? SEI/CVM - \d+ - Of[ií]cio[\w -]*"
+               r"|(?:https://)?sei\.cvm\.gov\.br/\S+ {page}/{total}"
+               r"|{page} of {total} \d{{2}}/\d{{2}}/\d{{4}} \d{{2}}:\d{{2}}")
+_SEI_HEADER = (r"\d{2}/\d{2}/(?:\d{4}|\d{2})(?:,? \d{2}:\d{2})? (?:SEI/CVM - \d+ - Of[ií]cio[\w -]*|:: SEI / CVM [-\u00ad] \d+ [-\u00ad] Of[ií]cio[\w \u00ad-]* ::)"
+               r"|SEI/CVM - \d+ - Of[ií]cio-Circular https://super\.cvm\.gov\.br/\S+")
 
 
 #: The draft inside a call for comments repeats its own title, with the number still blank, on each page.
@@ -476,6 +487,11 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
         end = len(lines)
         while end > start and not lines[end - 1].strip():
             end -= 1
+        while end > start and _ADDRESS_FOOTER_RE.fullmatch(collapse_whitespace(lines[end - 1])):
+            edits.append(Edit(number, "address-footer", collapse_whitespace(lines[end - 1])))
+            end -= 1
+            while end > start and not lines[end - 1].strip():
+                end -= 1
         if end > start and re.fullmatch(_SEI_FOOTER.format(page=number, total=len(pages)), collapse_whitespace(lines[end - 1])):
             edits.append(Edit(number, "system-footer", collapse_whitespace(lines[end - 1])))
             end -= 1

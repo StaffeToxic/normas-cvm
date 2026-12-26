@@ -260,7 +260,7 @@ def letter_identity(epigraph: str) -> tuple[str | None, str | None, str | None]:
     Titles vary, as in "Ofício Circular CVM/SEP 06/26" and "Ofício-Circular nº 4/2026/CVM/SMI".
     A title with anything else in it is not understood, and the letter stays without identity.
     """
-    rest = re.sub(r"(?i)^of[íi]cio[\s-]*circular(?:[\s-]*conjunto)?", "", epigraph.strip())
+    rest = re.sub(r"(?i)^of[íi]cio[\s/-]*circular(?:[\s-]*conjunto)?", "", epigraph.strip().replace("\u00ad", "-"))
     number = re.search(r"(?<!\d)(\d{1,4})\s*/\s*(\d{4}|\d{2})(?!\d)", rest)
     annual = re.search(r"(?i)\banual\s+(\d{4})\b", rest)
     found = number or annual

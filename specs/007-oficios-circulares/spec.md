@@ -8,14 +8,18 @@
 - **FR-002**: Título que não permita ler unidade e ano com certeza MUST deixar o ofício pendente.
 - **FR-003**: Unidade, número e ano do cabeçalho do arquivo, e a data escrita no início dele, MUST coincidir com a página da CVM.
 - **FR-004**: Cabeçalho e rodapé impressos pelo sistema de documentos (SEI) MUST ser retirados só quando trouxerem o padrão do sistema e o número da página certa.
-- **FR-005**: O selo e o código ao lado do texto da assinatura eletrônica MUST NOT bloquear a publicação. Qualquer outra imagem continua bloqueando.
+- **FR-005**: Só três imagens fora do timbre MUST NOT bloquear a publicação, e cada uma é reconhecida pelo lugar: o selo e o código ao lado do texto da assinatura eletrônica; o desenho da assinatura entre a despedida ("Atenciosamente,") e o nome com o cargo do signatário; e a faixa de endereços no pé da página, abaixo de todo o texto. Qualquer outra imagem continua bloqueando.
 - **FR-006**: Documento listado junto do ato que não é o texto dele (nota explicativa, ato declaratório, dispensa de AIR) MUST NOT tornar a escolha ambígua. Anexo e manual continuam ambíguos.
 
 ## Decisões
 
 - **Hífen opcional (U+00AD).** Alguns PDFs gravam assim o hífen que desenham. Ele sai como "-", que é o que se vê no arquivo.
 - **Lacuna não é sempre tabela.** Deixam de bloquear: linha justificada com vãos iguais, marcador de lista "o", "(NR)" no fim da linha e uma linha isolada de prosa com um único vão. Duas ou mais linhas com colunas continuam pendentes.
-- **Assinatura desenhada e assinaturas em duas colunas ficam pendentes.** A primeira só existe como imagem; nas outras, a ordem de leitura misturaria os nomes.
+- **Assinatura desenhada não bloqueia mais (revista em 26/12/2026).** O nome e o cargo do signatário estão em texto logo abaixo, então o desenho não acrescenta palavra ao ato. Sem a despedida acima ou sem nome e cargo abaixo, a imagem continua bloqueando. Telas e fluxogramas também.
+- **Assinaturas em duas colunas saem uma por vez**, pela regra da [feature 009](../009-notas-conjuntas-portarias/spec.md). Provadas as colunas pela posição das palavras, o arquivo pode guardar as partes em qualquer ordem.
+- **Sinal sobrescrito em linha própria** ("n" + "o") volta para a palavra que ele toca. O conversor usa a posição no arquivo; o portão usa a segunda extração e aceita só um lugar possível.
+- **Rodapé ou timbre guardado fora de lugar no arquivo** não muda a ordem de leitura se cada linha estiver inteira na segunda extração e nenhuma ficar ao lado de outra.
+- **Data do ofício diferente da data da página da CVM continua pendente.** São duas fontes oficiais em desacordo.
 
 ## Base
 

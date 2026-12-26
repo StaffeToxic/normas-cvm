@@ -19,9 +19,16 @@ class SplitSignersTests(unittest.TestCase):
         self.assertNotEqual(split_signers(PAGE, words, ["1"]), PAGE)
         self.assertEqual(split_signers(PAGE, words), PAGE)
 
+    def test_number_of_a_department_is_not_a_value(self):
+        words = [(*word[:4], "Empresas") if word[4] == "da" else (*word[:4], "5") if word[4] == "CVM" else word for word in WORDS]
+        self.assertEqual(split_signers(PAGE.replace("da ", "Empresas ").replace("CVM", "5"), words), PAGE.replace("da ", "Empresas ").replace("CVM", "5"))
+        words = [(125, 712, 130, 722, "5") if word[4] == "5" else word for word in words]
+        page = PAGE.replace("Presidente da ", "Presidente Empresas 5").replace("\n  CVM", "")
+        self.assertIn("Presidente Empresas 5\n\nBia", split_signers(page, words))
+
     def test_other_columns_are_left_alone(self):
         numbers = [(*word[:4], "10") if word[4] == "CVM" else word for word in WORDS]
-        no_office = [(*word[:4], "Gerente") if word[4] == "Diretora" else word for word in WORDS]
+        no_office = [(*word[:4], "Analista") if word[4] == "Diretora" else word for word in WORDS]
         crossed = [(50, 712, 320, 722, "Presidente") if word[4] == "Presidente" else word for word in WORDS]
         for words in (numbers, no_office, crossed):
             with self.subTest(words=words):
