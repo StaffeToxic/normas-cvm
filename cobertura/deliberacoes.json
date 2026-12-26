@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T18:58:15.677359Z",
+  "gerado_em": "2026-12-26T19:07:16.674811Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 103,
+    "requisicoes": 105,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 569,
-      "pendentes": 341,
+      "publicados": 610,
+      "pendentes": 300,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -9833,6 +9833,137 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-deliberacao-701-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-701-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli701.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli701.html": "e67ada6957e138c6149302742348f1e472f2cbd072f8415b479d26ca99c8ac59",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli701.pdf": "ea39e6f1a36be6ec290d0a4b65aa28e6feab1c8f6ee32843e05e2b53443fb844"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-702-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-702-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli702.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli702.html": "61b3eb17e2567dce40e7c5f76c36215a9115f3b7de06b8e5eee12e0d8ae13e5f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli702.pdf": "ed8096ee21b8fc555521d78f437e879348e19b45cb00b5f85e40da5cb6dff172"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-703-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-703-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli703.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli703.html": "2fbb57b5344d8e68a704e46c4c5aa94b71be10156892799bd0a9c5d6ee141967",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli703.pdf": "65a2cfb8f51e5cf898073761966dd937d79dddb612944cd5a03b28313735c034"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-704-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-704-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli704.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli704.html": "82ec2e9ea3a5cdd99ba26a520d97a7de1dc9ae38bcd2113d38ce4d5fb3354f49",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli704.pdf": "61df2ce3737e2f3ff372fb3b85456b0ab3c7da2ebddcc74be6560e973723ef60"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-705-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-705-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli705.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli705.html": "051fa1d0d925c7575519bb662666264dae25ab1c749d660ecdf17452e924fd0d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli705.pdf": "124241bdef6b845713d8e288a673cfa63c473301e4e21a998f5f5740002fdac9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-706-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-706-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli706.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli706.html": "f456c1c01a08be6da7201439d74d582764a0da68dad0e9299ecf54d474458e1d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli706.pdf": "12300ab253f51e18399b0f5663084930fca4521f812f55ebc6256b7e23f4a4d7"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-707-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-707-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli707.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli707.html": "af96f5ca44f8a34b7b4a639db43209f19f64c6582d0a846efbbcd6821f379d55",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli707.pdf": "c00fdca7f9abbe785ae99b502e6160298a5f7c198903f2d4edf2211b1f539e10"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-708-2013",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente, pdf-sobrescrito-isolado",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli708.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli708.html": "2b4f323182363a19f93c898481e980ecf5de152cfd1f2b3a260ab45ae2d82565",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli708.pdf": "84811d588fa5c6b4f80f4b5b9cf4e19a13ace55cf2c7a4227d55def2694b7eb2"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-709-2013",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli709.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli709.html": "cf41797a8294279a3980608811ef59283d8c0adf9c7a968c16e44d08e3270c6f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli709.pdf": "79fa38ef0e385afb3f778fc1b0a7565c645c2f3e9483e645aecb16e18e99f800"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-deliberacao-71-1989",
       "estado": "publicado",
       "motivo": null,
@@ -9848,6 +9979,154 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-deliberacao-710-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-710-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli710.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli710.html": "0ecce55ee54ee1cad7a591e06242bfc21a2d6fdca36137face0afacbcabef9df",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli710.pdf": "a211c39f284ac6ecf60d3d5f36543322a2c228b15d26d83c93be3305c1e37c63"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-711-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-711-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli711.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli711.html": "384f7c2ce987e7c57e3acde537a4edcffd019d8f47b47a61a894ba5626dcfc35",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli711.pdf": "8afaf5a1f1ee9470d11e443673c2d79b9f6000c51efceb6d5e6971cb726a9312"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-712-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-712-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli712.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli712.html": "ffa3718fb874f051420303c1a0dd17c9570a0e209e18c176544b3ddbeec55b09",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli712.pdf": "c6a7da16a79709afd11645d2a4688e0e4d0772765ddbccd266ffb639b1ff0884"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-713-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-713-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli713.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli713.html": "974fc29dc78bef63bc5b2f2042e16e10d89e3525bee63e8752d317643be10119",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli713.pdf": "35a5dd7bf31eb717c70b034aca13b780111f87977bcf708d7f062bc0b05a59f4"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-714-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-714-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli714.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli714.html": "992d538e09e43f2b0bc5a29b5653cff543eb7518f10f173c63283253a1af3fc9",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli714.pdf": "f3311bceea630e2de797d99f07e16b128c193d10ddb515d32b80cb4241213445"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-715-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-715-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli715.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli715.html": "69c96630989dcb1e2d615f1338e6cc535447bd37dc1728041d256179774e12ef",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli715.pdf": "a6a1d256a406b084f742ec3e2ec382883d7c7b574564c47e812e7308ede8bd6d"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-716-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-716-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli716.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli716.html": "ce7b097c045e50daeefcde7e6a204a1428310f1f29fdeaae37bf44e9568654d5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli716.pdf": "46d98c8aff0a540ca65d21eff21053f4c5485e369b779210607d7bcede1797a9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-717-2013",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2013/cvm-deliberacao-717-2013.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli717.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli717.html": "c6af27d341a106ab27dcbfaefc798eba292ccb36f604fada942952eea74d2679",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli717.pdf": "9e2cac81d4edb5dcb0cccaf4fa491b023d550bf68a88a7cc7fa764d62850dd54"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-718-2013",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli718.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli718.html": "541a4d5c41519186a1027f43794639066f192b5c3ced6c2fa821c4895ef4e00c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli718.pdf": "2a4ad74770e63785cee481474681f9f1d778b41175afd4b8b3165421d1ee6a6d"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-719-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-719-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli719.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli719.html": "fc22b791ab7a5ac2a4706a08d50c12af0ea2b409d587c059bece358e8ed86fe2",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli719.pdf": "8a2e3d2967195da4a716aa0b25cdb080e05dbdd532959022919d398ee4eeb7d2"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-deliberacao-72-1989",
       "estado": "pendente",
       "motivo": "portao-fidelidade: device-format",
@@ -9857,6 +10136,150 @@
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli072.html": "1e565c7ffd43512fc5d57b337e5120879701f31b81bc43712517cbb9c604cd6c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli072.pdf": "699bfead159874c17528761f75c22d9877c584264a7aa6db6d28cfc020f1ce5f"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-720-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-720-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli720.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli720.html": "0b34a28ff2700866cbff9a17c1e23c5a91d865375cb77e08f808ee8fa0918bd1",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli720.pdf": "fd4f31d1b4ab5d6f71084d6e6392b3d96536954c3c9168710d8418968591a1cc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-721-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-721-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli721.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli721.html": "ffca7203fe2e44acdff3d0fe88a4299512235bde8363de1b25ab076d1b28e157",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli721.pdf": "0cc584afaf93ee1a1f2eca36cc011c19b76eb873fe29cfab0c20dbb07ba39dbc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-722-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-722-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli722.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli722.html": "2074472db715a9433609f086461d70af9e72c211e56405306b43b0ebff997b87",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli722.pdf": "95a6abfceca08927f8697f356bbebe743338b25c354091486f21ce2dcf3358d2"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-723-2014",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-extracao-divergente",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli723.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli723.html": "685959f4234515e25481446224dafed42aac7feb9f9e8369a281e162bb1c8338",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli723.pdf": "759753c1be83de0badd2a6a498ba0899d2ba2219dbb7bc5cdb0d328f6389dd8b"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-724-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-724-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli724.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli724.html": "1ac6c992b9c22ce181f03026e4430061b987c338cb1d5cb2745618f6da4235a2",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli724.pdf": "9d3919ec46abd61bc0c9cc1109d5565f13d7ff4c8086f9df15749c26992f2bfc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-725-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-725-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli725.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli725.html": "9763bf003e5070324eaa4fcd82aaf96fea1d48f815593ffade767b226300273d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli725.pdf": "3510994ff72354e57546a362433bd0602d8255b43c67e021e6b0660f2f34efc7"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-726-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-726-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli726.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli726.html": "6a61ac23cc74166f585be13569f7a512295de0536ce66a2c48d35dba83472380",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli726.pdf": "fa992526033d73786d83303e8ce54af0e7d684c0c7eace55a2e39e3cfd4f4531"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-727-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-727-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli727.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli727.html": "22118081eff65ab11b4a771dd4b91c2b2644e37cb915d488bbec009e9dd9f68e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli727.pdf": "437c09341d7b7e451b95315365ec5ef00e99737f86e52f885c4a2f3470db7c8c"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-728-2014",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli728.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli728.html": "ce76da62f3b18292a6cd5abba1693eed7a1f49551430f73467e0fc5a1da2418d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli728.pdf": "031f141e2075dbc21fbf49de129177bbcf5b66d585a3bed5bf12ef1edcbc33b4"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-729-2014",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli729.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli729.html": "3d5ab34e1303119355fb569a08b27f457d6738229b15a9c2c69feb9f9356c4ca",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli729.pdf": "28541a0b7e157fc01177b5ac22ea83836bfec5d5bcfd89d3ddd46a3bc31eeca8"
       },
       "verificado_em": "2026-12-26"
     },
@@ -9876,6 +10299,154 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-deliberacao-730-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-730-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli730.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli730.html": "d3a0266cd73c2a74ed3f5680dd987ba3e170e8b9cea5677ea0ec1dd5db1e65bc",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli730.pdf": "40e66d445f4e7964cf09980b86e92fa7f2ba22b9ade8769ca9474f489899f0a9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-731-2014",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli731.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli731.html": "be056597354c77f12a374aa9556921be2d22d5342d8dc86e39b1f790686b0bee",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli731.pdf": "2afb5f922349cb317d717b9b3cdffceb482272e6f6967696a7f6c7f415ce1630"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-732-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-732-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli732.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli732.html": "d12409de620556afb29bc277ed582239d4ffdb1713f288b6f10989e2f20ababe",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli732.pdf": "e163732c1e1a7a16a2e71e140758de5389daebfbbbd90ab46837a778591c9f3f"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-733-2014",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2014/cvm-deliberacao-733-2014.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli733.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli733.html": "2221d826f39c89aaedbce38dd49b7a63a222db0be45813a9885ec382ac9e0199",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli733.pdf": "c4ce982080e54d9fc2ab610da88ca9767101b903232a9118f66e9a5530f57197"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-734-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-734-2015.consolidada.md",
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-734-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli734.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli734.html": "1c51ed28981834855464527581ae08fe53a87a62f46f677b1e91af75966b3417",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli734consolid.pdf": "23a9764cff514fc6fd7c91bb63fbc031185ec74dd0c1dd944325a9eb68613d8d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli734.pdf": "601b4b21048d3535dfbe9044f274e40672f27275d2d1dc8cd0eeb837380cbc05"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-735-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-735-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli735.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli735.html": "0bf9340e0af25a797dfcd592243fa7b5ec7cde3d2af636f54fee8f4bb7c9be11",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli735.pdf": "aabc4ae38b4cee7a7061bfe4f1c8d034abaaa074a883618d33304dd07d3e705d"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-736-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-736-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli736.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli736.html": "ad2797d7e8d8c06569e1fd74a13c95df521bc43b9506d78b56279d70fe0519c4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli736.pdf": "a9b288ff8165573d12099ceeba734fc396785e643681d671d44efb2aee24afe1"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-737-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-737-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli737.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli737.html": "9533b0288bf515e8857957b1943aeb8ff05b4b1f4a8e86cbccd3d15c2ed81ff5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli737.pdf": "373ba3f46d239ea423b3c5ab79f3f0cf070527c9907cdf72c4588b1be6d3dabb"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-738-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-738-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli738.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli738.html": "777a27c0bce099d50ddd689161cbc826c1a29c81122e2e24a9d2e2b0a971c6c3",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli738.pdf": "6ff77a3b334e1410a7ffda7066c6368500881c9279d687f5b107f00a605d7bbd"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-739-2015",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli739.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli739.html": "1deef7b016fddd0d590f938ac716392b42529358e1d2a2055fd5736334097e42",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli739.pdf": "0ef27c195936eb1f10d5927900b895e26cbe73a4a418d13ffba442b8580799fc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-deliberacao-74-1989",
       "estado": "publicado",
       "motivo": null,
@@ -9891,6 +10462,155 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-deliberacao-740-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-740-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli740.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli740.html": "eea5a4ae58a4b70a0f03ed97e2c5ac78dd7081a27613f9bd733b501d04a2389b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli740.pdf": "83f35c5d2065be1dfeb50ad3bd0d89b779d2868733addf768e121d916b49c4fb"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-741-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-741-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli741.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli741.html": "adb187e4b7fd2976bf56cad2f7a39013c8641f7f9d29714b7ca00b6c2e65564d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli741.pdf": "1ee5a428039fa3197e7942b7dfe721b6a4ea587d7371a1fdc39cde0589ca383e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-742-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-742-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli742.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli742.html": "b1a7aff01babf9c3ce9194fed3e45612fac04aa792036b275c5d39f7221c1159",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli742.pdf": "db00b4fed2212d1c91223314cc7aac8497d9fbca6a254ea5664298dab558b064"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-743-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-743-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli743.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli743.html": "b4dd327793ced892569410a8940440c0bf31cfc5ab727cc788797fcaac5e5da6",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli743.pdf": "3a9a390a06ad37ec337a47aa7ee314e95fc3fd6222a1e2fb072db3af317a0452"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-744-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-744-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli744.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli744.html": "90ac8d57c76a463247944bdb2d691b6ba19de72d278ac292e575481bbaa9d3a1",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli744.pdf": "960fffccf7434448cd7a3229ad77db07e37c54a0a7cf3bf845ee2b780e03990f"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-745-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-745-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli745.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli745.html": "cf278f2d894e28298dd48b698bc5b1520d0664d0d1faa3e664edfe6c66367c23",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli745.pdf": "11429e1908e659255d3bee70960f69e82ff11eff549aec66049bc0926959f997"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-746-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-746-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli746.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli746.html": "f832e8712c65673c30a6f76bce671605f6fee56d069c579c57663fa037535032",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli746.pdf": "bc2ae251e12011194d85e46faa6de0a58d51e80d2f87908b5324501bee8ea215"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-747-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-747-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli747.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli747.html": "5af91e2bc20e21899ef06c2a788851e07d9c620bdbff83656c3c2c54483caf9d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli747.pdf": "777878925ed94706edf47c4972862e753aa7e80aa3eae608ed63b9c9b5cb1520"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-748-2015",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2015/cvm-deliberacao-748-2015.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli748.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli748.html": "9712964905f157a38ed19ec25d66582ed8dccb173670a70614fa287740b60bdc",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli748.pdf": "d952d266601b0e80cb64054736cb51753c92ae33bcd3b8d107247aa590fdea57"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-749-2016",
+      "estado": "pendente",
+      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli749.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli749.html": "2560731a7d54923cde90f5855a50d8537ee6ad0fe4fbd3631997094d56c89bd9",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli749consolid.pdf": "18f48311625d62bde83733cc9c74677205d5ce3a9f633b5af6157e7e67b5057e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli749.pdf": "b64366f430d98a443e3f65d06ecb17f430e69c18514ea147da7d6c70263b5be9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-deliberacao-75-1989",
       "estado": "publicado",
       "motivo": null,
@@ -9902,6 +10622,21 @@
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli075.html": "a5a8bf87b1494ae98af4d1107fcf6d7958a66920f69c7ca8295bb9a88d47d34f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli075.pdf": "cd40f1f4202996bb54eefc3f30992afddee3a421467b718d2e3681d6b0a87457"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-750-2016",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2016/cvm-deliberacao-750-2016.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli750.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli750.html": "c054a1c55b23f04ce0f93f70fb1899a2b87006d120d180ba0abe0085ab539c9b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli750.pdf": "1c15ec068941042a9daac0f2acbccc6730e44c490e4d8087a118fd69d2f88183"
       },
       "verificado_em": "2026-12-26"
     },
@@ -10292,506 +11027,6 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli099.pdf": "ff05406fc03ebe5780fc8ff6ec8e7fe8d4786dd08148c6e0995a783d7965fa4a"
       },
       "verificado_em": "2026-12-26"
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli701.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli702.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli703.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli704.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli705.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli706.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli707.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli708.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli709.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli710.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli711.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli712.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli713.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli714.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli715.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli716.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli717.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli718.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli719.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli720.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli721.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli722.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli723.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli724.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli725.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli726.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli727.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli728.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli729.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli730.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli731.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli732.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli733.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli734.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli735.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli736.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli737.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli738.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli739.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli740.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli741.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli742.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli743.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli744.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli745.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli746.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli747.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli748.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli749.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli750.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
     },
     {
       "id": null,
