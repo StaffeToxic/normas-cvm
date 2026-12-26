@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol056.html"
 sha256_fonte: "5d8652b7903c9dad8c4f5d00ecc0c347f30b148dee6da91ea80cc928dd957989"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 56, DE 20 DE OUTUBRO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol056.pdf", "sha256": "5d8652b7903c9dad8c4f5d00ecc0c347f30b148dee6da91ea80cc928dd957989", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 56, DE 20 DE OUTUBRO DE 2021", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol056.pdf", "sha256": "5d8652b7903c9dad8c4f5d00ecc0c347f30b148dee6da91ea80cc928dd957989", "formato": "pdf"}]
 ---
 # Resolução CVM 56
@@ -457,21 +457,21 @@ Requerimento de Restituição de que trata o art. 4º, §2º
 
 2\. MOTIVO DO PEDIDO – Informar a origem dos créditos, conforme exemplos a seguir:
 
- Pagamentos de Taxa de Fiscalização em duplicidade.
+• Pagamentos de Taxa de Fiscalização em duplicidade.
 
- Pagamento de Taxa de Fiscalização em valor superior ao devido.
+• Pagamento de Taxa de Fiscalização em valor superior ao devido.
 
- Pagamento de Taxa de Fiscalização não devida.
+• Pagamento de Taxa de Fiscalização não devida.
 
- Pagamento de Taxa de Fiscalização cancelada após impugnação ou recurso.
+• Pagamento de Taxa de Fiscalização cancelada após impugnação ou recurso.
 
- Pagamento de Taxa de Fiscalização – Tabela D.
+• Pagamento de Taxa de Fiscalização – Tabela D.
 
- Pagamento de multa cancelada após recurso.
+• Pagamento de multa cancelada após recurso.
 
- Pagamento de multa cujo valor foi reduzido após recurso.
+• Pagamento de multa cujo valor foi reduzido após recurso.
 
- Outros (especificar).
+• Outros (especificar).
 
 Observações: – Especificar as datas e os valores dos pagamentos realizados. – No caso de Taxas de Fiscalização periódicas (ex: trimestrais/anuais), especificar apenas o período (trimestre e ano, por exemplo) a que se referem. – No caso de Taxas de Fiscalização ou multas canceladas, especificar o documento no qual consta o cancelamento. – No caso da Taxa de Fiscalização devida por ocasião de registro (inciso II do art. 4º da Lei n.º 7.940, de 1989), detalhar as razões de fato que justificam a existência de crédito.
 
