@@ -82,6 +82,17 @@ python -m cvm_archive.cli collect --category resolucoes --output . \
   --cache-dir .scratch/cache --min-interval 5
 ```
 
+Vários lotes seguidos no GitHub, sem depender de uma máquina local:
+
+```bash
+gh workflow run collect --ref main -f limite=0 \
+  -f fila='[{"categoria":"instrucoes","lote":3},{"categoria":"deliberacoes","lote":7}]'
+```
+
+Roda um lote por vez, cada um em sua máquina. A fila para na primeira falha, para não insistir com
+a fonte. Máquina sem rota até a CVM não faz pedido nenhum: o lote é pulado com um aviso no
+resumo da execução e precisa ser pedido de novo.
+
 ## 3. Conferir o acervo
 
 ```bash
