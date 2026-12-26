@@ -1,0 +1,93 @@
+{
+  "schema_versao": "1.0",
+  "gerado_em": "2026-12-26T01:01:41.530314Z",
+  "metodo": "enumeracao",
+  "contador_divulgado": null,
+  "total": 12,
+  "registros": [
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf",
+      "title": "Guia – Envio da Declaração Eletrônica de Conformidade",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/Guia_administradores_de_carteira__Envio_do_Formulario_de_Referencia.pdf",
+      "title": "Guia (administradores de carteira) – Envio do Formulário de Referência",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-acvm-credenciamento.pdf",
+      "title": "GUIA PARA CREDENCIAMENTO DE ADMINISTRADOR DE CARTEIRA (PESSOA JURÍDICA)",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-administradores-de-carteira-envio-informe-cadastral-cvmweb.pdf",
+      "title": "Guia sem título: envio do informe cadastral no CVMWeb",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-adminsitradores-de-carteira-envio-fr-cvmweb.pdf",
+      "title": "Guia sem título: envio do formulário de referência no CVMWeb",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/companhias/Manual-Sistema-de-Envio-de-Informacoes-Periodicas-e-Eventuais.pdf",
+      "title": "Manual de Envio de Informações Periódicas e Eventuais",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/consultores/Guia_2consultor__Envio_do_Formulario_de_Referencia.pdf",
+      "title": "Guia (consultor) – Envio do Formulário de Referência",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/consultores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf",
+      "title": "Guia – Envio da Declaração Eletrônica de Conformidade",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/corretoras/guiacvmatualizacaocadastralintermediarios.pdf",
+      "title": "Guia Para atualização cadastral de intermediários na CVM, na forma da Instrução CVM 510",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/auditores-independentes/copy_of_ManualInfoAudiAuditorRegistradov2.pdf",
+      "title": "Manual InfoAudi (Auditor Registrado)",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/auditores-independentes/copy_of_ManualInfoAudiSolicitanteNovoRegistrov2.pdf",
+      "title": "Manual InfoAudi (Solicitante Novo Registro)",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/auditores-independentes/resumo-comentado-das-normas-de-registro-e-atuacao-dos-auditores-independentes",
+      "title": "Resumo comentado das normas de registro e atuação dos auditores independentes",
+      "category": "manuais",
+      "number": null,
+      "date": null
+    }
+  ]
+}
