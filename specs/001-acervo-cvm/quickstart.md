@@ -1,17 +1,18 @@
-# Quickstart — MVP do acervo CVM (resoluções)
+# Quickstart — acervo CVM
 
-Guia de uso do MVP da coleta: apenas a família **resoluções**, e somente documentos com **íntegra
-HTML oficial** (PDF entra no fluxo como pendência até o conversor ser testado e aprovado; ele nunca
-é omitido do catálogo). Coleta educada: uma requisição por vez, intervalo mínimo de 5 segundos,
+Guia de uso da coleta das onze famílias: `resolucoes`, `instrucoes`, `deliberacoes`,
+`pareceres-orientacao`, `oficios-circulares`, `notas-explicativas`, `decisoes-conjuntas`,
+`portarias`, `audiencias-publicas`, `perguntas-e-respostas` e `manuais`. Os exemplos usam
+`resolucoes`; troque o valor de `--category` para as demais. Coleta educada: uma requisição por vez, intervalo mínimo de 5 segundos,
 `robots.txt`, User-Agent identificável; `dados.cvm.gov.br/api/` nunca é acessado.
 
 Pré-requisitos: **Python 3.12** com biblioteca padrão apenas — nenhuma dependência de runtime
-(constituição VI). Poppler/Tesseract só serão necessários quando o caminho de PDF for ativado.
+(constituição VI). A maior parte dos atos só existe em PDF, e por isso o **Poppler** é necessário:
+instale-o e, se ele não estiver no `PATH`, aponte a pasta em `POPPLER_PATH`.
 
 A CLI do MVP está implementada e foi validada com a Resolução 249; ver
 [resultados executados](research/validacao-mvp.md). Instale a partir da raiz com
-`python -m pip install -e .` antes dos comandos. Os workflows estão implementados: testes
-executados no runner, coleta preparada e ainda não acionada.
+`python -m pip install -e .` antes dos comandos. No GitHub, o workflow `collect` roda a mesma CLI.
 
 ## 1. Enumerar o catálogo (antes de coletar)
 
@@ -57,7 +58,7 @@ O que acontece:
   modo `--batch`/`--limit` são ignorados e o denominador continua sendo o catálogo completo.
 - Ao fim de cada coleta bem-sucedida: `cobertura/cobertura.json` (máquina) e
   `cobertura/COBERTURA.md` (leitura humana). Pendências sempre com motivo explícito, por exemplo
-  `pdf-conversor-pendente`, `tabela-nao-reproduzida`, `portao-fidelidade` — pendência não é erro.
+  `imagem-nao-verificada`, `tabela-nao-reproduzida`, `portao-fidelidade` — pendência não é erro.
   Um ato pendente por consolidado pode ter o **original aprovado** publicado e listado; o motivo
   cobre a versão faltante (ex.: `consolidada: tabela-nao-reproduzida`).
 - Coleta sem mudança semântica na fonte: `changed: false` e **nenhum arquivo versionado é
@@ -103,8 +104,7 @@ python -m cvm_archive.cli collect --category resolucoes --incremental --limit 10
 
 Reconcilia o catálogo completo, usa os dois feeds como sinais e reconsulta a primeira página e
 uma fatia semanal de hashes. Não combina com `--document`. Remoção sem alias confirmado exige
-revisão, preservando os dados anteriores; não significa revogação. A implementação foi testada
-com fixtures, sem novas coletas; execução incremental real permanece UNVERIFIED.
+revisão, preservando os dados anteriores; não significa revogação.
 
 ## Códigos de saída
 
@@ -119,8 +119,8 @@ Em `2` e `3` nada é gravado: a última cobertura válida permanece (o denominad
 ## Sincronização com o repositório
 
 - O workflow agendado implementado (ver `contracts/workflow.md`, ticket T009) usa a mesma CLI e
-  commitar dados como `github-actions[bot]`, com push restrito a `HEAD:001-acervo-cvm` — nada sobe para
-  `main` automaticamente.
+  commita os dados como `github-actions[bot]` na branch `data/coleta` — nada sobe para `main`
+  automaticamente.
 - Coleta local na máquina do mantenedor obedece às mesmas regras de coleta; a decisão de commit é
   sua (autoria humana, Conventional Commits).
 
@@ -128,10 +128,7 @@ Em `2` e `3` nada é gravado: a última cobertura válida permanece (o denominad
 
 - **Empacotamento:** `pyproject.toml` e a CLI estão disponíveis; a instalação do pacote é
   necessária por causa do layout `src/`.
-- O workflow de `collect --incremental` está preparado; ativação e SLA dependem da default branch
-  e de execução/observação reais, ainda UNVERIFIED.
-- Demais categorias (`instrucoes`, `deliberacoes`, ...) entram por família quando o caminho de
-  PDF/OCR estiver comprovado contra fixtures.
+- O prazo entre a publicação na CVM e a coleta agendada ainda não foi medido (UNVERIFIED).
 - Serviço de API ou MCP para consumo programático fica para outra feature (definição pendente,
   D-U1).
 
@@ -141,9 +138,9 @@ Em `2` e `3` nada é gravado: a última cobertura válida permanece (o denominad
    (total do catálogo, publicados, pendentes, indisponíveis, divergentes).
 2. Rodar duas vezes seguidas sem mudança na fonte: a segunda deve terminar com `changed: false`
    e nenhum byte alterado em `reguladores/` e `cobertura/`.
-3. Reproduzir uma pendência: escolher um documento que só existe em PDF e ver no relatório o
-   motivo `pdf-conversor-pendente` (ele não pode sumir do catálogo).
-4. Testes: `python -m unittest discover -s tests` (nenhuma dependência extra).
+3. Reproduzir uma pendência: escolher um documento com tabela sem bordas e ver no relatório o
+   motivo `tabela-nao-reproduzida` (ele não pode sumir do catálogo).
+4. Testes: `python -m unittest discover -s tests -t .` (nenhuma dependência extra).
 
 Referências de comportamento detalhado: `contracts/cli.md` (comandos, flags e exit codes),
 `contracts/workflow.md` (agendamento no GitHub Actions), `contracts/coverage-report.md`
