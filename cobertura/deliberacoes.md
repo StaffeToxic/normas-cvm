@@ -1,21 +1,71 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-26T05:25:51.394253Z. Schema 2.0.
+Gerado em 2026-12-26T05:35:31.744811Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 90 | 820 | 0 | 0 | 0 |
+| Deliberação | 910 | 135 | 775 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
 | cvm-deliberacao-1-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli001.html | reguladores/cvm/deliberacoes/1978/cvm-deliberacao-1-1978.md |
 | cvm-deliberacao-10-1980 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli010.html | reguladores/cvm/deliberacoes/1980/cvm-deliberacao-10-1980.md |
 | cvm-deliberacao-100-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli100.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-100-1990.md |
+| cvm-deliberacao-101-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli101.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-101-1990.md |
+| cvm-deliberacao-102-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli102.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-102-1991.md |
+| cvm-deliberacao-103-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli103.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-103-1991.md |
+| cvm-deliberacao-104-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli104.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-104-1991.md |
+| cvm-deliberacao-105-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli105.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-105-1991.md |
+| cvm-deliberacao-106-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli106.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-106-1991.md |
+| cvm-deliberacao-107-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli107.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-107-1991.md |
+| cvm-deliberacao-108-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli108.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-108-1991.md |
+| cvm-deliberacao-109-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli109.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-109-1991.md |
 | cvm-deliberacao-11-1981 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli011.html | reguladores/cvm/deliberacoes/1981/cvm-deliberacao-11-1981.md |
+| cvm-deliberacao-110-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli110.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-110-1991.md |
+| cvm-deliberacao-111-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli111.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-111-1991.md |
+| cvm-deliberacao-112-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli112.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-112-1991.md |
+| cvm-deliberacao-113-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-113-1991.md |
+| cvm-deliberacao-114-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli114.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-114-1991.md |
+| cvm-deliberacao-115-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli115.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-115-1991.md |
+| cvm-deliberacao-116-1991 | pendente | portao-fidelidade: pdf-inicio-inesperado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html |  |
+| cvm-deliberacao-117-1991 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli117.html |  |
+| cvm-deliberacao-118-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli118.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-118-1991.md |
+| cvm-deliberacao-119-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli119.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-119-1991.md |
 | cvm-deliberacao-12-1981 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli012.html | reguladores/cvm/deliberacoes/1981/cvm-deliberacao-12-1981.md |
+| cvm-deliberacao-120-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli120.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-120-1991.md |
+| cvm-deliberacao-121-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli121.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-121-1991.md |
+| cvm-deliberacao-122-1991 | pendente | portao-fidelidade: pdf-inicio-inesperado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html |  |
+| cvm-deliberacao-123-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli123.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-123-1991.md |
+| cvm-deliberacao-124-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli124.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-124-1991.md |
+| cvm-deliberacao-125-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli125.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-125-1991.md |
+| cvm-deliberacao-126-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli126.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-126-1991.md |
+| cvm-deliberacao-127-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli127.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-127-1991.md |
+| cvm-deliberacao-128-1991 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli128.html |  |
+| cvm-deliberacao-129-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli129.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-129-1991.md |
 | cvm-deliberacao-13-1981 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli013.html | reguladores/cvm/deliberacoes/1981/cvm-deliberacao-13-1981.md |
+| cvm-deliberacao-130-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli130.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-130-1991.md |
+| cvm-deliberacao-131-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli131.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-131-1991.md |
+| cvm-deliberacao-132-1991 | pendente | portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html |  |
+| cvm-deliberacao-133-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli133.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-133-1991.md |
+| cvm-deliberacao-134-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli134.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-134-1991.md |
+| cvm-deliberacao-135-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli135.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-135-1991.md |
+| cvm-deliberacao-136-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli136.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-136-1991.md |
+| cvm-deliberacao-137-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli137.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-137-1991.md |
+| cvm-deliberacao-138-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli138.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-138-1991.md |
+| cvm-deliberacao-139-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli139.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-139-1991.md |
 | cvm-deliberacao-14-1983 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli014.html | reguladores/cvm/deliberacoes/1983/cvm-deliberacao-14-1983.md |
+| cvm-deliberacao-140-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli140.html | reguladores/cvm/deliberacoes/1991/cvm-deliberacao-140-1991.md |
+| cvm-deliberacao-141-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli141.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-141-1992.md |
+| cvm-deliberacao-142-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli142.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-142-1992.md |
+| cvm-deliberacao-143-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli143.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-143-1992.md |
+| cvm-deliberacao-144-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli144.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-144-1992.md |
+| cvm-deliberacao-145-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli145.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-145-1992.md |
+| cvm-deliberacao-146-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli146.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-146-1992.md |
+| cvm-deliberacao-147-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli147.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-147-1992.md |
+| cvm-deliberacao-148-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli148.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-148-1992.md |
+| cvm-deliberacao-149-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli149.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-149-1992.md |
 | cvm-deliberacao-15-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli015.html | reguladores/cvm/deliberacoes/1984/cvm-deliberacao-15-1984.md |
+| cvm-deliberacao-150-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli150.html | reguladores/cvm/deliberacoes/1992/cvm-deliberacao-150-1992.md |
 | cvm-deliberacao-16-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli016.html | reguladores/cvm/deliberacoes/1984/cvm-deliberacao-16-1984.md |
 | cvm-deliberacao-17-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli017.html | reguladores/cvm/deliberacoes/1984/cvm-deliberacao-17-1984.md |
 | cvm-deliberacao-18-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli018.html | reguladores/cvm/deliberacoes/1984/cvm-deliberacao-18-1984.md |
@@ -108,56 +158,6 @@ Gerado em 2026-12-26T05:25:51.394253Z. Schema 2.0.
 | cvm-deliberacao-97-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-97-1990.md |
 | cvm-deliberacao-98-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-98-1990.md |
 | cvm-deliberacao-99-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-99-1990.md |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli101.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli102.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli103.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli104.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli105.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli106.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli107.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli108.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli109.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli110.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli111.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli112.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli114.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli115.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli117.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli118.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli119.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli120.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli121.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli123.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli124.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli125.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli126.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli127.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli128.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli129.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli130.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli131.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli133.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli134.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli135.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli136.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli137.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli138.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli139.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli140.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli141.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli142.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli143.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli144.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli145.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli146.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli147.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli148.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli149.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli150.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli151.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli152.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli153.html |  |
@@ -934,11 +934,61 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-1-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli001.pdf : db0e481b0364083decc9c82c6a1fc155adc7072c9342c482196f2ce51a2d680b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli001.html : 1a2474a3ca069e1b1dcda961254d306c6e82a2235f40fd4beb59b96fdd221ece |
 | cvm-deliberacao-10-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli010.pdf : 88a0215d039dfab866fa93130048eaa864fe54e8379ad58b6e9a12d4117a86e5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli010.html : ec95d0d487ceec160f1c78283008c28db8b74806eb8189a72a7ac1f142b421d2 |
 | cvm-deliberacao-100-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli100.pdf : 2c366bde30c54a42c5e02ad2f61b588682c932e4d268d997290e0aec37eaf271 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli100.html : 715783d94932ff2ee37c8fd9532426fb4b319f4fba536b863d2e24d1ba74f4ea |
+| cvm-deliberacao-101-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli101.pdf : 3b989b51899a4fd71fc11c59ecf5eacb393a62a93d2143e12728b88b4c15e71b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli101.html : 024da2738b84b2040c58920ca22c4ed6a3f106edd5bc3f430916d71fed1f3e4c |
+| cvm-deliberacao-102-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli102.pdf : 29b03ad048e2b550c35c5aa5f9900348fc6ce358712b725fac6a58048092d25d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli102.html : f37db175b1d869f31c4ba66587acd8fe86060650df5f989d872ffc8389f7df56 |
+| cvm-deliberacao-103-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli103.pdf : 2ec406e9d1c5dd88d87f907d12a291520100379cbaecfa66ef9af88af71a46ed ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli103.html : 756be0f37cf97aca476ca5cfe0608024ce7fd98b493615a10951e95c81d73ecf |
+| cvm-deliberacao-104-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli104.pdf : d492269e0fd7c31d673e1b7380cbe172306cfb8a2a25d053280677ae4ba75dc4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli104.html : 60d91a9e3dd124908a0e4671c0267446422e558b2e7aefc7136cc5619edbccfe |
+| cvm-deliberacao-105-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli105.pdf : 1c959515a3b5da1a7c896f10373f022b8c8da35c86bde0ed0bf1cb5dd9e031cd ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli105.html : ef0cf3a6b7d68c130a7d6ca2e545a59a27bf1af6cad8eb4f15f4956c79f0142b |
+| cvm-deliberacao-106-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli106.pdf : 7a252ecea890fc513285eebacdd67c97737c4a13a30e2da650ba928936abff03 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli106.html : d057ada154665203308d26a5572271078ce090bca2f73e3c858dc64b04fcba33 |
+| cvm-deliberacao-107-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli107.pdf : 1c31754951014599caff5997ff87344f0b01e95b33c61baeb71aaecfeb72dfac ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli107.html : 370bfb388de3d16815eff2759adbc83d9eda540912a8e99ede8c5370dee02fa5 |
+| cvm-deliberacao-108-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli108.pdf : cf42ba6345db7cdb1744c886560737965b787cd54756dec4681d8714825eb0be ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli108.html : 135a38379731ad9e447ee622faeaa338c57722b210566d862762230d3a0b4c58 |
+| cvm-deliberacao-109-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli109.pdf : 77d911b213a0603ada40f18cb75ec11958ebcaad06f218896841faf9d131a2e5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli109.html : ea1b8ff75f5c91f74e1f86e39dbad2f6e01f783ae60a8f57f379adf959c274a7 |
 | cvm-deliberacao-11-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli011.pdf : 2ac1d3da39881766c83358466c4e9ca73c7d3095796501aafab0252e4482d569 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli011.html : 38d6744b3a2bec93f19905d7cd480695cdf876e88970f9dc2b6f181d775147bd |
+| cvm-deliberacao-110-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli110.pdf : a4fa6ce617b5210513b9873a8d11617ac23b42678c5793f70121c4317a00f1cd ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli110.html : 3529fc9113f7a7f511cd3b0defd850aa5d64121b4fcb6b18e5941c901bced743 |
+| cvm-deliberacao-111-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli111.pdf : f2d793fe1719b237bf857857ce1ce6b02ac431405065c455f6063c639b3b9f98 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli111.html : ba2788506a76aabf24d03c3a06666a4477067d57fe037fbd08d094cca376eb6b |
+| cvm-deliberacao-112-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli112.pdf : 1fc600029c265484650a1a700846c83ff73fbb7ddf68c38969987b7f03c7afe9 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli112.html : 7127fa22a562afd578b0d16eaf333b37f6f486200f5e6abfc0ac974248cf2b29 |
+| cvm-deliberacao-113-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli113.pdf : 9663f40afe42dc42042461b2a788cc4bea834cc258fd1b6c0cd501251a613a06 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html : 330c84909c85dbf15e0d8ce95b33d1db7df111f657aef2e0279999864df304c5 |
+| cvm-deliberacao-114-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli114.pdf : 8e8a73422809c8a93e883e8fa058484b15d00ca8795102864ffad5b294ffa26e ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli114.html : 46bfc6732253ec8273351409e59038d309b0e52b780950818ced1f4302926dbd |
+| cvm-deliberacao-115-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli115.pdf : c9137a9ffa5f67a40339f9f024ff8e02a70370da6a4651312447afab90143013 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli115.html : 85eb585dc61f68e83f25c81aee19b80c90760abc5c577ca650523c39bfd4c337 |
+| cvm-deliberacao-116-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli116.pdf : 45427cfb4fe14149f51293e785462b71c6469657cb8a86947773fe4bbe539775 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html : 78e82bdcf669ca410ce1005ced03d488b5184d99898381c4251e5329c3504d7a |
+| cvm-deliberacao-117-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli117.pdf : 4645ba5214c4b23fe4980d4b22ba420f0ea7fdc1db6d2258548154b98c04a8f9 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli117.html : c3fb01ce0c775a7a65c58fc4a6b706db1c18c0e7ec719e9d7b0d8fb8d41b00e6 |
+| cvm-deliberacao-118-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli118.pdf : 712837829ebe9590d62f4c5d4b5a864deab5e8b5d85023e64a51ca1e7335c8be ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli118.html : b01c465439141bbcca3b1302a6c0a4988b682bddc6d04693280c4336f6f85d67 |
+| cvm-deliberacao-119-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli119.pdf : 43ad2e15019e00805f9bd72381ca400eaf0a76fb6c6b612106577e44cb3a0672 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli119.html : c200bb426d810160200eeb358ef80b8c75c69874f9fc18a60ef4c6a21ca89569 |
 | cvm-deliberacao-12-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli012.pdf : 6e3db578930e65662a17d1ea64a06f0a8818fe02e7e949e8cd5088a175138118 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli012.html : 80d7d25e0ade564267afd2dd5e2dc35457ce6e3948c603fa1904a9fbe911762a |
+| cvm-deliberacao-120-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli120.pdf : 3acacf29bcbdbba47229003c3bcff52be74601cb02c0b69b81265fd7483bc990 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli120.html : 4d27b7cb7d39f4c42782f22d1b7fbcb401eeb1f98dda79c2e61647af0cb15ae4 |
+| cvm-deliberacao-121-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli121.pdf : daa1b3855b6d1780f21b2f1bd4cac2421cbcb37917cc91dbfe705092f8090b85 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli121.html : ea45dc1dd23eabddd7e07a3f64a6131a67db42ffcbd47aeb13227f8421917897 |
+| cvm-deliberacao-122-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli122.pdf : ce833d1e7b542b5425cc7393fb10cb9d037835717448e151d8f7a6d827d2a412 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html : 2908fa73086650005388d9493b4b28c1bf53209bda00509d1808e0c8a3b76f6a |
+| cvm-deliberacao-123-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli123.pdf : 8b6de7ebd09bc3a73c76ec4561d584a54de1ca27b90d1ec4099249926f88ac32 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli123.html : f0db37e3251ab3c5ed04d059d7c5309473acc2fdc09bc28f2bc7ce238364376d |
+| cvm-deliberacao-124-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli124.pdf : 2912937e3bf1542d359b4b39cea675e4855d0c96302d8e00129fdb418dd44bdf ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli124.html : 631e682d391b26f770c927c012e62b076b76d42efdbda63c8e1e4adf5a8f4a34 |
+| cvm-deliberacao-125-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli125.pdf : 59be1b97a03862da555279821783c38596bdfd67c780d31dd120f3a916687ea1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli125.html : fb3ccd83f9575dd07647e3190792085fe463c73519e66e182a32bb68907f048c |
+| cvm-deliberacao-126-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli126.pdf : 0bb64a424fa0d0ee152cd7de7b4143e389726b8acd6eacb22c8007976d348384 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli126.html : 4ce70d72453c48503462f0db57018edaeb8091f81eb45ca762e07eaa57a52aa5 |
+| cvm-deliberacao-127-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli127.pdf : 6922c099f0cc6607a496a996b0212cee11875c7d101af663f3bd0f75da4c45eb ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli127.html : b11dd0cad16bae54e3c872a6888a17491f60ba7fde421b6b08a400188c0bfbad |
+| cvm-deliberacao-128-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli128.pdf : e77ab11c82f8cdf21a0762b0f607f822b14f1ada1dcf0e845e12ad8b5526fa17 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli128.html : 28644c4cd9032ca9fa2cad773978aa43fc84902d9c36c1bb113f6e0d656862b8 |
+| cvm-deliberacao-129-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli129.pdf : d606b81ac0f780c4c5920ad80abd0477571d1bc94582afd559ee845895ebc6fc ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli129.html : c566e6168bd4aa8880104b8122ac27412f1009b46c318eaac24b599d4573c63a |
 | cvm-deliberacao-13-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli013.pdf : c10d8e8f9997702641217cb42f09e52fd743d3e53e6dad79d5105e477a4e9b33 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli013.html : 35eb5e4cddb1f3a9b60671853ba81b01c3e1db63f1d99a51864e22c822c73f56 |
+| cvm-deliberacao-130-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli130.pdf : d2b19de22feab25cea73ca8def24acee9250cbd5190d25a33e637d65ce54afac ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli130.html : 0d16397b4fa0d5ab8ab05894cedc1f5a48b904ba89ba5797e2b5419dbdcb2220 |
+| cvm-deliberacao-131-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli131.pdf : c6a93aa5db994d6c6b5180133528c346b55e69de0eae2a0106ad444e72f8edf0 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli131.html : 9e87b08be2969ac4c3d05b384e4475d0977e49f84d3f2bb7d7b6bc6cfab711d4 |
+| cvm-deliberacao-132-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli132.pdf : fa42dd26726704bc49946ac3eae61ffdd275e621060ffe24befa261ad61a8269 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html : c30a84687855495496f6cc894ebc1e07126fd239307ce9f9dc551eb8a3cd38a9 |
+| cvm-deliberacao-133-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli133.pdf : 0184ff104171639484d7f00194a517547ff349b1d62f9f0641cf028f02f93afe ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli133.html : 04f011236c49e1169cd43c7430d0dc04868b505d4b8ee83114621542980d97c6 |
+| cvm-deliberacao-134-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli134.pdf : 4773a19d4ec7c032c3b0e0d44ba6616d13c9714dbedff07c6a1a447656f0b3e6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli134.html : 417870909e31cec547efaa2d914b2ee13aed9bdb1f0048ba182b73a19c728343 |
+| cvm-deliberacao-135-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli135.pdf : b941746e828590633d0a13576a4c72a4539024031814bfd6ddec618d7d2cc892 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli135.html : 5143e9ddc3ea92ecab0dc65d36161f2ad26891963b22f3bf22b7ba7f419986e7 |
+| cvm-deliberacao-136-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli136.pdf : 21fe5d05e580eed0320791cb40547127175cdfd022842d1d4a8670a8e361e091 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli136.html : 236763d55dc615a1d42f0f09db2890ca27498ccebaae519d45a984e208cc8f57 |
+| cvm-deliberacao-137-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli137.pdf : a84e20b8de85736cc446c772b77d45c784d724b6eafa4c9f3f387de5d813dae8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli137.html : 6d2e754d5da6aab17bc496c688046a2908c9af90c52bd59c6d60517b84c4891b |
+| cvm-deliberacao-138-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli138.pdf : ddb4c63aaf6e4dcd5eb6355fee01546d402b54145938d5f7329950eeb337626c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli138.html : fe111d5907948f3268ed0c155a5f6ef630b5db423cdc4c9d90899f5a9bce62be |
+| cvm-deliberacao-139-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli139.pdf : 5a47a7dfd45e687969bdd5ddd543383c61325af33059c7a5f2571694a6606779 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli139.html : 5412f9b4ec948da6291f3ac96891e5fc4506c5c038759f19abda7d8d25b5c872 |
 | cvm-deliberacao-14-1983 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli014.pdf : 641331d7b208842c72a40a89943f25abad84c8649c34c2fa77637c3b1c3377ce ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli014.html : 5bf58349204e6506c9477f5d6922a880310833382c99eb74b0e8fe5359c66e69 |
+| cvm-deliberacao-140-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli140.pdf : 60e5cffdc972303a8ebd72be66c9b5fdc25fad8e3b2e1267ac76e71f1b1dcceb ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli140.html : 5b2d00775ba5161ff4c9d23d0a2933dd8c3c418cffa6bbb23accb6971cb536ef |
+| cvm-deliberacao-141-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli141.pdf : 948390d9cb8be461a59dd42bad79fa0fe92b112fecedee024b7ef665035543ab ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli141.html : 1a30600cbaa925f40707af6417282c28c29c1861a0de4fb4c8ffb4990ecfa125 |
+| cvm-deliberacao-142-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli142.pdf : 53d89d0b55561277775533cffe20750019c53da98dfae932ebcf24659e4bc4e4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli142.html : 82bb13135f0bbadc7687f4cf03289a4ec60e0ecc135e11c33e19cca6fdea247b |
+| cvm-deliberacao-143-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli143.pdf : da99bf926622373e0a35251c25cdff09db102d091e3910ff1367f9cdd767fa60 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli143.html : 36e3cb19bb86dbd88cf82b2c83a8d45f5dd2e9ad217a66d93b40ddd30c9d05d0 |
+| cvm-deliberacao-144-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli144.pdf : 6a7ccd55f2df539b814c66a795ebd62b05745f18b1af6742aa0e6b022210feed ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli144.html : b3f342aeb5e8b7fcbac24c914fd2d04a6b5ba140eaa0d2602dd71161f7b9975b |
+| cvm-deliberacao-145-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli145.pdf : 7681ef484331815fbc66034b5b6e9a41eedccea27a55a81af70ce646eeb048a1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli145.html : 384716d4d9f41df4576feff971678d86dddffdb68dc6f2dff3d90ee05abf4d69 |
+| cvm-deliberacao-146-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli146.pdf : 92d28aacafb40412ee1a5d6a0290a86a8bf81f9d049d8adff3e6fc576fcee0b0 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli146.html : bc3f453fcd7a9ac517fb5ab7be7f6485b2eaf204d53ef021198bfa1cb56b9ce7 |
+| cvm-deliberacao-147-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli147.pdf : d83a0f5ad3ce4bc5913338de7bc1bcc539f7e0be048c43af93344d14f661210c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli147.html : 01a605bfc70a892e94829f61459e54516312be3a56e34eb187d7aaada8be9d0f |
+| cvm-deliberacao-148-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli148.pdf : f26a90018bd86638fe97cf999e21cb1d415c0fa3ffb93a214443824e1c4aaad5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli148.html : fa31dc84b40f6e6baf69f747373409287d21a9c203f0e356600f8396dbf58f1e |
+| cvm-deliberacao-149-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli149.pdf : e66c0cb798e4fdb5c5ec6680960b8602813bf7e3c49849a08046603ed510d4af ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli149.html : ef56aeff81d4e8ba1811631a6739e8d9e635f4911099ff2b40618037ae41cf66 |
 | cvm-deliberacao-15-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli015.pdf : e0a47694430dd88a3038d412e4cedcc8018ccd1d22611616d95f3c1e9b98be38 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli015.html : ef7e33a4e34dbc3ad607655f15c6b0a2b41f993d71ee5e2ca0f7c24c85b9f72f |
+| cvm-deliberacao-150-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli150.pdf : 13aa0fab0d39d6a2b077c0b9d18c9744f3c5d07c5b14631af984f3baed4da694 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli150.html : 106d8581b901bb1f2fb529317a0be244bdbd0eb4eee8f0f53dd46768446831fe |
 | cvm-deliberacao-16-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli016.pdf : 128aab8a2d23c648bb0cf78f66277d415f9bea3d7dccf169253dace3203eed00 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli016.html : 9cfb5d21588bdbdfe8269b1e917bab29be6987b4ef58219af8fd1c545024e626 |
 | cvm-deliberacao-17-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli017.pdf : 524555fb5c8550255bb78bd0c45199646f9bc2c03468fb10b1faa4317c5b38a6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli017.html : 3ea61b42bc6837defb7a11d6f34d2a2f9c111c0dc57e099de2ee3c7608e774ac |
 | cvm-deliberacao-18-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli018.pdf : 3a0152795361e3b805a8ead8d312f152cb0666e9b19aecdf8a93ec1ce0ee7289 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli018.html : f39cb236d75f4c9abb649e5d9ad0ee39ca040c89b8760de5650a6dfb90c648b1 |
@@ -1031,56 +1081,6 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-97-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli097.pdf : 87b2e3c4823770a54cb8a838b7e5e247aecef62d5624a716b386585a40532a7d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli097.html : 463259cb856ef87e872076f0dd9c6ef847ee42d0c9dfa512e2a2bb1996d2ff6c |
 | cvm-deliberacao-98-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli098.pdf : 7f07b0b574a387e5284bdd7ad978982dfa05cc3b2da435c6231ce528a63b7bb4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli098.html : 1735d5055f09c8bf5d47299a6503098a2ae96f98b4a90dcfcdeedeb698142fff |
 | cvm-deliberacao-99-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli099.pdf : ff05406fc03ebe5780fc8ff6ec8e7fe8d4786dd08148c6e0995a783d7965fa4a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli099.html : 8946cff6481d6176ffc3aed0a5c6f067426fcd75b6163b3a1c82c09886db8673 |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli101.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli102.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli103.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli104.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli105.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli106.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli107.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli108.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli109.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli110.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli111.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli112.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli114.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli115.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli117.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli118.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli119.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli120.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli121.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli123.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli124.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli125.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli126.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli127.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli128.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli129.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli130.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli131.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli133.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli134.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli135.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli136.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli137.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli138.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli139.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli140.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli141.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli142.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli143.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli144.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli145.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli146.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli147.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli148.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli149.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli150.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli151.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli152.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli153.html | não consultado |  |  |
