@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol161.html"
 sha256_fonte: "e6e02af57efb4a6159791e2d030680e887aa94dd80a9f9afac2c485e5d6a2cf7"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO A À RESOLUÇÃO CVM Nº 161, DE 13 DE JULHO DE 2022", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol161.pdf", "sha256": "e6e02af57efb4a6159791e2d030680e887aa94dd80a9f9afac2c485e5d6a2cf7", "formato": "pdf"}, {"rotulo": "ANEXO B À RESOLUÇÃO CVM Nº 161, DE 13 DE JULHO DE 2022", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol161.pdf", "sha256": "e6e02af57efb4a6159791e2d030680e887aa94dd80a9f9afac2c485e5d6a2cf7", "formato": "pdf"}]
 ---
 # Resolução CVM 161
@@ -365,19 +365,19 @@ Estabelece o conteúdo do Formulário de Referência dos Coordenadores de Oferta
 <tr><td>a. cursos concluídos;</td></tr>
 <tr><td>b. aprovação em exame de certificação profissional</td></tr>
 <tr><td>c. principais experiências profissionais durante os últimos 5 (cinco) anos, indicando:</td></tr>
-<tr><td> nome da instituição</td></tr>
-<tr><td> cargo e funções inerentes ao cargo</td></tr>
-<tr><td> atividade principal da instituição na qual tais experiências ocorreram</td></tr>
-<tr><td> datas de entrada e saída do cargo</td></tr>
+<tr><td>• nome da instituição</td></tr>
+<tr><td>• cargo e funções inerentes ao cargo</td></tr>
+<tr><td>• atividade principal da instituição na qual tais experiências ocorreram</td></tr>
+<tr><td>• datas de entrada e saída do cargo</td></tr>
 <tr><td>5.5 Em relação ao diretor responsável pelo cumprimento de regras, políticas, procedimentos e controles internos previstos na Resolução, fornecer:</td></tr>
 <tr><td>5.5.1 a. currículo, contendo as seguintes informações:</td></tr>
 <tr><td>a. cursos concluídos;</td></tr>
 <tr><td>b. aprovação em exame de certificação profissional (opcional)</td></tr>
 <tr><td>c. principais experiências profissionais durante os últimos 5 (cinco) anos, indicando:</td></tr>
-<tr><td> nome da instituição</td></tr>
-<tr><td> cargo e funções inerentes ao cargo</td></tr>
-<tr><td> atividade principal da instituição na qual tais experiências ocorreram</td></tr>
-<tr><td> datas de entrada e saída do cargo</td></tr>
+<tr><td>• nome da instituição</td></tr>
+<tr><td>• cargo e funções inerentes ao cargo</td></tr>
+<tr><td>• atividade principal da instituição na qual tais experiências ocorreram</td></tr>
+<tr><td>• datas de entrada e saída do cargo</td></tr>
 <tr><td>5.6 Fornecer informações sobre a estrutura mantida para intermediação de ofertas públicas de distribuição de valores mobiliários, incluindo:</td></tr>
 <tr><td>5.6.1 quantidade de profissionais envolvidos na atividade de intermediação, discriminando os números de (i) sócios, (ii) empregados e colaboradores e (iii) terceirizados</td></tr>
 <tr><td>5.6.2 principais sistemas de informação, rotinas e procedimentos envolvidos</td></tr>

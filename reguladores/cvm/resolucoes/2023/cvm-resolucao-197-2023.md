@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html"
 sha256_fonte: "014a572304ca9915103da15aa131ff28f61d3b3bbb71c4ebd0183baff480fa38"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol197.pdf", "sha256": "014a572304ca9915103da15aa131ff28f61d3b3bbb71c4ebd0183baff480fa38", "formato": "pdf"}]
 ---
 # Resolução CVM 197
@@ -108,4 +108,4 @@ Data de vigência e transição
 
 Divulgações quantitativas do risco de liquidez (itens 34(a) e 39(a) e (b)) [...] B11F Outros fatores que a entidade pode considerar ao fornecer a evidenciação requerida no item 39(c) incluem, mas não estão limitados a, se a entidade: [...]
 
-(h) possui instrumentos que permitem à entidade escolher se liquida seus passivos por intermédio da entrega de caixa (ou outro ativo financeiro) ou pela entrega de suas próprias ações; ou (i) possui instrumentos que são sujeitos a contratos master de liquidação; ou (j) acessou, ou tem acesso, a linhas de crédito conforme acordos de financiamento de fornecedores (conforme descrito no item 44G do CPC 03 (R2)) que proporcionam à entidade prazos de pagamento estendidos ou pagamento antecipado aos fornecedores da entidade.
+(h) possui instrumentos que permitem à entidade escolher se liquida seus passivos por intermédio da entrega de caixa (ou outro ativo financeiro) ou pela entrega de suas próprias ações; ~~ou~~ (i) possui instrumentos que são sujeitos a contratos master de liquidação; ou (j) acessou, ou tem acesso, a linhas de crédito conforme acordos de financiamento de fornecedores (conforme descrito no item 44G do CPC 03 (R2)) que proporcionam à entidade prazos de pagamento estendidos ou pagamento antecipado aos fornecedores da entidade.

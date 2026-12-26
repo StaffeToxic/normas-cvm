@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol152.html"
 sha256_fonte: "2d3ceb10d467a24f997366c76e8e9404702b5170a084467769538ca872dc83db"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-26"
 anexos: [{"rotulo": "ANEXO “A”", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol152.pdf", "sha256": "2d3ceb10d467a24f997366c76e8e9404702b5170a084467769538ca872dc83db", "formato": "pdf"}]
 ---
 # Resolução CVM 152
@@ -70,15 +70,15 @@ IN3. A apresentação das demonstrações contábeis, segundo muitos, parece ado
 
 IN4. Pelo que se tem conhecimento, essa não é uma situação tipicamente brasileira. Está havendo forte movimento mundial no sentido de se chegar a caminhos que tragam para as demonstrações contábeis apenas as informações que realmente interessam aos usuários no sentido de orientar as suas decisões sobre uma entidade. Tanto que discussões e documentos recentes têm surgido a respeito, como, por exemplo:
 
- O EFRAG – European Financial Reporting Advisory Group, que recomenda à União Europeia a adoção ou não dos documentos emitidos pelo IASB (IFRSs), emitiu em 2012 o documento: Towards a Disclosure Framework for the Notes, discutindo e coletando opiniões especificamente sobre a divulgação das notas explicativas. Como conclusão, propõe a elaboração de Estrutura Conceitual específica para a apresentação dessas notas.
+• O EFRAG – European Financial Reporting Advisory Group, que recomenda à União Europeia a adoção ou não dos documentos emitidos pelo IASB (IFRSs), emitiu em 2012 o documento: Towards a Disclosure Framework for the Notes, discutindo e coletando opiniões especificamente sobre a divulgação das notas explicativas. Como conclusão, propõe a elaboração de Estrutura Conceitual específica para a apresentação dessas notas.
 
- O ASAF – Accounting Standards Advisory Forum, do próprio IASB – International Accounting Standards Board, em sua reunião de setembro de 2013, discutiu intensamente o problema e deliberou propor ao board do IASB ações na direção de disciplinar as diretrizes gerais sobre divulgação e notas explicativas.
+• O ASAF – Accounting Standards Advisory Forum, do próprio IASB – International Accounting Standards Board, em sua reunião de setembro de 2013, discutiu intensamente o problema e deliberou propor ao board do IASB ações na direção de disciplinar as diretrizes gerais sobre divulgação e notas explicativas.
 
- O IASB divulgou o documento Discussion Forum – Financial Reporting Disclosure, em maio de 2013, reportando várias manifestações de usuários, preparadores e auditores a respeito de dificuldades relativas à qualidade das notas explicativas e recentemente criou um grupo para discutir exatamente Disclosure Initiative.
+• O IASB divulgou o documento Discussion Forum – Financial Reporting Disclosure, em maio de 2013, reportando várias manifestações de usuários, preparadores e auditores a respeito de dificuldades relativas à qualidade das notas explicativas e recentemente criou um grupo para discutir exatamente Disclosure Initiative.
 
- O FASB, em março de 2014, numa ação concreta, emitiu, para discussão, o Proposed Statement of Financial Accounting Concepts intitulado Conceptual Framework for Financial Reporting, Chapter 8: Notes to Financial Statements (41 páginas), como estrutura conceitual para a emissão das notas explicativas.
+• O FASB, em março de 2014, numa ação concreta, emitiu, para discussão, o Proposed Statement of Financial Accounting Concepts intitulado Conceptual Framework for Financial Reporting, Chapter 8: Notes to Financial Statements (41 páginas), como estrutura conceitual para a emissão das notas explicativas.
 
- O IASB, também em março de 2014 e também numa ação concreta, divulgou o staff paper sobre o projeto Disclosure Iniciative sobre Materiality, e o exposure draft ED/2014/1 Disclosure Initiative – proposed amendments to IAS 1, com o objetivo de introduzir modificações no IAS 1, Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, resultado de uma série de projetos de curto e médio prazos que visam melhorar os princípios de apresentação e divulgação por meio do uso de julgamento e do conceito de materialidade por parte das entidades.
+• O IASB, também em março de 2014 e também numa ação concreta, divulgou o staff paper sobre o projeto Disclosure Iniciative sobre Materiality, e o exposure draft ED/2014/1 Disclosure Initiative – proposed amendments to IAS 1, com o objetivo de introduzir modificações no IAS 1, Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, resultado de uma série de projetos de curto e médio prazos que visam melhorar os princípios de apresentação e divulgação por meio do uso de julgamento e do conceito de materialidade por parte das entidades.
 
 IN5. Este CPC decidiu, então, efetuar alguns levantamentos e concluiu que já existem diretrizes sobre a evidenciação, especialmente nas notas explicativas, em diversos Pronunciamentos, Interpretações e Orientações, principalmente no Pronunciamento Conceitual Básico - Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro e no Pronunciamento Técnico CPC 26, bem como na própria Lei das Sociedades por Ações (6.404/76) e em documentos de diversos órgãos reguladores.
 
