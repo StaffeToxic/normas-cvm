@@ -9,6 +9,7 @@ from __future__ import annotations
 import collections
 import math
 import re
+import statistics
 import unicodedata
 
 from cvm_archive.gates.fidelity import _markdown_parts, _read_html, _tokens
@@ -25,13 +26,15 @@ _LETTERHEAD = (
     r"rua cincinato braga, 340\b.*",
     r"rua teixeira da silva, (?:nº )?217\b.*",
     r"scn q\. ?02\b.*",
-    r"(?:3327-)?2030/2031",
-    r"3554-8686",
-    r"2000",
-    r"tel\.: ?\(21\) 3554-8686 - www\.cvm\.gov\.br",
+    r"superintend[êe]ncia de registro de valores mobili[áa]rios",
+    r"(?:(?:\(61\) ?)?3327-)?2030/2031",
+    r"(?:\(21\) ?)?3554-8686",
+    r"(?:(?:\(11\) ?)?2146-)?2000",
+    r"901 – brasil",
+    r"tel(?:\.|efone): ?\(21\) ?3554[-‐]\d{4} [-‐] www\.cvm\.gov\.br",
     r"(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?",
 )
-_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s*CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO) Nº|OF[ÍI]CIO[\s-]*CIRCULAR"
+_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s*CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO) Nº|OF[ÍI]CIO[\s/\u00ad-]*CIRCULAR"
                         r"|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))? CVM"
                         r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)(?:[ -]| - )CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
@@ -70,9 +73,17 @@ def _justified(kind: str, text: str, page: int, total: int, title: str, leading:
     if kind == "system-footer":
         stamp = re.fullmatch(r"\D+\d+ \(\d+\) SEI [\d./-]+ / pg\. (\d+)|(?:https://)?sei\.cvm\.gov\.br/controlador\.php\S+ (\d+/\d+)"
                              r"|https://sei\.cvm\.gov\.br/sei/controlador\.php\S+ (\d+/\d+)", text)
+        printed = re.fullmatch(r"(\d+) of (\d+) \d\d/\d\d/\d{4} \d\d:\d\d", text)
+        if printed:
+            return not leading and printed.groups() == (str(page), str(total))
         return not leading and stamp is not None and (stamp[1] or stamp[2] or stamp[3]) in (str(page), f"{page}/{total}")
+    if kind == "address-footer":
+        return not leading and bool(re.fullmatch(
+            r"(?:Sede: |(?:Superintendência )?Regional d[ea] (?:São Paulo|Brasília): )?(?:Rua Sete de Setembro, 111|Rua Cincinato Braga, 340|SCN Q)\b.* CEP: ?\d.* Tel\.: ?\(\d.*", text, re.I))
     if kind == "system-header":
-        return leading and bool(re.fullmatch(r"\d\d/\d\d/\d{4}( \d\d:\d\d)? SEI/CVM - \d+ - Ofício[^\d]*", text))
+        plain = text.replace("\u00ad", "-").replace(":: ", "").replace(" ::", "").replace("SEI / CVM", "SEI/CVM")
+        return leading and bool(re.fullmatch(
+            r"\d\d/\d\d/(\d\d){1,2}(,? \d\d:\d\d)? SEI/CVM - \d+ - Ofício[^\d]*|SEI/CVM - \d+ - Ofício-Circular https://super\.cvm\.gov\.br/\S+", plain))
     if kind == "page-number":
         if leading:
             return page > 1 and text == str(page)
@@ -92,7 +103,7 @@ def _apply_edits(pages: list[list[str]], conversion: Conversion) -> list[list[st
     title, kept = "", set()
     for number, lines in enumerate(remaining, 1):
         for edit in by_page[number]:
-            leading = edit.kind not in ("page-number", "system-footer") or edit.text == (lines[0] if lines else None)
+            leading = edit.kind not in ("page-number", "system-footer", "address-footer") or edit.text == (lines[0] if lines else None)
             position = 0 if leading else -1
             if (not lines or lines[position] != edit.text
                     or not _justified(edit.kind, edit.text, number, len(pages), title, leading, kept)):
@@ -121,7 +132,7 @@ def _without(found: list[str], text: str) -> list[str] | None:
     return None
 
 
-def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversion) -> bool:
+def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversion, words) -> bool:
     """Compare the reading order of both extractions, page by page."""
     if len(remaining) != len(raw):
         return False
@@ -137,8 +148,52 @@ def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversi
                 found = _without(found, part)
                 if found is None:
                     return False
-        if "".join(found) != _compact("".join(lines)):
+        if "".join(found) != _compact("".join(lines)) and not (
+                len(words) == len(raw) and _top_down(lines, "".join(found), words[number - 1])):
             return False
+    return True
+
+
+def _top_down(lines: list[str], raw: str, words) -> bool:
+    """Accept the lines of a page from top to bottom when the file only stores a header or a footer out of its place.
+
+    Each line must be whole in the other extraction, in at most three runs, and the
+    lines where a run ends may not be side by side: columns fail both conditions.
+    """
+    texts, rest = [_compact(line) for line in lines], _compact(raw)
+    free, ends, runs = set(range(len(texts))), set(), 0
+    while rest:
+        best: list[int] = []
+        for start in sorted(free):
+            run, position = [], 0
+            for index in range(start, len(texts)):
+                if index not in free or not rest.startswith(texts[index], position):
+                    break
+                run.append(index)
+                position += len(texts[index])
+            best = max(best, run, key=len)
+        runs += 1
+        if not best or runs > 3:
+            return False
+        rest = rest[sum(len(texts[index]) for index in best):]
+        free.difference_update(best)
+        ends.update((best[0] - 1, best[-1]))
+    if free:
+        return False
+    rows: list[list] = []
+    for word in sorted(words, key=lambda word: word[3]):
+        if rows and abs(word[3] - rows[-1][-1][3]) < 4:
+            rows[-1].append(word)
+        else:
+            rows.append([word])
+    heights: dict[str, list] = collections.defaultdict(list)
+    for row in rows:
+        heights[_compact("".join(word[4] for word in sorted(row)))].append((min(word[1] for word in row), max(word[3] for word in row)))
+    for index in ends:
+        if 0 <= index < len(texts) - 1:
+            above, below = heights[texts[index]], heights[texts[index + 1]]
+            if len(above) != 1 or len(below) != 1 or below[0][0] < above[0][1] - 2:
+                return False
     return True
 
 
@@ -157,7 +212,7 @@ def _signer_columns(lines: list[str], words, edits) -> list[str]:
     rows = [sorted(row) for row in rows]
     while rows and " ".join(word[4] for word in rows[-1]) in taken:
         rows.pop()
-    office = re.compile(r"\b(?:presidente|diretora?|ministr[oa]|secret[áa]ri[oa]|superintendente)\b", re.I)
+    office = re.compile(r"\b(?:presidente|diretora?|ministr[oa]|(?:sub)?secret[áa]ri[oa]|superintendente|gerente)\b", re.I)
     for start in range(max(0, len(rows) - 6), len(rows) - 1):
         block = rows[start:]
         spans = sorted((word[0], word[2]) for row in block for word in row)
@@ -169,15 +224,58 @@ def _signer_columns(lines: list[str], words, edits) -> list[str]:
         if widest < 9 or not block[0][0][0] < left <= block[0][-1][0]:
             continue
         sides = [[[word[4] for word in row if (word[0] >= left) is side] for row in block] for side in (False, True)]
-        texts = [" ".join(word for row in side for word in row) for side in sides]
-        size = len(_compact("".join(texts)))
-        kept, tail = list(lines), ""
-        while kept and len(tail) < size:
-            tail = _compact(kept.pop()) + tail
+        kept, ending = lines[:-len(block)], lines[-len(block):]
+        tail, texts = _compact("".join(ending)), ["", ""]
+        if len(lines) < len(block) or any(_compact(line) != "".join(first + second) for line, first, second in zip(ending, *sides)):
+            continue
+        for line, first in zip(ending, sides[0]):
+            # The space after the last letter of the first column; the words of the line keep their spaces.
+            cut = next((end for end in range(len(line) + 1) if len(_compact(line[:end])) == len("".join(first))), 0)
+            texts = [f"{texts[0]} {line[:cut]}".strip(), f"{texts[1]} {line[cut:].strip()}".strip()]
         if (all(sum(map(bool, side)) > 1 and office.search(text) for side, text in zip(sides, texts))
-                and not re.search(r"\d", tail) and _characters(tail) == _characters("".join(texts))):
+                and not re.search(r"\d", re.sub(r"(?<=Empresas)\d(?!\d)", "", tail)) and _characters(tail) == _characters("".join(texts))):
             return [*kept, *texts]
     return lines
+
+
+def _attach_marks(lines: list[str], raw: str) -> list[str]:
+    """Join the raised marks alone in a line to the next one, at the only places that the other extraction allows."""
+    raw, joined = _compact(raw), list(lines)
+    for index in range(len(lines) - 2, -1, -1):
+        mark, below = joined[index], joined[index + 1]
+        if isinstance(mark, _Table) or isinstance(below, _Table) or not _DETACHED.fullmatch(mark) or len(mark.split()) > 3:
+            continue
+        found = [below]
+        for text in reversed(mark.split()):
+            # From the last mark to the first, each one goes after a short word and before the marks already placed.
+            found = [line[:place.end()] + "\0" + text + line[place.end():] for line in found
+                     for place in re.finditer(r"(?<!\w)\w{1,3}(?=\W|$)", line.split("\0")[0])]
+        found = [line for line in (line.replace("\0", "") for line in found) if _compact(line) in raw]
+        if len(found) == 1 and _compact(below) not in raw:
+            joined[index:index + 2] = found
+    return joined
+
+
+def _is_whole_line(text: str, words) -> bool:
+    """Tell whether a short number fills a line of the text, at the usual size, and is not a raised mark."""
+    size = statistics.median(word[3] - word[1] for word in words) if words else 0
+    alone = [word for word in words if word[4] == text and word[3] - word[1] > 0.9 * size and not any(
+        other is not word and min(other[3], word[3]) - max(other[1], word[1]) > 0.3 * size for other in words)]
+    return len(alone) == 1
+
+
+def _same_order_above_signers(rows, remaining, raw: list[str], conversion: Conversion, words) -> bool:
+    """Compare the order above two signatures whose columns were proved; the file may store their parts in any order."""
+    if len(rows) != len(raw) or not rows or rows[-1] == remaining[-1]:
+        return False
+    start = next((index for index, pair in enumerate(zip(rows[-1], remaining[-1])) if pair[0] != pair[1]), 0)
+    found = [_compact(line) for line in raw[-1].split("\n") if line.strip()]
+    for edit in conversion.edits:
+        if edit.page == len(raw):
+            found = _without(found, _compact(edit.text)) or []
+    text = "".join(found)
+    return (text.startswith(_compact("".join(rows[-1][:start]))) and _characters(text) == _characters("".join(rows[-1]))
+            and _same_order(rows[:-1], raw[:-1], conversion, words[:-1]))
 
 
 def _repeated_edges(pages: list[list[str]]) -> bool:
@@ -213,7 +311,7 @@ def _join_notes(data: bytes, pages: list[list[str]]) -> tuple[list[list[str]], l
         for word in sorted(words, key=lambda word: word[1]):
             if not tops or word[1] < max(tops) - 1 or not word[4].isdecimal():
                 continue
-            row = sorted((other for other in words if min(other[3], word[3]) > max(other[1], word[1])), key=lambda other: other[0])
+            row = sorted((other for other in words if min(other[3], word[3]) - max(other[1], word[1]) > 0.4 * (word[3] - word[1])), key=lambda other: other[0])
             if row[0] == word and len(row) > 1 and row[1][0] - word[2] < 12 and (
                     word[3] - word[1]) / (row[1][3] - row[1][1]) < 0.8:
                 numbers.append(word[4])
@@ -276,7 +374,7 @@ def _note_inside_sentence(pages: list[list[str]]) -> bool:
             # A list item or a new device after the notes shows that the sentence before them had ended.
             item = re.match(r"\(?[a-z]+\)\s|\d+(?:\.\d+)*\.\s|Art\. \d|§ \d|[IVXLC]+ [–-] |ANEXO ", following[0]) if following else None
             # The mark of a note touches the word it follows.
-            if note and not item and not re.search(r"(?:[.:;][”\"]?|\(NR\))\d*$", before) and re.search(
+            if note and not item and not re.search(r"(?:[.:;][”\"]?|\(NR\)|^Atenciosamente,)\d*$", before) and re.search(
                     rf"[^\W\d][.,;:)”]*{note[1]}(?!\d)", " ".join(text)):
                 return True
         if (text and following and text[-1] == lines[-1] and re.search(r"\.$", text[-1])
@@ -515,16 +613,18 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         failures.append("pdf-extracao-divergente")
     if not layout or any(not page.strip() for page in layout):
         failures.append("pdf-pagina-sem-texto")
+    pages = [_attach_marks(*page) for page in zip(pages, raw)] if len(raw) == len(pages) else pages
     remaining = _apply_edits(pages, conversion)
     if remaining is None:
         failures.append("pdf-edicao-nao-justificada")
         remaining = pages
     else:
-        rows = list(remaining)
+        rows, words = list(remaining), word_boxes(data)
         if remaining and remaining[-1]:
-            remaining[-1] = _signer_columns(remaining[-1], word_boxes(data)[-1], [edit for edit in conversion.edits if edit.page == len(pages)])
+            remaining[-1] = _signer_columns(remaining[-1], words[-1], [edit for edit in conversion.edits if edit.page == len(pages)])
         # The file may store the two signatures by line or by column.
-        if not _same_order(remaining, raw, conversion) and not _same_order(rows, raw, conversion):
+        if not (_same_order(remaining, raw, conversion, words) or _same_order(rows, raw, conversion, words)
+                or _same_order_above_signers(rows, remaining, raw, conversion, words)):
             failures.append("pdf-ordem-divergente")
     if not remaining or not remaining[0] or not _ACT_TITLE.match(_opening_title(remaining[0])):
         failures.append("pdf-inicio-inesperado")
@@ -535,7 +635,8 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     if remaining is not pages or not conversion.edits:
         joined, starts = _join_notes(data, remaining)
         remaining = _place_notes(joined, starts, plain)
-    if any(_DETACHED.fullmatch(line) for lines in remaining for line in lines if not isinstance(line, _Table)):
+    if any(_DETACHED.fullmatch(line) and not (line.isdecimal() and _is_whole_line(line, words))
+           for lines, words in zip(remaining, word_boxes(data)) for line in lines if not isinstance(line, _Table)):
         failures.append("pdf-sobrescrito-isolado")
     if _note_inside_sentence(remaining):
         failures.append("pdf-nota-no-meio")

@@ -9,27 +9,34 @@ looks like columns stays a suspected table.
 from __future__ import annotations
 
 import re
-from collections import Counter
 
 from cvm_archive.convert.pdf_tables import word_lines
 
 __all__ = ["split_signers"]
 
-_OFFICE_RE = re.compile(r"\b(?:Presidente|Diretora?|Ministr[oa]|Secret[áa]ri[oa]|Superintendente)\b", re.I)
+_OFFICE_RE = re.compile(r"\b(?:Presidente|Diretora?|Ministr[oa]|(?:Sub)?secret[áa]ri[oa]|Superintendente|Gerente)\b", re.I)
 _SIGNED_RE = re.compile(r"(?:Original\s+)?assinado\s+(?:eletronicamente\s+|digitalmente\s+)?por", re.I)
 #: The free space between the columns, in points, and the most lines a signature takes.
 _GUTTER, _ROWS = 9, 6
 
 
-def _columns(lines) -> tuple[list[str], list[str]] | None:
-    """Split the lines at a space that no word crosses."""
+def _columns(lines, texts) -> tuple[list[str], list[str]] | None:
+    """Split the lines at a space that no word crosses; ``texts`` are the same lines, with the spaces of the file."""
     starts = sorted({word[0] for line in lines for word in line})
     width, right = max((right - max(word[2] for line in lines for word in line if word[0] < right), right) for right in starts[1:])
     # The first line has both names, or both notes of signature.
     if width < _GUTTER or not lines[0][0][0] < right <= lines[0][-1][0]:
         return None
-    sides = [[" ".join(word[4] for word in line if (word[0] >= right) == side) for line in lines] for side in (False, True)]
-    sides = [[text for text in side if text] for side in sides]
+    sides: list[list[str]] = [[], []]
+    for line, text in zip(lines, texts):
+        # Small capitals split a word of the position data in two, so the text comes from the line itself.
+        size, position = sum(len(word[4]) for word in line if word[0] < right), 0
+        while size:
+            size -= not text[position].isspace()
+            position += 1
+        for side, part in zip(sides, (text[:position], text[position:])):
+            if part.strip():
+                side.append(" ".join(part.split()))
     if all(len(side) > 1 and _OFFICE_RE.search(" ".join(side[1:])) for side in sides):
         return sides[0], sides[1]
     return None
@@ -48,17 +55,18 @@ def split_signers(page: str, words, ignored=()) -> str:
         lines.pop()
     for size in range(min(_ROWS, len(lines)), 1, -1):
         block = lines[-size:]
-        if any(re.search(r"\d", word[4]) for line in block for word in line):
+        # A department may have a number ("Acompanhamento de Empresas 5"); any other number may be a value.
+        if any(re.search(r"\d", word[4]) and not (len(word[4]) == 1 and before and before[4] == "Empresas")
+               for line in block for before, word in zip([None, *line], line)):
             continue
-        columns = _columns(block)
+        written = [line for line in page.split("\n") if line.strip()][-size:]
+        if ["".join(line.split()) for line in written] != ["".join(word[4] for word in line) for line in block]:
+            continue
+        columns = _columns(block, written)
         if columns is None:
             continue
-        text = "".join(word[4] for line in block for word in line)
-        rest = page.rstrip().split("\n")
-        tail = ""
-        while rest and len(tail) < len(text):
-            tail = "".join(rest.pop().split()) + tail
-        if Counter(tail) != Counter(text):
-            return page
+        rest, left = page.rstrip().split("\n"), size
+        while left:
+            left -= bool(rest.pop().strip())
         return "\n".join([*rest, "", "\n\n".join(entry for column in columns for entry in _entries(column))])
     return page
