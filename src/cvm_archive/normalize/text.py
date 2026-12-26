@@ -102,10 +102,10 @@ LEXICAL_HYPHEN_PREFIXES: frozenset[str] = frozenset(
 _WHITESPACE_RE = re.compile(r"\s+")
 _NON_BREAKING_SPACE = "\u00a0"
 
-_ARTICLE_MARKER_RE = re.compile(r"^Art\.?\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.]|$)")
+_ARTICLE_MARKER_RE = re.compile(r"^Art\.?\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?|[IVXLCDM]+)\.?(?=[\s.,]|$)")
 _SECTION_MARKER_RE = re.compile(r"^§\s*(?:\d+(?:[º°]+|o(?![a-zà-ú]))?(?:-?[A-Z]+)?)?\.?(?=[\s.]|$)")
 _UNIQUE_PARAGRAPH_MARKER_RE = re.compile(
-    r"^Par[áa]grafo\s+[úu]nico[.:]?(?=\s|$)", re.IGNORECASE
+    r"^Par[áa]grafo\s+[úu]nico(?:[.:]?(?=\s|$)|(?=\.{4}))", re.IGNORECASE
 )
 _DEVICE_MARKER_RE = re.compile(
     r"^(?:"
@@ -124,7 +124,9 @@ _HEADING_RE = re.compile(
     r"\s+(?P<number>(?:[IVXLCDM]+|\d+)\b|[A-Z]\.(?=\s))",
     re.IGNORECASE,
 )
-_ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo(?=\s+\d+(?:-[A-Z])?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b")
+_ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo(?=\s+(?:\d+|[IVXLCDM]+)(?:-[A-Z])?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b"
+                       # The only annex of an act has no number, only a name.
+                       r"|^ANEXO(?=\s+[A-ZÀ-Ý][A-ZÀ-Ý ,–-]{15,}$|\s+À\s+(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO)\s+CVM\b)")
 
 _LIST_MARKER_RE = re.compile(r"^(?P<marker>\d+[.)]|[*+-])(?=\s)")
 _URL_TOKEN_RE = re.compile(r"(?:[a-z][a-z0-9+.-]*://|www\.)\S+", re.IGNORECASE)
@@ -287,7 +289,7 @@ _PDF_BLOCK_START_RE = re.compile(
     r"|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]\s"
     r"|[a-z]\)\s"
     r"|(?:T[ÍI]TULO|T[íi]tulo|CAP[ÍI]TULO|Cap[íi]tulo|SE[ÇC][ÃA]O|Se[çc][ãa]o"
-    r"|SUBSE[ÇC][ÃA]O|Subse[çc][ãa]o|ANEXO|Anexo)\s+[“\"]?(?:[IVXLCDM\d]|[A-Z]\b)"
+    r"|SUBSE[ÇC][ÃA]O|Subse[çc][ãa]o|ANEXO(?:\s+NORMATIVO)?|Anexo)\s+[“\"]?(?:[IVXLCDM\d]|[A-Z]\b)"
     r"|\d+\.\s+[A-ZÀ-Ú]"
     r"|\d+(?:\.\d+)+\.\s"
     r"|•\s"
@@ -316,8 +318,8 @@ _LETTERHEAD_RE = re.compile(
 
 _TOPIC_HEADING_RE = re.compile(r"^\d+\.\s+[A-ZÀ-Ú]")
 _ACT_TITLE_RE = re.compile(
-    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM|OF[ÍI]CIO[\s-]*CIRCULAR"
-    r"|NOTA\s+EXPLICATIVA(?:\s+(?:[ÀA]|DA)\s+(?:RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O))?\s+CVM"
+    r"^(?:(?:PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\s+CVM|PARECER\s+DE\s+ORIENTA[ÇC][ÃA]O\s+N[ºo°]|OF[ÍI]CIO[\s-]*CIRCULAR"
+    r"|NOTA\s+EXPLICATIVA(?:\s+(?:[ÀA]|DA|DE)\s+(?:RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O))?\s+CVM"
     r"|(?:DECIS[ÃA]O|RESOLU[ÇC][ÃA]O|COMUNICADO)[\s-]+CONJUNT[AO]|PORTARIA[\s/]CVM/[A-Z]+|EDITAL\s+DE\s+(?:CONSULTA|AUDI[ÊE]NCIA)\s+P[ÚU]BLICA)\b",
     re.IGNORECASE,
 )
@@ -325,7 +327,7 @@ _ACT_TITLE_RE = re.compile(
 
 #: The whole title of an act on a line of its own, as it opens the document.
 _OPENING_TITLE_RE = re.compile(
-    r"^(?:(?:(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO|NOTA EXPLICATIVA(?: (?:À|A|DA) (?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO))?) CVM"
+    r"^(?:(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))?) CVM|PARECER DE ORIENTAÇÃO(?= N)"
     r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)[ -]CONJUNT[AO](?: [A-Z]+/[A-Z]+)?) N[ºO°o.]*\s*|PORTARIA CVM/[A-Z]+/Nº )"
     r"\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$|^NOTA EXPLICATIVA CVM Nº \d+(?:/\d{2})?\.?$"
     r"|^EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA [A-Z/]+ N[ºO°o.]*\s*\d+/\d{2,4}$")
@@ -490,6 +492,8 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
 
 def _title_key(text: str) -> str:
     """Reduce a title to its letters and numbers: the pages of one file write "Nº 8" and "No 08"."""
+    # The guidance opinions add "CVM" on some pages of the same file.
+    text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
     text = re.sub(r"(?<!\d)0+(?=\d)", "", unicodedata.normalize("NFKC", text.replace("°", "º")).casefold())
     return re.sub(r"\W", "", text)
 
