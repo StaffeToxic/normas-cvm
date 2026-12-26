@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T04:35:25.906459Z",
+  "gerado_em": "2026-12-26T04:44:41.028944Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 103,
+    "requisicoes": 101,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Ofício Circular",
       "catalogo_total": 605,
       "catalogo_metodo": "enumeração",
-      "publicados": 231,
-      "pendentes": 374,
+      "publicados": 236,
+      "pendentes": 369,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -6443,6 +6443,19 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-oficio-circular-snc-gna-01-2017",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0117.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0117.html": "4c183d2854289983e3f3c311c04c1be93eb1220766db6cbd540550663bcb1303",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-gna-0117.pdf": "a3b584154286a43e62dd6f7e92782c69e371f490977c57bbec1dff5517f7bd09"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-oficio-circular-snc-gna-01-2018",
       "estado": "pendente",
       "motivo": "ocr-pendente",
@@ -6452,6 +6465,123 @@
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-01-2018.html": "ed92731e6168fb4d699681aa3b755554c37b63784acddf683058921a147e096b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/OFICIOCIRCULAR_CVM_SNC_GNA_N_01_18.pdf": "0618270845f6722141fc182ef676166d38ef2a57c6eda3e934d7785ef45dc114"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-01-2019",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0119.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0119.html": "0af3d86d691d2d6acd519890dc4485674f2841e4cf00441e0469d77933d64353",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/ocsncgna0119.pdf": "599e57f0f8c85a07cac8f3f76639f6bc919d14d7d3af5f06dc4c5f5c3f0c0ec4"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-01-2020",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0120.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0120.html": "c5b2a1044b1bc989cefef73bd74bd11abc3d253e6ebd02f36fc9c9aa8df5a3c5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/OFICIO_CIRCULAR_01_2020__CVM_SNC_GNA.pdf": "21b6a1d8482f527e98ae09d93234a7e20686ecd1842ea5f340be9dfeafcb1bdb"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-01-2021",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0121.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0121.html": "3ebb5e764acd0efbd8441bb4f8785a45eafa52c877a2a993ef81636cdc556c14",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/ocsncgna0121.pdf": "bb9abcbbc43f63e5d2584ee8c61bec662b456e7418c9d58df5af56fe46ccedc8"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-01-2022",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna0122.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna0122.html": "27614f4d86c27ac0ef931892f3667d9c9a688cbaad31c2d49205eb167d869419",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/ofsncgna0122.pdf": "59361f28ae41ea8fc56b462155d19ec58359fa2b6f297a4047b6de35bc1b38fc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-01-2024",
+      "estado": "pendente",
+      "motivo": "tachado-ambiguo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0124.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0124.html": "a19029192ed0680518b24febe10e81eaa5dd85c3118fcd52c0eba06b4e5c4aef",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/Ocsncgna0124_retif.pdf": "062c0994e217ce3485e409f579388340e3a2668bd9ad949015bb2ae0d5659001"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-01-2025",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0125.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0125.html": "c426de4db6249238bc603f07e60c09c1683e2cdc282df4bdb8afdfb1067845b9",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/ocsncgna0125.pdf": "dc3db49a66f6f9fe021ac3a46ed1d50e498923be823894668683f596c4c90198"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-01-2026",
+      "estado": "pendente",
+      "motivo": "tachado-ambiguo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0126.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0126.html": "79b220bd1ccdbc8af1109fd4586fa335290cc8287298969049b419b58906df35",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/ocsncgna0126.pdf": "8252fe93d23dd8e4ac26bfbfd93db23ebcd1ac6f793d06df0f222079fa277aa0"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-02-2013",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0213.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0213.html": "4ac0026cf6895a6e6872c0ee240af1f803245681c5fb424a02650abf5d593bc4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-gna-0213.pdf": "810185be43031d786538e52aad697a5230ebdaa51a9a806fd32241d218aadd2d"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-gna-02-2016",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0216.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0216.html": "8643ec299f832d388d89d7fb68b6447fc59d79f5893321aaf4e058d5cfc00e4a",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/OficioCircular_CVM_SNC_GNA_022016.pdf": "152cc29106f8954ed563c2570d42728b13439fdb951747e198b15ff6df7db354"
       },
       "verificado_em": "2026-12-26"
     },
@@ -6897,6 +7027,534 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-oficio-circular-soi-01-2013",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-0113.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-0113.html": "1688774a8bd2e51cdf97c620dd807a9f5ddfc81f3f9d4973ea55b174d01dd73f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/soi/anexos/oc-soi-0113.pdf": "352e7aea357484cd8c5a711d8e88916b79d5a30ab97dbb9b2e33f9c5ff9a0420"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-soi-1-2025",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-goi-0125.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-goi-0125.html": "66d88910c0e80755fd0deba8407d6adbefc976a67dc91178960ff7b0b2dc80c5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/soi/anexos/oficiocircularsoigoi012025.pdf": "fef06160c229251f8833fcb50c97e45ba4f045bc64c9ce7cccdc573205383f82"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-soi-1-2026",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: artifact-act-date",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-012026.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-012026.html": "4d130db4b4d4b70d4a7c6f146438c2991f740f73689a292116094c05ad540c69",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/soi/anexos/ocsoi0126.pdf": "20fbe9bb45df52f75a77ee0dbf909c099bae7b9eb0fc34f129f25fe43d0805ea"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-soi-goi-1-1-2016",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-0116.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-0116.html": "c2cad1a313c055dc76bd7ba32c253695fe52d692d88605519e4677585b9f6871",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/soi/anexos/oc-soi-goi10116.pdf": "d11e63142ac57b0ed02be597f431dbaafd83a1e3ca3e882fa7159ff9b1333aed"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2009",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0109.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0109.html": "dbabc247670cdf209243763b0ec34e78f4277d8e140542beda65c8a1449ce44b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0109.pdf": "6ddcb5a372155b6952360f2db5855d4ca5622e6a49db8fecc8467f4d2ba87251"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2013",
+      "estado": "pendente",
+      "motivo": "ocr-pendente",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0113.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0113.html": "313af256367a0d0fe65d34ced344bfeb8995b4b6b6380fb4e1d4781f0bdb983c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0113.pdf": "6b1ee3abcbc0bd5ed2f4b93c94303a45e475c765962800199a407459911f8b8b"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2015",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0115.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0115.html": "e4de4f77093a7902e08bdce955287e166ffe2d587c49427cea6eac6e5ce520ff",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0115.pdf": "b361d3b2240cc6cf5dc1520bf9e216ab40a3e60c405950d07e75691eb6341484"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2016",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0116.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0116.html": "50afc0001d9c0df40e04145b6d16f6a0de6e5dc53253c0a20504b2e3dc73a950",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0116.pdf": "11b3885ba27561a03ead2a82750c8d9dad1c90433bba0adbc3bbc06d6a0d5ff9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2017",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0117.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0117.html": "d6bcf4c08bbf3643ffc258acbbe787939932b5d7613ad662966b0e15d34d5eae",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0117.pdf": "46b6f440b18e07ec2e1e5b51bf5e01a3fb961e071ec76ff78ddf1675af6e1993"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2018",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/OC_SRE_0118.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/OC_SRE_0118.html": "31a68c03f6285ca6dae5d435be4da55fa3bfd7a802d08cd80cc4c6e9ef2b38df",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/OFICIO_CIRCULAR_CVM_SRE_01_18.pdf": "6ccbb2e69ac99151e005606bbe8c2df076ae03958d374e3d83c16faea8e39e30"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2019",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2019/cvm-oficio-circular-sre-01-2019.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0119.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0119.html": "125b7864e5893ad8bb9c3637c6e30b84f803eaa596e4259581fe4e73489098ea",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/ocsre0119.pdf": "457a4731575c3bd2aab93151db12b777fbc6cb5da0a92fd3d720e4fea42754f1"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2020",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0120.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0120.html": "1b018a2324c8e92a3298e06bce94ff859d4899ec71532ff38185a4044b0e9392",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0120.pdf": "3ba1cd90b46477129a3b93104a915c5abfc93e0aa703d64a908194d7478578c8"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2021",
+      "estado": "pendente",
+      "motivo": "ocr-pendente",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-012021.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-012021.html": "d00d233acd5c65740d5f82f3a923f67b2f1ff1a741395e5b7ecb7f786afec1a7",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/OFICIO_CIRCULAR_2021__em_elaboracao_26FEV_para_publicacao.pdf": "6832a29405f75198b1480db2280df21b5916e83eea9b450c47e49f5b25c932ab"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2022",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0122.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0122.html": "124adb33760f8551a29a83e41a42b7a5a4b705c9ea7c83f82cef116d9f4e9173",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/ocsre012022.pdf": "46e5dbd38f6bcc5ad2d80e25582b70e5e5d22c0e64f3dd825ce6e4480a60f426"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2023",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0123.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0123.html": "77d755e5c753d7d2e4b8017db2a057477be9aa4a17463ceaa10bbe2cd4c2d237",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0123.pdf": "bb0cd7c547d6563ece173e83338492a1caa52a3b6eed0f403afaca5081fecde3"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2024",
+      "estado": "pendente",
+      "motivo": "anexo-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0124.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0124.html": "71e2e7268835da3d39496896b09616003ce0cd6e4439e0e81046410681a1fbd5"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2025",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0125.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0125.html": "b3c5a1ef948fbfdea0f890d08ee1ec253c15e7955f96345419cac999378f20c0",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0125.pdf": "7669f6d63c643e31adf66ace14de4f0bb553e184370a87775131f0dcc9153512"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-01-2026",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0126.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0126.html": "4947b66faaa79d24303c44b19940a440975d45d3d9cde406a27e77d3d8383fa1",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0126.pdf": "c6c27fae19e10482948d294a5c0aef4ae138a1b1737262b1fdd70d4677826185"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2015",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0215.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0215.html": "6f77fb70bde3b3216e00a116b6f6d3be928920a6f24938aa8dbe473beda77dfb",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0215.pdf": "31800b0ecb58d42e7a9ef1ff7f66e83d78f4e654677f58a84e3570d72e161d8b"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2016",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0216.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0216.html": "67d9ac92181cef33321507d0b29c2a794fb2d01467780cdfecc9f80a66aba1f0",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0216.pdf": "63021c9553ae04f8cc6494fa923c69eb306f717d6a352ad59fb52303be647ebc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2017",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2017/cvm-oficio-circular-sre-02-2017.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0217.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0217.html": "1719f9c60b0eb8a0f0d6825b42a305be4d65b34d1e104520857c08059579fcb4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0217.pdf": "c8c57b5996128bbfac56af73e82e2508566bdb309f4254cebd13924cfedc2941"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2019",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0219.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0219.html": "ef34c646b9878a6134800aadf96f57a4395d0be6000c250acaef675af5eeb24c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/ocsre0219.pdf": "8e3496c6940e99254b18020fef2c1545c7c1cd7002b16e1ac5cc9631e7f82639"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2020",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0220.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0220.html": "bdc4c3c7dc25b6fff99d43c0525fc4e3d9196340994e3e1898a00574ce6fc443",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0220.pdf": "0e34542c536570b451a99e90ef0b7c956321627f90b8b49ed81274c514677f2a"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2022",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2022/cvm-oficio-circular-sre-02-2022.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0222.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0222.html": "4bfb5d7776a66eca086128ed00e9824b447f027bbcd69ed9c365002540bd9ee0",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0222.pdf": "0ea0a8b3a5751ec62306ef8c0bc05fa6fa7ff7248906ea609d3ca81f0e0765c0"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2023",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0223.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0223.html": "12060d7241d3f37006b1770ed14ae7a5fb50d053b365f300f7252cd4e9ed4ee2",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0223.pdf": "8aab8a261cb8015428cf1ede4e6098bb5863bdacffbd11eb3e9f61f6f9b55219"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2024",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0224.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0224.html": "205e349307bf22fe7b994fab1b1c9d846fe979138420eb406f56cc34a91cd510",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0224.pdf": "8376bcd5027b1f0454cf1dfd5fae62d8c725265b04d04ea6ff965474d69d6042"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2025",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0225.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0225.html": "549e91b1b625f60858761777f8238004e950c79ded83607cee6b5fc959f9a0d6",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0225.pdf": "9b497f322f4204cc68a47d942cf47e26667a6fd1c520f3d6425220f099d6f671"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-02-2026",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0226.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0226.html": "20ef4a192350e22cacd05524c96ef1dab69720537cb001d58866e72f2a376f88",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0226.pdf": "de7cfb79fa462bad256e190a910a754114fc95d117149e5d9a5b8f9f2dc96fd9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-03-2018",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2018/cvm-oficio-circular-sre-03-2018.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-03-2018.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-03-2018.html": "ece1767d2cf22726f8a9582f2b58e8302198020577fa2ad146c0a83c27442fde",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0318.pdf": "b9f7afd5bf1a76306b3d1cc106a2c66d495a914fbdb06f1fe92ac1416bbfde44"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-03-2020",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2020/cvm-oficio-circular-sre-03-2020.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0320.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0320.html": "ff26233821981f7274ae321bb6e6751efe26c5d999647d540e1b4fd54ae2ed97",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0320.pdf": "a1474c5820546181ae567b03e4527b68ccd776ece9f43368453301cfa7e89aa6"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-03-2022",
+      "estado": "pendente",
+      "motivo": "anexo-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0322.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0322.html": "b0c871cba556e3fb3fff47fe9257bc720cef45c662cef1eb0c6e7bc15682d8ff"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-03-2023",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0323.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0323.html": "86999211395f50e561b5c60ab4589cc537e983ab038723a0f285a06a30da2626",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0323.pdf": "e72d6f81faaf97e0a6ee3bb93071ce2ac61246ee523fb6ca93b0b94a05bb1b5f"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-03-2024",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0324.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0324.html": "4a9994d5b72ed697e51d3bca9d2806f2b0080940d291242509f3a3fdb24d09f4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0324.pdf": "aea7811dc660b246502e17593418401533aeeee7e5daf1cbcc0f6781b63c96f5"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-03-2025",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0325.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0325.html": "35e37735b4454ea3ff4d70da44170e29a62ef4b64333c184d64f7be1069dd268",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0325.pdf": "80283535f8c90ce6f850b004122d3192de2c72a3b4623a3c4adb6d18d9d3863a"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-03-2026",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0326.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0326.html": "f7389a453898e53254ea3f3b837b8f974c3e4fc2893b2e4d9d7f5c12aa7d08de",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0326.pdf": "a8e22592f4541ebd98fb3a6cafd4cd6bdff16a891b50974e5511945b2a42699e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-04-2020",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0420.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0420.html": "0b3fe88ea2131c0744d9b074483034595051d02b4417606072f2290748de9521",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0420.pdf": "7a0e329bba141cb6fac947329a5ab6f5522b75b184160d88cfb3e3b8e0cedfba"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-04-2023",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0423.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0423.html": "b3ab9ed960bd07f328d5c53ca843ac5f0e5aedf5bbaed9ef2f2a044380a94ac4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0423.pdf": "ef9bf9ce064b560af673d4a3403217b3e304fb66c80d9b3e6a34cebbf908c0c7"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-04-2024",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0424.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0424.html": "88fe69acc53022421172e25944198c5c9af300a9aac1bdbc63391bfaea1fb932",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0424.pdf": "164b5d5106499db77b163a1efcec4c230e65f7a142ee42c98ce3d53726b3d00c"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-04-2025",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0425.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0425.html": "9d69ec398053799899ca6396aeac764c21a15b0562e9bc2172638dbebb197301",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-sre-0425.pdf": "31a8c11e88f5be85b563c079281187cf2639958664c264eaee519cc275fcc9cb"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-oficio-circular-sre-anual-2026",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-anual-2026-sre.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-anual-2026-sre.html": "d2d1a45fc2e6b6022c874700e1fbbd54a6dc78d5a6ff827b7ca4164f6088f516",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-anual-2026-sre.pdf": "5f612bddb737ecf1aaf74dadd93d0afd1b6610f9378d4dbbd86bd76d633f092a"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-oficio-circular-sse-snc-01-2024",
       "estado": "pendente",
       "motivo": "tabela-nao-reproduzida",
@@ -6972,506 +7630,6 @@
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/conjunto/occ-sep-sin-smi-snc-sre-0119.html": "d180630c6d2c492d5f2db4bce7496453ed02ffc5fd793f1b8559501126e40c07"
       },
       "verificado_em": "2026-12-26"
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0117.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0119.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0120.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0126.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0213.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0216.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna0122.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0121.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0124.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/ocsncgna0125.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-0113.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-0116.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-012026.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-goi-0125.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/OC_SRE_0118.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-anual-2026-sre.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0109.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0113.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0115.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0116.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0117.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0119.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0120.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-012021.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0122.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0123.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0124.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0125.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0126.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0215.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0216.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0217.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0219.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0220.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0222.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0223.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0224.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0225.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0226.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-03-2018.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0320.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0322.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0323.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0324.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0325.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0326.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0420.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0423.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0424.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-sre-0425.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
     },
     {
       "id": null,
