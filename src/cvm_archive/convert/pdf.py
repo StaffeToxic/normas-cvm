@@ -62,8 +62,10 @@ _NAME_RE = re.compile(r"[A-ZÀ-Ú][\w.'’]*(?: (?:d[aeo]s?|e|[A-ZÀ-Ú][\w.'’
 _OFFICE_RE = re.compile(r"(?:Presidente|Diretora?|Superintendente|Gerente|Chefe|Coordenadora?|Procuradora?)\b", re.I)
 
 _MARKER_GAP_RE = re.compile(
-    r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|Objeto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)]|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
+    r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|Objeto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)-]|[A-Z]\)|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
     r"|(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]{1,2})(?:\.\d+)*[.)]"
+    # A number such as "3.3" opens a title without figures.
+    r"|\d+(?:\.\d+)+(?=\s+[A-ZÀ-Ú][^\d|]{12,}$)"
     # An item number without punctuation counts only before a long sentence.
     r"|(?:[A-Z]{2}\s)?[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}(?=\s+[“\"]?[A-ZÀ-Ú].{45}))\s+"
 )
@@ -83,13 +85,28 @@ def extract_pdf_pages_raw(data: bytes) -> list[str]:
 #: An index line: a title and, in the right column, the items it covers.
 _INDEX_HEAD_RE = re.compile(r"\s*(?:Índice|Sumário|ÍNDICE|SUMÁRIO)\b(?:\s{3,}Ite(?:m|ns))?\s*")
 _INDEX_LINE_RE = re.compile(
-    r"\s*\S.*?\s{3,}(?:Ite(?:m|ns)|[A-Z]{0,3}\d+[A-Z]*(?:\s*(?:[-–,ae]|até)\s*[A-Z]{0,3}\d+[A-Z]*)*)\s*"
+    r"\s*\S.*?\s{3,}(?:Ite(?:m|ns)|[A-Z]{0,3}\d+ ?[A-Z]*(?:\s*(?:[-–,ae]|até)\s*[A-Z]{0,3}\d+ ?[A-Z]*)*)\s*"
 )
 #: The document system prints these two references on one line.
 _REFERENCE_RE = re.compile(r"\s*Ref ?erência: Proces\s?s\s?o nº (?:[\d./‐-]+|Of[íi]cios-[Cc]irculares [A-Z]+ \d{4})\s+Documento SEI nº \d+\s*")
 #: The two bodies that issue a joint act are named side by side below its title.
 _BODIES_RE = re.compile(r"\s*(?:[A-ZÀ-Ú]+ )+\s{2,}COMISSÃO DE VALORES MOBILIÁRIOS\s*|\s*COMISSÃO DE VALORES MOBILIÁRIOS\s{3,}(?:[A-ZÀ-Ú]+ ?)+\s*")
 _FIELD_RE = re.compile(r"[^:]+:|[\[(]\s*[\])]\s*\S.*")
+
+
+_WRAPPED_ENTRY_RE = re.compile(r"(\s*(?:(?=.*[^\W\d])\S.*?\s+)?)(\d+[A-Z]*(?:\s*[-–]\s*\d+[A-Z]*)*)\s*")
+
+
+def _join_wrapped_entry(line: str, following: list[str]) -> tuple[str, int]:
+    """Put the item number of an index entry after the rest of its title, printed in the next lines.
+
+    Return the entry and how many of the next lines it took.
+    """
+    found, size = _WRAPPED_ENTRY_RE.fullmatch(line), 0
+    while found and size < min(4, len(following)) and re.match(r"\s*[a-zà-ú]", following[size]) and not re.search(
+            r"\S\s{3,}\S|\d\s*$", following[size]):
+        size += 1
+    return (" ".join([found[1].rstrip(), *(text.strip() for text in following[:size])]) + f"   {found[2]}", size) if size else (line, 0)
 
 
 def _separate_entries(pages: list[str]) -> tuple[list[str], set[str]]:
@@ -100,15 +117,23 @@ def _separate_entries(pages: list[str]) -> tuple[list[str], set[str]]:
     """
     separated, entries, index = [], set(), False
     for page in pages:
-        lines = []
-        for line in page.split("\n"):
+        # Lines since the last entry: only the title of the next one may come between them.
+        lines, taken, since, source = [], 0, 9, page.split("\n")
+        for number, line in enumerate(source):
+            if taken:
+                taken -= 1
+                continue
+            if index and since < 4:
+                line, taken = _join_wrapped_entry(line, source[number + 1:])
             index = index or bool(_INDEX_HEAD_RE.fullmatch(line))
             fields = re.split(r"\s{3,}", line.strip())
             single = len(fields) == 2 and bool(_INDEX_LINE_RE.fullmatch(line))
             if (index and single) or _REFERENCE_RE.fullmatch(line) or _BODIES_RE.fullmatch(line) or (len(fields) > 1 and all(_FIELD_RE.fullmatch(field) for field in fields)):
+                since = 0
                 entries.add("".join(line.split()))
                 lines += [line, ""]
             else:
+                since += bool(line.strip())
                 lines.append(line)
         # An index is not longer than the page where it starts and the next one.
         index = index and any(_INDEX_HEAD_RE.fullmatch(line) for line in page.split("\n"))
@@ -215,7 +240,7 @@ def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
     pages = [_without_summary(pages[0]), *pages[1:]] if pages else pages
     for number, page in enumerate(pages):
         lines = [line for line in page.split("\n")
-                 if "|" in line or _COLUMN_GAP_RE.search(re.sub(r"\s+\(NR\)$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
+                 if "|" in line or _COLUMN_GAP_RE.search(re.sub(r"\s+(?:\(NR\)|[eE])$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
         suspects = {"".join(line.split()) for line in lines} - known
         # A table has more than one line. A single gap between long halves of a lone line is spacing.
         if len(suspects) == 1 and len(lines) == 1:
@@ -280,16 +305,34 @@ def _reader(data: bytes, page: int):
     return lambda word, left, right: box_text(data, page, left, word[1], right, word[3])
 
 
-def _paragraphs(pages: list[str], words, drawn, edits, struck) -> list[str]:
-    """Return the paragraphs of the file, with each footnote after the paragraph that ends its page."""
+def _outside_tables(text: str) -> str:
+    return "".join(re.sub(r"\x00\d+\x00", "", text).split())
+
+
+def _paragraphs(pages: list[str], words, drawn, edits, struck) -> tuple[list[str], list[int] | None]:
+    """Return the paragraphs of the file, with each footnote after the paragraph that ends its page.
+
+    When that moves a note, also return the place in the file of each character outside tables.
+    """
     split = [split_notes(page, words[number - 1], drawn[number - 1], [edit.text for edit in edits if edit.page == number])
              for number, page in enumerate(pages, 1)]
-    if any(any(flags) for _, flags in struck):
-        # Struck text is matched in the order of the file, so the notes stay where they are.
-        return reconstruct_pdf_paragraphs(["\n\n".join([page, *notes]) for page, notes in split])
     bodies = [page for page, _ in split]
     notes = [[text for note in notes for text in reconstruct_pdf_paragraphs([note])] for _, notes in split]
-    return place_notes(reconstruct_pdf_paragraphs(bodies), bodies, notes) or reconstruct_pdf_paragraphs(pages)
+    placed = place_notes(reconstruct_pdf_paragraphs(bodies), bodies, notes)
+    if placed is None:
+        if any(any(flags) for _, flags in struck):
+            pages = ["\n\n".join([page, *texts]) for page, texts in split]
+        return reconstruct_pdf_paragraphs(pages), None
+    # Both the text and the notes keep their own order; only one moves past the other.
+    origin, position = {False: [], True: []}, 0
+    for body, texts in zip(bodies, notes):
+        for note, size in ((False, len(_outside_tables(body))), (True, len(_outside_tables("".join(texts))))):
+            origin[note] += range(position, position + size)
+            position += size
+    streams, order = {note: iter(places) for note, places in origin.items()}, []
+    for text, note in placed:
+        order += itertools.islice(streams[note], len(_outside_tables(text)))
+    return [text for text, _ in placed], order
 
 
 def _body_strikes(pages: list[str], struck) -> tuple[str, list[bool]]:
@@ -379,14 +422,18 @@ def convert_pdf(
         return Conversion(source_text=raw_text, markdown="", pending_reason=reason, edits=edits)
 
     try:
-        paragraphs, tables, texts = _join_split_tables(_paragraphs(cleaned, words, drawn, edits, struck), tables, texts)
+        paragraphs, order = _paragraphs(cleaned, words, drawn, edits, struck)
+        paragraphs, tables, texts = _join_split_tables(paragraphs, tables, texts)
     except UnreadableTable as exc:
         return Conversion(source_text=raw_text, markdown="", warnings=(str(exc),),
                           pending_reason="tabela-nao-reproduzida", edits=edits)
     source_text, markdown, strikes = "\n\n".join(paragraphs), format_pdf_blocks(paragraphs), None
     if any(any(flags) for _, flags in struck):
         try:
-            markdown = _strike_blocks(markdown, _body_strikes(cleaned, struck))
+            text, flags = _body_strikes(cleaned, struck)
+            if order is not None:
+                text, flags = "".join(text[place] for place in order), [flags[place] for place in order]
+            markdown = _strike_blocks(markdown, (text, flags))
             strikes = [[struck_characters([word], drawn[box[0] - 1], _reader(pdf_bytes, box[0])) for box in cell for word in cell_words((box,), words)]
                        for table in tables for cell in table.cells]
             strikes = [("".join(text for text, _ in parts), [flag for _, flags in parts for flag in flags]) for parts in strikes]

@@ -1,7 +1,9 @@
 """Footnotes: found by the line above them and placed after the sentence they would cut."""
 
 import unittest
+from unittest.mock import patch
 
+from cvm_archive.convert import pdf
 from cvm_archive.convert.pdf_notes import place_notes, split_notes
 from cvm_archive.normalize.text import reconstruct_pdf_paragraphs
 
@@ -35,16 +37,24 @@ class PlaceNotesTests(unittest.TestCase):
     def test_note_goes_after_the_sentence_that_crosses_the_page(self):
         pages = ["Art. 1º A regra vale para o ativo e o seu valor", "residual.\n\nArt. 2º Outra regra."]
         placed = place_notes(reconstruct_pdf_paragraphs(pages), pages, [["1 Nota."], []])
-        self.assertEqual(placed, ["Art. 1º A regra vale para o ativo e o seu valor residual.", "1 Nota.", "Art. 2º Outra regra."])
+        self.assertEqual(placed, [("Art. 1º A regra vale para o ativo e o seu valor residual.", False), ("1 Nota.", True), ("Art. 2º Outra regra.", False)])
 
     def test_note_stays_when_the_sentence_ends_on_the_page(self):
         pages = ["Art. 1º Regra.", "Art. 2º Outra regra."]
-        self.assertEqual(place_notes(list(pages), pages, [["1 Nota."], []]), [pages[0], "1 Nota.", pages[1]])
+        self.assertEqual(place_notes(list(pages), pages, [["1 Nota."], []]), [(pages[0], False), ("1 Nota.", True), (pages[1], False)])
 
     def test_table_that_crosses_the_page_is_not_cut(self):
         pages = ["\x000\x00", "\x001\x00\nFim."]
         self.assertEqual(place_notes(["\x000\x00", "\x001\x00", "Fim."], pages, [["1 Nota."], []]),
-                         ["\x000\x00", "\x001\x00", "1 Nota.", "Fim."])
+                         [("\x000\x00", False), ("\x001\x00", False), ("1 Nota.", True), ("Fim.", False)])
+
+    def test_place_in_the_file_of_each_character(self):
+        pages, struck = ["o valor\n1 Nota.", "final.\n\nFim."], [("", [True]), ("", [])]
+        with patch.object(pdf, "split_notes", side_effect=[("o valor", ["1 Nota."]), (pages[1], [])]):
+            paragraphs, order = pdf._paragraphs(pages, [(), ()], [(), ()], (), struck)
+        source = "".join("".join(pages).split())
+        self.assertEqual(paragraphs, ["o valor final.", "1 Nota.", "Fim."])
+        self.assertEqual("".join(source[place] for place in order), "".join("".join(paragraphs).split()))
 
     def test_text_that_changed_is_refused(self):
         self.assertIsNone(place_notes(["Outra coisa."], ["Regra."], [["1 Nota."]]))

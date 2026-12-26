@@ -10,7 +10,7 @@ from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.gates import pdf as gate
 from cvm_archive.gates.fidelity import check_fidelity
 from cvm_archive.gates.pdf import check_pdf
-from cvm_archive.models import DrawnTable, Edit
+from cvm_archive.models import Conversion, DrawnTable, Edit
 
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "pdf"
@@ -255,9 +255,22 @@ class NoteGateTests(unittest.TestCase):
 
     def test_note_placed_after_the_sentence_it_would_cut(self):
         pages = [["o seu valor", "1 Nota."], ["residual.", "Art. 2º Outra."]]
-        moved = gate._place_notes(pages, [1, None], "o seu valor residual.\n1 Nota.\nArt. 2º Outra.")
+        moved, moves = gate._place_notes(pages, [1, None], "o seu valor residual.\n1 Nota.\nArt. 2º Outra.")
         self.assertEqual(moved, [["o seu valor"], ["residual.", "1 Nota.", "Art. 2º Outra."]])
-        self.assertEqual(gate._place_notes(pages, [1, None], "o seu valor\n1 Nota.\nresidual."), pages)
+        self.assertEqual(gate._place_notes(pages, [1, None], "o seu valor\n1 Nota.\nresidual."), (pages, []))
+        self.assertEqual(moves, [(0, 1, 1)])
+
+    def test_strikes_follow_the_note_that_moved(self):
+        pages, words = [["valor", "1 Nota."], ["residual.", "Fim."]], []
+        for rows in (("valor", "1", "Nota."), ("residual.", "Fim.")):
+            words.append(tuple((50, 100 + 20 * row, 90, 110 + 20 * row, text) for row, text in enumerate(rows)))
+        strike = (((45, 144.8, 95, 145.2),), ())
+        with patch.object(gate, "rulings", lambda data: strike), patch.object(gate, "word_boxes", lambda data: tuple(words)):
+            for text, expected in (("valor residual.\n\n1 ~~Nota.~~\n\nFim.", True), ("valor ~~resid~~ual.\n\n1 Nota.\n\nFim.", False),
+                                   ("valor residual.\n\n1 Nota.\n\nFim.", False)):
+                with self.subTest(text=text):
+                    self.assertEqual(gate._strikes_match(b"", pages, Conversion("", text), [(0, 5, 9)]), expected)
+            self.assertFalse(gate._strikes_match(b"", pages, Conversion("", "valor residual.\n\n1 ~~Nota.~~\n\nFim.")))
 
 
 class SignerGateTests(unittest.TestCase):

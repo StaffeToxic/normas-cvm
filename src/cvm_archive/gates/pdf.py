@@ -34,7 +34,7 @@ _LETTERHEAD = (
     r"tel(?:\.|efone): ?\(21\) ?3554[-‐]\d{4} [-‐] www\.cvm\.gov\.br",
     r"(?:https?://)?www\.(?:cvm\.gov\.br|gov\.br/cvm)/?",
 )
-_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s*CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO) Nº|OF[ÍI]CIO[\s/\u00ad-]*CIRCULAR"
+_ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s*CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO|DELIBERAÇÃO) Nº|OF[ÍI]CIO[\s/\u00ad-]*CIRCULAR"
                         r"|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))? CVM"
                         r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)(?:[ -]| - )CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
@@ -52,10 +52,10 @@ def _compact(text: str) -> str:
 
 
 def _title_parts(text: str) -> list[str]:
-    """Return the words of a title; the pages of one file write "Nº 8" and "No 08"."""
+    """Return the words of a title; the pages of one file write "Nº 8" and "No 08", or "12DE"."""
     # The guidance opinions add "CVM" on some pages of the same file.
     text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
-    return [word.lstrip("0") for word in re.findall(r"\w+", re.sub(r"\b(n[oº°]?)[.\s]*(?=\d)", " ", text, flags=re.I).lower())]
+    return [word.lstrip("0") for word in re.findall(r"\d+|[^\W\d]+", re.sub(r"\b(n[oº°]?)[.\s]*(?=\d)", " ", text, flags=re.I).lower())]
 
 
 def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool, kept: set[str] = frozenset()) -> bool:
@@ -65,6 +65,8 @@ def _justified(kind: str, text: str, page: int, total: int, title: str, leading:
             re.fullmatch(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO) CVM Nº (?:\[\W*\],? DE ){2}\[\W*\] DE \d{4}", text))
     if kind == "letterhead":
         return leading and any(re.fullmatch(pattern, text, re.I) for pattern in _LETTERHEAD)
+    if kind == "stray-letter":
+        return leading and text == "v"
     if kind == "running-title":
         # The first page of a consolidated act adds the amending acts after the date.
         dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", title, re.I)
@@ -105,6 +107,8 @@ def _apply_edits(pages: list[list[str]], conversion: Conversion) -> list[list[st
         for edit in by_page[number]:
             leading = edit.kind not in ("page-number", "system-footer", "address-footer") or edit.text == (lines[0] if lines else None)
             position = 0 if leading else -1
+            if edit.kind == "stray-letter" and not _ACT_TITLE.match("".join(lines[1:2])):
+                return None
             if (not lines or lines[position] != edit.text
                     or not _justified(edit.kind, edit.text, number, len(pages), title, leading, kept)):
                 return None
@@ -256,6 +260,24 @@ def _attach_marks(lines: list[str], raw: str) -> list[str]:
     return joined
 
 
+def _join_index_entries(lines: list[str], raw: str) -> list[str]:
+    """Put the item number of an index entry after the whole title, when only the other extraction shows it there."""
+    raw, joined = _compact(raw), list(lines)
+    for index, line in enumerate(lines):
+        found = None if isinstance(line, _Table) else re.fullmatch(r"((?:.*[^\W\d].*? )?)(\d+[A-Z]*(?: ?[-–] ?\d+[A-Z]*)*)", line)
+        for size in range(1, 5):
+            rest = lines[index + 1:index + 1 + size]
+            if not found or len(rest) < size or isinstance(rest[-1], _Table) or not re.match(r"[a-zà-ú]", rest[-1]):
+                break
+            title = _compact(found[1] + "".join(rest))
+            # A number alone in its line needs the title above it as well.
+            title = title if found[1] or not index else _compact(lines[index - 1]) + title
+            if _compact(line + rest[0]) not in raw and title + _compact(found[2]) in raw:
+                joined[index:index + 1 + size] = [found[1].strip(), *rest[:-1], f"{rest[-1]} {found[2]}"]
+                break
+    return [line for line in joined if line]
+
+
 def _is_whole_line(text: str, words) -> bool:
     """Tell whether a short number fills a line of the text, at the usual size, and is not a raised mark."""
     size = statistics.median(word[3] - word[1] for word in words) if words else 0
@@ -313,7 +335,7 @@ def _join_notes(data: bytes, pages: list[list[str]]) -> tuple[list[list[str]], l
                 continue
             row = sorted((other for other in words if min(other[3], word[3]) - max(other[1], word[1]) > 0.4 * (word[3] - word[1])), key=lambda other: other[0])
             if row[0] == word and len(row) > 1 and row[1][0] - word[2] < 12 and (
-                    word[3] - word[1]) / (row[1][3] - row[1][1]) < 0.8:
+                    word[3] - word[1]) / (row[1][3] - row[1][1]) < 0.85:
                 numbers.append(word[4])
         if numbers and [int(number) for number in numbers] == list(range(int(numbers[0]), int(numbers[0]) + len(numbers))):
             for index in range(len(lines) - 1, -1, -1):
@@ -339,10 +361,13 @@ def _join_notes(data: bytes, pages: list[list[str]]) -> tuple[list[list[str]], l
     return joined, starts
 
 
-def _place_notes(pages: list[list[str]], starts: list[int | None], plain: str) -> list[list[str]]:
-    """Move the notes that cut a sentence at a page break to where the published paragraph ends."""
+def _place_notes(pages: list[list[str]], starts: list[int | None], plain: str) -> tuple[list[list[str]], list[tuple[int, int, int]]]:
+    """Move the notes that cut a sentence at a page break to where the published paragraph ends.
+
+    Also return each move: the page, its first line of notes and how many lines of the next page come before them.
+    """
     paragraphs = [_compact(line) for line in plain.splitlines() if line.strip()]
-    placed = [list(lines) for lines in pages]
+    placed, moves = [list(lines) for lines in pages], []
     # From the last page to the first, so that moving lines does not change the positions still to use.
     for number, start in reversed(list(enumerate(starts[:-1]))):
         if not start or isinstance(pages[number][start - 1], _Table):
@@ -360,8 +385,9 @@ def _place_notes(pages: list[list[str]], starts: list[int | None], plain: str) -
             if paragraphs[found[0] - 1].endswith(whole):
                 placed[number + 1][size:size] = pages[number][start:]
                 del placed[number][start:]
+                moves.append((number, start, size))
                 break
-    return placed
+    return placed, moves
 
 
 def _note_inside_sentence(pages: list[list[str]]) -> bool:
@@ -475,8 +501,13 @@ def _flagged(markdown: str) -> list[tuple[str, bool]]:
     return found
 
 
-def _strikes_match(data: bytes, remaining: list[list[str]], conversion: Conversion) -> bool:
-    """Compare the struck words of the file with the published ones, character by character."""
+def _length(lines: list[str]) -> int:
+    """Count the characters outside tables, without spaces."""
+    return sum(len(_compact(unicodedata.normalize("NFC", line))) for line in lines if not isinstance(line, _Table))
+
+
+def _strikes_match(data: bytes, remaining: list[list[str]], conversion: Conversion, moves=()) -> bool:
+    """Compare the struck words of the file with the published ones, character by character, after the moves of the notes."""
     words, lines = word_boxes(data), rulings(data)
     if len(words) != len(remaining) or len(lines) != len(remaining):
         return False
@@ -492,19 +523,22 @@ def _strikes_match(data: bytes, remaining: list[list[str]], conversion: Conversi
     expected = []
     for characters, content in zip(pages, remaining):
         text, position = "".join(character for character, _ in characters), 0
+        expected.append([])
         for line in content:
             if isinstance(line, _Table):
                 continue
             line = _compact(unicodedata.normalize("NFC", line))
             if not any(mark for _, mark in characters):
-                expected += [(character, False) for character in line]
+                expected[-1] += [(character, False) for character in line]
                 continue
             start = text.find(line, position)
             if start < 0:
                 return False
-            expected += characters[start:start + len(line)]
+            expected[-1] += characters[start:start + len(line)]
             position = start + len(line)
-    if expected != _flagged(re.sub(r"(?ms)^<table>$.*?^</table>$", "", conversion.markdown)):
+    for number, start, before in moves:
+        expected[number], expected[number + 1][before:before] = expected[number][:start], expected[number][start:]
+    if sum(expected, []) != _flagged(re.sub(r"(?ms)^<table>$.*?^</table>$", "", conversion.markdown)):
         return False
     contents = [cell for table in re.findall(r"(?ms)^<table>$(.*?)^</table>$", conversion.markdown)
                 for cell in re.findall(r"<td[^>]*>(.*?)</td>", table, re.S)]
@@ -613,7 +647,7 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         failures.append("pdf-extracao-divergente")
     if not layout or any(not page.strip() for page in layout):
         failures.append("pdf-pagina-sem-texto")
-    pages = [_attach_marks(*page) for page in zip(pages, raw)] if len(raw) == len(pages) else pages
+    pages = [_join_index_entries(_attach_marks(lines, text), text) for lines, text in zip(pages, raw)] if len(raw) == len(pages) else pages
     remaining = _apply_edits(pages, conversion)
     if remaining is None:
         failures.append("pdf-edicao-nao-justificada")
@@ -628,13 +662,15 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
             failures.append("pdf-ordem-divergente")
     if not remaining or not remaining[0] or not _ACT_TITLE.match(_opening_title(remaining[0])):
         failures.append("pdf-inicio-inesperado")
-    if not _strikes_match(data, remaining, conversion):
-        failures.append("pdf-tachado")
     plain = _markdown_parts(conversion.markdown)[0]
-    edges = remaining
+    edges, moves = remaining, []
     if remaining is not pages or not conversion.edits:
         joined, starts = _join_notes(data, remaining)
-        remaining = _place_notes(joined, starts, plain)
+        remaining, moves = _place_notes(joined, starts, plain)
+        # The characters before each place, which joining a mark to its note does not change.
+        moves = [(number, _length(joined[number][:start]), _length(joined[number + 1][:size])) for number, start, size in moves]
+    if not _strikes_match(data, edges, conversion, moves):
+        failures.append("pdf-tachado")
     if any(_DETACHED.fullmatch(line) and not (line.isdecimal() and _is_whole_line(line, words))
            for lines, words in zip(remaining, word_boxes(data)) for line in lines if not isinstance(line, _Table)):
         failures.append("pdf-sobrescrito-isolado")
