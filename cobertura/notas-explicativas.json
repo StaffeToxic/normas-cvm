@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T00:14:04.179857Z",
+  "gerado_em": "2026-12-26T00:23:34.611431Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 105,
+    "requisicoes": 56,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Nota Explicativa",
       "catalogo_total": 77,
       "catalogo_metodo": "enumeração",
-      "publicados": 47,
-      "pendentes": 30,
+      "publicados": 66,
+      "pendentes": 11,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -466,6 +466,246 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-nota-explicativa-instrucao-108-1989",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-edicao-nao-justificada, pdf-inicio-inesperado, pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, pdf-sequencia, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota108.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota108.html": "ae65f4278a0596857e065db2a7793e3a16c2210c77360819beed309aac984ddc",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota108.pdf": "2d384c78d2638b94017c11e2ebcdbc676d658abbcb6e9ee33e6a57b51382b1b2"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-118-1990",
+      "estado": "pendente",
+      "motivo": "artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota118.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota118.doc: republicacao-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota118.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota118.html": "18b116dddceda763c6241ce55ead92ceba2d8660a419fe43777c88d0200d82c9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-134-1990",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota134.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota134.html": "dbbb92220e86532fe7b6b7bce01db3ff23462a183fc5c6df733c2a9858ab87ac",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota134.pdf": "9ff27981e3595e9e804b03ecbf17c326762e202477318004358140ff2e3dda34"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-155-1991",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1991/cvm-nota-explicativa-instrucao-155-1991.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota155.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota155.html": "4c4c6d5efc0149c9a9b550a2f6cc0614d03f0e8d4a5789bf7aaf4b86f4a3ee7c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota155.pdf": "c41f1a178c9097ad5130538a75da6f28a984253e788d541b8d1eb257e5172210"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-160-1991",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1991/cvm-nota-explicativa-instrucao-160-1991.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota160.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota160.html": "b98c7d93c78fb802d9485116862c2a60642b9426816f57d3fa1a58623ebdcad9",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota160.pdf": "d843f6cc58f40cad27e446ef45fa5269a55198a36765b0162b5629ce3c8fa234"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-189-1992",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota189.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota189.html": "6011da790ed617c0cee5b8832e8023f503b4dc3ed624aae33f46f7ade6ad8c3b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota189.pdf": "bbb8ea5874e0d52b127f404ef6e22802b610f749fd8964b837694888e3fc53ab"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-191-1992",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html": "c7e7a8e51feebf6ebb5edca351204f34fc4ba11719ae14e74756fb524f1899fa",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota191.pdf": "e15d04a2e3e66c38f67eaff64bab747db03c6ffa39baaf4a4d9a55b658cd8af3"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-192-1992",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1992/cvm-nota-explicativa-instrucao-192-1992.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota192.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota192.html": "22f74f59dee27007399b5efef40a1802467b43c1938501a6d31497d2a52a67ad",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota192.pdf": "0c6d6bf6be91b961e728b315eb6544d7ac488380378b83d6b8c4e9c5c2ad072e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-204-1993",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1993/cvm-nota-explicativa-instrucao-204-1993.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota204.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota204.html": "8aa9c182069a8169ba96551a535ada78ab9cd8567044f67496575240516237f7",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota204.pdf": "9be5051fb4915d83618d30924bdf9ab5d17b06a812652b85eb0a392cd7ee170d"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-206-1994",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html": "2677516aaff325beaa45a89732aab7b0264c0c22ddd8b559178d482dce8d7c84",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota206.pdf": "aec44ad56ce8060dbaf976e3b72b8415bcdd890310500d58496695aac9a61332"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-235-1995",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1995/cvm-nota-explicativa-instrucao-235-1995.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota235.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota235.html": "2edf9b9d2811702773a1819c17c3ea81c8043973b6d7bdb108a539afe2955689",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota235.pdf": "c01e1991dcff13cfca16676fb4442118c0a1dc73656ffa5a61c17fb0daa715d1"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-237-1995",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1995/cvm-nota-explicativa-instrucao-237-1995.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota237.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota237.html": "26a0d350ba79df954d19f1f7cd8080f0aa01759945490d5c479c4a7562ff7e8b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota237.pdf": "5bd201026d6d5a900a29889b58eb722b9c50009052a37d3cbc7aeeb8b74e52a4"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-247-1996",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html": "42dc9aee43ff48adc4710a3a606b6e24cd44088be147a73c62f47ec1a1ce23dd",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota247.pdf": "d64ec8748a7d4369d930b98826eb9993b51214f2a6fe064ef007f8c273406f3e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-308-1999",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1999/cvm-nota-explicativa-instrucao-308-1999.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota308.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota308.html": "dc73422b0186a8bf35d18f354db08823ff9079df87dbcaa849de314adf56e155",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota308.pdf": "d713c09287ade2df5671dbf51517585f70205a88f55ef9d0bfe2d3d85cbc96c8"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-315-1999",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1999/cvm-nota-explicativa-instrucao-315-1999.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota315.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota315.html": "30c1e8296bf00475915742f9ab55160f43706008946e1083427e5839c1a99704",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota315.pdf": "344f78c8ef4a0288325448f0ef3d9f4f0f2b7d56ec1d813dab21bed15f4c7ce9"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-346-2000",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2000/cvm-nota-explicativa-instrucao-346-2000.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota346.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota346.html": "842a2173d61639cb108e13d083024c73f7787a9b677498ceacd3043bbefe8ca4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota346.pdf": "c3caeb1dcb260e01263e5432d68e42957f6c62a2ba2f2390e3f03477e168c29d"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-349-2001",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2001/cvm-nota-explicativa-instrucao-349-2001.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota349.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota349.html": "1bac6d14c9adf0d1652bb110770ea23ae9c8d4c8d08d2301170ae56467485f2d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota349.pdf": "ea8f37d14760843c051140b6820446cb493c362a4a38a57ec286d35890519806"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-nota-explicativa-instrucao-38-1984",
       "estado": "publicado",
       "motivo": null,
@@ -477,6 +717,79 @@
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota038.html": "7c4dc0e81fa9929ca09b1278143483cce5b63fa481019938d0f97ca05266104f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota038.pdf": "7805198f40643cb455f5231f611de74cf063caed8a33a669b0b47b8df09ab24d"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-404-2004",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2004/cvm-nota-explicativa-instrucao-404-2004.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota404.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota404.html": "64fd63606311795987afde1bad72e7a38ff549988315797fbef7bd19167eb33d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota404.pdf": "0f21005d2b79b080c36059519aa83ba532f1af1acfa667ba25678d51b4c4b0c6"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-408-2004",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2004/cvm-nota-explicativa-instrucao-408-2004.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota408.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota408.html": "da5d2bdf8ae7604f889b707c5ded1546e0a46a04ac8b7dd63897820b6a167fc8",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota408.pdf": "c5ba299daf89f5dafb54c0acce478afe7581daf314b4306aab5f58ec85e18506"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-469-2008",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2008/cvm-nota-explicativa-instrucao-469-2008.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota469.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota469.html": "e51beca07a31a3923272053934c44a9ac290da40d7479eebfcb34be13d83f40e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota469.pdf": "6599af206367c8c0d2fea6b9824fa355a9d9964763204725268ed16f86f27a3f"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-475-2008",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota475.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota475.html": "917daacfb7dde6171d9f76fd01ebc4754419eea63bfdba3ff379b33f9d2c56be",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota475.pdf": "390abe1a0204a32381697675203f638b5cb240d14832b12caf72b7639fec4bd3"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-489-2011",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2011/cvm-nota-explicativa-instrucao-489-2011.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota489.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota489.html": "7e39d8e89bcb53e4ab74bea8f72b3c7c8e05e60bd2ccbc9ab1ac830bc4a8a5fe",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota489.pdf": "73bcad13ee1a647e5da443f092fd76ff10a3a957d1fc23c2aa2a0eb63ec09919"
       },
       "verificado_em": "2026-12-26"
     },
@@ -496,6 +809,21 @@
       "verificado_em": "2026-12-26"
     },
     {
+      "id": "cvm-nota-explicativa-instrucao-502-2011",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2011/cvm-nota-explicativa-instrucao-502-2011.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota502.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota502.html": "27434a08fa0704e090fb90855c71a087fbd798d77ea3201c45c1a7976dbad0c5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota502.pdf": "6220f333527e6487c89aa59cfd0dcbadaf668e98ca10bef56d453b864e224b03"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
       "id": "cvm-nota-explicativa-instrucao-52-1986",
       "estado": "publicado",
       "motivo": null,
@@ -507,6 +835,21 @@
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota052.html": "7cb4f59ff334bfc9abda93382cee2ff2dd7bd6d897d31a0f22e357786986a7ea",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota052.pdf": "fa2f94c9773487f772be8f9c8f67e4fc188eaf92d26ceb1f14fd1be9e9656d22"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-527-2012",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2012/cvm-nota-explicativa-instrucao-527-2012.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota527.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota527.html": "70f4ba86f050ed129baf4ca1c6e83de4bc64ca7d1a96b3b401542736ca2e2176",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota527.pdf": "5a80ba2e73c628643af42c4176e99ec932ca06a28767e70bf03ee378dd9e394e"
       },
       "verificado_em": "2026-12-26"
     },
@@ -582,6 +925,21 @@
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota060.html": "a97c67b1ba037af5b6bfb14a8a938ae74002d33a5ee50edfea0d65b5f824af7c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota060.pdf": "03f9a46c0856503454fe8b34ae645d1c518925ed60f06c3368da3e9124c60e10"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-instrucao-617-2019",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2019/cvm-nota-explicativa-instrucao-617-2019.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota617.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota617.html": "771413495014a00a3e66c13f1a8ab24ebbe1af40f335f71cfb0ec5899dadeb5a",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota617.pdf": "51e642377504c74faf6d049c015140b7652f53beb0cc087615ffa558d8fc88bc"
       },
       "verificado_em": "2026-12-26"
     },
@@ -764,274 +1122,34 @@
       "verificado_em": "2026-12-26"
     },
     {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota108.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota118.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota134.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota155.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota160.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota189.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota192.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota204.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota235.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota237.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota308.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota315.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota346.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota349.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota404.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota408.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota469.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota475.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota489.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota502.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota527.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota617.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota_resol050.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
+      "id": "cvm-nota-explicativa-resolucao-156-2022",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2022/cvm-nota-explicativa-resolucao-156-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota_resol156.html",
       "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota_resol156.html": "6d452fc3679d2e804d4f5f6c8f084ec1d1c15fdaf379c9861e337a7b4d4b6235",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota_resol156.pdf": "06c6e77529f3a6289c98f33bce343c736184c44e490d5e0d6ed52eaa8b390fb7"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-nota-explicativa-resolucao-50-2021",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/2021/cvm-nota-explicativa-resolucao-50-2021.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota_resol050.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota_resol050.html": "a3ebf13c6c976a48f875989c1ada0e2fd9beafc7c2bc3aa78e6b293694739d03",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota_resol050.pdf": "b012114c6a61c3e7c9965c577b87d913ec7867cd8ce7266a5f030d8426a1e945"
+      },
+      "verificado_em": "2026-12-26"
     }
   ],
   "divergencias": []
