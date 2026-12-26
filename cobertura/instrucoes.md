@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-26T01:53:21.412399Z. Schema 2.0.
+Gerado em 2026-12-26T02:03:48.939760Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Instrução | 627 | 321 | 306 | 0 | 0 | 0 |
+| Instrução | 627 | 358 | 269 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -344,11 +344,61 @@ Gerado em 2026-12-26T01:53:21.412399Z. Schema 2.0.
 | cvm-instrucao-4-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst004.html | reguladores/cvm/instrucoes/1978/cvm-instrucao-4-1978.md |
 | cvm-instrucao-40-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst040.html | reguladores/cvm/instrucoes/1984/cvm-instrucao-40-1984.consolidada.md, reguladores/cvm/instrucoes/1984/cvm-instrucao-40-1984.md |
 | cvm-instrucao-400-2003 | pendente | consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst400.html |  |
+| cvm-instrucao-401-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html | reguladores/cvm/instrucoes/2003/cvm-instrucao-401-2003.consolidada.md, reguladores/cvm/instrucoes/2003/cvm-instrucao-401-2003.md |
+| cvm-instrucao-402-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-402-2004.md |
+| cvm-instrucao-403-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-403-2004.md |
+| cvm-instrucao-404-2004 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html |  |
+| cvm-instrucao-405-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-405-2004.consolidada.md, reguladores/cvm/instrucoes/2004/cvm-instrucao-405-2004.md |
+| cvm-instrucao-406-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-406-2004.consolidada.md, reguladores/cvm/instrucoes/2004/cvm-instrucao-406-2004.md |
+| cvm-instrucao-407-2004 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html |  |
+| cvm-instrucao-408-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-408-2004.md |
+| cvm-instrucao-409-2004 | pendente | consolidada: integra-ambigua | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst409.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-409-2004.md |
 | cvm-instrucao-41-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-41-1985.md |
+| cvm-instrucao-410-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-410-2004.md |
+| cvm-instrucao-411-2004 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html |  |
+| cvm-instrucao-412-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst412.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-412-2004.md |
+| cvm-instrucao-413-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-413-2004.md |
+| cvm-instrucao-414-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html | reguladores/cvm/instrucoes/2004/cvm-instrucao-414-2004.consolidada.md, reguladores/cvm/instrucoes/2004/cvm-instrucao-414-2004.md |
+| cvm-instrucao-415-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-415-2005.md |
+| cvm-instrucao-416-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-416-2005.md |
+| cvm-instrucao-417-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-417-2005.md |
+| cvm-instrucao-418-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-418-2005.md |
+| cvm-instrucao-419-2005 | pendente | publicação original: portao-fidelidade: pdf-ordem-divergente, pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-419-2005.consolidada.md |
 | cvm-instrucao-42-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst042.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-42-1985.md |
+| cvm-instrucao-420-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-420-2005.md |
+| cvm-instrucao-421-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst421.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-421-2005.md |
+| cvm-instrucao-422-2005 | pendente | consolidada: portao-fidelidade: artifact-act-date; publicação original: portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html |  |
+| cvm-instrucao-423-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-423-2005.consolidada.md, reguladores/cvm/instrucoes/2005/cvm-instrucao-423-2005.md |
+| cvm-instrucao-424-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-424-2005.consolidada.md, reguladores/cvm/instrucoes/2005/cvm-instrucao-424-2005.md |
+| cvm-instrucao-425-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst425.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-425-2005.md |
+| cvm-instrucao-426-2005 | pendente | consolidada: portao-fidelidade: pdf-ordem-divergente, pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html | reguladores/cvm/instrucoes/2005/cvm-instrucao-426-2005.md |
+| cvm-instrucao-427-2006 | pendente | consolidada: imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst427.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-427-2006.md |
+| cvm-instrucao-428-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-428-2006.md |
+| cvm-instrucao-429-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-429-2006.md |
 | cvm-instrucao-43-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst043.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-43-1985.md |
+| cvm-instrucao-430-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-430-2006.md |
+| cvm-instrucao-431-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-431-2006.consolidada.md, reguladores/cvm/instrucoes/2006/cvm-instrucao-431-2006.md |
+| cvm-instrucao-432-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-432-2006.md |
+| cvm-instrucao-433-2006 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html |  |
+| cvm-instrucao-434-2006 | pendente | portao-fidelidade: pdf-tabela, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html |  |
+| cvm-instrucao-435-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-435-2006.md |
+| cvm-instrucao-436-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-436-2006.md |
+| cvm-instrucao-437-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst437.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-437-2006.md |
+| cvm-instrucao-438-2006 | pendente | consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html |  |
+| cvm-instrucao-439-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-439-2006.md |
 | cvm-instrucao-44-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst044.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-44-1985.md |
+| cvm-instrucao-440-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-440-2006.md |
+| cvm-instrucao-441-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-441-2006.consolidada.md, reguladores/cvm/instrucoes/2006/cvm-instrucao-441-2006.md |
+| cvm-instrucao-442-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-442-2006.md |
+| cvm-instrucao-443-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-443-2006.md |
+| cvm-instrucao-444-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-444-2006.consolidada.md, reguladores/cvm/instrucoes/2006/cvm-instrucao-444-2006.md |
+| cvm-instrucao-445-2006 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html |  |
+| cvm-instrucao-446-2006 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html | reguladores/cvm/instrucoes/2006/cvm-instrucao-446-2006.consolidada.md, reguladores/cvm/instrucoes/2006/cvm-instrucao-446-2006.md |
+| cvm-instrucao-447-2007 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html | reguladores/cvm/instrucoes/2007/cvm-instrucao-447-2007.md |
+| cvm-instrucao-448-2007 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html | reguladores/cvm/instrucoes/2007/cvm-instrucao-448-2007.md |
+| cvm-instrucao-449-2007 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst449.html | reguladores/cvm/instrucoes/2007/cvm-instrucao-449-2007.md |
 | cvm-instrucao-45-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst045.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-45-1985.md |
+| cvm-instrucao-450-2007 | pendente | publicação original: portao-fidelidade: device-format | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html | reguladores/cvm/instrucoes/2007/cvm-instrucao-450-2007.consolidada.md |
 | cvm-instrucao-46-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst046.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-46-1985.md |
 | cvm-instrucao-47-1985 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst047.html | reguladores/cvm/instrucoes/1985/cvm-instrucao-47-1985.md |
 | cvm-instrucao-48-1986 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst048.html | reguladores/cvm/instrucoes/1986/cvm-instrucao-48-1986.md |
@@ -408,56 +458,6 @@ Gerado em 2026-12-26T01:53:21.412399Z. Schema 2.0.
 | cvm-instrucao-97-1989 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst097.html | reguladores/cvm/instrucoes/1989/cvm-instrucao-97-1989.md |
 | cvm-instrucao-98-1989 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst098.html | reguladores/cvm/instrucoes/1989/cvm-instrucao-98-1989.md |
 | cvm-instrucao-99-1989 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst099.html | reguladores/cvm/instrucoes/1989/cvm-instrucao-99-1989.md |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst409.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst412.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst421.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst425.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst427.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst437.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst449.html |  |
-| não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst451.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst452.html |  |
 | não confirmado | pendente | nao-processado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst453.html |  |
@@ -638,7 +638,7 @@ Gerado em 2026-12-26T01:53:21.412399Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 115. Falhas HTTP: 0.
+Modo: completa. Requisições: 119. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -984,11 +984,61 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-4-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst004.pdf : 202806cd3ab1e303e1ef22082f7976d81dc5002deba6f1167aeb9e502e12d2d0 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst004.html : b756168afdbd1a609ffd56c5cd76d10af1a2ee338a61fa8aac69e11a4c4bf6fe |
 | cvm-instrucao-40-1984 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst040.pdf : d292227c4bfbe52ba39236395c5573b0fe3a8c6a331731f17573f961f04f15e0 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst040consolid.pdf : 724c82ebe0cb26d7fe84cadc24e1331fbc73541054413e0516a9828b8199a265 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst040.html : fc66cf3acc3623332463c54906dd06018b50856154c7d43d4a0267b213015c0e |
 | cvm-instrucao-400-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst400.pdf : 49361f83d2144b66ce1313dcb61b3c611c64ab871846600c58a09a28bba5129d ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst400consolid2.pdf : 4d93a6ce36975be95519f7fa403f79b22a5ee0d13a5253dfd961b13e79321c22 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst400.html : f1e042b185c4ebf13514bfb55690b176d0c7f6d15dccc46ea4a9f89e26475265 |
+| cvm-instrucao-401-2003 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst401.pdf : 2397c3e9b02d50efcaf135dce84c92f9fdf199d4d33d779adcaec06bd443f76c ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst401consolid.pdf : e24eeb5a2455be2b8043ef3b624e776567318ffe7f0bbee71f4e63d0c8c731a0 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html : cf4e8c7254d364b85cbe621e3d6f0b6b288b4c4e4444678421a1bbaa016b32da |
+| cvm-instrucao-402-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst402.pdf : c28c429ce1780dd3a2d88aa9988ab1e4b93ae118e38e473545ecbf562a96b69b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html : 277fd4c8ef1ed27888b481dc2729897d0804995bf85c72be8d3a7592fc915a29 |
+| cvm-instrucao-403-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst403.pdf : c55282bd4bf64d03310547cefae4967b7d0b3eb35275ef8e48bed052af566e5c ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html : 18a0c0648d098301d86f3f493073392f40cee29b48b1fbfac913f44812e54b0b |
+| cvm-instrucao-404-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst404.pdf : 911df3a7065769de00f4546315540405d46623dd8cec556a85040dda88fa33ff ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html : c874faca361f1f9127644681de772c63ab24f38207d64c697ec82ca1134e2649 |
+| cvm-instrucao-405-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst405.pdf : 32534d8b37f1b9c04984aa0df50556203622d9ab52123bd3995d122c7e03f425 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst405consolid.pdf : 9732fc44c17e94de7e7698a29fce0962d90cc7959159a4d5122b804a616454e6 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html : 64774aee7f757b65d6409fcc79479a895ba46c5db12509b13119e798744e208a |
+| cvm-instrucao-406-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst406.pdf : 77e36ecd50f40951269976345f0a38697a59e7a6f1770b05e842114e938f0269 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst406consolid.pdf : b5a5375b289ae20d6c82477e3624ef7a12a16e17cac3a2246399c685c5b51180 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html : 06047d33bbcca0f7177290c038fcb6c1df252b0ae16b51396df20ee2d393666b |
+| cvm-instrucao-407-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst407.pdf : a9d8fb759e34733b95698baa45600e463e10a7d011de3f365f5a670ddba6c3ae ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html : a185a22c7812e7f001515e36e32454c08ad088db18c4f8378bb75e4f067bc9e9 |
+| cvm-instrucao-408-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst408.pdf : 69b3eadef8948accd29dd3d93f49b4d9b36c894bc5613be2aa503ce0357c93b3 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html : 969525d54489c6d74d7b4d84c79f0a3cd73d00bceb274803a81f8d89b9adb17e |
+| cvm-instrucao-409-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst409.pdf : f67ab4082247c83e3b4a0c4c928a1b943d5c2f1e95f9ebd4641a923317dc4f71 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst409.html : 9203a18644fc6039f55c7e6f93f274036768e37705cc7604264e2bc260cca70b |
 | cvm-instrucao-41-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst041.pdf : bbddda2fa3dabe5139f56708faf73f971ed0f019ccfc40bb265a38d05ca06d9c ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html : a37f110b0f9c954d1a5515a17aae1c33009dab1e0c9edb7147dd4ec10dd4f4c3 |
+| cvm-instrucao-410-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst410.pdf : 5cbbbe81975b4ef80f8b931eed34c55791d86c34e9e94474c6703a2ca3147773 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html : c188450565baa1141cadb2032843f9fc6ef3274b679529a42b74fcb305d88a7a |
+| cvm-instrucao-411-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst411.pdf : 8786d7d98232ccb5f9d712649e46acb8868f7e469200ebcc28151fc3f97c5d9a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html : e11e835d0a1369250d8b1b21e9d21e722c099b9566f859009857e6d1b508ba8f |
+| cvm-instrucao-412-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst412.pdf : b845f854e6ad33c02cd704a36e82829ea53e118a4430f3d4e61bcbf66ade996a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst412.html : f02ae24038a53b11c0f0020f5cf28259b5c6fef828ba7a1d9bb33d7900e56853 |
+| cvm-instrucao-413-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst413.pdf : a45bc09513b6e9836da4191b3ec7ccb477b6c66547abe8743ee1d2b1a5512b50 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html : c38a40179f12c4a671ae4987584e016c7645fab191342cf19a84071abfda357b |
+| cvm-instrucao-414-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst414.pdf : 4f3f35365969c7f2cf46d4d3ac46f94920c9b89cb4a36aac118e484abd672cd6 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst414consolid.pdf : fc0c53cd2a60ce7ec5658ae405f5c9e810882a87a92323d6008fed9369d55e21 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html : 4aecfc00ca71338f3c5af2094a4ae7c8e4012e4453f4726cef2de674a721b9e4 |
+| cvm-instrucao-415-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst415.pdf : a35dff2bd73b3593202fbd669c1bfbc7cb09aad01b0b27caffcffebd8d6c27c1 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html : f1d5d5062c36d62492fc428eb86b493b102ecbb25e0e711bed61bfa846e32581 |
+| cvm-instrucao-416-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst416.pdf : 6b1eeba1d7131ee69e4ca18382e971f1af097ff8ba5e3f082beb0c8394c3b827 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html : 87187186cd404b462b6c2a7190c2473a228222f081d2d0d59285baa40bab5e75 |
+| cvm-instrucao-417-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst417.pdf : 1ab64c7b944468a3a6616b9bbbc78cf14af3435f13074bf85386a01634e6ad75 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html : 684666c97e3bacf79742d135e1e9c8278b5194fb72c8dabd6b9d5adca20a54e9 |
+| cvm-instrucao-418-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst418.pdf : ed587f11d8dcf4876d388bebe94eb2d7f1900a893db5c0798f764ff61b351f81 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html : 93e02065602ca5dfd5cceab498bb2375cbc05beb31b10f3cbadef72ea2e21f01 |
+| cvm-instrucao-419-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst419.pdf : 291bba3fc06cd5bfb565fe538b607814f772debcb614b57077fe749d3774fa09 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst419consolid.pdf : c304195e4b1723171a51c6e445cef617a6768295017417c9439ac64f37fce7ee ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html : c335fe5c3b1527db213954220d64d5fb3cb7d2fb2444cd240e2775d688bf3846 |
 | cvm-instrucao-42-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst042.pdf : 1aa0368edea6a05a410c203ffa1c3a91d698e3c7fe32c6e5c128ba22bd65a5de ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst042.html : 537fab0c2b030682d26eb0c70111bee57fe77d524408c22b2bb8ac7e9bca97bb |
+| cvm-instrucao-420-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst420.pdf : 3b25d6862ad222947715e06ddf04bc9a304454d3e6f34db9b71c2c58c323df0f ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html : e85520d99eb21fd44b7f00674e29a6aa5fbe46344b809e303bb5d386f52c7dbd |
+| cvm-instrucao-421-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst421.pdf : d25abb8089c4e266e082b67b0bfb9578b4c2cc225069b93591ae64ff45094145 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst421.html : 3bfc678e0c6caf112d53f885d2ad8b7eb9784f3be1abe26b4188eaba9c84ffdd |
+| cvm-instrucao-422-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422.pdf : f7c77be1968442de21b6b5aa5fe9507b7133b30ca4af1d86c4b89c14615aa462 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422consolid.pdf : 057ad042141f1ecda7fc633046be899228f0d7713171a128a98d659f9f1cd5ac ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html : 2b411a9e71314a5380cb7fa8efd8be016edf27aa8d6b3dc65c652a4b8af48b4a |
+| cvm-instrucao-423-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst423.pdf : 75227a8fd3510f8b01cff4cc9ff9e732536d6e9102ee2612e3f55316f6bfa1f1 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst423consolid.pdf : ff0b10d5316836d0895320adb8315088344f4785779c6a5bf97a9402d67c3e3b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html : 7c4948d825f64d9b2765716daf6c95933c0bc178f6f54570e1755ea23d22ff71 |
+| cvm-instrucao-424-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst424.pdf : 30573cef25948b178fb4a18c720cf3693ee025de28b12a72d59b84b8539ce636 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst424consolid.pdf : 07f489479c911a8bf10dcdae65205751e8febf1fa17f63200d2b2e2b27bb834b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html : 061da696246d070520ead54290b8ebda76c2c392570f6ddfeefb167fb8dfd241 |
+| cvm-instrucao-425-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst425.pdf : 28c2127417d6a31aea0ad24f1850fa44448b2d26a6c4bed4d1f1b25ce723ef1d ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst425.html : f34e9d9c31a8ed020046ae5933556b7a0f79becda02aca788cda8bb0d1e5afac |
+| cvm-instrucao-426-2005 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst426.pdf : 59c0f869ed6768baa21045928f9b659cc4449102c26ea3c6ee3c523ec2927ba0 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst426consolid.pdf : 6628442deb86970abcc272cd02138c488ac4670eb8f757118e64d5c048bf32aa ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html : 54b709eeb81364f2b1828fa012efa43a0b7e51935c7ab4a1bfc768e609fd44e9 |
+| cvm-instrucao-427-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst427.pdf : 1677a788f032d3af358374d90b62eb439044a578587af59291fa51dfff7f95bb ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst427consolid.pdf : 9557a7bbe6f64a4933339273e5cc355cd99306c6d990134b9cb386fd2b0f9f53 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst427.html : 321d0bbca27768b5de9139a8b3b1f23df22e9de1a0676890ac27f91c8003cd77 |
+| cvm-instrucao-428-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst428.pdf : 3e09fe84ca2dc88999b5c2e2bb9293acfe2f2987e2c61d92c4d8e2e85a611bcc ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html : d3c98f5fb9408956be025484d22fe683461c3b35b115491b4ed2566b525db57b |
+| cvm-instrucao-429-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst429.pdf : 176df03ef98bb7462fefce9a3ceba95bbfc936b782e5c1e4a9e282cecd7af323 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html : dc1c1f14994fa8d5a04d272e65c7c9364f71aa677069ec6fc196e0c8d59dacc3 |
 | cvm-instrucao-43-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst043.pdf : bb897a61a2a9afdc31efa92de979923d0c75965b537c770c53c9da5785e4236a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst043.html : d5debae3d95e58ba729d917c223159dd2c114cd39b56a062e1283e40f45f473c |
+| cvm-instrucao-430-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst430.pdf : 22f1db6bc23ab75ddadd1a7ec0b1032b9b24705c863a9c7a44f8c0d313fc35d4 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html : 515c7b7a077f7c80caf2c50a35ab705c5a714897033d91a8252ecfe627f3b5fe |
+| cvm-instrucao-431-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst431.pdf : 0b9888fae4248d75be06b2a6e77546ce15d9e736245e40abd335fd8f90583299 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst431consolid.pdf : 5c83f1922cc3fb785da2e9d592e628742d98dc814cf43ebd0ee5d718506f51f9 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html : 2d59e5b110536d2b0875429ff979ec5c5583688bb69ee078631000c4c871d35b |
+| cvm-instrucao-432-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst432.pdf : 5080ead2cf8e91769989526cba6392b64d9e9f5f2284e78b6cd42139c63752de ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html : 1bee390b74eea209981f700962583b63c9f2cc914521261f0957d38bdcc88c21 |
+| cvm-instrucao-433-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst433.pdf : 1ece0f7cdcc804b45044c6ad5c03307dfe3bda89a08ecabf41f55aca66245320 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html : 5d814c1935ce36b841a20623970995247f2c266f8b210551a758347d9a52bbf0 |
+| cvm-instrucao-434-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst434.pdf : de9630b084e981f843d2710a76e751e09de9ac8bc1e47e71097f67e5ef5c80ca ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html : e65c284e121e811b3da2787e32435c38f3b0d6f2792f722951631a75df6f4cce |
+| cvm-instrucao-435-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst435.pdf : 460207b987da21e2362a61061871da4cdb95ea88d77ee4e223164dbc15a260e5 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html : 96c997037cf7d7fd1f32c39da11cef55d2eebd1025e4cca79b70133ad7557f67 |
+| cvm-instrucao-436-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst436.pdf : 1bd7976bd6c1369f5eaf1da85a1cbb3e1b758c21ed442332d29ec74f22d967e4 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html : 4542ce440afdaff52fb653ec4e75bd7768e75551a21deb1ca64f6eb7d6519421 |
+| cvm-instrucao-437-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst437.pdf : 4c0658919dd736b3892644351f61585bc691804f097cdd9f492bed5607bf6e4e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst437.html : 52bd54b558c8b2c9205951c3b4a0d8986daedc27785f993e4d38d61e6d06d5e1 |
+| cvm-instrucao-438-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst438.pdf : 2e85aa5a3ec813e5f57803b6fa5953c003fea5474c866da171e7d54e55db99f3 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst438consolid.pdf : 7a62544da69565a27907867b38193e4f572fe09845392bce603ef059a9d78944 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html : 15e74b96f4e26faedcce6b08d3f2d5ac69fb1296d92323b31c0059a7ff62c903 |
+| cvm-instrucao-439-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst439.pdf : 05da3908fd103b53e884f139cb25b591a1cd156cd2cb142230ea45eacc04e4fb ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html : 473b4912f932fc251ccc2aa51325130dc5468c9118ce7e16cf2c0a14aa72eb35 |
 | cvm-instrucao-44-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst044.pdf : 8822ceedcbf8d1ea568659d03d2612999ba5340c86128201988c0b097639b576 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst044.html : f47592ed9982aa592d7ad2302846cd2b42980c9fff89e4c987667216b207ea1c |
+| cvm-instrucao-440-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst440.pdf : 221c6e8aee9e09582c4fe94b0bb80c454e656d8c795e1dfdba5049a60b40871c ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html : 1bcf6be9a0faf80b21c48fdb01a24587e3044a9d26c3871282702c42cd1d4ab2 |
+| cvm-instrucao-441-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst441.pdf : 8e32dc0bcfeed5609dc1fb24426ee28ad18794cb73c1b4913915c78eb4b87354 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst441consolid.pdf : d6edaa23c6619ede481930f24ca3222edc51039f5ff024c8a057519155867a64 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html : 8622f8d54eea06c65ce87662d36f8a06d39237938bd4c6317ea15a91d3c7fdbb |
+| cvm-instrucao-442-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst442.pdf : 343a63280a93a91261682488ceb118e39062cce9e8bde97e8feae1ef20863c2e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html : 7ff1a6d9a0fbafbca516e3e6143ce9aaf4c87a7be2de54df24b95e91864489fb |
+| cvm-instrucao-443-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst443.pdf : b0832e5d76078ff74385465192fb620307a4a8cc8607a7e90dc4b0655f618703 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html : 05bf9abaa9bc12f744cfc0f536a9fd2547a4bc35a2c0eb74cea34d947b6896f6 |
+| cvm-instrucao-444-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst444.pdf : 335d42c010ad0ccf003e4d67ab4d55d7f1bee341aec6f6da736211058f2f0286 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst444consolid.pdf : 0380e7e187bb30d63fcab547f5ef543f15fe5d775cc063c000945e48e16a7b83 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html : 3fa98a222ee345c8a8ef32093e4efd2f1f2953ca0b39bd28733855231a5329a8 |
+| cvm-instrucao-445-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst445.pdf : 59a01a851145e0776504a18496616fede3e7ae75843b4dc8c8704d35ba60f969 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html : bf23f5a41c069d5bd4f4f3ff68f1eba5dc34c3daf361dbdacd5d5166ae2d286b |
+| cvm-instrucao-446-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst446.pdf : 94d08228325ade58c3b2aa97aeb8b5dddc4ac9f8f3dabd4d59099fc70035e760 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst446consolid.pdf : bcd4366c0311462aad1b60be879116b1c52facdd86dc05ed82fb5eb032b255bd ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html : 42d45a9a2d805bc4a8e81997d30cc435dbd4a4f7ab221d09c41a847c928bd2c4 |
+| cvm-instrucao-447-2007 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst447.pdf : 59a954b3f729d369e23173e1f7aedd79ef90236f81d22d8ad07f243cd669e0b7 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html : 6df3ae09fdeb65a0e11cece4e01e90ad0998d812ff9dda68c38c5587202dbd23 |
+| cvm-instrucao-448-2007 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst448.pdf : 4f42c4ea817c2ca0b18b4a35132068fa00bf731cc69a3feeb785d38c94809fbc ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html : cdfb664dd35c4917cbaec45cce43664ece666cdf5efeaa1c29af2d338117fe83 |
+| cvm-instrucao-449-2007 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst449.pdf : a741c6de05af29360567a240eaa20ef7bbb9718e629d28f08e764100619db3e6 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst449.html : 3f3e64d05ba56836cb1ea58cbe82f5e4afc0a6d5c48f42199ec3f74d5220b6d2 |
 | cvm-instrucao-45-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst045.pdf : 3c0dbda24391dd3a0ae37d815afe8c5b85ae06b7b3bb499ad66e3da8480af8cd ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst045.html : 54b657d44f2b20e723b4fb152e945fed750ce36fbbf090138c5d1e1c2cb79801 |
+| cvm-instrucao-450-2007 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst450.pdf : fbea9448c23b8521de0d7e4550a0e0a95d103c168f895984157859d0c4ef7645 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst450consolid.pdf : 7f9423936ff71eb6e6513d57f7caaf09ae4e5c13d35727415f22d1434500d416 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html : 5ef4ae40a7e8f75d7fe7f280d9dd9d607dc5d299908f399297f63352aa7d9cac |
 | cvm-instrucao-46-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst046.pdf : a771acc6e9051bd2d3d658aae8b778d050a018a24fa47eb4838af405438ac05b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst046.html : e41b24cc4165c4a5648cd3a6349eaa1ecb6f3a19358e36e2487fff587939bfd3 |
 | cvm-instrucao-47-1985 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst047.pdf : 1c776120f621c9ab2e8208b17255185d0597ea6784e3e92f49fab86e4b2bd0f5 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst047.html : 36d71f51dee581bb924bd9c67fd20cac2f50c96ff39711a8a274200d126edfe1 |
 | cvm-instrucao-48-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst048.pdf : 4005e1109c4a9017f13458b7df92308906b3da73ac69e996592251f3b2881cfe ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst048.html : 4773a7b56283338dfd86b5ce745d01432f97ad4559a4fcb5f224df8bc4081319 |
@@ -1048,56 +1098,6 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-97-1989 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst097.pdf : ac28aa201401be9ba9340b9f27112c4357db705ac8ebb547c05c76ea59bfd36b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst097.html : 900fda6844df568011c426afbc953fa8102d3cc1bd85c295a1eca602a23d786f |
 | cvm-instrucao-98-1989 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst098.pdf : 42920f2b015c9f81f2e4b6dc433cca384c05ef47269a7374025b0d079486a104 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst098.html : c5a1aa35bbfeeebff0bb9e611280f3487b900344e6b9917db8cba0519e131c8c |
 | cvm-instrucao-99-1989 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst099.pdf : 6873541f641d473fc11a6879a71952f9b4cd2c6bbc5d6d71cbc263e57fae5104 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst099.html : 1885384b14f91769a3b0a32a5cb72f4786f5921a9466131913b246c0e75292c3 |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst409.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst412.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst421.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst425.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst427.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst437.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst449.html | não consultado |  |  |
-| https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst451.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst452.html | não consultado |  |  |
 | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst453.html | não consultado |  |  |
