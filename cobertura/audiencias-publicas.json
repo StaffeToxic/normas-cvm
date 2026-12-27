@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T05:30:54.418188Z",
+  "gerado_em": "2026-12-27T05:59:33.366227Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 130,
+    "requisicoes": 252,
     "falhas_http": 0
   },
   "categorias": [
@@ -76,15 +76,16 @@
     {
       "id": "cvm-audiencia-publica-sdm-1-2009",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2009/sdm0109.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2009/sdm0109.html": "826048ec1a119e6d1ad25476a034a36fcfe4395b0cd5647d8f82b6c5c5e0452f",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2009/sdm0109-edital.pdf": "273654f962510c80a18f5d305aad8384f36f23ca374820b166f7b3c9443467fe"
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2009/sdm0109-edital.pdf": "273654f962510c80a18f5d305aad8384f36f23ca374820b166f7b3c9443467fe",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2009/sdm0109-relatorio.pdf": "9d598a9988d4e6e47921968ca1d02543daf92dd24085bb8f8573e8ae51873e2b"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-audiencia-publica-sdm-1-2010",

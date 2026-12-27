@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-27T05:30:54.418188Z. Schema 2.0.
+Gerado em 2026-12-27T05:59:33.366227Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -12,7 +12,7 @@ Gerado em 2026-12-27T05:30:54.418188Z. Schema 2.0.
 | cvm-audiencia-publica-sdm-1-2006 | pendente | portao-fidelidade: artifact-identity | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2006/sdm0106.html |  |
 | cvm-audiencia-publica-sdm-1-2007 | pendente | portao-fidelidade: artifact-identity | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2007/sdm0107.html |  |
 | cvm-audiencia-publica-sdm-1-2008 | pendente | portao-fidelidade: heading-format, artifact-identity | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2008/sdm0108.html |  |
-| cvm-audiencia-publica-sdm-1-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2009/sdm0109.html |  |
+| cvm-audiencia-publica-sdm-1-2009 | pendente | portao-fidelidade: artifact-identity | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2009/sdm0109.html |  |
 | cvm-audiencia-publica-sdm-1-2010 | pendente | portao-fidelidade: artifact-identity | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2010/sdm0110.html |  |
 | cvm-audiencia-publica-sdm-1-2011 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2011/sdm0111.html |  |
 | cvm-audiencia-publica-sdm-1-2012 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2012/sdm0112.html |  |
@@ -356,7 +356,7 @@ Gerado em 2026-12-27T05:30:54.418188Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 130. Falhas HTTP: 0.
+Modo: completa. Requisições: 252. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -370,7 +370,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-audiencia-publica-sdm-1-2006 | 2026-12-26 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2006/sdm0106.html : cb2858e55ed7788925b3c24cc49b375c6e63e3066350289cb1c272ffc4c675dd ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2006/sdm0106-edital.pdf : a297912f69592486f8ff836ed486de42989efba4329053d48d8433a76814f2cd |
 | cvm-audiencia-publica-sdm-1-2007 | 2026-12-26 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2007/sdm0107.html : b05a1f4d2fcbaed104da9802fe28ab72c13350cd7ca668eb124958f5dab98205 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2007/sdm0107-edital.pdf : 6b33dced692b81c8587111088800d8e15ccf05d3e7efb2c247c156ba67a69a61 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst453.pdf : 84ae72dfa7de75962a9e7c24be25a99a6323e5dd6cbb65115e5eea171b40b8e1 |
 | cvm-audiencia-publica-sdm-1-2008 | 2026-12-26 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2008/sdm0108.html : 8072535a3ceaa9d83611ef680667731bf8f3e836cd73b37d1725e725299db9db ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2008/sdm0108-edital.pdf : 067bd7e6f87ad617e993f0a9bd755d4061a9c6ff3612fb9be0894e2c10670e17 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2008/sdm0108-prorrogacao.pdf : 7749af3063edb1000b6f4e8b45cd32024786be80dc6fcf12570d03c83dba479e ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2008/sdm0108-relatorio.pdf : 06d514ab7318b7bc7a1902e0836ed861ff18e4feef17ec550ce24ab1695e971d |
-| cvm-audiencia-publica-sdm-1-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2009/sdm0109.html : 826048ec1a119e6d1ad25476a034a36fcfe4395b0cd5647d8f82b6c5c5e0452f ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2009/sdm0109-edital.pdf : 273654f962510c80a18f5d305aad8384f36f23ca374820b166f7b3c9443467fe |
+| cvm-audiencia-publica-sdm-1-2009 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2009/sdm0109.html : 826048ec1a119e6d1ad25476a034a36fcfe4395b0cd5647d8f82b6c5c5e0452f ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2009/sdm0109-edital.pdf : 273654f962510c80a18f5d305aad8384f36f23ca374820b166f7b3c9443467fe ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2009/sdm0109-relatorio.pdf : 9d598a9988d4e6e47921968ca1d02543daf92dd24085bb8f8573e8ae51873e2b |
 | cvm-audiencia-publica-sdm-1-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2010/sdm0110.html : 3f8b8d9ca1fe40714ec0ed568e4fa22ae383b1624003451519bd0ec198ac08b1 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2010/sdm0110-edital.pdf : a4ff06d1dbbdc06d47196e6daca48359dadb114f7bffb4f9027d40bb5df537c8 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2010/sdm0110-relatorio.doc : 097714319cc1ae85dcdf9f98af8fd6407b636d3aec456b24e0cf06ed1cd0ef50 |
 | cvm-audiencia-publica-sdm-1-2011 | 2026-12-26 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2011/sdm0111.html : b8dac868bcb50a28a530915885e64a6e904352ff73061fc10aec8e1b64963802 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2011/sdm0111-edital.pdf : a9b6a1bab3ba41daaad5845ff9825b4cbaeafbb9393b320085adf46ed896da8f ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2011/sdm0111-relatorio.doc : b4809392a3a5dbe14fd819d9bdc8a4b6851bdf5ac433ca1acb900395113463dd |
 | cvm-audiencia-publica-sdm-1-2012 | 2026-12-26 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2012/sdm0112.html : fa703d96036053fd86e7eca39fa442bac39150cabde96e3d4ea0742146a4b8b5 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2012/sdm0112-edital.pdf : a7e639ed4ced310d8cd74c5d385185e2e5be51aeb0b36f1829a54857450a1c80 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2012/sdm0112-relatorio.pdf : 5258d04c71bc19c09cf36429b1f25fb79c231c70dad39eeb6708a39543f3b0f4 |
