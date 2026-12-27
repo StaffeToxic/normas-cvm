@@ -15,7 +15,7 @@ from unittest.mock import patch
 from cvm_archive.cli import _is_supporting, main, verify_tree
 from cvm_archive.convert.pdf import convert_pdf
 from cvm_archive.fetch.client import BlockedError, FetchError, UnreachableError
-from cvm_archive.models import Artifact, CatalogEntry
+from cvm_archive.models import Artifact, CatalogEntry, Conversion
 from cvm_archive.publish.coverage import coverage_files
 from cvm_archive.sources.catalog import catalog_url
 
@@ -461,6 +461,25 @@ class CliTests(unittest.TestCase):
             for extra in (["--incremental"], ["--document", entries[0].url], ["--batch", "1"]):
                 with self.subTest(extra=extra):
                     self.assertEqual(command([*args, "--pending", *extra], client)[0], 2)
+
+    def test_pending_pass_converts_unchanged_sources_again(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client, _ = synthetic(root, count=2)
+            args = ["collect", "--category", "resolucoes", "--output", str(root)]
+            report = root / "cobertura/cobertura.json"
+            with patch("cvm_archive.cli.convert_html", return_value=Conversion("", "", pending_reason="estilo-textual-nao-suportado")) as refused:
+                self.assertEqual(command(args, client)[1]["pendentes"], 2)
+                before = report.read_bytes()
+                calls = refused.call_count
+                code, output, error = command([*args, "--pending"], client)
+                self.assertEqual((code, error), (0, ""))
+                self.assertGreater(refused.call_count, calls)
+                self.assertEqual((output["changed"], output["processados"], report.read_bytes() == before), (False, 0, True))
+            code, output, error = command([*args, "--pending", "--limit", "1"], client)
+            self.assertEqual((code, error), (0, ""))
+            self.assertEqual((output["changed"], output["publicados"], output["pendentes"]), (True, 1, 1))
+            self.assertEqual(command([*args, "--pending"], client)[1]["publicados"], 2)
 
     def test_unchanged_pending_does_not_consume_the_next_limit(self):
         with TemporaryDirectory() as temporary:
