@@ -80,7 +80,9 @@ def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
         words = rf"PORTARIA[ /]CVM/{re.escape(unit)}/N[º°o.]*"
     elif metadata.get("classe") == "minuta":
         year = metadata["id"][-4:]
-        found = re.match(rf"EDITAL DE {kind} {re.escape(unit)} N[º°o.]*\s*0*(\d+)\s*/\s*(\d{{4}}|\d{{2}})\b", line, re.I)
+        # The calls up to 2010 do not name the unit; the address of the file does.
+        named = re.search(rf"/ap_{re.escape(unit)}/", str(metadata.get("fonte")), re.I)
+        found = re.match(rf"EDITAL DE {kind} (?:{re.escape(unit)} ){'?' if named else ''}N[º°o.]*\s*0*(\d+)\s*/\s*(\d{{4}}|\d{{2}})\b", line, re.I)
         return () if found and found[1] == number and found[2] in (year, year[2:]) else ("artifact-identity",)
     else:
         # Each body signs in its own order, and some titles name neither.

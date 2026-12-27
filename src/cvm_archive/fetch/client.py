@@ -57,7 +57,10 @@ class FetchError(Exception):
 
 
 class UnreachableError(FetchError):
-    """No host answered any request of this client, not even with a refusal."""
+    """No host answered any request of this client, not even with a refusal.
+
+    A redirect of ``robots.txt`` to a host that does not answer is no answer either.
+    """
 
 
 class _TransportError(FetchError):
@@ -340,14 +343,14 @@ class PoliteClient:
         try:
             raw = self._opener.open(request, timeout=self.timeout)
         except urllib.error.HTTPError as error:
-            self._answered = True
+            self._note_answer(kind, error.code)
             return _error_view(error, url)
         except OSError as error:
             detail = getattr(error, "reason", error)
             state.failures += 1
             self._record({"event": "transport-failure", "kind": kind, "url": url, "reason": str(detail)})
             raise _TransportError(f"transport-error: {detail}") from error
-        self._answered = True
+        self._note_answer(kind, getattr(raw, "status", None))
         try:
             payload = raw.read()
             return _response_view(raw, url, payload)
@@ -359,6 +362,11 @@ class PoliteClient:
             close = getattr(raw, "close", None)
             if callable(close):
                 close()
+
+    def _note_answer(self, kind: str, status: int | None) -> None:
+        # The CVM keeps the robots.txt of one host in another: nothing is known until that one answers.
+        if kind != "robots" or status not in _REDIRECT_STATUSES:
+            self._answered = True
 
     def _throttle(self, netloc: str) -> None:
         state = self._host(netloc)

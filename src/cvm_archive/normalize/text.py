@@ -513,6 +513,8 @@ def _title_key(text: str) -> str:
     """Reduce a title to its letters and numbers: the pages of one file write "Nº 8" and "No 08"."""
     # The guidance opinions add "CVM" on some pages of the same file.
     text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
+    # The pages of one call write "SDM Nº 02/2012", "SDM Nº 02/12" and "Nº 02/12".
+    text = re.sub(r"^(EDITAL DE \w+ PÚBLICA)(?: [A-Z]{2,4})?( N\S*\s*\d+\s*/\s*)(?:20)?(\d{2})$", r"\1\2\3", text, flags=re.IGNORECASE)
     text = re.sub(r"(?<!\d)0+(?=\d)", "", unicodedata.normalize("NFKC", text.replace("°", "º")).casefold())
     return re.sub(r"\W", "", text)
 

@@ -55,6 +55,9 @@ def _title_parts(text: str) -> list[str]:
     """Return the words of a title; the pages of one file write "Nº 8" and "No 08", or "12DE"."""
     # The guidance opinions add "CVM" on some pages of the same file.
     text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
+    # A call for comments may leave out its unit and the century of its year below the first page.
+    call = re.fullmatch(r"(EDITAL DE (?:AUDIÊNCIA|CONSULTA) PÚBLICA) (?:[A-Z]{2,4} )?(N\S*\s*\d+)\s*/\s*(?:20)?(\d\d)", text, re.I)
+    text = " ".join(call.groups()) if call else text
     # "D E 2 2" is a title in spaced letters; elsewhere only the space between two words may be missing.
     text = _compact(text) if re.fullmatch(r"(?:\S{1,2} )+\S{1,2}", text) else text
     text = re.sub(r"(?:\b|(?<=cvm))n[oº°]?[.\s]*(?=\d)", " ", text.lower())

@@ -15,6 +15,7 @@ A CVM publica 345 audiências e consultas públicas em uma busca separada da leg
 - **FR-005**: Os arquivos e os nomes da seção "Manifestações recebidas" MUST NOT ser lidos, baixados nem gravados. Fica só o endereço da página oficial.
 - **FR-006**: Mudança de fase na página MUST atualizar o documento na coleta seguinte.
 - **FR-007**: O título da minuta, repetido no alto de cada página com o número em branco ("Nº [●]"), sai uma vez só. O portão exige que ele já tenha aparecido antes.
+- **FR-008**: Edital sem a sigla da área (até 2010) MUST ser aceito só quando a pasta do arquivo na CVM traz a sigla; sigla diferente MUST ser recusada.
 
 ## Decisões
 
