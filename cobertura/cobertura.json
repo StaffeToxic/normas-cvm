@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T06:42:27.902212Z",
+  "gerado_em": "2026-12-27T17:16:13.704410Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 69,
+    "requisicoes": 129,
     "falhas_http": 0
   },
   "categorias": [
@@ -1386,14 +1386,14 @@
     {
       "id": "cvm-resolucao-184-2023",
       "estado": "pendente",
-      "motivo": "artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol184.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol184.docx: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol184_Justificativa_DispensaAIR.pdf: republicacao-revisao-manual",
+      "motivo": "artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol184.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol184.docx: republicacao-revisao-manual",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html": "db793c5cead1744cfaf211447b15e62415c2d2aa20e730a283edb213785fffd9"
       },
-      "verificado_em": "2026-12-23"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-resolucao-185-2023",
@@ -1428,14 +1428,14 @@
     {
       "id": "cvm-resolucao-187-2023",
       "estado": "pendente",
-      "motivo": "artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol187.docx: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187_Justificativa_DispensaAIR.pdf: republicacao-revisao-manual",
+      "motivo": "artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol187.docx: republicacao-revisao-manual",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html": "aacf9693be2bac7380fe1feea2e5d22e8025939691b7526d314de184682faf01"
       },
-      "verificado_em": "2026-12-23"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-resolucao-188-2023",

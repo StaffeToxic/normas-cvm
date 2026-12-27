@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-27T06:42:27.902212Z. Schema 2.0.
+Gerado em 2026-12-27T17:16:13.704410Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -102,10 +102,10 @@ Gerado em 2026-12-27T06:42:27.902212Z. Schema 2.0.
 | cvm-resolucao-181-2023 | pendente | integra-ambigua | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol181.html |  |
 | cvm-resolucao-182-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol182.html | reguladores/cvm/resolucoes/2023/cvm-resolucao-182-2023.md |
 | cvm-resolucao-183-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol183.html | reguladores/cvm/resolucoes/2023/cvm-resolucao-183-2023.md |
-| cvm-resolucao-184-2023 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol184.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol184.docx: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol184_Justificativa_DispensaAIR.pdf: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html |  |
+| cvm-resolucao-184-2023 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol184.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol184.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html |  |
 | cvm-resolucao-185-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol185.html | reguladores/cvm/resolucoes/2023/cvm-resolucao-185-2023.md |
 | cvm-resolucao-186-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol186.html | reguladores/cvm/resolucoes/2023/cvm-resolucao-186-2023.md |
-| cvm-resolucao-187-2023 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol187.docx: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187_Justificativa_DispensaAIR.pdf: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html |  |
+| cvm-resolucao-187-2023 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol187.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html |  |
 | cvm-resolucao-188-2023 | pendente | tachado-ambiguo | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html |  |
 | cvm-resolucao-189-2023 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html |  |
 | cvm-resolucao-19-2021 | pendente | consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html |  |
@@ -265,7 +265,7 @@ Gerado em 2026-12-27T06:42:27.902212Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 69. Falhas HTTP: 0.
+Modo: completa. Requisições: 129. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -369,10 +369,10 @@ Nenhuma divergência registrada neste relatório.
 | cvm-resolucao-181-2023 | 2026-12-24 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol181.html : c463cd3b89c49d54dd5ddd49f6b0dd62cc35623289c494f633dbf7549e2889f8 |
 | cvm-resolucao-182-2023 | 2026-12-24 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol182.pdf : b0be4b21f4daf33c935b4fb11470b39a2a25c3c4346bd5d9623d05426f371145 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol182.html : 2731398ac62edb7bfb19c6675a45b78aec69ed551d3e1b5c1354faf1035ad0ca |
 | cvm-resolucao-183-2023 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol183.pdf : f045eebef11a20214e23ea92caadc757363a58163c7dcf3ef3bd094b5116e313 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol183.html : be668aff423ececec8b78df5aa50336a17ee7210e192e45d867151aeee27a7d6 |
-| cvm-resolucao-184-2023 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html : db793c5cead1744cfaf211447b15e62415c2d2aa20e730a283edb213785fffd9 |
+| cvm-resolucao-184-2023 | 2026-12-27 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html : db793c5cead1744cfaf211447b15e62415c2d2aa20e730a283edb213785fffd9 |
 | cvm-resolucao-185-2023 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol185.pdf : ceb479b811118c1b1f6748f75db187d0c03afd65b034f510eba966f41317de84 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol185.html : 4eb87b4373a94329541e4c2dc70be7c7aadef28aceaa301a389513f211078b58 |
 | cvm-resolucao-186-2023 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol186.pdf : 45d27452ab31485b55011c83a857d1453fad06a741942d841fd342691cfd7da0 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol186.html : 25872094e5253894dab8837c2d124fb7a1977ff3e7332c4660eae5c4337f039d |
-| cvm-resolucao-187-2023 | 2026-12-23 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html : aacf9693be2bac7380fe1feea2e5d22e8025939691b7526d314de184682faf01 |
+| cvm-resolucao-187-2023 | 2026-12-27 |  | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html : aacf9693be2bac7380fe1feea2e5d22e8025939691b7526d314de184682faf01 |
 | cvm-resolucao-188-2023 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol188.pdf : 4ec84d157b988d988f302be63688023110ad85ddd21769e50985e402ba6653ef ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html : db001450ff153fc54ce554b2d40a83ccecc6a54a65fb200e3455c3ba11b551dc |
 | cvm-resolucao-189-2023 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol189.pdf : 312de51230774a364b32d7ff338ec5de94a9f8bf286f62cec1a9ecabdeae3ca1 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html : cedeb9e601d7a118ca68fd03cf37ab65df484f7c1cde517360976115597ea271 |
 | cvm-resolucao-19-2021 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol019.pdf : e375ad67291f6456992e65725bcd29ddc6d05ac91b2b9eb56e49ba97114635bb ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol019consolid_Atualizada250.pdf : 08358bfd508b60adc0061f051ac10587f2ceb12b9ef0a60f6b087f0489371a43 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html : a8a37001c78440ad14c6da640ad3c95a20685d95982fbd9619c8b1368273aa77 |
