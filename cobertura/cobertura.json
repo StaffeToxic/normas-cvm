@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T20:41:55.963469Z",
+  "gerado_em": "2026-12-27T06:42:27.902212Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 12,
+    "requisicoes": 69,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Resolução",
       "catalogo_total": 254,
       "catalogo_metodo": "enumeração",
-      "publicados": 161,
-      "pendentes": 93,
+      "publicados": 162,
+      "pendentes": 92,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -1784,9 +1784,10 @@
     },
     {
       "id": "cvm-resolucao-209-2024",
-      "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: strike-text",
+      "estado": "publicado",
+      "motivo": null,
       "arquivos": [
+        "reguladores/cvm/resolucoes/2024/cvm-resolucao-209-2024.consolidada.md",
         "reguladores/cvm/resolucoes/2024/cvm-resolucao-209-2024.md"
       ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol209.html",
@@ -1796,7 +1797,7 @@
         "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol209consolid.htm": "0257d3baac20b82ffeae6146941725afbb79a6ba8babe21b149f849f2444a980",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol209.pdf": "cbd7add9fe1933a872ac4e9b6b49b31d162b9643cc68d72c6382cca35a535482"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-resolucao-21-2021",
