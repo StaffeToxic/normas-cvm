@@ -675,6 +675,10 @@ class _Table(str):
         return table
 
 
+#: Some fonts do not say which letters their "ti", "fi" and "fí" stand for, and the words come out with a hole.
+_LOST_LETTERS = re.compile(r"\b(?:O cios?|o cios? [Cc]ircular(?:es)?|[Aa]r gos?|[Oo]bje vos?|[Ii]nves mentos?|rela v[oa]s?|respec v[oa]s?|especí c[oa]s?|de ni(?:ção|ções|d[oa]s?)|ins tui(?:ção|ções))\b")
+
+
 def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     """Require every word of the file, in order, except the justified edits."""
     layout, raw = page_texts(data, "layout"), page_texts(data, "raw")
@@ -686,6 +690,8 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     read = "".join(line for lines in pages for line in lines)
     if not _characters("".join(layout)) == _characters("".join(raw)) == _characters(read):
         failures.append("pdf-extracao-divergente")
+    if _LOST_LETTERS.search(" ".join("".join(layout).split())):
+        failures.append("pdf-letras-perdidas")
     if not layout or any(not page.strip() for page in layout):
         failures.append("pdf-pagina-sem-texto")
     pages = [_attach_marks(lines, text) for lines, text in zip(pages, raw)] if len(raw) == len(pages) else pages
