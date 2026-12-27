@@ -38,11 +38,11 @@ Situação da coleta em 27/12/2026, na branch `data/coleta`:
 | **Ofícios Circulares** | 604 | 370 | 234 | 0 | 61% |
 | **Notas Explicativas** | 77 | 69 | 8 | 0 | 90% |
 | **Atos Conjuntos** | 34 | 22 | 12 | 0 | 65% |
-| **Portarias** | 65 | 2 | 5 | 58 | 29% |
+| **Portarias** | 65 | 2 | 4 | 59 | 33% |
 | **Audiências e Consultas Públicas** | 345 | 122 | 223 | 0 | 35% |
 | **Perguntas e Respostas** | 4 | 2 | 2 | 0 | 50% |
 | **Manuais e Guias** | 11 | 1 | 10 | 0 | 9% |
-| **Total** | **2.972** | **2.116** | **798** | **58** | **73%** |
+| **Total** | **2.972** | **2.116** | **797** | **59** | **73%** |
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
@@ -126,4 +126,4 @@ Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://
 
 ## English
 
-**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is under review: 2,116 of the 2,914 acts in scope are published in the `data/coleta` branch and will be merged after a human comparison of samples, so `main` has only Resolution 249. See the [coverage report](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is under review: 2,116 of the 2,913 acts in scope are published in the `data/coleta` branch and will be merged after a human comparison of samples, so `main` has only Resolution 249. See the [coverage report](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).

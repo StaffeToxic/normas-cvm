@@ -22,7 +22,7 @@ Três famílias do catálogo da CVM ainda não eram coletadas: 77 notas explicat
 
 ## Resultado na amostra
 
-As nove notas testadas passam em todas as conferências, assim como sete de nove atos conjuntos. Ficam pendentes a Decisão Conjunta SPC/CVM 1/1996, escrita em duas colunas, e a 09/01, pela data. Das cinco portarias normativas, duas passam. A 104/2020 e a 102/2022 têm tabela que não se reproduz, e a 108/2020 tem "Art. 3ºAs" sem espaço no original.
+As nove notas testadas passam em todas as conferências, assim como sete de nove atos conjuntos. Ficam pendentes a Decisão Conjunta SPC/CVM 1/1996, escrita em duas colunas, e a 09/01, pela data. Das cinco portarias normativas, duas passam. A 104/2020 e a 102/2022 têm tabela que não se reproduz, e a 108/2020 tem "Art. 3ºAs" sem espaço no original. A 103/2022 tem páginas só com imagem (9 e 21 na consolidada, 21 na original) e espera OCR.
 
 ## Tasks
 
