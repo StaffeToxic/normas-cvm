@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-25T23:29:38.130022Z",
+  "gerado_em": "2026-12-27T10:03:34.687106Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 84,
+    "requisicoes": 26,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Parecer de Orientação",
       "catalogo_total": 41,
       "catalogo_metodo": "enumeração",
-      "publicados": 29,
-      "pendentes": 12,
+      "publicados": 34,
+      "pendentes": 7,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -446,55 +446,63 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-36-2009",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/2009/cvm-parecer-de-orientacao-36-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare036.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare036.html": "87bf38f30b7e60c2ab1b231ed7f269051ebffa97d1b89bd24b1470e9f5f861a5",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare036.pdf": "e006277b6142231a99d0db49827be5a100e21a8c89e8baf87b07cfb95d7706d4"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-parecer-de-orientacao-37-2011",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado, pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/2011/cvm-parecer-de-orientacao-37-2011.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare037.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare037.html": "6048d6e0e01d1faec442ad7e9ba4777bc2df61d7b3b3fb6209fd9963fca8998c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare037.pdf": "95e2834cccb5d476ab183384130e23c9c120a955925d7837323b97e7f5ebe128"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-parecer-de-orientacao-38-2018",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/2018/cvm-parecer-de-orientacao-38-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare038.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare038.html": "15ee483f9182a838c02fdb0d37a81db93d3cadf8e4ecc1ae4f469243dd69b5da",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare038.pdf": "6a39bf660f6858a80efaef2663f11786210bc1c2f5943137855a1eaee70297b2"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-parecer-de-orientacao-39-2021",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/2021/cvm-parecer-de-orientacao-39-2021.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare039.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare039.html": "7939ce3d43f953baeb921e056c8ff344857ec36d0c301792d4fa5da517590b4b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare039.pdf": "cf0bd8fdd7da6598d50ea78e6de4f8c7a71a88f3d313a46b5c5f4d795d5e163e"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-parecer-de-orientacao-4-1979",
@@ -513,21 +521,23 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-40-2022",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/2022/cvm-parecer-de-orientacao-40-2022.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare040.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare040.html": "7d3bfad5d0a2ee1e6881f8b9be3779c913e024c4653b8bc2d4d9a613ce56127b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/Pare040.pdf": "e5b54c00e0f67ac444392a343e510832ec70c4d814e03316b1b3490a03788a90"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-parecer-de-orientacao-41-2023",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio",
+      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html",
       "urls_alternativas": [],
@@ -535,7 +545,7 @@
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html": "0d2736e1be66a38108fc5d99d0b34a0cc424f862278e586f94520d6433067899",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/Pare041.pdf": "ff2f2685d46e7fe8c1dbec95491e275c51be652900bc67d8e9ea1d48154ada96"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-parecer-de-orientacao-5-1979",
