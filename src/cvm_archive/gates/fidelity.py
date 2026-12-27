@@ -230,7 +230,8 @@ def check_fidelity(source_text: str, markdown: str) -> tuple[str, ...]:
     output_devices = tuple(_tokens(m[0]) for m in _DEVICES.finditer(plain))
     if source_devices != output_devices:
         failures.append("legal-devices")
-    if " | " in source_text and not tables:
+    # The subject of a letter may have a bar of its own.
+    if not tables and any(" | " in line and not line.startswith("Assunto:") for line in source_text.splitlines()):
         failures.append("flattened-table")
     for line in markdown.splitlines():
         plain_start = re.match(r"(?:Art\.\s*\d|§|Par[áa]grafo\s+[úu]nico)", line.strip(), re.I)

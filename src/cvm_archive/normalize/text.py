@@ -124,7 +124,7 @@ _HEADING_RE = re.compile(
     r"\s+(?P<number>(?:[IVXLCDM]+|\d+)\b|[A-Z]\.(?=\s))",
     re.IGNORECASE,
 )
-_ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo(?=\s+(?:\d+|[IVXLCDM]+)(?:-[A-Z])?$|\s+[A-Z]\s+à\s+Resolução\s+CVM\s+nº\s+\d+,\s+de\s+[^.;:]{8,25}\d{4}(?:,\s+(?i:com\s+as?\s+altera)[^.;:]+)?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b"
+_ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo\s+Normativo(?=\s+[IVXLCDM]+$)|Anexo(?=\s+[IVXLCDM]+\s+[–(][^.;:]{3,80}$|\s+(?:\d+|[IVXLCDM]+)(?:-[A-Z])?$|\s+[A-Z]\s+à\s+Resolução\s+CVM\s+nº\s+\d+,\s+de\s+[^.;:]{8,25}\d{4}(?:,\s+(?i:com\s+as?\s+altera)[^.;:]+)?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b"
                        # The only annex of an act has no number, only a name.
                        r"|^ANEXO(?=\s+[A-ZÀ-Ý][A-ZÀ-Ý ,–-]{15,}$|\s+À\s+(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO)\s+CVM\b)")
 
@@ -513,6 +513,8 @@ def _title_key(text: str) -> str:
     """Reduce a title to its letters and numbers: the pages of one file write "Nº 8" and "No 08"."""
     # The guidance opinions add "CVM" on some pages of the same file.
     text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
+    # The pages of one call write "SDM Nº 02/2012", "SDM Nº 02/12" and "Nº 02/12".
+    text = re.sub(r"^(EDITAL DE \w+ PÚBLICA)(?: [A-Z]{2,4})?( N\S*\s*\d+\s*/\s*)(?:20)?(\d{2})$", r"\1\2\3", text, flags=re.IGNORECASE)
     text = re.sub(r"(?<!\d)0+(?=\d)", "", unicodedata.normalize("NFKC", text.replace("°", "º")).casefold())
     return re.sub(r"\W", "", text)
 

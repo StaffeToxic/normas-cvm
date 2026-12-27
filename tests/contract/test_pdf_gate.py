@@ -35,6 +35,16 @@ class PdfGateTests(unittest.TestCase):
                                       source_text=self.good.source_text.replace(old, new, 1))
         self.assertIn(failure, self.check(damaged))
 
+    def test_font_that_loses_letters_is_refused(self):
+        lost = {mode: [page.replace("valores mobiliários", "Inves mento", 1) for page in pages] for mode, pages in self.pages.items()}
+        self.assertNotEqual(lost, self.pages)
+        self.assertIn("pdf-letras-perdidas", self.check(self.good, lost))
+        self.assertNotIn("pdf-letras-perdidas", self.check(self.good))
+
+    def test_bar_in_the_subject_of_a_letter_is_not_a_table(self):
+        self.assertEqual(check_fidelity("Assunto: Categoria | Resolução", "Assunto: Categoria | Resolução"), ())
+        self.assertIn("flattened-table", check_fidelity("Categoria | Resolução", "Categoria | Resolução"))
+
     def test_gate_does_not_import_the_converter_or_the_normalizer(self):
         tree = ast.parse(Path(gate.__file__).read_text(encoding="utf-8"))
         modules = [node.module or "" for node in ast.walk(tree) if isinstance(node, ast.ImportFrom)]
