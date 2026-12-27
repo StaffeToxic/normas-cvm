@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T07:06:08.383951Z",
+  "gerado_em": "2026-12-27T07:18:04.040627Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 130,
+    "requisicoes": 79,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 764,
-      "pendentes": 146,
+      "publicados": 789,
+      "pendentes": 121,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -11620,16 +11620,18 @@
     },
     {
       "id": "cvm-deliberacao-806-2018",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-edicao-nao-justificada, pdf-inicio-inesperado, pdf-cabecalho-no-corpo, pdf-sequencia",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2018/cvm-deliberacao-806-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli806.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli806.html": "7df5d0b1b46bf1a533ac7afa2371ab99c5c5170cddb08355ac6627987d404762",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli806.pdf": "4c22a7650f3d3ccc5eb80f4c489513e0c058693081e0b3a37ee43ef149630ab0"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-807-2019",
@@ -12077,16 +12079,18 @@
     },
     {
       "id": "cvm-deliberacao-834-2019",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2019/cvm-deliberacao-834-2019.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli834.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli834.html": "85010ca41fd2f6cdcf06dda4048c4b4dc072ef0ebf5013338ca6be8ceb58f5a5",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli834.pdf": "13755d7ca5712e78f667671c549dceb4adfab0faf363a19b234fd73f2b2999b5"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-835-2019",
@@ -12146,16 +12150,18 @@
     },
     {
       "id": "cvm-deliberacao-839-2019",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2019/cvm-deliberacao-839-2019.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli839.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli839.html": "464336caef857b465859fe5214bda85b5cf639287c8d9640b7b022e6606c5d05",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli839.pdf": "d341d8e743a9c7ee96ca94dd92ab842d77e7054e2f0ca1882189878d21998079"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-84-1990",
@@ -12277,16 +12283,18 @@
     },
     {
       "id": "cvm-deliberacao-847-2020",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2020/cvm-deliberacao-847-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli847.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli847.html": "1f258094e64217da3a7bd5a97defe26248bd8b28c6f83581461de6b395d0927a",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli847.pdf": "bac80a2aa522a8bb63ac8ac2204a202c9514fa04af06dc6c0232d670dcebb489"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-848-2020",
@@ -12498,16 +12506,18 @@
     },
     {
       "id": "cvm-deliberacao-860-2020",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2020/cvm-deliberacao-860-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli860.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli860.html": "ed5cb15faa72a2bec26352baded8aae671c1460f7286d4a738fc7525ace92b18",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli860.pdf": "44cb8069b1e42cc04f5e71481af6047e0b53a484859cc590255511deb3d3cb8f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-861-2020",
@@ -12586,16 +12596,18 @@
     },
     {
       "id": "cvm-deliberacao-866-2020",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2020/cvm-deliberacao-866-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli866.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli866.html": "9e0a0d746af21e563ee45cdeec6814fd769cc93ed586259866a0fa7fc86c8361",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli866.pdf": "70a2d4029aef2509567e54736efadea0728f8443da91299de63eebe6fb017fae"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-867-2020",
@@ -12898,16 +12910,18 @@
     },
     {
       "id": "cvm-deliberacao-885-2023",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2023/cvm-deliberacao-885-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli885.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli885.html": "de51ccc731ab17c2cca7d42d80ffab38518fc03b0f903e207fbe5ad604c2eac1",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/Deli885.pdf": "3827d8656871957679a67bff96d429f24ecde623acc54dab97feac08ba4b2a73"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-886-2023",
@@ -13013,107 +13027,123 @@
     },
     {
       "id": "cvm-deliberacao-892-2024",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2024/cvm-deliberacao-892-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli892.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli892.html": "f1db923811f88efad814d28ee06ed5a83cbcd89bc8fa20c02d02201867433887",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli892.pdf": "9574093b0392c5a33da8c3b327d50694c41b2200b03f2eafca56c5e23d08db85"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-893-2024",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2024/cvm-deliberacao-893-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli893.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli893.html": "0ea64d11d811af9875e5e9dd9e588378cf74aab8bd7c477cceed97499abb0c84",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli893.htm": "211d956f5ac2ccf8707419bafb36fb34d8a59958e6696de0afa89e19aad0a728"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-894-2024",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2024/cvm-deliberacao-894-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli894.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli894.html": "63a655b10cdfee0b83d236da926b36ee58ecd09cf71dcbf30d3ecf1a106cad5e",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli894.htm": "3ca094d8a384cf19a36200ba92b90dbee2462835e6e426174dc6e9f92d57dc8a"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-895-2024",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2024/cvm-deliberacao-895-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli895.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli895.html": "1a83ffc0aff56a1aae6e0e096b99e8949e23b8e56a4cbfd97b5ebcd4b5906560",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli895.htm": "ddd40084264e2d08191734f08630c3e55cf85c42daa666e34fea1626c4efa979"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-896-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-896-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli896.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli896.html": "0850673384e1bc239690a621df3d8237cdc2f5a6b4778bd98698785d1ad3a450",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli896.htm": "69d585aeb792470492c29f9e8de1ace007cbe96803fc914115164f620b8d7565"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-897-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-897-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli897.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli897.html": "c34a0ae2a353ad7b3f2a8b5b32dbc6191c8dc1b31ebdb87101d40dc0773d5a71",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli897.htm": "aea244ac99f1adc24ea6585f5ed23a3b9848d05873b60aaebb2e075a16a4f0c7"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-898-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-898-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli898.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli898.html": "cf1a8629cbe2900337edf61be8c08e7afda845155a37e0b92d3a6bcf8287b435",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli898site.htm": "202883b32974cef5df4f4522184a2cb53e048f719b911b79248287c036f9fbfc"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-899-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-899-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli899.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli899.html": "4090a9045f60766d8c114244bf02933adbdbd72ed1cd8587bbb7e5cb2d388455",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli899.htm": "ffb3fcb93306a284b8b55f5af49b8a65453e31143d9386f26af47507fa14d940"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-9-1980",
@@ -13147,133 +13177,153 @@
     },
     {
       "id": "cvm-deliberacao-900-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-900-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli900.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli900.html": "1348d4d236dd6446fc1591e3188cbd379fe5212070d8fa7cfa53b8db47acbd15",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli900.htm": "63cc5e05e3b41f8884b9e7543a5963841263ddafb15aea36dba0bc7035c41fa2"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-901-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-901-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli901.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli901.html": "41ecd56d674e3506f9cee5addf809624c0bd4a632098f8960bac3f23b1421dd8",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli901.htm": "ce5abf6a72a0d89200fde3b2592ae367570736d518d0aad5a352a5f600e56084"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-902-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-902-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli902.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli902.html": "553199ddff3ba90c24085bc310f3c9aef4faaf1737de13e55e08062d66df3b14",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli902.htm": "f821a59fa5f670781c65856c23d676e46d166a5753cf1bf61f6c7f4a713476c1"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-903-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-903-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli903.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli903.html": "121d0c68a42c2a562fe78ffbf073dea198d03d2bd99718cca8eb9db6292e88a3",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli903.htm": "5d0ef315c9185411dd3231329e7a25a2a7010809cab012d78fa05b473ea4787d"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-904-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-904-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli904.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli904.html": "ca3185489cffc24589e845cf612f48152df6f41cb9d78bb2833ee6643e58643f",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli904site.htm": "9309bb6932011ec5576d8b901d0b89349f94211a1150e51ed0f26e6cbcd3528b"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-905-2025",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2025/cvm-deliberacao-905-2025.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli905.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli905.html": "092c08411d2e2529b5cea487b40418132b5198d7fa94ddb76ecdae5ccdc10499",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli905.htm": "b299100871b71650bd69874a0e0b46adda637affd7a732dd4503c1a07238c474"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-906-2026",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2026/cvm-deliberacao-906-2026.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html": "4f52fb76ff728fa3b5599a4b3da75c17e89713594148e2ee396e662a8497a286",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli906.htm": "abb1135985fc5fbc782d4fb9b1b5d7817e37ab1ed9b3e9a3c893ecabd5a1a1b3"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-907-2026",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2026/cvm-deliberacao-907-2026.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html": "eb7c11c16a48df19b997796210c74427574b0e28bddad0f7292f3724e96b2c68",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli907site.htm": "7c73ce8031476bc29f208781834c26662c5405a2dab93483e14884cab0161c18"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-908-2026",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2026/cvm-deliberacao-908-2026.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html": "e2b292275d9a5bf5ab2688146d7994eb6a32cbc6857f53790319195358e4f466",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli908.htm": "fddcf715f9f431cf487c97ab5ab186e997838153c4eb385554efc702d72817a2"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-909-2026",
-      "estado": "pendente",
-      "motivo": "corpo-normativo-nao-encontrado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2026/cvm-deliberacao-909-2026.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html": "7448882af10ee422c4db5aff8919bb968dcfa4ecc07c4ef05d4590bd7b154896",
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli909site.htm": "1bd9ab7a5ce02c8bf9a005a5846aadd6239ff7526bfd94e29d4a0081d41bd9c3"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-91-1990",
