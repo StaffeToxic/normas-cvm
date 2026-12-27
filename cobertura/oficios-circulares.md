@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-27T09:03:00.637563Z. Schema 2.0.
+Gerado em 2026-12-27T09:28:17.259703Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -615,13 +615,14 @@ Gerado em 2026-12-27T09:03:00.637563Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 292. Falhas HTTP: 0.
+Modo: completa. Requisições: 0. Falhas HTTP: 0.
 
 ## Divergências
 
 | Identidade | Declarações / motivo | Evidências oficiais |
 |---|---|---|
 | cvm-oficio-circular-snc-sse-sin-01-2025 | date: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-06-12'; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-01-24' | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html |
+| cvm-oficio-circular-snc-sse-sin-01-2025 | divergência oficial já registrada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html |
 
 ## Proveniência
 
