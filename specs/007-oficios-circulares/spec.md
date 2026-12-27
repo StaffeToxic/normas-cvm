@@ -29,5 +29,5 @@ No catálogo de 29/10/2026, 596 dos 600 ofícios têm identidade única, 3 não 
 
 - [x] T001 Identidade por unidade, número e ano.
 - [x] T002 Conversão, portão e testes com três ofícios oficiais.
-- [ ] T003 Carga.
+- [x] T003 Carga.
 - [ ] T004 Revisão humana de uma amostra. Só o mantenedor libera.

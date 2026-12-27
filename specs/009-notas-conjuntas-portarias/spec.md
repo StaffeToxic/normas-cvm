@@ -29,5 +29,5 @@ As nove notas testadas passam em todas as conferências, assim como sete de nove
 - [x] T001 Catálogo, identidade e escopo das três famílias.
 - [x] T002 Assinaturas lado a lado (`convert/pdf_signers.py`) e conferência no portão.
 - [x] T003 Testes com uma nota, um ato conjunto e uma portaria oficiais.
-- [ ] T004 Carga das três famílias.
+- [x] T004 Carga das três famílias.
 - [ ] T005 Revisão humana de uma amostra por família. Só o mantenedor libera.

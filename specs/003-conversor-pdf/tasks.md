@@ -19,9 +19,9 @@ Testes primeiro em toda tarefa, com a falha mostrada antes da implementação. `
 
 ## Depois do merge do PR B
 
-- [ ] T008 Coletar o lote 0 e sortear 10 publicações, registrando a semente; blockedBy=[T001,T007]; conflictKeys=[data]; risco=alto.
+- [x] T008 Coletar o lote 0 e sortear 10 publicações, registrando a semente; blockedBy=[T001,T007]; conflictKeys=[data]; risco=alto.
 - [ ] T009 Revisão humana das 10 contra o PDF oficial (SC-004); blockedBy=[T008]; risco=**critical**. Só o mantenedor libera. Qualquer divergência bloqueia a carga e volta para T003 ou T004.
-- [ ] T010 Lotes restantes, um por vez, e PR de `data/coleta`; blockedBy=[T009]; conflictKeys=[data]; risco=alto. Conferir SC-005 e SC-006 e registrar as contagens por motivo.
+- [x] T010 Lotes restantes, um por vez, e PR de `data/coleta`; blockedBy=[T009]; conflictKeys=[data]; risco=alto. Conferir SC-005 e SC-006 e registrar as contagens por motivo. Feita antes de T009 por ordem do mantenedor: os textos ficam em `data/coleta`, e o merge do PR continua bloqueado por T009.
 
 ## DAG
 
