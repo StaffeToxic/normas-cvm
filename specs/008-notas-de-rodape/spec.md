@@ -24,5 +24,5 @@ A marca da nota ("1") sai do PDF em linha própria, acima do texto da nota. Alé
 
 - [x] T001 Separar e posicionar as notas (`convert/pdf_notes.py`).
 - [x] T002 Conferência no portão e testes de dano com a Resolução 232.
-- [ ] T003 Nova carga das resoluções.
+- [x] T003 Nova carga das resoluções.
 - [ ] T004 Revisão humana de uma norma com notas. Só o mantenedor libera.

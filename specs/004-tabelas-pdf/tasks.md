@@ -6,5 +6,5 @@
 - [x] T004 Falsos vãos de coluna, `Art. 42-A`, `ANEXO “B”` e marcadores do Word em `normalize/text.py`.
 - [x] T005 Reavaliação de `portao-fidelidade` em `cli.py`.
 - [x] T006 Fixtures oficiais 11, 45 e 70; sabotagem; comparação com o Word oficial.
-- [ ] T007 Depois do merge: rodar os lotes 0 a 4 e atualizar o PR de `data/coleta`. blockedBy=[merge]
+- [x] T007 Depois do merge: rodar os lotes 0 a 4 e atualizar o PR de `data/coleta`. blockedBy=[merge]
 - [ ] T008 Revisão humana da amostra (SC-004 da feature 003), incluindo ao menos três normas com tabela. Só o mantenedor libera.
