@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html"
 sha256_fonte: "7f9423936ff71eb6e6513d57f7caaf09ae4e5c13d35727415f22d1434500d416"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-26"
+baixado_em: "2026-12-27"
 anexos: []
 ---
 # Instrução CVM 450
@@ -238,7 +238,7 @@ O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que o Col
 
 #### ~~Seção IV–A Das Normas de Conduta~~
 
-~~Art. 65–A. O administrador e o gestor estão obrigados a adotar as seguintes normas de conduta:~~
+~~**Art. 65–A.** O administrador e o gestor estão obrigados a adotar as seguintes normas de conduta:~~
 
 ~~I – exercer suas atividades buscando sempre as melhores condições para o fundo, empregando o cuidado e a diligência que todo homem ativo e probo costuma dispensar à administração de seus próprios negócios, atuando com lealdade em relação aos interesses dos cotistas e do fundo, evitando práticas que possam ferir a relação fiduciária com eles mantida, e respondendo por quaisquer infrações ou irregularidades que venham a ser cometidas sob sua administração ou gestão;~~
 
