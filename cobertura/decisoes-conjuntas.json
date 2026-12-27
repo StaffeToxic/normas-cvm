@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T00:28:58.372451Z",
+  "gerado_em": "2026-12-27T10:09:26.689793Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 70,
+    "requisicoes": 37,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Decisão Conjunta",
       "catalogo_total": 34,
       "catalogo_metodo": "enumeração",
-      "publicados": 16,
-      "pendentes": 18,
+      "publicados": 22,
+      "pendentes": 12,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -36,29 +36,33 @@
     },
     {
       "id": "cvm-decisao-conjunta-bacen-10-2002",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-10-2002.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm10.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm10.html": "268620097ef2056693fa926487444359b2abfe51665886aa7742b58d78378c2e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm10.pdf": "6246a1a269fb268b1d9fc475e27722f12d864d49091e280a0aa8646635c4f16e"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-11-2002",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-11-2002.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm11.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm11.html": "6db4b942a2dc37a0c58ed7c89bbdf2faec8342e88bd4e531ac56881a69ac54d3",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm11.pdf": "4d503385176d9e5e36082e5ce0bf93022208c6dcf4175a51dd5869dbd56c4679"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-11-2024",
@@ -88,16 +92,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-bacen-13-2003",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-ordem-divergente, artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2003/cvm-decisao-conjunta-bacen-13-2003.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm13.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm13.html": "bab71736b89d0a78d10cb09764598707cd19d8c291f7b75e76dd7b6a9e336aa9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm13.pdf": "8781fa42b2f005a52ed61748039053422bfd845a9f19e78358ee33d5edd8329f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-13-2024",
@@ -256,16 +262,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-minc-1-1996",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/1996/cvm-decisao-conjunta-minc-1-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcmccvm01.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcmccvm01.html": "036a31f841b05fbbdb50f764890e6a7da7e9f789259d84bb88cbc8a96cd1cab3",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcmccvm01.pdf": "17be2b593470e0203d4b914f36c16cb46778f1a00bdebd545d5b2e2cc9c9c48b"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-decisao-conjunta-minc-4-1999",
@@ -312,16 +320,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-spc-10-2005",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-ordem-divergente",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2005/cvm-decisao-conjunta-spc-10-2005.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm10.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm10.html": "3a4f3776a29a09060d821028dcd4bb000a818b303fd9116c57c19d7646df781e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm10.pdf": "0fc4a5eb257ea0d42ad55f0490741ab028c090164e811b5a79b4ccf81ae5f256"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-decisao-conjunta-spc-11-2007",
@@ -367,16 +377,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-spc-2-1998",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-2-1998.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm02.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm02.html": "929ba410dafd211b27a29d7a63bb44d9e3dbe129ed0b5fe87833056da74b65de",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm02.pdf": "6924905752f66a86a3ddb3272e6b51f851832aa9e10dd073405d411c9c33c066"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-decisao-conjunta-spc-3-1998",
