@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T16:53:44.659204Z",
+  "gerado_em": "2026-12-27T17:06:17.767286Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 143,
+    "requisicoes": 109,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Audiência Pública",
       "catalogo_total": 345,
       "catalogo_metodo": "enumeração",
-      "publicados": 115,
-      "pendentes": 230,
+      "publicados": 122,
+      "pendentes": 223,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2453,6 +2453,106 @@
       "verificado_em": "2026-12-27"
     },
     {
+      "id": "cvm-audiencia-publica-snc-1-2016",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2016/cvm-audiencia-publica-snc-1-2016.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0116.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0116.html": "ed286b2f878a558f829d3496c37e955181dbd818f8e94472233a0add02268886",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2016/ed0116snc.pdf": "1d9ac53cad735589a17417c39d84607aa743b2585e7ae3369584baa619230b3b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2016/ed012016_RelatorioAP.doc": "ff11735f34ea64e606058fb110cda4ca6a25ecbc991d7ccf71d6ed0305f281ca"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-1-2017",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: heading-format",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0117.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0117.html": "49b3921481dbdba14b830e62d9b76cafa45416a3f3cb5757ea30c91dffce9867",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed0117snc.pdf": "79c6067ddc1a7a5c83e5665b8796e3a82a32dd3e0da45ae3b25cae3d17fa0c26",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed012017_RelatorioAP.pdf": "7fbdcf911385ccb0db4d3676b0d8be0a4d94604db9137937c0b16e755ae5df15"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-1-2018",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2018/cvm-audiencia-publica-snc-1-2018.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0118.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0118.html": "c0bcf6a9045d31f90808a034e0701ab21fca85c83889a290460ef9f9221b225a",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2018/edital0118snc.pdf": "6cd8357f74ef26a85839762494e69e6e4b431aef8df7d3a74c94a1c9910eedad",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2018/ed012018_RelatorioAP.pdf": "dfa0e1d554c768bb8ba3d09049f03e2741fad419b39cc1df21a7284bb17ee3bb"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-1-2019",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0119.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0119.html": "5c350aa5580c7f4795df791ae9ff310dad39849580e237a893ab53c4a9e67d10",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2019/ed012019SNC.pdf": "3f2b76f608a00703f2788127fe337bb666140fd7ae2f9d582fb6bb2cb3bda5e6"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-1-2020",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: consultation-phase",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0120.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0120.html": "dc9fc3203928bf8e7c19a471613a8817323ad274dfd6b7284e099ee7c0db32cf",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed012020pdf.pdf": "10282e846e4d891819b33c6d633bb6fb454bd014aee656e0c2c13af80d9ca4b9",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0120RelatorioAP.pdf": "7c0512abbef4f3f298ff09e7a9b47aebfae1e2656a8e239361b4af3b04dc06cd"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-1-2021",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: consultation-phase",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0121.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0121.html": "ea450fb3e502e75329438536fbf667e70a18b51fd1a666ae8f9a9b96173498dd",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/editalSNC0121.pdf": "0623cd784b8030e04d5f5d51def2a6c09f27a6b0b7ae94ab18fdbe80429f75e1",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/EdSNC0121RelatorioAP.pdf": "d3415e7635c5b64483ef4867e4c83d92cf17bf0cacab4d62e93242dbbeefbfc4"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-1-2022",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0122.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0122.html": "f603c5ac9436d7cec7297dad25a0eb75e98ff284e94729ac4f0a002f25720628",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2022/edsnc0122.pdf": "5a13513224b5c67506a0af16c0ea41a1dc4bf83c46f29e2806a54b837675f219"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
       "id": "cvm-audiencia-publica-snc-10-2008",
       "estado": "publicado",
       "motivo": null,
@@ -3117,6 +3217,101 @@
       "verificado_em": "2026-12-27"
     },
     {
+      "id": "cvm-audiencia-publica-snc-2-2016",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2016/cvm-audiencia-publica-snc-2-2016.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0216.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0216.html": "0a1a4c7861a275213fbbf951e53753a3aeea6da5b434b5919699eb69f9cae4a3",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2016/ed0216snc.pdf": "9fd9ef1d655d889cd14db11018d9f3745a0854e4b8b85de25fd933b04dd41e9e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2016/ed022016_RelatorioAP.doc": "c90aabe182cb868b8e1cc8b2c58216a9dd3ea822dc80669d727498018786f801"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-2-2017",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0217.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0217.html": "2bb27cf98d7612ee314b8db1fe8fd35bcf6d97bc83a5355dd848637c13b89254",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed0217snc.pdf": "7d0c141520b7de090aeb1979e23365afa4c24a39d044f82673d425e921af4e59"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-2-2018",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0218.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0218.html": "344641c19c79db5796a770c5ea6c45930e62a095c6eddea5044f888b503df40e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2018/edital0218snc.pdf": "625eea9011db845e8d4cf7c967dd0add395e571b5c4a403f2cef11cd3b21298a"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-2-2019",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0219.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0219.html": "bd5c10251fe17dd90fa4bb66e3ff649b1a991d4e2d3f71d3fa45890f13f6a734",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2019/ed022019SNC.pdf": "9cc97d7d7ed519cf1b21b33c40997fec7d1ce2c7e852d3f67d3fe06e612e227e"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-2-2020",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-identity",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html": "3740d214d4331030ff6800b03d58f8d84ee52e6006a5d8af163d3af9c2a06531",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed022020.pdf": "03cc4cb64aba07dbeb8c9e688b63146112aca83b6df26d0c3c03f83a90ef377f",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0220RelatorioAP.pdf": "7e1fa8b55365c07b35602e6d9bb0f734b1a70d3e7dd51d910894cf7a28fdfa29"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-2-2021",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0221.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0221.html": "fe400cd58ba88fc96023f4762339391f8fdef6de0fef55367e3943db0ef26e8d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/edsnc0221.pdf": "05591d6db28c1ac9b7cc9c8bf7657deddadf93272b6196cbea47d1bc93792665"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-2-2022",
+      "estado": "pendente",
+      "motivo": "tachado-ambiguo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0222.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0222.html": "f9f504ddc5e84e2ca877b6e26612513f24720d4baee9ecb70d9b102685ceb5b9",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2022/conspublicasnc0222.pdf": "4f579995d852e8f2e1056f35f1569e39bdc14f6272e2ebb0823067e61fda0ef1"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
       "id": "cvm-audiencia-publica-snc-20-2009",
       "estado": "pendente",
       "motivo": "tabela-nao-reproduzida",
@@ -3374,6 +3569,61 @@
       "verificado_em": "2026-12-27"
     },
     {
+      "id": "cvm-audiencia-publica-snc-3-2016",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0316.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0316.html": "979d1aebcd1a09159cbcdb11898a6df5c9f9a39826c9f3fe4cbe4de0a81c6b58",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2016/ed0316snc.pdf": "c818355b559326740caff0ba7157a63585f71b8f79f8872f98439bcff84b678c"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-3-2017",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2017/cvm-audiencia-publica-snc-3-2017.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0317.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0317.html": "d98ba50c38be0154bef1f1acaa56e3e00a5ceaeb031849860cb8a4138e59008a",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed0317snc.pdf": "6035d23cf454031d830a30d219cd8eb862ee9dc5e4d61db36cdc79ae176883e8",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed032017_RelatorioAP.doc": "c48744e16762c9aab30751a87b5d20c99473ad2d484418229d662020d3e1d2eb"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-3-2018",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0318.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0318.html": "d909a620bcf21f03f434a25294422ba359de23aefb4ca47828da0c656ce64e5c",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2018/edital032018SNC.pdf": "a2e7a7604bc879948dc5d56cac63f2c3675abaefd917653c367a9088b0c31f5c"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-3-2020",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0320.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0320.html": "90d3b52700b78d331d59a105d44c44c41f714d336e73375e71b137ee924a82d5",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/edsnc032020.pdf": "394b98f5eb48876562fca8570e80f5547bcfbea279bf3277898fb0154f564b94"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
       "id": "cvm-audiencia-publica-snc-30-2009",
       "estado": "pendente",
       "motivo": "tabela-nao-reproduzida",
@@ -3612,6 +3862,60 @@
       "verificado_em": "2026-12-27"
     },
     {
+      "id": "cvm-audiencia-publica-snc-4-2016",
+      "estado": "pendente",
+      "motivo": "ocr-pendente",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0416.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0416.html": "60bdb947ebbf57f91ca0404dbb7077a6d5d46594d2e170c6b2f40f14d8099745",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2016/ed0416snc.pdf": "7d8bbd2772621e0ff36af26883a9b76ec0491e3cdc980536a1e9cd41bb698617"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-4-2017",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2017/cvm-audiencia-publica-snc-4-2017.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0417.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0417.html": "e67291382e18a74b9e911df558f328a33423a53b0a005196364b67d731b31979",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed0417snc.pdf": "353422df962093960e4db95f8114147fd1adfb8d45e7bb88e1b8e691c7b8b5f7"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-4-2018",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0418.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0418.html": "960d0828a306d332a458b84ad7e8527e99bc5b0b73a6e34e748050c47bd0ab8b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2018/edital042018SNC.pdf": "7112a4a2b13724635179d3c86d8c08d646b84eaf5a6739d6a15f55c8a0b57d61"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-4-2020",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0420.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0420.html": "f62f87f5e7d731a25f3a715f1c83f38832bfc5cfbaeffb2fc8d05fe1bf7d1b8d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/edsnc042020.pdf": "a3fbfeeb7fabe4d095bd18ab23e4c43d14dc50df1d3bc7b4c1776dfc203012c9"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
       "id": "cvm-audiencia-publica-snc-5-2007",
       "estado": "publicado",
       "motivo": null,
@@ -3716,6 +4020,33 @@
       "verificado_em": "2026-12-27"
     },
     {
+      "id": "cvm-audiencia-publica-snc-5-2017",
+      "estado": "pendente",
+      "motivo": "tachado-ambiguo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0517.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0517.html": "41c83474065827efabafd6e7b53c9330c8cc717478b0404a5a9c183917667f12",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed0517snc.pdf": "f4fc6c30cd32ab9534373d329233e1005d070298f47e3187d21e60c6bb354191"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-5-2020",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: consultation-phase",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0520.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0520.html": "58af0d38505030df59f36cff23cb4eaf1b5e08a5e12dac24fee648e9c8cd5ff3",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/edSNC052020.pdf": "7d8643757179db77184a39df381871893ead1ef204bd6cbb0e9f3efeb308b8ff",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0520_RelAudPublica.pdf": "78d1fb4010e498ac725c89cdb17214a54e447f5a22d37504173f952a7506d635"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
       "id": "cvm-audiencia-publica-snc-6-2008",
       "estado": "publicado",
       "motivo": null,
@@ -3803,6 +4134,20 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2014/ed0614snc.pdf": "eb7ad92b69fd0fc658e8cc15541ac88e5ca50b273b989d52a1b67ff0b19e4c31",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2014/deli732-Relatorio-de-audiencia.pdf": "dd2b7d012ad5c8452c59083442c97634e030c9e146745862458d990fe5271cce",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2014/deli732_Termo_de_aprovacao.pdf": "3d02900c16765184ac138339d0ff7930fc28a0be919f7414f05d1f148617f7e8"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-audiencia-publica-snc-6-2020",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: consultation-phase",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0620.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0620.html": "f5e7326bb77446547c385696d7c2c835c55bd3142d23e094cc8f69efe3dcba12",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/edSNC062020.pdf": "d2653dff2881424b1f42ef9b9d7b6f5409956d69014eddfba0abb64f0340604e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/EdSNC0620RelatorioAP.pdf": "301ab337016a73d9c3ed3c4f44942b36e49936ad9f94ba0deac81751a0f1c3f3"
       },
       "verificado_em": "2026-12-27"
     },
@@ -4284,6 +4629,276 @@
       "verificado_em": "2026-12-27"
     },
     {
+      "id": "cvm-consulta-publica-snc-1-2023",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2023/cvm-consulta-publica-snc-1-2023.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0123.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0123.html": "3197cc80a127ace3c20e3815d7f2b42a998f12130dbebbf71b6fdcbd27fb3e3e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0123.pdf": "880078436aea1b907651ecbf946b337d8bcaebc5725e82fde40093700c62d0ac",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0123_RelatorioCP.pdf": "bcae68d36b3efdab6a227141b95e4ab8536ae3fa9d05f2314a5538a9a1c4daa3",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0123_TermoAprov.pdf": "b4de207e688aef0404411986b99c03423db5f9569087a46da35c909383137b80"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-1-2024",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0124.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0124.html": "3ba7a8e987fe5a3e6d42a8a23683f5badd97edf8a6e634568e029d67115aa528",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2024/edsnc0124.pdf": "07abd06c14f587d1ba7a7bdd06f49293f5195ba23857a4f88584697a3fdb8d5d"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-1-2025",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0125.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0125.html": "9b5a3b19682be8ce6ad6f4271a6d723b8a9e7b4723fb8af4640f3959130959d2",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2025/edsnc0125.pdf": "2bbb6582252ff21de289e6ebcb1ebf0aa3a4045afeb3dcf08c4253e71a6ee276"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-1-2026",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2026/cvm-consulta-publica-snc-1-2026.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html": "f9dc8818b0a7b5fefce14c8711e1c3ae888f0178d81b195509ec5985ccbad9e4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2026/edsnc0126.pdf": "e5fc21270d90101e222718aa707a8e1621a5748c7901d23689889a02b1dc20fc"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-2-2023",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0223.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0223.html": "e99889695562d3f972598f7292fdb768492cda78a5c0b0f3e3730dbd3646e2b2",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0223.pdf": "e17fb86103fc998b083b56d696c261f60346940aeff219aa6455138bba819444"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-2-2024",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0224.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0224.html": "7741b2dc5cce113262b90c63433bb5aaa887422220f68e9f7f94dbf021583a55",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2024/edsnc0224.pdf": "4c865fec0627a2bc0ec47e3b6555f0f78c9cf03720c4d74c9895d3f66bc94868"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-2-2025",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0225.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0225.html": "5b51d59aad7b95f53f30933001d9231f969d448fbcc0b93c98605d0eb62b8af3",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2025/edsnc0225.pdf": "76bd8154e86c2bcff6ab77e4aa331eea103cb4aa996eadc2c889da827acfeba9"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-2-2026",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html": "4fad220a6d6872e341024d226caece127d4c2e970c657d63b183650ea95c7674",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2026/edsnc0226.pdf": "321e0bb34e3d22a943a1c9b5c88fc6b2b1b5dc4827f4d7358409de049490b85e"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-3-2023",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0323.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0323.html": "d4140bb86b261a2eb1498d894d9d9b37a4e95f446f88519bb85f62959ef0a32d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0323.pdf": "80d58e3014fb6f281d299e8134420634ab558ce0ae9d3a7f77f2799a0737118b"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-3-2024",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0324.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0324.html": "99e12e3619555986ea3b3347fe8c714b981a11b693ae7834ee2d8879d65a3fd1",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2024/edsnc0324.pdf": "d02153e08627e8f8a497f4485247adc448cddc90c804f0bcc80b6669156ba837"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-3-2025",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0325.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0325.html": "de5ec4aee36b03f1df0a83af33f73fcfbb9aae926566d28dd3f63c9deeb15828",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2025/edsnc0325.pdf": "3558d1158ba330ce1f7c91df1f0d5eeecdfd4c2f775052b3d31f8d5e9dad6ae6"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-3-2026",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0326.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0326.html": "9ea3d3e7e9781c757103d728df86f7f0f5f9f896d7d799a63745a34f0d59246e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2026/edsnc0326.pdf": "871299bb0bd5d6966f59721a310fb6b561d73b7d724a0dac7a325e9316e3b326"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-4-2023",
+      "estado": "pendente",
+      "motivo": "tachado-ambiguo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0423.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0423.html": "8aa4aad66e12607bb5cb71073edc6d885884a637aa5204096875dc6171e64165",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0423.pdf": "fa8433eaa7aa83cd093cb890d65ff2e3187d8b97e599064171d7a2eed97c9af9"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-4-2024",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0424.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0424.html": "42df46c93ff6fed6465de872df206eaa236e7a862ab398580a05b7fb0bb9e94e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2024/edsnc0424.pdf": "769f3d371fd6170fcb433912c6d52a36d61b45c485c2d679fd4bbdb672e4e440"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-4-2026",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0426.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0426.html": "facb88ed97cce860a4126a551f1826452cebec392dda82d498a6c3c46c86039a",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2026/edsnc0426.pdf": "2f3910c6b6fbf3c7a33674f51195ab5cabb6b584a9ba9de6dba613384d1f9209"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-5-2023",
+      "estado": "pendente",
+      "motivo": "tachado-ambiguo",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0523.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0523.html": "a41245a4267f910891d94964cd269c0806ad0aff5184830cfd9e695984ab9dce",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0523.pdf": "3b067e4140a084bac9318f92c06b53d8cdd4a5c1fce7a536600d0990e9dc1f52"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-5-2026",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0526.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0526.html": "7af72bfa373878293b13aeb740bea11d4fd9f4e223f4f7b7a19500bc16294a90",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2026/edsnc0526.pdf": "de2215ae95a86a2ef1d3ff34c13f1bfc1623eaecbc6a74e52e8bdfd768f6fe6b"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-6-2023",
+      "estado": "pendente",
+      "motivo": "tabela-nao-reproduzida",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0623.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0623.html": "9954849fa7fc1eb938c9a613c05a85016ae27da1b1c0292e5c115173748c932b",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0623.pdf": "e5451a8ffc0c8c95fb195ffb5fd6e6c1f13b0563fa1c28c1ca84eaf82fdaa4e2"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-7-2023",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: consultation-phase",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html": "6ee522e78f27a74f1e60c500c6c194eff15009d8eced049b3bf9474c3d58ec4e",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723.pdf": "0d9f543b5e6bcf964caa6670c12356aafc7b4cd78d02e3e3a0206debaf7ade16",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_RelatorioCP.pdf": "3f8197565c5584968b8e9c4afaa425dffcbf8224deb03609daae168eb7f06868",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_TermoAprovacao.pdf": "73ade39aa9a310856eea98c014542213cd38693b699a55025f11974c96f7b096"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
+      "id": "cvm-consulta-publica-snc-8-2023",
+      "estado": "pendente",
+      "motivo": "portao-fidelidade: pdf-nota-no-meio",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0823.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0823.html": "be02fd3a3c51364e90a92878058f7f99287db959b2dd5c1dedf830bddac1deb4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823.pdf": "bdf8914ba568cf43194fea6a6e0498ad9834cffe7edefcdce1c6bae9c2d5ccc4",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823_RelatorioCP.pdf": "7d779d2c5909fd10d491c36df5f5adcda4b8c4f6d1f7b09687513e6e474bcc7d",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823_TermoAprovacao.pdf": "4938005d6d39f8034d971fd2a4689ca27472f41aacb4cf2539f1ac91cabb6d8d"
+      },
+      "verificado_em": "2026-12-27"
+    },
+    {
       "id": null,
       "estado": "pendente",
       "motivo": "identidade-nao-confirmada",
@@ -4318,456 +4933,6 @@
         "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2011/snc0211fundos.html": "1b100cf729eb7ed9b083b2d47539603c660a7ecd0cd19ce35dc09e8ebfa38216"
       },
       "verificado_em": "2026-12-27"
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0116.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0216.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0316.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2016/snc0416.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0117.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0217.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0317.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0417.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0517.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0118.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0218.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0318.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0418.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0119.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0219.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0120.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0320.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0420.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0520.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0620.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0121.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0221.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0122.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0222.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0123.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0223.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0323.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0423.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0523.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0623.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0823.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0124.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0224.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0324.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2024/snc0424.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0125.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0225.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0325.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0326.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0426.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "nao-processado",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0526.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": null
     }
   ],
   "divergencias": []
