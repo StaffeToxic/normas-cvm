@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst051.html"
 sha256_fonte: "249bb2dce811420b33fde7ac6f47c0dcab6a73a05e4bae306065a035094d22c7"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-27"
 anexos: []
 ---
 # Instrução CVM 51
@@ -126,7 +126,7 @@ III - características, quantidade e valor de mercado atualizado dos títulos ou
 
 **Art. 20.** REVOGADO
 
- Art. 20. revogado pela Instrução CVM no 604, de 13 de dezembro de 2018.
+• Art. 20. revogado pela Instrução CVM no 604, de 13 de dezembro de 2018.
 
 EMPRÉSTIMOS DE AÇÕES PARA VENDA
 
@@ -200,7 +200,7 @@ II - características, quantidade e valor de mercado atualizado dos títulos ou 
 
 **Art. 32.** REVOGADO
 
- Art. 32. revogado pela Instrução CVM no 604, de 13 de dezembro de 2018.
+• Art. 32. revogado pela Instrução CVM no 604, de 13 de dezembro de 2018.
 
 RELAÇÃO ENTRE OS PROPRIETÁRIOS DAS AÇÕES OBJETO DA OPERAÇÃO E AS SOCIEDADES CORRETORAS E DISTRIBUIDORAS
 
