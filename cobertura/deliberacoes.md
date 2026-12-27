@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-27T06:48:33.754374Z. Schema 2.0.
+Gerado em 2026-12-27T06:53:04.160912Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 732 | 178 | 0 | 0 | 0 |
+| Deliberação | 910 | 734 | 176 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -127,7 +127,7 @@ Gerado em 2026-12-27T06:48:33.754374Z. Schema 2.0.
 | cvm-deliberacao-203-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli203.html | reguladores/cvm/deliberacoes/1996/cvm-deliberacao-203-1996.md |
 | cvm-deliberacao-204-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli204.html | reguladores/cvm/deliberacoes/1996/cvm-deliberacao-204-1996.md |
 | cvm-deliberacao-205-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli205.html | reguladores/cvm/deliberacoes/1996/cvm-deliberacao-205-1996.md |
-| cvm-deliberacao-206-1996 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html |  |
+| cvm-deliberacao-206-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html | reguladores/cvm/deliberacoes/1996/cvm-deliberacao-206-1996.md |
 | cvm-deliberacao-207-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli207.html | reguladores/cvm/deliberacoes/1996/cvm-deliberacao-207-1996.md |
 | cvm-deliberacao-208-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli208.html | reguladores/cvm/deliberacoes/1996/cvm-deliberacao-208-1996.md |
 | cvm-deliberacao-209-1997 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli209.html | reguladores/cvm/deliberacoes/1997/cvm-deliberacao-209-1997.md |
@@ -160,7 +160,7 @@ Gerado em 2026-12-27T06:48:33.754374Z. Schema 2.0.
 | cvm-deliberacao-233-1997 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli233.html | reguladores/cvm/deliberacoes/1997/cvm-deliberacao-233-1997.md |
 | cvm-deliberacao-234-1997 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli234.html | reguladores/cvm/deliberacoes/1997/cvm-deliberacao-234-1997.md |
 | cvm-deliberacao-235-1997 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli235.html | reguladores/cvm/deliberacoes/1997/cvm-deliberacao-235-1997.md |
-| cvm-deliberacao-236-1997 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html |  |
+| cvm-deliberacao-236-1997 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html | reguladores/cvm/deliberacoes/1997/cvm-deliberacao-236-1997.md |
 | cvm-deliberacao-237-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli237.html | reguladores/cvm/deliberacoes/1998/cvm-deliberacao-237-1998.md |
 | cvm-deliberacao-238-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli238.html | reguladores/cvm/deliberacoes/1998/cvm-deliberacao-238-1998.md |
 | cvm-deliberacao-239-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli239.html | reguladores/cvm/deliberacoes/1998/cvm-deliberacao-239-1998.md |
@@ -921,7 +921,7 @@ Gerado em 2026-12-27T06:48:33.754374Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 49. Falhas HTTP: 0.
+Modo: completa. Requisições: 24. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -1050,7 +1050,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-203-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli203.pdf : 66d00f8a92a799cb2c6fcbaa10a12a59dc9b30ed599bbf4c96c10869b24f90e0 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli203.html : 23c0a5967fd6484c2c04577b25acbc1887c1dd5f93504c17dae36560dd8b2b7e |
 | cvm-deliberacao-204-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli204.pdf : 028744346fbb5baba5d1dec1ee7c89b286c32c1ac14a1aec0a0c2fbc49729d70 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli204.html : 5f3051849537d0310efbc797941b968d89528bed75e235228160d7db40e25a26 |
 | cvm-deliberacao-205-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli205.pdf : c07a50138e236915aac5674cb0fc7858b1b6d9615d5c6b520677de0f688fb3ee ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli205.html : 18a76ac61be55a55c80a15d4189c3c1c0a107d6c005084da495fb84ff7403814 |
-| cvm-deliberacao-206-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli206.pdf : bbe5f603e3ae40e513a0ae6a91c7844e37dff0eca56f7e7dd72fbe161d04d154 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html : cf29f159d3ddeece98c8ff4b27451f42e624fd5b13f681b383f5a6d2d929a54d |
+| cvm-deliberacao-206-1996 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli206.pdf : bbe5f603e3ae40e513a0ae6a91c7844e37dff0eca56f7e7dd72fbe161d04d154 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html : cf29f159d3ddeece98c8ff4b27451f42e624fd5b13f681b383f5a6d2d929a54d |
 | cvm-deliberacao-207-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli207.pdf : fc54aedc21d0a1f7340075ee8a2a6da0874031d09d5d3d8238cc4c4bb064cc5b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli207.html : 483b205e9c85e39978fb4efc6a155273c89eb7b8600ef3b2f8ac723985812e95 |
 | cvm-deliberacao-208-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli208.pdf : e5cae4627a7b3019be24d7f2185838da7b7ee06c0ae8f8a3895435817bcbb539 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli208.html : 7a48a1a6b13147318a82bd9d9ff96310603a42d566a67eae0141f9fd3353fa0d |
 | cvm-deliberacao-209-1997 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli209.pdf : 119473dd5d283f74bea442f59bcae8366a626d49438d2e219f7872b8798a8f9e ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli209.html : 3821f1d508c02c6cc86ceaa0f58f9dc41bb3dd127520536c2da9e0a29d340a5c |
@@ -1083,7 +1083,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-233-1997 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/noindex/deli233.pdf : f016bc188e244f9109324c04fa6e08471f37f6070673f0962b12261f8263e311 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli233.html : d97c9b349376492c132806d736c9989f98269725d180014aad9aff14fb16d829 |
 | cvm-deliberacao-234-1997 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli234.pdf : 3b969f0072b336ac4bdbafb1d1ea84b0528a08a4254129c3c2282edd414583a1 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli234.html : 82eda62dab2e856e5a92d975facdcd5124c5e2480258d4d45ee103cf8887e8e5 |
 | cvm-deliberacao-235-1997 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli235.pdf : 62b5141b1dfb6bdc7462a478cb02b0a162b9b577410f9f472d614990ccbae374 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli235.html : 780122c96249ddfa5aef2f519f828906f18c347872408a9133c7cc742ed69e58 |
-| cvm-deliberacao-236-1997 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli236.pdf : 15e9e996c4b11beca8344f09de710d1313b78a0722bee081abc927aef96992b4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html : 81a244c87dd599fa3bb699d34b03b976b8ec85ddca2a021e72c6a7ca7cbf6dcf |
+| cvm-deliberacao-236-1997 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli236.pdf : 15e9e996c4b11beca8344f09de710d1313b78a0722bee081abc927aef96992b4 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html : 81a244c87dd599fa3bb699d34b03b976b8ec85ddca2a021e72c6a7ca7cbf6dcf |
 | cvm-deliberacao-237-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli237.pdf : df7feb06629f975bde358dc4b15c33f3b32dd2932528b4e8df4dbdbadce644b5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli237.html : 9be607db33930cae25e0163a3001a151d3a783f15928023d12523c437daca340 |
 | cvm-deliberacao-238-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli238.pdf : dd4df932923eea7494e8f975ee6a957a07730c33713916cafc174aa9a2e187a8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli238.html : 7505c4ede83ca19670bd42b40caa2b47a996e13014e6d1b177e13ceb05f817d1 |
 | cvm-deliberacao-239-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli239.pdf : c1c9921fb287cb5c2f2017ae4a3ba41a2e458a5a453b5f2319d75e2accff80c2 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli239.html : 86c5261b9e1e7546b692ca23ba79846a6e96d31521c0479908cac08a4e9a38b1 |

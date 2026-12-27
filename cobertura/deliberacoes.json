@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T06:48:33.754374Z",
+  "gerado_em": "2026-12-27T06:53:04.160912Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 49,
+    "requisicoes": 24,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 732,
-      "pendentes": 178,
+      "publicados": 734,
+      "pendentes": 176,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -1796,16 +1796,18 @@
     },
     {
       "id": "cvm-deliberacao-206-1996",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1996/cvm-deliberacao-206-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html": "cf29f159d3ddeece98c8ff4b27451f42e624fd5b13f681b383f5a6d2d929a54d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli206.pdf": "bbe5f603e3ae40e513a0ae6a91c7844e37dff0eca56f7e7dd72fbe161d04d154"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-207-1996",
@@ -2289,16 +2291,18 @@
     },
     {
       "id": "cvm-deliberacao-236-1997",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1997/cvm-deliberacao-236-1997.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html": "81a244c87dd599fa3bb699d34b03b976b8ec85ddca2a021e72c6a7ca7cbf6dcf",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli236.pdf": "15e9e996c4b11beca8344f09de710d1313b78a0722bee081abc927aef96992b4"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-237-1998",
