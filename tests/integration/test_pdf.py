@@ -343,9 +343,10 @@ class ColumnGapTests(unittest.TestCase):
                 self.assertFalse(_has_complex_table([self.CLAUSE + f"{label}     A entidade deve"]))
         self.assertFalse(_has_complex_table([self.CLAUSE + "B3.3.6     Para a finalidade do item 3.3.2, os termos são diferentes se o valor"]))
         for text in ("3.3     Desreconhecimento de passivo financeiro", "A)     Em São Paulo:", "a-     em Brasília - DF:", "- Gerência de Credenciamento     e", "*     *     *", "(*)     Aplicam-se a estes o exposto",
-                     "7-A.     Este Pronunciamento", "20     Compreendem:", "II.     Dispositivos legais"):
+                     "7-A.     Este Pronunciamento", "20     Compreendem:", "II.     Dispositivos legais",
+                     "6.1     execução de plano de estabilização;", "..........     ” (NR)"):
             self.assertFalse(_has_complex_table([self.CLAUSE + text]))
-        for text in ("3.3     Passivo de 2000", "3.3     Juros", "A     Em São Paulo:"):
+        for text in ("3.3     Passivo de 2000", "3.3     Juros", "3.3     juros", "Total     ” (NR)", "A     Em São Paulo:"):
             self.assertTrue(_has_complex_table([self.CLAUSE + text]))
         self.assertTrue(_has_complex_table([self.CLAUSE + "1     Superintendente     FCPE 101 4"]))
         self.assertTrue(_has_complex_table([self.CLAUSE + "Caixa     3.587     1.828"]))

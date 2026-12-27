@@ -66,6 +66,8 @@ _MARKER_GAP_RE = re.compile(
     r"|(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]{1,2})(?:\.\d+)*[.)]"
     # A number such as "3.3" opens a title without figures.
     r"|\d+(?:\.\d+)+(?=\s+[A-ZÀ-Ú][^\d|]{12,}$)"
+    # So does "6.1" a phrase of a list, which ends as one.
+    r"|\d+(?:\.\d+)+(?=\s+[a-zà-ú][^|]{10,}[;.]$)"
     # An item number without punctuation counts only before a long sentence.
     r"|(?:[A-Z]{2}\s)?[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}(?=\s+[“\"]?[A-ZÀ-Ú].{45}))\s+"
 )
@@ -260,7 +262,7 @@ def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
     for number, page in enumerate(pages):
         lines = [line for line in page.split("\n")
                  # "* * *" marks the end of a text.
-                 if "|" in line or not re.fullmatch(r"[\s*]+", line) and _COLUMN_GAP_RE.search(re.sub(r"\s+(?:\(NR\)|[eE])$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
+                 if "|" in line or not re.fullmatch(r"[\s*]+", line) and _COLUMN_GAP_RE.search(re.sub(r"(?:(?<=\.{5})\s+[”\"])?\s+(?:\(NR\)|[eE])$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
         suspects = {"".join(line.split()) for line in lines} - known
         # A table has more than one line. A single gap between long halves of a lone line is spacing.
         if len(suspects) == 1 and len(lines) == 1:
