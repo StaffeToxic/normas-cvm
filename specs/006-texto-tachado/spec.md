@@ -27,5 +27,5 @@ Alternativa descartada: usar o Word no lugar do PDF. Nem todo ato tem o arquivo,
 
 - [x] T001 Medição dos riscos e comparação com o Word.
 - [x] T002 Conversor, portão e testes com texto adulterado.
-- [ ] T003 Nova passada pelas resoluções e conferência das consolidadas publicadas.
+- [x] T003 Nova passada pelas resoluções e conferência das consolidadas publicadas.
 - [ ] T004 Revisão humana de uma amostra. Só o mantenedor libera.

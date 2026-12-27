@@ -28,6 +28,6 @@ No catálogo capturado em 29/10/2026: 627 instruções, 907 deliberações e 41 
 - [x] T001 Catálogo, coleta, relatório e `verify` por família.
 - [x] T002 Exclusão por `robots.txt` sem parar o lote.
 - [x] T003 Workflow com as quatro famílias.
-- [ ] T004 Lote piloto de cada família, com leitura dos textos e contagem por motivo.
-- [ ] T005 Lotes restantes.
+- [x] T004 Lote piloto de cada família, com leitura dos textos e contagem por motivo.
+- [x] T005 Lotes restantes.
 - [ ] T006 Revisão humana de uma amostra por família. Só o mantenedor libera.

@@ -27,5 +27,5 @@ Passam a FAQ de atendimento (23 perguntas), a do Fundo 157 e o Manual de Envio d
 
 - [x] T001 Identidade sem número no contrato.
 - [x] T002 Lista revisada, conversão das perguntas e portão.
-- [ ] T003 Carga das duas famílias.
+- [x] T003 Carga das duas famílias.
 - [ ] T004 Revisão humana de uma amostra. Só o mantenedor libera.

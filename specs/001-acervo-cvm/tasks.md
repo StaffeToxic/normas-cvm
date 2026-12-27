@@ -101,19 +101,19 @@ T012 implementado e verificado: 11 testes em `tests/integration/test_ocr.py` (to
 - [x] T010 [US3] Implementar PDF textual e normalização por zona em `src/cvm_archive/convert/pdf.py`, `normalize/text.py`, `tests/integration/test_pdf.py`; blockedBy=[T007]; conflictKeys=[pdf,normalize]; risco=alto. FR-006/010/014: Poppler layout, cabeçalho/rodapé por posição, hifenização sem quebrar URL/código/hífen lexical; Parecer 40 e PDFs antigos com fixtures e textos esperados.
 - [x] T011 [US3] Implementar tabelas auxiliares condicionais em `src/cvm_archive/convert/word.py`, `tests/integration/test_tables.py`; blockedBy=[T010]; conflictKeys=[word,html]; risco=alto. FR-011/C9/D-8: gridSpan/vMerge, células vazias, comparação por tabela e proveniência de todos os artefatos; sabotagem de merge deve falhar; LIG da 175 continua pendente sem autorização específica baseada em evidência.
 - [x] T012 [US3] Implementar OCR de páginas sem texto em `src/cvm_archive/convert/ocr.py`, `tests/integration/test_ocr.py`; blockedBy=[T010]; conflictKeys=[ocr,pdf]; risco=alto. FR-006/012/014: Tesseract por só em páginas sem texto, distinguir página branca/vetorial/raster; Portaria 109 e folha de assinatura esparsa; aviso obrigatório e gates, sem usar amostra F5 para dispensar OCR globalmente.
-- [ ] T013 [US3] Ampliar catálogo/classificação e insumo externo em `src/cvm_archive/sources/`, `tests/integration/test_families.py` e registro de proveniência contratado; blockedBy=[T007,T010,T011,T012]; conflictKeys=[sources,data]; risco=alto. FR-015/018/020 e C1..C12: instruções, deliberações, pareceres, conjuntas e portarias normativas. Reuso de corpo externo somente após licença e contrato de origem compatíveis; sem confirmação manter pendência e caminho oficial. Classificar individualmente os 78, sem tomar o recorte curado como universo.
+- [x] T013 [US3] Ampliar catálogo/classificação e insumo externo em `src/cvm_archive/sources/`, `tests/integration/test_families.py` e registro de proveniência contratado; blockedBy=[T007,T010,T011,T012]; conflictKeys=[sources,data]; risco=alto. FR-015/018/020 e C1..C12: instruções, deliberações, pareceres, conjuntas e portarias normativas. Reuso de corpo externo somente após licença e contrato de origem compatíveis; sem confirmação manter pendência e caminho oficial. Classificar individualmente os 78, sem tomar o recorte curado como universo.
 
 ## Fase 7 — US4 / orientações
 
 **Teste independente:** ofícios de unidades diferentes não colidem, classe orientação e natureza de determinação só explícita; FAQ/manual sem identidade contratada não é publicado.
 
-- [ ] T014 [US4] Definir identidade sem número/ano com motivo/versionamento em `specs/001-acervo-cvm/contracts/front-matter.md` e implementar orientações em `src/cvm_archive/sources/orientations.py`, `tests/integration/test_orientations.py`; blockedBy=[T013]; conflictKeys=[contracts,sources,data]; risco=alto. FR-016/019: ofícios por unidade/número/ano, notas, FAQ, manuais/guias; nenhuma identidade sintética inventada antes de contrato. Testes de aliases e natureza.
+- [x] T014 [US4] Definir identidade sem número/ano com motivo/versionamento em `specs/001-acervo-cvm/contracts/front-matter.md` e implementar orientações em `src/cvm_archive/sources/orientations.py`, `tests/integration/test_orientations.py`; blockedBy=[T013]; conflictKeys=[contracts,sources,data]; risco=alto. FR-016/019: ofícios por unidade/número/ano, notas, FAQ, manuais/guias; nenhuma identidade sintética inventada antes de contrato. Testes de aliases e natureza.
 
 ## Fase 8 — US5 / minutas
 
 **Teste independente:** Consulta SDM 04/2024 com vínculo à Resolução 235 e fase da fonte; nenhuma manifestação ou nome de participante copiado.
 
-- [ ] T015 [US5] Implementar peças oficiais de consultas em `src/cvm_archive/sources/consultations.py`, `tests/integration/test_consultations.py`; blockedBy=[T014]; conflictKeys=[sources,data]; risco=alto. FR-017/018 e SC-008: edital, análise, fase e norma resultante; fixtures com manifestações como armadilha devem provar exclusão dos corpos/nomes e só link oficial permitido.
+- [x] T015 [US5] Implementar peças oficiais de consultas em `src/cvm_archive/sources/consultations.py`, `tests/integration/test_consultations.py`; blockedBy=[T014]; conflictKeys=[sources,data]; risco=alto. FR-017/018 e SC-008: edital, análise, fase e norma resultante; fixtures com manifestações como armadilha devem provar exclusão dos corpos/nomes e só link oficial permitido.
 
 ## Fase 9 — Fechamento e publicação
 

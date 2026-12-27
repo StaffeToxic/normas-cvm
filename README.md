@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: MVP em andamento.** Coletor auditável, suíte de verificação automatizada com 479 testes e primeira norma publicada ([Resolução CVM nº 249/2026](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md)). O catálogo oficial de 249 resoluções está estruturado em [`catalogo/resolucoes.json`](catalogo/resolucoes.json) e o relatório de cobertura em [`cobertura/COBERTURA.md`](cobertura/COBERTURA.md).
+> **Status: carga inicial feita, em revisão.** As onze famílias do catálogo da CVM foram visitadas: 2.088 atos publicados em 2.265 arquivos Markdown. Os textos estão na branch [`data/coleta`](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta) e entram na `main` depois da comparação de amostras com o texto oficial. O coletor tem 479 testes automatizados.
 
 ---
 
@@ -25,28 +25,28 @@ O Diário Oficial da União traz cada ato **como foi publicado**. Para saber **q
 
 Este repositório reúne essas informações a partir da fonte oficial da CVM, em um formato legível por pessoas e por máquinas.
 
-## Cobertura: planejado vs. atual
+## Cobertura
 
-Contagens do catálogo oficial da CVM consultado em 21/10/2026 comparadas ao acervo atual coletado:
+Situação da coleta em 27/12/2026, na branch `data/coleta`:
 
-| Família | Planejado (Catálogo CVM) | Catalogados | Publicados | Pendentes | Status |
-|---|---:|---:|---:|---:|---|
-| **Resoluções** | 249 | 249 | 1 | 248 | MVP implementado (1 publicada, 248 catalogadas/pendentes) |
-| **Instruções** | 627 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Deliberações** | 907 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Pareceres de Orientação** | 41 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Ofícios Circulares** | 600 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Notas Explicativas** | 77 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Atos Conjuntos** | 34 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Portarias** | 65 | 0 | 0 | 0 | Coletor pronto; só as normativas entram |
-| **Audiências e Consultas Públicas** | 345 | 0 | 0 | 0 | Coletor pronto; carga pendente |
-| **Perguntas e Respostas** | 4 | 0 | 0 | 0 | Coletor pronto; lista revisada à mão |
-| **Manuais e Guias** | 12 | 0 | 0 | 0 | Coletor pronto; lista revisada à mão |
-| **Total** | **2.961** | **249** | **1** | **248** | **Fase 1 (Resoluções MVP) em andamento** |
+| Família | Catálogo CVM | Publicados | Pendentes | Fora do escopo | Publicados no escopo |
+|---|---:|---:|---:|---:|---:|
+| **Resoluções** | 254 | 162 | 92 | 0 | 64% |
+| **Instruções** | 627 | 521 | 106 | 0 | 83% |
+| **Deliberações** | 910 | 789 | 121 | 0 | 87% |
+| **Pareceres de Orientação** | 41 | 34 | 7 | 0 | 83% |
+| **Ofícios Circulares** | 604 | 367 | 237 | 0 | 61% |
+| **Notas Explicativas** | 77 | 66 | 11 | 0 | 86% |
+| **Atos Conjuntos** | 34 | 22 | 12 | 0 | 65% |
+| **Portarias** | 65 | 2 | 5 | 58 | 29% |
+| **Audiências e Consultas Públicas** | 345 | 122 | 223 | 0 | 35% |
+| **Perguntas e Respostas** | 4 | 2 | 2 | 0 | 50% |
+| **Manuais e Guias** | 11 | 1 | 10 | 0 | 9% |
+| **Total** | **2.972** | **2.088** | **826** | **58** | **72%** |
 
-São contadores da busca oficial, não um censo deduplicado de normas vigentes.
+São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
-O detalhamento completo por norma, motivos de pendência (ex.: tabelas complexas, PDF/OCR, anexos) e integridade de fontes é atualizado quando uma coleta é integrada à `main`, em [cobertura/COBERTURA.md](cobertura/COBERTURA.md) e [cobertura/cobertura.json](cobertura/cobertura.json).
+Cada pendência tem o motivo registrado. Os mais comuns são tabela sem bordas, imagem com conteúdo, mais de um arquivo para a mesma versão, republicação e data diferente da que a CVM informa. O detalhe por ato está em [cobertura/](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
 
 ## Formato
 
@@ -126,4 +126,4 @@ Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://
 
 ## English
 
-**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is an early release: 249 resolutions are catalogued and 1 is published. See the [coverage report](cobertura/COBERTURA.md).
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is under review: 2,088 of the 2,914 acts in scope are published in the `data/coleta` branch and will be merged after a human comparison of samples, so `main` has only Resolution 249. See the [coverage report](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).

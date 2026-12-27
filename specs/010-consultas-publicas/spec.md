@@ -31,5 +31,5 @@ A Consulta SDM 04/2024, caso de aceite da feature 001, sai como `minuta`, na fas
 - [x] T001 Catálogo e leitura da página (`sources/consultations.py`).
 - [x] T002 Identidade, fase, vínculo e anexos no cabeçalho.
 - [x] T003 Teste com armadilha: arquivo e nome de participante não são pedidos nem gravados.
-- [ ] T004 Carga das 345 consultas.
+- [x] T004 Carga das 345 consultas.
 - [ ] T005 Revisão humana de uma amostra. Só o mantenedor libera.
