@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T00:59:50.854420Z",
+  "gerado_em": "2026-12-27T18:39:28.178678Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 0,
+    "requisicoes": 16,
     "falhas_http": 0
   },
   "categorias": [
@@ -12,10 +12,10 @@
       "catalogo_total": 65,
       "catalogo_metodo": "enumeração",
       "publicados": 2,
-      "pendentes": 5,
+      "pendentes": 4,
       "indisponiveis": 0,
       "divergentes": 0,
-      "fora_de_escopo": 58
+      "fora_de_escopo": 59
     }
   ],
   "documentos": [
@@ -31,6 +31,20 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2022_102.pdf": "c81fa3640491071e56a948889b8d0035e630814dd5e66924b5ce55e92e787fe3"
       },
       "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-portaria-pte-103-2022",
+      "estado": "pendente",
+      "motivo": "consolidada: ocr-pendente; publicação original: ocr-pendente",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_103.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_103.html": "bd99c539e27bc8e66f670c3e196bf3432e789b99b7343088b77883b396cfe461",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2022_103consolid.pdf": "6164ff49913cb6ea593b329b7f2d11e71bb8edf7721df46b77709282f29cda36",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/portarias/anexos/PortariaPTE2022_103.pdf": "8d2833fe90e5328e992989b354bbc3a45907cfa3ce495a11e06f8f6a50efe762"
+      },
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-portaria-pte-104-2020",
@@ -220,13 +234,13 @@
     },
     {
       "id": null,
-      "estado": "pendente",
-      "motivo": "revisao-de-escopo",
+      "estado": "fora-de-escopo",
+      "motivo": "portaria-administrativa",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_101.html",
       "urls_alternativas": [],
       "sha256_fontes": {},
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": null,
@@ -474,16 +488,6 @@
       "motivo": "portaria-administrativa",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_101.html",
-      "urls_alternativas": [],
-      "sha256_fontes": {},
-      "verificado_em": "2026-12-26"
-    },
-    {
-      "id": null,
-      "estado": "pendente",
-      "motivo": "revisao-de-escopo",
-      "arquivos": [],
-      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_103.html",
       "urls_alternativas": [],
       "sha256_fontes": {},
       "verificado_em": "2026-12-26"
