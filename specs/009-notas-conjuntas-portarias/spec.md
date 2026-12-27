@@ -17,7 +17,7 @@ Três famílias do catálogo da CVM ainda não eram coletadas: 77 notas explicat
 
 ## Decisões
 
-- **Lista de portarias escolhida ato a ato** (`sources/scope.py`), pela ementa oficial, conforme D-U9. Normativas: 104/2020, 108/2020, 102/2022, 123/2022 e 138/2023. As de número 101/2021 e 103/2022 tocam em processos da CVM: ficam pendentes (`revisao-de-escopo`) até o mantenedor decidir. Portaria nova também espera revisão.
+- **Lista de portarias escolhida ato a ato** (`sources/scope.py`), pela ementa oficial, conforme D-U9. Normativas: 104/2020, 108/2020, 102/2022, 103/2022, 123/2022 e 138/2023. As de número 101/2021 e 103/2022 tocam em processos da CVM, e o mantenedor decidiu em 27/12/2026: entra a 103/2022, que aprova a norma geral de processos administrativos; fica fora a 101/2021, que organiza um comitê interno. Portaria nova espera revisão (`revisao-de-escopo`).
 - **Assinaturas em colunas só no fim da última página**, em até seis linhas, sem números, com um vão que nenhuma palavra cruza e um cargo em cada lado. Qualquer outra disposição em colunas continua sendo suspeita de tabela.
 
 ## Resultado na amostra
