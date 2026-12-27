@@ -613,7 +613,8 @@ def _collect(args, client, stamp: str) -> dict:
                     unchanged = False
         needs_reconciliation = old and (old["estado"] == "divergente" or str(old["motivo"]).startswith("reconciliacao-de-metadados"))
         if unchanged and not needs_reconciliation:
-            needs_reconciliation = _pdf_needs_conversion(old, fetched, root, args.category)
+            # The pass over the pending acts exists to read them again with today's converter.
+            needs_reconciliation = args.pending or _pdf_needs_conversion(old, fetched, root, args.category)
         if unchanged and not args.document and not needs_reconciliation:
             handled_urls.update(url for url, record in old_records.items() if record is old)
             continue
@@ -636,6 +637,11 @@ def _collect(args, client, stamp: str) -> dict:
                 elif record["id"] != member_old["id"]:
                     raise PublicationError("official identity changed; manual reconciliation required")
                 record["urls_alternativas"] = sorted(set((member.url, member_old["fonte_cvm"], *member_old["urls_alternativas"], *record["urls_alternativas"])) - {record["fonte_cvm"]})
+            if args.pending and unchanged and member_old and {**record, "verificado_em": member_old["verificado_em"]} == member_old and all(
+                    safe_target(root, name).read_bytes() == data for name, data in files.items()):
+                # Same sources, same result: the act keeps its record and does not count in the limit.
+                handled_urls.add(member.url)
+                continue
             records[member.url] = record
             prepared[member.url] = files
             updates.update(files)

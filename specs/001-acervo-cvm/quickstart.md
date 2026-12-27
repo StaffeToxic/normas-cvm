@@ -95,7 +95,8 @@ resumo da execução e precisa ser pedido de novo.
 
 Depois de uma correção no conversor, `{"categoria":"instrucoes","lote":0,"pendentes":true}` (ou
 `--pending` na linha de comando) pede só os atos já visitados que continuam pendentes. Como os
-publicados não são pedidos de novo, cada lote cobre 200 itens do catálogo em vez de 50.
+publicados não são pedidos de novo, cada lote cobre 200 itens do catálogo em vez de 50. Todos são
+convertidos de novo, mesmo quando a fonte não mudou; o que continua igual mantém o registro anterior.
 
 ## 3. Conferir o acervo
 
