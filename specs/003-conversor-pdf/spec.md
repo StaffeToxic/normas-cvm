@@ -74,6 +74,7 @@ Dois dos cinco disparos manuais de 22/12 caíram com `transport-error` cerca de 
 - **FR-009**: A CLI MUST exigir Poppler e recusar outro `pdftotext`; nenhum caminho pessoal pode ficar no código.
 - **FR-010**: `verify` MUST aplicar o portão de PDF quando os bytes estiverem no cache e marcar UNVERIFIED quando não estiverem.
 - **FR-011**: O schema do front matter MUST continuar 1.0; os campos necessários já existem.
+- **FR-012**: Arquivo cuja fonte perde letras ("Inves mento") MUST ser recusado com `pdf-letras-perdidas`.
 
 ## Success Criteria
 

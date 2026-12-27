@@ -105,6 +105,15 @@ class PageEdgeTests(unittest.TestCase):
         for other in ("DELIBERAÇÃO CVM Nº 170, DE 1 2DE JULHO DE 1994.", title.replace("12 DE", "13DE")):
             self.assertFalse(gate._justified("running-title", other, 2, 3, title, True))
 
+    def test_running_title_of_a_call(self):
+        title = "EDITAL DE AUDIÊNCIA PÚBLICA SDM Nº 02/2012"
+        for text, expected in (("EDITAL DE AUDIÊNCIA PÚBLICA No 02/12", True), ("EDITAL DE AUDIÊNCIA PÚBLICA SDM Nº 2/12", True),
+                               ("EDITAL DE AUDIÊNCIA PÚBLICA No 03/12", False), ("EDITAL DE AUDIÊNCIA PÚBLICA No 02/13", False)):
+            with self.subTest(text=text):
+                self.assertIs(gate._justified("running-title", text, 2, 2, title, True), expected)
+                edits = strip_page_furniture([f"{title}\nTexto.", f"{text}\nMais."])[1]
+                self.assertEqual([edit.kind for edit in edits], ["running-title"] if expected else [])
+
     def test_running_title_in_spaced_letters(self):
         title, spaced = "DELIBERAÇÃO CVM No 465, DE 22 DE DEZEMBRO DE 2003.", "D E L I B E R A Ç Ã O C V M N o 4 6 5 , D E 2 2 D E D E ZE M B R O D E 2 0 0 3"
         self.assertTrue(gate._justified("running-title", spaced, 2, 2, title, True))

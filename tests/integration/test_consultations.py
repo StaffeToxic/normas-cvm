@@ -111,6 +111,14 @@ class ConsultationTests(unittest.TestCase):
                      "EDITAL DE AUDIÊNCIA PÚBLICA SDM Nº 04/24"):
             with self.subTest(line):
                 self.assertEqual(check_identity(line, fields), ("artifact-identity",))
+        # The calls up to 2010 do not name the unit. The address of the file must.
+        line = "EDITAL DE CONSULTA PÚBLICA Nº 04/2024"
+        for folder, expected in (("ap_sdm", ()), ("ap_snc", ("artifact-identity",))):
+            with self.subTest(folder):
+                fonte = f"https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/{folder}/anexos/2024/edital.pdf"
+                self.assertEqual(check_identity(line, {**fields, "fonte": fonte}), expected)
+                self.assertEqual(check_identity(line.replace("PÚBLICA", "PÚBLICA SNC"), {**fields, "fonte": fonte}), ("artifact-identity",))
+        self.assertEqual(check_identity(line, fields), ("artifact-identity",))
 
 
 class ConsultationCatalogTests(unittest.TestCase):

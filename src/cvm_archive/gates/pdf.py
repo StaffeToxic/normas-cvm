@@ -55,6 +55,9 @@ def _title_parts(text: str) -> list[str]:
     """Return the words of a title; the pages of one file write "Nº 8" and "No 08", or "12DE"."""
     # The guidance opinions add "CVM" on some pages of the same file.
     text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
+    # A call for comments may leave out its unit and the century of its year below the first page.
+    call = re.fullmatch(r"(EDITAL DE (?:AUDIÊNCIA|CONSULTA) PÚBLICA) (?:[A-Z]{2,4} )?(N\S*\s*\d+)\s*/\s*(?:20)?(\d\d)", text, re.I)
+    text = " ".join(call.groups()) if call else text
     # "D E 2 2" is a title in spaced letters; elsewhere only the space between two words may be missing.
     text = _compact(text) if re.fullmatch(r"(?:\S{1,2} )+\S{1,2}", text) else text
     text = re.sub(r"(?:\b|(?<=cvm))n[oº°]?[.\s]*(?=\d)", " ", text.lower())
@@ -675,6 +678,10 @@ class _Table(str):
         return table
 
 
+#: Some fonts do not say which letters their "ti", "fi" and "fí" stand for, and the words come out with a hole.
+_LOST_LETTERS = re.compile(r"\b(?:O cios?|o cios? [Cc]ircular(?:es)?|[Aa]r gos?|[Oo]bje vos?|[Ii]nves mentos?|rela v[oa]s?|respec v[oa]s?|especí c[oa]s?|de ni(?:ção|ções|d[oa]s?)|ins tui(?:ção|ções))\b")
+
+
 def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     """Require every word of the file, in order, except the justified edits."""
     layout, raw = page_texts(data, "layout"), page_texts(data, "raw")
@@ -686,6 +693,8 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     read = "".join(line for lines in pages for line in lines)
     if not _characters("".join(layout)) == _characters("".join(raw)) == _characters(read):
         failures.append("pdf-extracao-divergente")
+    if _LOST_LETTERS.search(" ".join("".join(layout).split())):
+        failures.append("pdf-letras-perdidas")
     if not layout or any(not page.strip() for page in layout):
         failures.append("pdf-pagina-sem-texto")
     pages = [_attach_marks(lines, text) for lines, text in zip(pages, raw)] if len(raw) == len(pages) else pages

@@ -334,6 +334,17 @@ class TransportRetryTests(FetchTestCase):
             client.fetch(self.PAGE)
         self.assertEqual(opener.sent_urls(), [self.ROBOTS] * 3)
 
+    def test_robots_redirected_to_a_silent_host(self):
+        other = "http://b.test/robots.txt"
+        for raised in (False, True):
+            with self.subTest(raised=raised):
+                moved = (urllib.error.HTTPError(self.ROBOTS, 302, "Found", {"Location": other}, io.BytesIO(b"")) if raised
+                         else (302, {"Location": other}, b"", "Found"))
+                client, opener, _ = self.client({**self.routes((200, {}, b"doc", "OK"), robots=moved), other: TimeoutError("timed out")})
+                with self.assertRaisesRegex(UnreachableError, "timed out .*b.test/robots.txt"):
+                    client.fetch(self.PAGE)
+                self.assertEqual(opener.sent_urls(), [self.ROBOTS, other, other, other])
+
     def test_http_answers_are_never_retried(self):
         for status in (401, 403, 404, 429, 500, 503):
             for raised in (False, True):

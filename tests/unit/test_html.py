@@ -335,6 +335,10 @@ class NormalizerTests(unittest.TestCase):
     def test_inciso_and_alinea_are_recognized(self):
         self.assertIs(classify_block("I – o primeiro inciso"), BlockKind.ITEM)
         self.assertIs(classify_block("a) a alínea"), BlockKind.SUBITEM)
+        for title in ("Anexo Normativo IV", "Anexo V – Fundos de Índice", "Anexo I (FIFs) da RCVM 175"):
+            self.assertIs(classify_block(title), BlockKind.ANNEX)
+        for text in ("Anexo Normativo I, assim como o art. 3º", "Anexo V – o texto a seguir: não é título."):
+            self.assertIsNot(classify_block(text), BlockKind.ANNEX)
         self.assertIs(classify_block("Art. 1º Fica instituído"), BlockKind.ARTICLE)
         self.assertIs(classify_block("Parágrafo único. A critério"), BlockKind.UNIQUE_PARAGRAPH)
 
