@@ -12,7 +12,7 @@ from urllib.parse import quote, urljoin
 _BLOCKS = {"p", "div", "section", "article", "li", "ul", "ol", "br", "hr", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h6"}
 _IGNORED = {"head", "script", "style", "nav", "noscript", "template"}
 _VOID = {"meta", "link", "img", "input", "br", "hr", "col", "wbr", "source", "area", "embed", "param", "track", "base"}
-_LINK = re.compile(r"(?<!!)\[([^\]\n]*)\]\(([^\s)]+)\)")
+_LINK = re.compile(r"(?<![!\\])\[((?:\\.|[^\]\\\n])*)\]\(([^\s)]+)\)")
 _DEVICES = re.compile(r"(?mi)^\s*(Art\.\s*\d+[º°o.]?|§\s*\d+[º°o.]?|Par[áa]grafo\s+[úu]nico[.:]?|[IVXLCDM]+\s*[–—-]|[a-z]\)|ANEXO\s+\S+)(?=\s|$)")
 
 
@@ -35,6 +35,7 @@ class _Reader(HTMLParser):
         self.strike_depth = 0
         self.strike_parts = []
         self.strikes = []
+        self.strike_end = None
         self.links = []
         self.active_link = None
         self.errors = []
@@ -48,7 +49,8 @@ class _Reader(HTMLParser):
             self.stack.append((tag, ignored, strike))
         if ignored:
             return
-        if tag == "img" and not re.match(r"(?:logotipo|logo|bras[aã]o)\b", attrs.get("alt", "").strip(), re.I):
+        header = re.search(r"(?:^|/)cabecalho\.\w+$", attrs.get("src", ""), re.I)
+        if tag == "img" and not header and not re.match(r"(?:logotipo|logo|bras[aã]o)\b", attrs.get("alt", "").strip(), re.I):
             self.errors.append("unverified-image")
         if tag in {"svg", "canvas", "object", "iframe", "embed"}:
             self.errors.append("unverified-embedded-content")
@@ -100,7 +102,7 @@ class _Reader(HTMLParser):
             if strike and not ignored:
                 self.strike_depth -= 1
                 if not self.strike_depth:
-                    self.strikes.append("".join(self.strike_parts))
+                    self._add_strike("".join(self.strike_parts))
                     self.strike_parts = []
         if tag in _BLOCKS:
             self.parts.append("\n")
@@ -115,6 +117,19 @@ class _Reader(HTMLParser):
             if "".join(parts).strip():
                 self.links.append((href, "".join(parts)))
             self.active_link = None
+
+    def _add_strike(self, text):
+        """Join struck runs with nothing between them: a change of font splits the same strike."""
+        if not text.strip():
+            return
+        written = "".join(self.parts)
+        start = written.rfind(text)
+        between = written[self.strike_end:start] if self.strike_end is not None and start >= self.strike_end else None
+        if between is not None and not between.strip():
+            self.strikes[-1] += between + text
+        else:
+            self.strikes.append(text)
+        self.strike_end = len(written)
 
     def handle_data(self, data):
         if self.stack and self.stack[-1][1]:
@@ -192,11 +207,12 @@ def _markdown_parts(markdown: str):
         output.append(re.sub(r"^#{1,6}\s+", "", line))
         i += 1
     text = "\n".join(output)
-    text = _LINK.sub(lambda m: f'<a href="{escape(m[2], quote=True)}">{m[1]}</a>', text)
+    text = _LINK.sub(lambda m: f'<a href="{re.sub(r"([*_~])", r"\\\1", escape(m[2], quote=True))}">{m[1]}</a>', text)
     text = re.sub(r"(?<!\\)~~([^\n]+?)(?<!\\)~~", r"<del>\1</del>", text)
     for marker in (r"\*\*", r"\*", "_"):
         # An escaped marker is literal text, not emphasis.
-        text = re.sub(r"(?<!\\)" + marker + r"([^\n]+?)(?<!\\)" + marker, r"\1", text)
+        # So is every marker inside an HTML table.
+        text = re.sub(r"(?m)^</?t(?:able|r)\b.*$|(?<!\\)" + marker + r"([^\n]+?)(?<!\\)" + marker, lambda m: m[0] if m[1] is None else m[1], text)
     text = re.sub(r"\\([\\`*{}_\[\]()#+.!|>~-])", r"\1", text)
     reader = _read_html(text)
     return reader.text, reader.tables, reader.links, reader.strikes, reader.errors
