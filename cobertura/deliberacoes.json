@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T19:44:52.398698Z",
+  "gerado_em": "2026-12-27T06:48:33.754374Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 23,
+    "requisicoes": 49,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 721,
-      "pendentes": 189,
+      "publicados": 732,
+      "pendentes": 178,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -306,16 +306,18 @@
     },
     {
       "id": "cvm-deliberacao-116-1991",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1991/cvm-deliberacao-116-1991.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html": "78e82bdcf669ca410ce1005ced03d488b5184d99898381c4251e5329c3504d7a",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli116.pdf": "45427cfb4fe14149f51293e785462b71c6469657cb8a86947773fe4bbe539775"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-117-1991",
@@ -407,16 +409,18 @@
     },
     {
       "id": "cvm-deliberacao-122-1991",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1991/cvm-deliberacao-122-1991.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html": "2908fa73086650005388d9493b4b28c1bf53209bda00509d1808e0c8a3b76f6a",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli122.pdf": "ce833d1e7b542b5425cc7393fb10cb9d037835717448e151d8f7a6d827d2a412"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-123-1991",
@@ -568,16 +572,18 @@
     },
     {
       "id": "cvm-deliberacao-132-1991",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1991/cvm-deliberacao-132-1991.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html": "c30a84687855495496f6cc894ebc1e07126fd239307ce9f9dc551eb8a3cd38a9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli132.pdf": "fa42dd26726704bc49946ac3eae61ffdd275e621060ffe24befa261ad61a8269"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-133-1991",
@@ -896,16 +902,18 @@
     },
     {
       "id": "cvm-deliberacao-152-1992",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1992/cvm-deliberacao-152-1992.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli152.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli152.html": "eacd1a9c004dc08524540ffe213c726021a7ea762de2cc12cd1f26dd9cf5b27f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli152.pdf": "b37b2bbf522b83fe0536fcf6ef7b978ad50e0524d3e82b4269865935456401d1"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-153-1993",
@@ -999,16 +1007,18 @@
     },
     {
       "id": "cvm-deliberacao-159-1993",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1993/cvm-deliberacao-159-1993.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli159.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli159.html": "a0ed3fb756546443a455e876a030e38660e6af33d90482af591c9cbfa793e93a",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli159.pdf": "9444cebbc37d689aa922f40551827d553c8f8f3376929dccd7fd59d8a7b28309"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-16-1984",
@@ -1072,16 +1082,18 @@
     },
     {
       "id": "cvm-deliberacao-163-1994",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1994/cvm-deliberacao-163-1994.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli163.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli163.html": "390c41dedb2f5dd73d6ebd03da9cad75eb49e66f58f33c31799fbf506d718d85",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli163.pdf": "a4288abc52fc0b65e1a86e934cbdd4c34ee66fc6014122356f1409e472ec742b"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-164-1994",
@@ -1188,16 +1200,18 @@
     },
     {
       "id": "cvm-deliberacao-170-1994",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-edicao-nao-justificada, pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, pdf-sequencia",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1994/cvm-deliberacao-170-1994.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli170.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli170.html": "3dc34d2ebfedd071b253c7476e9996848315953bc7283a8847346445b0a48bf5",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli170.pdf": "ce1448f5e8baafb1e079466958e50b8eaeed36e6412caa7293fb671da76cd357"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-171-1994",
@@ -1351,16 +1365,18 @@
     },
     {
       "id": "cvm-deliberacao-180-1995",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1995/cvm-deliberacao-180-1995.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli180.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli180.html": "bafa1ec5ce90fee0d815a9fdeabf1001f302c7a26baad3cf1320b58664abfe3b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli180.pdf": "d22685fcda6adb908dbbf8a3fe334a54aa2e8039922bc686f8bc19631dba33c1"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-181-1995",
@@ -1409,16 +1425,18 @@
     },
     {
       "id": "cvm-deliberacao-184-1995",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1995/cvm-deliberacao-184-1995.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli184.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli184.html": "d12b2c4399e098d1f0f82c372ea9c327b8bb4fcf042b383bd728e178e0e7d2e9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli184.pdf": "adb93c44f081ae5ac4ed72320e26a027b89ef7ca7a5e3f0bbf824f62795f25ca"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-185-1995",
@@ -1615,16 +1633,18 @@
     },
     {
       "id": "cvm-deliberacao-197-1996",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1996/cvm-deliberacao-197-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli197.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli197.html": "f8a20de0abdb52f57b0de7f3812f655fe818d6b0a9fc9d76bc7684e5f208d77e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli197.pdf": "05f317fcce852cee4f2f04929f439da2fca316bb2dbc74be95f0d48dc942a8d9"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-198-1996",
@@ -10128,16 +10148,18 @@
     },
     {
       "id": "cvm-deliberacao-72-1989",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: device-format",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1989/cvm-deliberacao-72-1989.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli072.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli072.html": "1e565c7ffd43512fc5d57b337e5120879701f31b81bc43712517cbb9c604cd6c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli072.pdf": "699bfead159874c17528761f75c22d9877c584264a7aa6db6d28cfc020f1ce5f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-deliberacao-720-2014",
