@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-26T00:23:34.611431Z",
+  "gerado_em": "2026-12-27T17:34:16.236449Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 56,
+    "requisicoes": 24,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Nota Explicativa",
       "catalogo_total": 77,
       "catalogo_metodo": "enumeração",
-      "publicados": 66,
-      "pendentes": 11,
+      "publicados": 69,
+      "pendentes": 8,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -171,16 +171,18 @@
     },
     {
       "id": "cvm-nota-explicativa-19-1980",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: device-format",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1980/cvm-nota-explicativa-19-1980.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota019.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota019.html": "d38ac7a68f2f692605cca3bcfca59a3d726a2bc85a8e8a8266c94ba34e396fc3",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota019.pdf": "824742d5bafc316d00de7592b6f97111914ac84cd4d21dc9a1d6b601e783e9da"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-nota-explicativa-2-1977",
@@ -467,16 +469,18 @@
     },
     {
       "id": "cvm-nota-explicativa-instrucao-108-1989",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-edicao-nao-justificada, pdf-inicio-inesperado, pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, pdf-sequencia, artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1989/cvm-nota-explicativa-instrucao-108-1989.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota108.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota108.html": "ae65f4278a0596857e065db2a7793e3a16c2210c77360819beed309aac984ddc",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota108.pdf": "2d384c78d2638b94017c11e2ebcdbc676d658abbcb6e9ee33e6a57b51382b1b2"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-nota-explicativa-instrucao-118-1990",
@@ -492,16 +496,18 @@
     },
     {
       "id": "cvm-nota-explicativa-instrucao-134-1990",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1990/cvm-nota-explicativa-instrucao-134-1990.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota134.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota134.html": "dbbb92220e86532fe7b6b7bce01db3ff23462a183fc5c6df733c2a9858ab87ac",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota134.pdf": "9ff27981e3595e9e804b03ecbf17c326762e202477318004358140ff2e3dda34"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-27"
     },
     {
       "id": "cvm-nota-explicativa-instrucao-155-1991",
