@@ -12,7 +12,7 @@ Depois da carga da feature 003, 57 das 249 resoluções estavam publicadas. O ma
 - **FR-002**: Borda incompleta, lado aberto, célula não retangular, tabelas lado a lado, texto sobre a borda ou ao lado da tabela MUST deixar o documento pendente.
 - **FR-003**: Partes de uma tabela separadas só pela quebra de página MUST formar uma tabela. Duas linhas só podem virar uma quando todas as colunas permitem; sinal ambíguo MUST deixar o documento pendente.
 - **FR-004**: O portão MUST conferir por conta própria as bordas, o texto, a ordem e as mesclagens de cada célula, e recusar com `pdf-tabela`.
-- **FR-005**: Coluna sem borda MUST continuar pendente. Só deixam de contar como coluna: linha justificada com vãos uniformes, rótulo de item, linha de índice e linha de campos de formulário. Número de item de índice ao lado de título com mais de uma linha vai para depois do título inteiro, e o portão só aceita a mudança que a segunda extração confirma.
+- **FR-005**: Coluna sem borda MUST continuar pendente. Só deixam de contar como coluna: linha justificada com vãos uniformes, rótulo de item, linha de índice e linha de campos de formulário. Número de item de índice ao lado de título com mais de uma linha vai para depois do título inteiro, e o portão só aceita a mudança que a segunda extração confirma. Quando a segunda extração guarda o número fora de lugar, a página de índice só passa se a posição de cada palavra provar, linha a linha, que nenhuma coluna de texto foi misturada. "* * *" é separador, não tabela.
 - **FR-006**: Norma parada por `portao-fidelidade` MUST ser reavaliada quando o conversor atual passar no portão.
 - **FR-007**: Nota de rodapé entre as duas metades de uma frase MUST ser recusada com `pdf-nota-no-meio`.
 

@@ -55,7 +55,10 @@ def _title_parts(text: str) -> list[str]:
     """Return the words of a title; the pages of one file write "Nº 8" and "No 08", or "12DE"."""
     # The guidance opinions add "CVM" on some pages of the same file.
     text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
-    return [word.lstrip("0") for word in re.findall(r"\d+|[^\W\d]+", re.sub(r"\b(n[oº°]?)[.\s]*(?=\d)", " ", text, flags=re.I).lower())]
+    # "D E 2 2" is a title in spaced letters; elsewhere only the space between two words may be missing.
+    text = _compact(text) if re.fullmatch(r"(?:\S{1,2} )+\S{1,2}", text) else text
+    text = re.sub(r"(?:\b|(?<=cvm))n[oº°]?[.\s]*(?=\d)", " ", text.lower())
+    return [part.lstrip("0") for part in re.findall(r"\d+|[^\W\d]+", re.sub(r"(?<=[^\W\d])\W+(?=[^\W\d])", "", text))]
 
 
 def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool, kept: set[str] = frozenset()) -> bool:
@@ -136,8 +139,11 @@ def _without(found: list[str], text: str) -> list[str] | None:
     return None
 
 
-def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversion, words) -> bool:
-    """Compare the reading order of both extractions, page by page."""
+def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversion, words, printed=()) -> bool:
+    """Compare the reading order of both extractions, page by page.
+
+    ``printed`` has the lines before the numbers of an index were moved to the end of their titles.
+    """
     if len(remaining) != len(raw):
         return False
     for number, (lines, page) in enumerate(zip(remaining, raw), 1):
@@ -153,9 +159,42 @@ def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversi
                 if found is None:
                     return False
         if "".join(found) != _compact("".join(lines)) and not (
-                len(words) == len(raw) and _top_down(lines, "".join(found), words[number - 1])):
+                len(words) == len(raw) and (_top_down(lines, "".join(found), words[number - 1])
+                                            or len(printed) == len(raw) and _is_index_page(printed[number - 1], words[number - 1], [
+                                                edit.text for edit in conversion.edits if edit.page == number]))):
             return False
     return True
+
+
+_INDEX_NUMBER = re.compile(r"Ite(?:m|ns)|\d+ ?[A-Z]*(?: ?[-–]{1,2} ?\d+ ?[A-Z]*)*")
+
+
+def _is_index_page(lines: list[str], words, edits: list[str]) -> bool:
+    """Prove by position that each line of a page with an index is a whole row, from top to bottom.
+
+    A row is a run of close words, which only the item number at the right may leave. So no column is mixed with another.
+    """
+    rows: list[list] = []
+    for word in sorted(words, key=lambda word: (word[1] + word[3]) / 2):
+        middle = (word[1] + word[3]) / 2
+        if rows and abs(middle - (rows[-1][-1][1] + rows[-1][-1][3]) / 2) < 3:
+            rows[-1].append(word)
+        else:
+            rows.append([word])
+    texts, left, numbered = [], [_compact(text) for text in edits], 0
+    for row in map(sorted, rows):
+        text = _compact("".join(word[4] for word in row))
+        if text in left:
+            left.remove(text)
+            continue
+        texts.append(text)
+        for index, (word, after) in enumerate(zip(row, row[1:]), 1):
+            if after[0] - word[2] > 2 * (word[3] - word[1]):
+                if not _INDEX_NUMBER.fullmatch(" ".join(other[4] for other in row[index:])):
+                    return False
+                numbered += 1
+                break
+    return numbered > 2 and texts == [_compact(line) for line in lines]
 
 
 def _top_down(lines: list[str], raw: str, words) -> bool:
@@ -264,14 +303,16 @@ def _join_index_entries(lines: list[str], raw: str) -> list[str]:
     """Put the item number of an index entry after the whole title, when only the other extraction shows it there."""
     raw, joined = _compact(raw), list(lines)
     for index, line in enumerate(lines):
-        found = None if isinstance(line, _Table) else re.fullmatch(r"((?:.*[^\W\d].*? )?)(\d+[A-Z]*(?: ?[-–] ?\d+[A-Z]*)*)", line)
+        found = None if isinstance(line, _Table) else re.fullmatch(r"((?:.*[^\W\d].*? )?)(\d+[A-Z]*(?: ?[-–]{1,2} ?\d+[A-Z]*)*)", line)
         for size in range(1, 5):
             rest = lines[index + 1:index + 1 + size]
-            if not found or len(rest) < size or isinstance(rest[-1], _Table) or not re.match(r"[a-zà-ú]", rest[-1]):
+            if not found or len(rest) < size or isinstance(rest[-1], _Table) or not re.match(r"\w", rest[-1]):
                 break
             title = _compact(found[1] + "".join(rest))
-            # A number alone in its line needs the title above it as well.
-            title = title if found[1] or not index else _compact(lines[index - 1]) + title
+            # A number alone in its line needs the title above it as well; the first of the page is the page number.
+            if not found[1] and not index:
+                break
+            title = title if found[1] else _compact(lines[index - 1]) + title
             if _compact(line + rest[0]) not in raw and title + _compact(found[2]) in raw:
                 joined[index:index + 1 + size] = [found[1].strip(), *rest[:-1], f"{rest[-1]} {found[2]}"]
                 break
@@ -647,7 +688,9 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         failures.append("pdf-extracao-divergente")
     if not layout or any(not page.strip() for page in layout):
         failures.append("pdf-pagina-sem-texto")
-    pages = [_join_index_entries(_attach_marks(lines, text), text) for lines, text in zip(pages, raw)] if len(raw) == len(pages) else pages
+    pages = [_attach_marks(lines, text) for lines, text in zip(pages, raw)] if len(raw) == len(pages) else pages
+    printed = _apply_edits(pages, conversion) or ()
+    pages = [_join_index_entries(lines, text) for lines, text in zip(pages, raw)] if len(raw) == len(pages) else pages
     remaining = _apply_edits(pages, conversion)
     if remaining is None:
         failures.append("pdf-edicao-nao-justificada")
@@ -657,7 +700,7 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         if remaining and remaining[-1]:
             remaining[-1] = _signer_columns(remaining[-1], words[-1], [edit for edit in conversion.edits if edit.page == len(pages)])
         # The file may store the two signatures by line or by column.
-        if not (_same_order(remaining, raw, conversion, words) or _same_order(rows, raw, conversion, words)
+        if not (_same_order(remaining, raw, conversion, words, printed) or _same_order(rows, raw, conversion, words)
                 or _same_order_above_signers(rows, remaining, raw, conversion, words)):
             failures.append("pdf-ordem-divergente")
     if not remaining or not remaining[0] or not _ACT_TITLE.match(_opening_title(remaining[0])):

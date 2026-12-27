@@ -79,3 +79,13 @@ jobs:
       - name: Commit collected data
         if: steps.collect.outputs.changed == 'true'
         run: python .github/scripts/collect.py commit
+      # The converter is improved with these files, without a second request to the source.
+      - name: Keep the files of the batch for a few days
+        if: always() && steps.collect.outcome != 'skipped'
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: cvm-cache-${{ matrix.categoria }}-${{ matrix.lote || inputs.lote || 0 }}
+          path: ${{ runner.temp }}/cvm-cache
+          retention-days: 3
+          if-no-files-found: ignore
