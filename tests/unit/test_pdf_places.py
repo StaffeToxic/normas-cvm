@@ -105,6 +105,11 @@ class PageEdgeTests(unittest.TestCase):
         for other in ("DELIBERAÇÃO CVM Nº 170, DE 1 2DE JULHO DE 1994.", title.replace("12 DE", "13DE")):
             self.assertFalse(gate._justified("running-title", other, 2, 3, title, True))
 
+    def test_running_title_in_spaced_letters(self):
+        title, spaced = "DELIBERAÇÃO CVM No 465, DE 22 DE DEZEMBRO DE 2003.", "D E L I B E R A Ç Ã O C V M N o 4 6 5 , D E 2 2 D E D E ZE M B R O D E 2 0 0 3"
+        self.assertTrue(gate._justified("running-title", spaced, 2, 2, title, True))
+        self.assertFalse(gate._justified("running-title", spaced.replace("6 5", "6 4"), 2, 2, title, True))
+
     def test_letter_title_with_slashes(self):
         self.assertEqual(letter_identity("OFÍCIO/CIRCULAR/CVM/SEP/Nº 01/00"), ("SEP", "01", "2000"))
         self.assertEqual(letter_identity("Ofício\u00adCircular nº 1/2017/CVM/SMI"), ("SMI", "1", "2017"))
@@ -143,6 +148,34 @@ class IndexEntryTests(unittest.TestCase):
     def test_text_far_from_the_index_is_not_an_entry(self):
         page = "Índice   Item\nAlcance   1\n" + "Texto do item.\n" * 5 + "segundo o Pronunciamento 15\na partir de janeiro"
         self.assertIn("segundo o Pronunciamento 15\na partir de janeiro", _separate_entries([page])[0][0])
+
+    def test_title_in_capitals_needs_the_order_of_the_file(self):
+        line, below = "APRESENTAÇÃO DAS DEMONSTRAÇÕES   9 - 37", ["", "CONSOLIDADAS", "DIVULGAÇÃO   41"]
+        for raw, expected in (("APRESENTAÇÃODASDEMONSTRAÇÕESCONSOLIDADAS9-37DIVULGAÇÃO41", ("APRESENTAÇÃO DAS DEMONSTRAÇÕES CONSOLIDADAS   9 - 37", 2)),
+                              ("APRESENTAÇÃODASDEMONSTRAÇÕES9-37CONSOLIDADASDIVULGAÇÃO41", (line, 0)), ("", (line, 0))):
+            with self.subTest(raw=raw):
+                self.assertEqual(_join_wrapped_entry(line, below, raw), expected)
+
+    def test_other_headings_of_an_index(self):
+        for head in ("Conteúdo     Itens", " " * 30 + "Item", "Descrição     Item", "Índice"):
+            with self.subTest(head=head):
+                self.assertEqual(len(_separate_entries([f"{head}\nOBJETIVO     1\nALCANCE DAS REGRAS 2 – 4\nAJUSTES     27 –- 29"])[1] - {"ConteúdoItens", "DescriçãoItem"}), 3)
+
+    def test_page_number_is_not_an_index_entry(self):
+        lines = ["2", "DELIBERAÇÃO CVM Nº 1", "Texto."]
+        self.assertEqual(gate._join_index_entries(lines, "DELIBERAÇÃO CVM Nº 1\n2\nTexto."), lines)
+
+    def test_page_of_an_index_is_proved_row_by_row(self):
+        rows = [("OBJETIVO", "1"), ("ALCANCE", "2 – 4"), ("DIVULGAÇÃO", "5"), ("TRANSIÇÃO", "6")]
+        words = [word for index, (title, number) in enumerate(rows) for word in line(100 + 20 * index, title) + line(100 + 20 * index, number, left=400)]
+        lines = [f"{title} {number}" for title, number in rows]
+        self.assertTrue(gate._is_index_page(lines, words, []))
+        self.assertTrue(gate._is_index_page(lines, words + line(60, "2", left=500), ["2"]))
+        self.assertFalse(gate._is_index_page(lines, words + line(60, "2", left=500), []))
+        self.assertFalse(gate._is_index_page([lines[1], lines[0], *lines[2:]], words, []))
+        # A second column of text is not a number.
+        mixed = words + line(200, "texto da esquerda") + line(200, "texto da direita", left=400)
+        self.assertFalse(gate._is_index_page([*lines, "texto da esquerda texto da direita"], mixed, []))
 
     def test_gate_moves_the_number_only_as_the_other_extraction_does(self):
         lines = ["Liquidação da 14", "obrigação", "Apresentação 15"]

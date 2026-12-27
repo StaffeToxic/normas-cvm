@@ -115,14 +115,19 @@ STRIKE_TAGS = frozenset({"del", "s", "strike"})
 _EPIGRAPH_RE = re.compile(
     r"^(RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO|PARECER(?:\s+DE\s+ORIENTAÇÃO)?|"
     r"DECISÃO(?:\s+CONJUNTA)?|PORTARIA|OFÍCIO(?:\s+CIRCULAR)?|"
-    r"NOTA(?:\s+EXPLICATIVA)?|EMENDA|CONVÊNIO|CONSÓRCIO)\b"
+    r"NOTA(?:\s+EXPLICATIVA|(?=\s+(?:n[º°o.]|\d)))|EMENDA|CONVÊNIO|CONSÓRCIO)\b"
     r".*?\b(?:n[º°o]\s*)?\d+",
     re.IGNORECASE,
 )
 _ARTICLE_START_RE = re.compile(r"^Art\.?\s*\d")
+_HIDING_STYLE_RE = re.compile(r"(?<![\w-])text-decoration(?:-line)?\s*:[^;]*line-through|display\s*:\s*none|visibility\s*:\s*hidden", re.IGNORECASE)
+# A deliberation that warns about an irregular offer has no articles: its items follow the paragraph with this word.
+_DECISION_RE = re.compile(r"\b(?:DELIBEROU|DELIBERA|RESOLVEU|RESOLVE)\s*:$")
+_ITEM_START_RE = re.compile(r"^[IVXLCDM]+\s*[-–—.]\s*\S")
 _ANNEX_START_RE = re.compile(r"^ANEXO\s+(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b")
 _IMAGE_TEXTUAL_RE = re.compile(r"^(Art\.?|§|ANEXO\b|RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO)")
 _IMAGE_TEXTUAL_WORDS = 8
+_LOGO_RE = re.compile(r"(?:logotipo|logo|bras[ãa]o)\b", re.IGNORECASE)
 
 
 @dataclass
@@ -248,9 +253,7 @@ def convert_html(html: str, source_url: str) -> Conversion:
     builder.feed(html)
     builder.close()
     for node in _iter_elements(builder.root):
-        if node.tag == "style" and re.search(
-            r"line-through|display\s*:\s*none|visibility\s*:\s*hidden", _own_text(node), re.IGNORECASE
-        ):
+        if node.tag == "style" and _style_applies(_own_text(node), builder.root):
             context.pending("estilo-textual-nao-suportado", "CSS requer verificacao")
         if node.tag == "link" and "stylesheet" in node.attrs.get("rel", "").lower():
             context.pending("estilo-textual-nao-suportado", "folha externa nao verificada")
@@ -275,6 +278,23 @@ def convert_html(html: str, source_url: str) -> Conversion:
             source_text, "", warnings, reason or "corpo-normativo-nao-encontrado"
         )
     return Conversion(source_text, _markdown(blocks), warnings, None)
+
+
+def _style_applies(css: str, root: _Node) -> bool:
+    """Tell whether a style sheet strikes or hides text of the document. A rule for a class that no element has does not."""
+
+    used = {name for node in _iter_elements(root) for name in node.attrs.get("class", "").split()}
+    rule_re = re.compile(r"([^{}]*)\{([^{}]*)\}")
+    css = re.sub(r"/\*.*?\*/|<!--|-->", " ", css, flags=re.DOTALL)
+    for selectors, declarations in rule_re.findall(css):
+        if not _HIDING_STYLE_RE.search(declarations):
+            continue
+        for selector in selectors.split(","):
+            names = re.findall(r"\.([\w-]+)", selector)
+            # A name written with an escape cannot be compared.
+            if not names or "\\" in selector or used.issuperset(names):
+                return True
+    return bool(_HIDING_STYLE_RE.search(rule_re.sub(" ", css)))
 
 
 def _finish_warnings(context: _Context) -> list[str]:
@@ -318,7 +338,7 @@ def _select_container(root: _Node) -> tuple[_Node | None, str | None]:
     publishing a truncated body.
     """
 
-    articles = _find_markers(root, _is_article_block)
+    articles = _find_markers(root, _is_article_block) or _decision_items(root)
     if not articles:
         return None, "corpo-normativo-nao-encontrado"
     epigraphs = _find_markers(root, _is_epigraph_block)
@@ -339,8 +359,31 @@ def _select_container(root: _Node) -> tuple[_Node | None, str | None]:
     if len(_held_markers(best[0], epigraphs)) > 1:
         return None, "selecao-ambigua-corpo-normativo"
     if _content_outside(root, best[0]):
-        return None, "conteudo-fora-do-corpo-selecionado"
+        whole = _all_sections(root, best[0])
+        return whole, None if whole else "conteudo-fora-do-corpo-selecionado"
     return best[0], None
+
+
+def _all_sections(root: _Node, selected: _Node) -> _Node | None:
+    """Return the parent of the body when the rest of the page is only its other sections and its notes."""
+
+    parent = selected.parent
+    for child in parent.children:
+        if child is selected or isinstance(child, str) or not (_own_text(child) or _content_outside(child, selected)):
+            continue
+        section = re.fullmatch(r"WordSection\d+", child.attrs.get("class", ""))
+        notes = any(re.fullmatch(r"(?:ftn|edn)\d+", node.attrs.get("id", "")) for node in _iter_elements(child))
+        if child.tag != "div" or not (section or notes):
+            return None
+    return None if _content_outside(root, parent) else parent
+
+
+def _decision_items(root: _Node) -> list[_Node]:
+    """Return the decision of an act without articles and its items, or nothing when the two are not clear."""
+
+    decisions = _find_markers(root, lambda text: bool(_DECISION_RE.search(text)))
+    items = _find_markers(root, lambda text: bool(_ITEM_START_RE.match(text)))
+    return [*decisions, *items] if len(decisions) == 1 and items else []
 
 
 def _content_outside(node: _Node, selected: _Node) -> bool:
@@ -410,14 +453,19 @@ def _holds(element: _Node, target: _Node) -> bool:
 
 
 def _find_markers(root: _Node, predicate) -> list[_Node]:
-    """Return the leaf blocks whose own text satisfies the predicate."""
+    """Return the leaf blocks whose own text satisfies the predicate.
+
+    An element inside a found one, such as its bold text, is not another marker.
+    """
 
     found = []
-    for element in _iter_elements(root):
-        if _has_block_children(element):
+    for child in root.children:
+        if isinstance(child, str):
             continue
-        if predicate(_own_text(element)):
-            found.append(element)
+        if not _has_block_children(child) and predicate(_own_text(child)):
+            found.append(child)
+        else:
+            found.extend(_find_markers(child, predicate))
     return found
 
 
@@ -430,7 +478,7 @@ def _is_article_block(text: str) -> bool:
 def _is_epigraph_block(text: str) -> bool:
     """Tell whether the text is the epigraph of an act."""
 
-    return bool(_EPIGRAPH_RE.match(text))
+    return bool(_EPIGRAPH_RE.match(text.lstrip("\xad ")))
 
 
 def _collect_blocks(node: _Node, context: _Context) -> list:
@@ -449,7 +497,7 @@ def _walk_blocks(node: _Node, blocks: list, context: _Context) -> None:
 
     def flush() -> None:
         if pending:
-            blocks.append(_text_block(pending, context))
+            blocks.extend(_text_block(runs, context) for runs in _split_devices(pending))
             pending.clear()
 
     for child in node.children:
@@ -457,6 +505,9 @@ def _walk_blocks(node: _Node, blocks: list, context: _Context) -> None:
             if container and not child.strip():
                 continue
             pending.extend(_text_runs(child))
+            continue
+        if child.tag == "br":
+            pending.append(_Run("\n"))
             continue
         if child.tag == "img":
             flush()
@@ -474,6 +525,20 @@ def _walk_blocks(node: _Node, blocks: list, context: _Context) -> None:
             continue
         _walk_blocks(child, blocks, context)
     flush()
+
+
+def _split_devices(runs: list[_Run]) -> list[list[_Run]]:
+    """Divide a paragraph at the line breaks that open another device, such as "IX – REVOGADO;<br>X – ..."."""
+
+    divided: list[list[_Run]] = [[]]
+    for index, run in enumerate(runs):
+        rest = collapse_whitespace("".join(other.text for other in runs[index + 1:]))
+        if run.text == "\n" and collapse_whitespace("".join(other.text for other in divided[-1])) and (
+                device_marker(rest) or _ITEM_START_RE.match(rest) or re.match(r"[a-z]\)\s", rest)):
+            divided.append([])
+        else:
+            divided[-1].append(run)
+    return divided
 
 
 def _text_block(runs: list[_Run], context: _Context) -> _TextBlock:
@@ -568,7 +633,10 @@ def _render_runs(runs: list[_Run]) -> str:
         if not core:
             parts.append(text)
             continue
+        # The asterisks of a hidden CPF number are text, not emphasis.
+        core = core.replace("*", r"\*")
         if run.href:
+            core = re.sub(r"([\[\]])", r"\\\1", core)
             target = quote(run.href, safe="/:#?&=%,;+@~.!$*'[]")
             core = f"[{core}]({target})"
         if run.strike:
@@ -587,13 +655,16 @@ def _handle_image(node: _Node, context: _Context) -> None:
     label = collapse_whitespace(node.attrs.get("alt", "")) or collapse_whitespace(
         node.attrs.get("title", "")
     )
+    # The CVM names "cabecalho" the image with its logotype, above the title.
+    if re.search(r"(?:^|/)cabecalho\.(?:png|gif|jpe?g)$", node.attrs.get("src", ""), re.IGNORECASE) and not _LOGO_RE.match(label):
+        label = "Logotipo (cabecalho)"
     if not label:
         context.pending("imagem-nao-classificada")
         return
     if _IMAGE_TEXTUAL_RE.match(label) or len(label.split()) >= _IMAGE_TEXTUAL_WORDS:
         context.pending("imagem-com-conteudo-textual", label[:120])
         return
-    if not re.match(r"^(?:logotipo|logo|bras[ãa]o)\b", label, re.IGNORECASE):
+    if not _LOGO_RE.match(label):
         context.pending("imagem-nao-classificada", label[:120])
         return
     context.warn(f"imagem-decorativa-descartada: {label}")
@@ -755,8 +826,15 @@ def _source_text(blocks: list) -> str:
                 parts.append(block.plain)
             continue
         for row in block.table.rows:
-            parts.append(" | ".join(cell.text for cell in row))
+            parts.append(" | ".join(_cell_lines(cell) for cell in row))
     return "\n\n".join(parts)
+
+
+def _cell_lines(cell: _Cell) -> str:
+    """Return the text of a cell with the lines of its paragraphs, as in the output."""
+
+    text = re.sub(r" *\n[ \n]*", "\n", "".join(run.text for run in cell.runs))
+    return re.sub(r"[^\S\n]+", " ", text).rstrip().strip(" ") if "\n" in text.strip() else cell.text
 
 
 def _markdown(blocks: list) -> str:
@@ -867,12 +945,18 @@ def _has_block_children(node: _Node) -> bool:
 def _own_text(node: _Node) -> str:
     """Return the text the element owns, keeping the inline order."""
 
-    parts: list[str] = []
+    return collapse_whitespace("".join(_text_parts(node)))
+
+
+def _text_parts(node: _Node):
+    """Yield the text nodes as written: an inline element may hold only the space between two words."""
+
     for child in node.children:
         if isinstance(child, str):
-            parts.append(child)
+            yield child
         elif _is_block(child):
-            parts.append(" " + _own_text(child) + " ")
+            yield " "
+            yield from _text_parts(child)
+            yield " "
         else:
-            parts.append(_own_text(child))
-    return collapse_whitespace("".join(parts))
+            yield from _text_parts(child)

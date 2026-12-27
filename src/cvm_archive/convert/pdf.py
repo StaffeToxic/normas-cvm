@@ -62,7 +62,7 @@ _NAME_RE = re.compile(r"[A-ZÀ-Ú][\w.'’]*(?: (?:d[aeo]s?|e|[A-ZÀ-Ú][\w.'’
 _OFFICE_RE = re.compile(r"(?:Presidente|Diretora?|Superintendente|Gerente|Chefe|Coordenadora?|Procuradora?)\b", re.I)
 
 _MARKER_GAP_RE = re.compile(
-    r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|Objeto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—]?|[a-z][.)-]|[A-Z]\)|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
+    r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|Objeto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—.]?|[a-z][.)-]|[A-Z]\)|\(\*+\)|\d+-[A-Z]\.|\d+(?=\s+[A-ZÀ-Ú][^|]{8,}:$)|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
     r"|(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]{1,2})(?:\.\d+)*[.)]"
     # A number such as "3.3" opens a title without figures.
     r"|\d+(?:\.\d+)+(?=\s+[A-ZÀ-Ú][^\d|]{12,}$)"
@@ -83,9 +83,11 @@ def extract_pdf_pages_raw(data: bytes) -> list[str]:
 
 
 #: An index line: a title and, in the right column, the items it covers.
-_INDEX_HEAD_RE = re.compile(r"\s*(?:Índice|Sumário|ÍNDICE|SUMÁRIO)\b(?:\s{3,}Ite(?:m|ns))?\s*")
+_INDEX_HEAD_RE = re.compile(
+    r"\s*(?:Índice|Sumário|ÍNDICE|SUMÁRIO)\b(?:\s{3,}Ite(?:m|ns))?\s*|\s*(?:Conteúdo|CONTEÚDO|Descrição)\s{3,}Ite(?:m|ns)\s*|\s{20,}Ite(?:m|ns)\s*"
+)
 _INDEX_LINE_RE = re.compile(
-    r"\s*\S.*?\s{3,}(?:Ite(?:m|ns)|[A-Z]{0,3}\d+ ?[A-Z]*(?:\s*(?:[-–,ae]|até)\s*[A-Z]{0,3}\d+ ?[A-Z]*)*)\s*"
+    r"\s*\S.*?\s{3,}(?:Ite(?:m|ns)|[A-Z]{0,3}\d+ ?[A-Z]*(?:\s*(?:[-–]{1,2}|[,ae]|até)\s*[A-Z]{0,3}\d+ ?[A-Z]*)*)\s*"
 )
 #: The document system prints these two references on one line.
 _REFERENCE_RE = re.compile(r"\s*Ref ?erência: Proces\s?s\s?o nº (?:[\d./‐-]+|Of[íi]cios-[Cc]irculares [A-Z]+ \d{4})\s+Documento SEI nº \d+\s*")
@@ -94,40 +96,57 @@ _BODIES_RE = re.compile(r"\s*(?:[A-ZÀ-Ú]+ )+\s{2,}COMISSÃO DE VALORES MOBILI�
 _FIELD_RE = re.compile(r"[^:]+:|[\[(]\s*[\])]\s*\S.*")
 
 
-_WRAPPED_ENTRY_RE = re.compile(r"(\s*(?:(?=.*[^\W\d])\S.*?\s+)?)(\d+[A-Z]*(?:\s*[-–]\s*\d+[A-Z]*)*)\s*")
+_WRAPPED_ENTRY_RE = re.compile(r"(\s*(?:(?=.*[^\W\d]{2})\S.*?\s+)?)(\d+[A-Z]*(?:\s*[-–]{1,2}\s*\d+[A-Z]*)*)\s*")
 
 
-def _join_wrapped_entry(line: str, following: list[str]) -> tuple[str, int]:
+def _join_wrapped_entry(line: str, following: list[str], raw: str = "", near: bool = True) -> tuple[str, int]:
     """Put the item number of an index entry after the rest of its title, printed in the next lines.
 
+    A next line that opens with a capital letter may be another entry: ``raw``, the text of the page in
+    the order of the file and without spaces, tells. So does it when the last entry is not ``near``.
     Return the entry and how many of the next lines it took.
     """
     found, size = _WRAPPED_ENTRY_RE.fullmatch(line), 0
-    while found and size < min(4, len(following)) and re.match(r"\s*[a-zà-ú]", following[size]) and not re.search(
-            r"\S\s{3,}\S|\d\s*$", following[size]):
+    if not found:
+        return line, 0
+    below = [(place, text.strip()) for place, text in enumerate(following[:9], 1) if text.strip()][:4]
+    gap = re.compile(r"\S\s{3,}\S")
+    while near and size < len(below) and re.match(r"[a-zà-ú]", below[size][1]) and not re.search(r"\d$", below[size][1]) and not gap.search(below[size][1]):
         size += 1
-    return (" ".join([found[1].rstrip(), *(text.strip() for text in following[:size])]) + f"   {found[2]}", size) if size else (line, 0)
+    if not size:
+        for taken in range(1, len(below) + 1):
+            texts = [text for _, text in below[:taken]]
+            if not re.match(r"\w", texts[-1]) or gap.search(texts[-1]):
+                break
+            if "".join("".join([found[1], *texts, found[2]]).split()) in raw and "".join((line + texts[0]).split()) not in raw:
+                size = taken
+    if not size:
+        return line, 0
+    return " ".join([found[1].rstrip(), *(text for _, text in below[:size])]) + f"   {found[2]}", below[size - 1][0]
 
 
-def _separate_entries(pages: list[str]) -> tuple[list[str], set[str]]:
+def _separate_entries(pages: list[str], raw: list[str] | None = None) -> tuple[list[str], set[str]]:
     """Give a paragraph to each index line and to each line of form fields.
 
     Both have wide gaps but read from left to right, one line at a time, so
     they need no table. Return the pages and those lines, without spaces.
     """
     separated, entries, index = [], set(), False
-    for page in pages:
+    for page, stored in zip(pages, raw or [""] * len(pages)):
+        stored = "".join(stored.split())
         # Lines since the last entry: only the title of the next one may come between them.
         lines, taken, since, source = [], 0, 9, page.split("\n")
         for number, line in enumerate(source):
             if taken:
                 taken -= 1
                 continue
-            if index and since < 4:
-                line, taken = _join_wrapped_entry(line, source[number + 1:])
+            if index or stored:
+                line, taken = _join_wrapped_entry(line, source[number + 1:], stored, index and since < 4)
             index = index or bool(_INDEX_HEAD_RE.fullmatch(line))
             fields = re.split(r"\s{3,}", line.strip())
             single = len(fields) == 2 and bool(_INDEX_LINE_RE.fullmatch(line))
+            # A long title leaves only one space before its number.
+            single = single or since < 4 and bool(re.fullmatch(r"\s*[^\W\d]\D*\s\d+[A-Z]*(?:\s*[-–]\s*\d+[A-Z]*)?\s*", line))
             if (index and single) or _REFERENCE_RE.fullmatch(line) or _BODIES_RE.fullmatch(line) or (len(fields) > 1 and all(_FIELD_RE.fullmatch(field) for field in fields)):
                 since = 0
                 entries.add("".join(line.split()))
@@ -240,7 +259,8 @@ def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
     pages = [_without_summary(pages[0]), *pages[1:]] if pages else pages
     for number, page in enumerate(pages):
         lines = [line for line in page.split("\n")
-                 if "|" in line or _COLUMN_GAP_RE.search(re.sub(r"\s+(?:\(NR\)|[eE])$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
+                 # "* * *" marks the end of a text.
+                 if "|" in line or not re.fullmatch(r"[\s*]+", line) and _COLUMN_GAP_RE.search(re.sub(r"\s+(?:\(NR\)|[eE])$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
         suspects = {"".join(line.split()) for line in lines} - known
         # A table has more than one line. A single gap between long halves of a lone line is spacing.
         if len(suspects) == 1 and len(lines) == 1:
@@ -411,7 +431,7 @@ def convert_pdf(
     raw_text = "\n\n".join(collapse_whitespace(page) for page in pages)
     cleaned, edits = strip_page_furniture([_attach_marks(*page) for page in zip(lifted, words)])
     cleaned[-1] = split_signers(cleaned[-1], words[-1], [edit.text for edit in edits if edit.page == len(pages)])
-    cleaned, entries = _separate_entries(cleaned)
+    cleaned, entries = _separate_entries(cleaned, page_texts(pdf_bytes, "raw"))
     reason = None
     heights = page_heights(pdf_bytes)
     if not all(_is_known_image(words[page - 1], heights[page - 1], top, bottom) for page, top, bottom in images):

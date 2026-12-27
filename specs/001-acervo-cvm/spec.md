@@ -164,6 +164,7 @@ O mantenedor roda a coleta periodicamente; normas novas e alteradas entram em co
 - **FR-022**: O sistema MUST manter um relatório de cobertura legível por pessoas e por máquina, com, por categoria: total no catálogo, publicados, pendentes com motivo (incluindo `soft-404`), indisponíveis (404/410) e divergências entre fontes. Um ato com original aprovado e consolidado pendente conta uma vez como pendente, conservando em `arquivos` apenas as versões aprovadas.
 - **FR-023**: Uma coleta sem mudança na fonte MUST NOT alterar nenhum arquivo publicado.
 - **FR-024**: O sistema MUST permitir rodar a coleta por categoria e por documento, para revisão e correção pontual.
+- **FR-025**: Em HTML, o corpo de um ato sem artigos MUST ser reconhecido só por um único "DELIBEROU:" (ou "RESOLVE:") seguido de incisos. Seções do Word e notas ao lado do corpo entram no texto; qualquer outro conteúdo de fora MUST deixar o ato pendente. Folha de estilo que risca ou esconde texto só conta quando algum elemento usa a classe, e a dúvida conta como uso.
 
 ### Key Entities
 

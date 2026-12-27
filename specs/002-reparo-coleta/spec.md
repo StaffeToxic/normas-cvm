@@ -77,6 +77,7 @@ resultado: publicada ou pendente com motivo específico.
 - **FR-006**: `test.yml` MUST rodar em push na `main` e em `t/**`, além de PR e dispatch.
 - **FR-007**: Nenhuma referência operacional a `001-acervo-cvm` MUST restar em `.github/` e `tests/`. O caminho `specs/001-acervo-cvm/` é histórico e permanece.
 - **FR-008**: A documentação MUST explicar como integrar `data/coleta` à `main`.
+- **FR-009**: Os arquivos baixados por um lote MUST ficar guardados por 3 dias no GitHub Actions, para corrigir o conversor sem um segundo pedido à CVM. A falta deles não derruba o lote.
 
 ## Success Criteria
 
