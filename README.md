@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial feita, em revisão.** As onze famílias do catálogo da CVM foram visitadas: 2.088 atos publicados em 2.265 arquivos Markdown. Os textos estão na branch [`data/coleta`](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta) e entram na `main` depois da comparação de amostras com o texto oficial. O coletor tem 479 testes automatizados.
+> **Status: carga inicial feita, em revisão.** As onze famílias do catálogo da CVM foram visitadas: 2.116 atos publicados em 2.294 arquivos Markdown. Os textos estão na branch [`data/coleta`](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta) e entram na `main` depois da comparação de amostras com o texto oficial. O coletor tem 479 testes automatizados.
 
 ---
 
@@ -31,22 +31,22 @@ Situação da coleta em 27/12/2026, na branch `data/coleta`:
 
 | Família | Catálogo CVM | Publicados | Pendentes | Fora do escopo | Publicados no escopo |
 |---|---:|---:|---:|---:|---:|
-| **Resoluções** | 254 | 162 | 92 | 0 | 64% |
+| **Resoluções** | 254 | 184 | 70 | 0 | 72% |
 | **Instruções** | 627 | 521 | 106 | 0 | 83% |
 | **Deliberações** | 910 | 789 | 121 | 0 | 87% |
 | **Pareceres de Orientação** | 41 | 34 | 7 | 0 | 83% |
-| **Ofícios Circulares** | 604 | 367 | 237 | 0 | 61% |
-| **Notas Explicativas** | 77 | 66 | 11 | 0 | 86% |
+| **Ofícios Circulares** | 604 | 370 | 234 | 0 | 61% |
+| **Notas Explicativas** | 77 | 69 | 8 | 0 | 90% |
 | **Atos Conjuntos** | 34 | 22 | 12 | 0 | 65% |
 | **Portarias** | 65 | 2 | 5 | 58 | 29% |
 | **Audiências e Consultas Públicas** | 345 | 122 | 223 | 0 | 35% |
 | **Perguntas e Respostas** | 4 | 2 | 2 | 0 | 50% |
 | **Manuais e Guias** | 11 | 1 | 10 | 0 | 9% |
-| **Total** | **2.972** | **2.088** | **826** | **58** | **72%** |
+| **Total** | **2.972** | **2.116** | **798** | **58** | **73%** |
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
-Cada pendência tem o motivo registrado. Os mais comuns são tabela sem bordas, imagem com conteúdo, mais de um arquivo para a mesma versão, republicação e data diferente da que a CVM informa. O detalhe por ato está em [cobertura/](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
+Cada pendência tem o motivo registrado. Os mais comuns são tabela que não se reproduz com segurança, imagem com conteúdo, data diferente da que a CVM informa e página escaneada. O detalhe por ato está em [cobertura/](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
 
 ## Formato
 
@@ -126,4 +126,4 @@ Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://
 
 ## English
 
-**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is under review: 2,088 of the 2,914 acts in scope are published in the `data/coleta` branch and will be merged after a human comparison of samples, so `main` has only Resolution 249. See the [coverage report](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is under review: 2,116 of the 2,914 acts in scope are published in the `data/coleta` branch and will be merged after a human comparison of samples, so `main` has only Resolution 249. See the [coverage report](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
