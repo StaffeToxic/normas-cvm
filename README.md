@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial feita, em revisão.** As onze famílias do catálogo da CVM foram visitadas: 2.116 atos publicados em 2.294 arquivos Markdown. Os textos estão na branch [`data/coleta`](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta) e entram na `main` depois da comparação de amostras com o texto oficial. O coletor tem 479 testes automatizados.
+> **Status: carga inicial feita, em revisão.** As onze famílias do catálogo da CVM foram visitadas: 2.116 atos publicados em 2.294 arquivos Markdown. Os textos estão na branch [`data/coleta`](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta) e entram na `main` depois da comparação de amostras com o texto oficial. O coletor tem 480 testes automatizados.
 
 ---
 
