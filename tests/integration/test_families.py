@@ -13,6 +13,7 @@ from cvm_archive.cli import KINDS, main, verify_tree
 from cvm_archive.fetch.client import BlockedError, DisallowedError
 from cvm_archive.models import Artifact, CatalogEntry
 from cvm_archive.publish.markdown import check_identity
+from cvm_archive.sources.scope import scope_reason
 
 
 BASE = "https://conteudo.cvm.gov.br/legislacao/"
@@ -152,11 +153,15 @@ class SmallFamilyTests(unittest.TestCase):
         self.assertNotIn("MINISTÉRIO DA ECONOMIA - ME", text)
 
     def test_other_ordinances_are_not_even_requested(self):
-        for number, state in (("177/2026", ("fora-de-escopo", "portaria-administrativa")), ("101/2021", ("pendente", "revisao-de-escopo")),
+        for number, state in (("177/2026", ("fora-de-escopo", "portaria-administrativa")), ("101/2021", ("fora-de-escopo", "portaria-administrativa")),
                               ("999/2027", ("pendente", "revisao-de-escopo"))):
             with self.subTest(number):
                 record, text, client = self.publish("portarias", "PortariaPTE2022_123", f"Portaria CVM/PTE Nº {number}", "2022-08-30", "")
                 self.assertEqual((record["estado"], record["motivo"], text, client.calls), (*state, "", []))
+
+    def test_general_rule_of_proceedings_is_in_scope(self):
+        self.assertIsNone(scope_reason(CatalogEntry("https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_103.html",
+                                                    "Portaria CVM/PTE Nº 103/2022", "portarias", None, "2022-07-14")))
 
     def test_title_of_another_act_is_refused(self):
         cases = (("Nota Explicativa", None, "Instrução 204", "1993-12-07", "Nota Explicativa à Instrução CVM 204",
