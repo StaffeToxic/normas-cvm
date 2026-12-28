@@ -9,4 +9,4 @@
 - [x] T007 Depois do merge: rodar os lotes 0 a 4 e atualizar o PR de `data/coleta`. blockedBy=[merge]
 - [ ] T008 Revisão humana da amostra (SC-004 da feature 003), incluindo ao menos três normas com tabela. Só o mantenedor libera.
 - [x] T043 Blocos de largura fixa em `convert/pdf_columns.py` e `gates/pdf_columns.py`; cantos abertos, bordas duplas, quebras de página, bordas do SEI e assinaturas com nota de publicação.
-- [ ] T044 Depois do merge: repetir os pendentes na nuvem e abrir o PR de dados. blockedBy=[T043]
+- [x] T044 Depois do merge: repetir os pendentes na nuvem e abrir o PR de dados. Resultado: 87 atos a mais.
