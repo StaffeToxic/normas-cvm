@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T20:43:01.267793Z",
+  "gerado_em": "2026-12-28T22:03:52.372297Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 109,
+    "requisicoes": 174,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Ofício Circular",
       "catalogo_total": 604,
       "catalogo_metodo": "enumeração",
-      "publicados": 405,
-      "pendentes": 198,
+      "publicados": 407,
+      "pendentes": 196,
       "indisponiveis": 0,
       "divergentes": 1,
       "fora_de_escopo": 0
@@ -6609,16 +6609,18 @@
     },
     {
       "id": "cvm-oficio-circular-snc-12-2009",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2009/cvm-oficio-circular-snc-12-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-1209.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-1209.html": "166b3580ecd25142a0e2082bf2347f5c4d296f865b2edb6feae3cd7b39a6f285",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-1209.pdf": "319b0ed3a8cf37ca3781937856a3a772767a7aa6398019d305a847a26df4b295"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-oficio-circular-snc-gna-01-2010",
@@ -6930,16 +6932,18 @@
     },
     {
       "id": "cvm-oficio-circular-snc-sep-01-2016",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2016/cvm-oficio-circular-snc-sep-01-2016.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0116.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0116.html": "c613c929d6ba693e02914b9139447eff927a85c81596a13b5aa4cff85b741799",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0116.pdf": "bb98b22ef9d009b23c8470034fb348e366dd4639c6669db3f14c60556d27b1d1"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-oficio-circular-snc-sep-01-2017",
@@ -8676,14 +8680,6 @@
     {
       "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
       "descricao": "date: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-06-12'; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-01-24'",
-      "evidencias": [
-        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
-        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html"
-      ]
-    },
-    {
-      "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
-      "descricao": "divergência oficial já registrada",
       "evidencias": [
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html"
