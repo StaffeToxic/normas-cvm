@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T17:34:16.236449Z",
+  "gerado_em": "2026-12-28T07:12:14.753983Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 24,
+    "requisicoes": 18,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Nota Explicativa",
       "catalogo_total": 77,
       "catalogo_metodo": "enumeração",
-      "publicados": 69,
-      "pendentes": 8,
+      "publicados": 72,
+      "pendentes": 5,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -382,7 +382,7 @@
     {
       "id": "cvm-nota-explicativa-5-1978",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente, pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html",
       "urls_alternativas": [],
@@ -390,7 +390,7 @@
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html": "a208ef00116634dee631cc351c974676c1d01a2a4487a410fa4db1b420ec36af",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota005.pdf": "037779d6112dde482c0550caa8aa20d7277d4b4a46093d920fa3040f66e57af9"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-nota-explicativa-6-1978",
@@ -554,16 +554,18 @@
     },
     {
       "id": "cvm-nota-explicativa-instrucao-191-1992",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1992/cvm-nota-explicativa-instrucao-191-1992.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html": "c7e7a8e51feebf6ebb5edca351204f34fc4ba11719ae14e74756fb524f1899fa",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota191.pdf": "e15d04a2e3e66c38f67eaff64bab747db03c6ffa39baaf4a4d9a55b658cd8af3"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-nota-explicativa-instrucao-192-1992",
@@ -597,16 +599,18 @@
     },
     {
       "id": "cvm-nota-explicativa-instrucao-206-1994",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1994/cvm-nota-explicativa-instrucao-206-1994.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html": "2677516aaff325beaa45a89732aab7b0264c0c22ddd8b559178d482dce8d7c84",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota206.pdf": "aec44ad56ce8060dbaf976e3b72b8415bcdd890310500d58496695aac9a61332"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-nota-explicativa-instrucao-235-1995",
@@ -640,16 +644,18 @@
     },
     {
       "id": "cvm-nota-explicativa-instrucao-247-1996",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1996/cvm-nota-explicativa-instrucao-247-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html": "42dc9aee43ff48adc4710a3a606b6e24cd44088be147a73c62f47ec1a1ce23dd",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota247.pdf": "d64ec8748a7d4369d930b98826eb9993b51214f2a6fe064ef007f8c273406f3e"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-nota-explicativa-instrucao-308-1999",
