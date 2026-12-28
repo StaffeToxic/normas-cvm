@@ -46,7 +46,7 @@ Situação da coleta em 28/12/2026:
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
-Cada pendência tem o motivo registrado. Os mais comuns são tabela que não se reproduz com segurança, imagem com conteúdo, data diferente da que a CVM informa e página escaneada. O detalhe por ato está em [cobertura/](cobertura).
+Cada pendência tem o motivo registrado. Os mais comuns são tabela que não se reproduz com segurança, texto recusado na conferência com o PDF, imagem com conteúdo, data diferente da que a CVM informa e página escaneada. O detalhe por ato está em [cobertura/](cobertura).
 
 ## Formato
 
@@ -71,30 +71,55 @@ Cada documento é um `.md` com cabeçalho YAML, título e corpo:
 
 ```markdown
 ---
-titulo: "RESOLUÇÃO CVM Nº 249, DE 13 DE OUTUBRO DE 2026"
-orgao: "Comissão de Valores Mobiliários"
+id: "cvm-resolucao-249-2026"
 tipo: "Resolução"
+titulo: "Resolução CVM 249"
+orgao: "Comissão de Valores Mobiliários"
 numero: "249"
-data: 2026-10-13
+data: "2026-10-13"
 revogada: null
+alterada_por: []
 versao_texto: "publicação original"
-fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
-baixado_em: 2026-10-21
-sha256_fonte: "24eb8b5a0808c547b8ca78c80b6c79d95509a8dbef63334715e08a642d3f71ef"
+data_publicacao: "2026-10-14"
+fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.htm"
+fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
+sha256_fonte: "409fccb29e8c06dccbbafef304d4b06ceca5f7889d827c8db59efcf06964194e"
+formato_fonte: "html"
+baixado_em: "2026-10-30"
 ---
-# RESOLUÇÃO CVM Nº 249, DE 13 DE OUTUBRO DE 2026
+# Resolução CVM 249
 
-**Art. 1º** ...
+...
+
+**Art. 1º** Fica instituído o Programa Piloto DLT CVM, ...
 ```
 
 Princípios do formato:
 
 - **`revogada: null`** quando a situação não foi comprovada. O campo só é `true` ou `false` com evidência na fonte oficial.
 - **Original e consolidado são arquivos distintos**, identificados por `versao_texto`.
-- Campos adicionais: `sha256_fonte`, `alterada_por`, `revogada_por`, `anexos` e `unidade` (para ofícios de cada superintendência).
+- **Tabelas:** a que tem bordas sai em HTML (`<table>`). A que não tem sai em bloco de largura fixa (`<pre>`), com o alinhamento do PDF e sem divisão em células.
+- Outros campos: `ementa`, `revogada_por`, `anexos`, `ocr` e `unidade` (para ofícios de cada superintendência).
 - **Commits com a data real da coleta.** O histórico do Git registra quando cada texto foi observado; as datas da norma ficam no cabeçalho.
 
-O exemplo acima é o cabeçalho da [primeira norma publicada](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md).
+O exemplo acima traz os campos principais do cabeçalho da [primeira norma publicada](reguladores/cvm/resolucoes/2026/cvm-resolucao-249-2026.md).
+
+## Como usar
+
+Clone o repositório e busque nos textos:
+
+```bash
+git clone https://github.com/StaffeToxic/normas-cvm.git
+cd normas-cvm
+git grep -n "fato relevante" -- reguladores/
+```
+
+Para conferir a integridade do acervo, sem acessar a rede, use Python 3.12 ou mais novo:
+
+```bash
+pip install -e .
+python -m cvm_archive.cli verify --root .
+```
 
 ## Fontes
 
@@ -103,12 +128,12 @@ O exemplo acima é o cabeçalho da [primeira norma publicada](reguladores/cvm/re
 - RSS de legislação da CVM: <https://conteudo.cvm.gov.br/feed/legislacao.xml>
 - Diário Oficial da União, para a publicação original: <https://www.in.gov.br/>
 
-A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos. As coletas novas ficam na branch `data/coleta` até o mantenedor revisá-las e integrá-las à `main`.
+A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos. Ela roda sozinha no GitHub Actions às terças e sextas. As coletas novas ficam na branch `data/coleta` até o mantenedor revisá-las e integrá-las à `main`.
 
 ## Limites
 
 - **Este acervo não substitui o Diário Oficial da União nem o portal da CVM.** Conversões de PDF podem conter erros; `formato_fonte: "pdf"` identifica esses textos. Na dúvida, prevalece a fonte oficial indicada em `fonte`.
-- Tabelas de PDF são reconstruídas pelas bordas desenhadas no arquivo. Tabela sem borda completa deixa a norma pendente.
+- Tabelas de PDF são reconstruídas pelas bordas desenhadas no arquivo. Sem bordas, só o alinhamento é preservado. Quando nem isso pode ser conferido, como em fluxogramas e texto em duas colunas, a norma fica pendente.
 - Um texto consolidado reflete o que a CVM publicava na data de `baixado_em`; ele não prova qual redação vigorava em data passada.
 - Vigência por dispositivo não é informada.
 
