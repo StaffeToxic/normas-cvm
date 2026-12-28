@@ -55,7 +55,7 @@ def _compact(text: str) -> str:
 def _title_parts(text: str) -> list[str]:
     """Return the words of a title; the pages of one file write "Nº 8" and "No 08", or "12DE"."""
     # A call for comments may leave out its unit and the century of its year below the first page.
-    call = re.fullmatch(r"(EDITAL DE (?:AUDIÊNCIA|CONSULTA) PÚBLICA) (?:[A-Z]{2,4} )?(N\S*\s*\d+)\s*/\s*(?:20)?(\d\d)(?: (\d{1,3}))?", text, re.I)
+    call = re.fullmatch(r"(EDITAL DE (?:AUDIÊNCIA|CONSULTA) PÚBLICA) (?:[A-Z]{2,4} )?(?:N\D{0,3})?(\d+)\s*/\s*(?:20)?(\d\d)\.?(?: (\d{1,3}))?", text, re.I)
     text = " ".join(filter(None, call.groups())) if call else text
     # "D E 2 2" is a title in spaced letters; elsewhere only the space between two words may be missing.
     text = _compact(text) if re.fullmatch(r"(?:\S{1,2} )+\S{1,2}", text) else text
@@ -66,11 +66,11 @@ def _title_parts(text: str) -> list[str]:
     return [part.lstrip("0") for part in re.findall(r"\d+|[^\W\d]+", text)]
 
 
-def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool, kept: set[str] = frozenset()) -> bool:
+def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool, kept: set[str] = frozenset(), repeated: set[str] = frozenset()) -> bool:
     if kind == "draft-title":
         # The draft of an act, inside a call for comments, has blanks for its number; the first title stays.
         return leading and title.upper().startswith("EDITAL ") and text in kept and bool(
-            re.fullmatch(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO) CVM Nº (?:\[\W*\],? DE ){2}\[\W*\] DE \d{4}", text))
+            re.fullmatch(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO) CVM Nº (?:\[[^\]\d]*\],? DE ){2}\[[^\]\d]*\] DE (?:\d{4}|\d{0,3}\[[^\]\d]*\])", text))
     if kind == "letterhead":
         return leading and any(re.fullmatch(pattern, text, re.I) for pattern in _LETTERHEAD)
     if kind == "stray-letter":
@@ -79,6 +79,15 @@ def _justified(kind: str, text: str, page: int, total: int, title: str, leading:
         # The first page of a consolidated act adds the amending acts after the date.
         dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", title, re.I)
         same = _title_parts(dated[0] if dated else title)
+        if leading and page > 1 and _ACT_TITLE.match(title) and text in repeated:
+            # The file was typed over another one: the same title on every page, with one other number.
+            other = _title_parts(text)
+            if len(other) == len(same) and [one.isdecimal() and two.isdecimal() for one, two in zip(other, same) if one != two] == [True] and (
+                    total > 2 or other[1] == same[1]):
+                return True
+        letter = re.fullmatch(r"(OF[ÍI]CIO-CIRCULAR/\S.*?/\d{4})(?:, de [\d/]{10})? – (?:fls\.|página) (\d+)(?:/(\d+))?\.?", text, re.I)
+        if letter:
+            return leading and page > 1 and int(letter[2]) == page and letter[3] in (None, str(total)) and _title_parts(letter[1]) == same
         return leading and page > 1 and bool(_ACT_TITLE.match(title)) and _title_parts(text) in (same, [*same, str(page)])
     if kind == "system-footer":
         if re.fullmatch(r"https://sei\.cvm\.gov\.br/sei/controlador\.php\S+\.\.\. \d\d/\d\d/\d{4}", text):
@@ -116,6 +125,8 @@ def _apply_edits(pages: list[list[str]], conversion: Conversion) -> list[list[st
         return None
     remaining = [list(lines) for lines in pages]
     title, kept = "", set()
+    tops = [{line for line in lines[:8] if _ACT_TITLE.match(line)} for lines in pages[1:]]
+    repeated = set.intersection(*tops) if tops else set()
     for number, lines in enumerate(remaining, 1):
         for edit in by_page[number]:
             leading = edit.kind not in ("page-number", "system-footer", "address-footer") or edit.text == (lines[0] if lines else None)
@@ -123,7 +134,7 @@ def _apply_edits(pages: list[list[str]], conversion: Conversion) -> list[list[st
             if edit.kind == "stray-letter" and not _ACT_TITLE.match("".join(lines[1:2])):
                 return None
             if (not lines or lines[position] != edit.text
-                    or not _justified(edit.kind, edit.text, number, len(pages), title, leading, kept)):
+                    or not _justified(edit.kind, edit.text, number, len(pages), title, leading, kept, repeated)):
                 return None
             del lines[position]
         if number == 1 and lines:
@@ -136,7 +147,8 @@ def _opening_title(lines: list[str]) -> str:
     """Return the act title that opens the file, below the banner of the older consolidated acts."""
     if lines[0].startswith(("TEXTO INTEGRAL DA ", "TEXTO INTEGRAL DO ")):
         # Some have only the banner, which contains the title.
-        return next((line for line in lines[1:8] if _ACT_TITLE.match(line)), lines[0][len("TEXTO INTEGRAL DA "):])
+        cut = lines[0].endswith(" DE") and len(lines) > 1 and re.match(r"\d{4}\b", lines[1])
+        return next((line for line in lines[1:8] if _ACT_TITLE.match(line)), lines[0][len("TEXTO INTEGRAL DA "):] + (" " + lines[1] if cut else ""))
     return lines[0]
 
 
@@ -163,7 +175,8 @@ def _same_order(remaining: list[list[str]], raw: list[str], conversion: Conversi
                 continue
             whole = _compact(edit.text)
             # The two extractions may split "title  2" into two lines or not.
-            parts = [whole] if _without(found, whole) is not None else [whole.removesuffix(str(number)), str(number)]
+            counted = re.fullmatch(r"(::SEI/CVM.+::)(P[áa]gina\d+de\d+)", whole)
+            parts = [whole] if _without(found, whole) is not None else list(counted.groups()) if counted else [whole.removesuffix(str(number)), str(number)]
             for part in parts:
                 found = _without(found, part)
                 if found is None:
@@ -318,10 +331,10 @@ def _join_index_entries(lines: list[str], raw: str) -> list[str]:
     """Put the item number of an index entry after the whole title, when only the other extraction shows it there."""
     raw, joined = _compact(raw), list(lines)
     for index, line in enumerate(lines):
-        found = None if isinstance(line, _Table) else re.fullmatch(r"((?:.*[^\W\d].*? )?)(\d+[A-Z]*(?: ?[-–]{1,2} ?\d+[A-Z]*)*)", line)
+        found = None if isinstance(line, _Table) else re.fullmatch(r"((?:.*[^\W\d].*? )?)(?<![-–] )([A-Z]{0,3}\d+(?:\.\d+)*[A-Z]*(?: ?[-–]{1,2} ?[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]*)*)", line)
         for size in range(1, 5):
             rest = lines[index + 1:index + 1 + size]
-            if not found or len(rest) < size or isinstance(rest[-1], _Table) or not re.match(r"\w", rest[-1]):
+            if not found or len(rest) < size or isinstance(rest[-1], _Table) or not re.match(r"[\w(]", rest[-1]):
                 break
             title = _compact(found[1] + "".join(rest))
             # A number alone in its line needs the title above it as well; the first of the page is the page number.
@@ -370,9 +383,9 @@ def _repeated_edges(pages: list[list[str]]) -> bool:
 
 
 def _called(number: str, words, bottom: float) -> bool:
-    """Tell whether a raised number follows a word above the notes."""
-    return any(word[4] == number and word[3] < bottom and any(
-        0 <= word[0] - other[2] + 1 < 6 and other[1] < word[3] <= other[3] and word[3] - word[1] < 0.8 * (other[3] - other[1])
+    """Tell whether a raised number follows a word above the notes, or is the end of it."""
+    return any(word[3] < bottom and re.fullmatch(rf"[^\W\d_]{{4,}}{number}", word[4]) for word in words) or any(word[4] == number and word[3] < bottom and any(
+        (0 <= word[0] - other[2] + 1 < 9 or 0 <= other[0] - word[2] + 1 < 6) and other[1] < word[3] <= other[3] and word[3] - word[1] < 0.8 * (other[3] - other[1])
         for other in words) for word in words)
 
 
@@ -381,7 +394,7 @@ def _join_notes(data: bytes, pages: list[list[str]]) -> tuple[list[list[str]], l
 
     The file must show the proof: a two-inch line above, small consecutive marks at the left and their calls in the text.
     """
-    joined, starts = [], []
+    joined, starts, last = [], [], None
     for lines, words, rules in zip(pages, word_boxes(data), rulings(data)):
         result, start = lines, None
         tops = [rule[3] for rule in rules if 140 <= rule[2] - rule[0] <= 148 and rule[3] - rule[1] <= 2.5]
@@ -390,30 +403,42 @@ def _join_notes(data: bytes, pages: list[list[str]]) -> tuple[list[list[str]], l
             if not tops or word[1] < max(tops) - 1 or not word[4].isdecimal():
                 continue
             row = sorted((other for other in words if min(other[3], word[3]) - max(other[1], word[1]) > 0.4 * (word[3] - word[1])), key=lambda other: other[0])
-            if row[0] == word and len(row) > 1 and row[1][0] - word[2] < 12 and (
+            if len(row) == 1:
+                # An address that does not fit beside the mark goes to the next line.
+                row += sorted((other for other in words if 0 <= other[1] - word[1] < 18 and other is not word and abs(other[0] - word[0]) < 3
+                               and re.match(r"https?:", other[4])), key=lambda other: other[1])[:1]
+            if row[0] == word and len(row) > 1 and row[1][0] - word[2] < 14 and (
                     word[3] - word[1]) / (row[1][3] - row[1][1]) < 0.85:
                 numbers.append(word[4])
         if numbers and [int(number) for number in numbers] == list(range(int(numbers[0]), int(numbers[0]) + len(numbers))):
             for index in range(len(lines) - 1, -1, -1):
-                if lines[index] == numbers[0] or lines[index].startswith(numbers[0] + " "):
+                if re.match(rf"{numbers[0]}(?:$| |https?:)", lines[index]):
                     start = index
                     break
         if start is not None:
             above = " ".join(lines[:start])
             pending, result = list(numbers), lines[:start]
             for line in lines[start:]:
-                if pending and (line == pending[0] or line.startswith(pending[0] + " ")):
+                if pending and re.match(rf"{pending[0]}(?:$| |https?:)", line):
                     result.append(line)
                     pending.pop(0)
                 elif result[-1] in numbers and not isinstance(line, _Table):
                     result[-1] += " " + line
                 else:
                     result.append(line)
-            called = all(re.search(rf"[^\W\d_][^\w\s]*{number}(?!\d)", above) or _called(number, words, max(tops)) for number in numbers)
+            # A note that goes on with the numbers of the page before may have its call in a figure or out of its place.
+            called = all(re.search(rf"[^\W\d_][^\w\s]*{number}(?!\d)", above) or _called(number, words, max(tops))
+                         or int(number) - 1 == (int(numbers[index - 1]) if index else last) for index, number in enumerate(numbers))
             if pending or not called:
                 result, start = lines, None
+        if start is not None and last is not None:
+            # Above the first number, but below the line, the last note of a page before goes on.
+            drawn = _characters("".join(word[4] for word in words if word[1] > max(tops) - 1))
+            while start and not isinstance(lines[start - 1], _Table) and not _characters("".join(lines[start - 1:])) - drawn:
+                start -= 1
         joined.append(result)
         starts.append(start)
+        last = int(numbers[-1]) if start is not None else last
     return joined, starts
 
 
@@ -446,8 +471,26 @@ def _place_notes(pages: list[list[str]], starts: list[int | None], plain: str) -
     return placed, moves
 
 
-def _note_inside_sentence(pages: list[list[str]]) -> bool:
-    """Find a footnote placed between the two halves of a sentence that crosses a page break."""
+def _notes_apart(pages: list[list[str]], starts: list[int | None], plain: str) -> bool:
+    """Require a paragraph of its own for each note proved by position."""
+    paragraphs = [_compact(line) for line in plain.splitlines()]
+    for lines, start in zip(pages, starts):
+        if start is None:
+            continue
+        number = next(int(found[0]) for found in (re.match(r"\d+(?= |https?:)", line) for line in lines[start:]) if found)
+        for line in lines[start:]:
+            if re.match(rf"{number}(?: |https?:)", line):
+                if not any(paragraph.startswith(_compact(line)) for paragraph in paragraphs):
+                    return False
+                number += 1
+    return True
+
+
+def _note_inside_sentence(pages: list[list[str]], notes: set[str] = frozenset()) -> bool:
+    """Find a footnote placed between the two halves of a sentence that crosses a page break.
+
+    ``notes`` has the lines of the notes already proved by position: one of them, not a sentence, comes before the next note.
+    """
     for number, lines in enumerate(pages):
         text = [line for line in lines if not isinstance(line, _Table)]
         following = pages[number + 1] if number + 1 < len(pages) else []
@@ -456,7 +499,7 @@ def _note_inside_sentence(pages: list[list[str]]) -> bool:
             # A list item or a new device after the notes shows that the sentence before them had ended.
             item = re.match(r"\(?[a-z]+\)\s|\d+(?:\.\d+)*\.\s|Art\. \d|§ \d|[IVXLC]+ [–-] |ANEXO ", following[0]) if following else None
             # The mark of a note touches the word it follows.
-            if note and not item and not re.search(r"(?:[.:;][”\"]?|\(NR\)|^Atenciosamente,)\d*$", before) and re.search(
+            if note and not item and before not in notes and not re.search(r"(?:[.:;][”\"]?|\(NR\)|^Atenciosamente,)\d*$", before) and re.search(
                     rf"[^\W\d][.,;:)”]*{note[1]}(?!\d)", " ".join(text)):
                 return True
         if (text and following and text[-1] == lines[-1] and re.search(r"\.$", text[-1])
@@ -767,9 +810,10 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     if not remaining or not remaining[0] or not _ACT_TITLE.match(_opening_title(remaining[0])):
         failures.append("pdf-inicio-inesperado")
     plain = _markdown_parts(conversion.markdown)[0]
-    edges, moves = remaining, []
+    edges, moves, notes, joined, starts = remaining, [], set(), [], []
     if remaining is not pages or not conversion.edits:
         joined, starts = _join_notes(data, remaining)
+        notes = {line for lines, start in zip(joined, starts) if start is not None for line in lines[start:]}
         remaining, moves = _place_notes(joined, starts, plain)
         # The characters before each place, which joining a mark to its note does not change.
         moves = [(number, _length(joined[number][:start]), _length(joined[number + 1][:size])) for number, start, size in moves]
@@ -780,7 +824,7 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
     if any(_DETACHED.fullmatch(line) and not (line.isdecimal() and _is_whole_line(line, words))
            for lines, words in zip(remaining, word_boxes(data)) for line in lines if not isinstance(line, _Table)):
         failures.append("pdf-sobrescrito-isolado")
-    if _note_inside_sentence(remaining):
+    if _note_inside_sentence(remaining, notes) or not _notes_apart(joined, starts, plain):
         failures.append("pdf-nota-no-meio")
     # A title in spaced letters is a header wherever it is.
     spaced = [_compact(line) for lines in edges for line in lines[:_EDGE] if re.fullmatch(r"(?:\S{1,2} ){15,}\S{1,2}", line)]

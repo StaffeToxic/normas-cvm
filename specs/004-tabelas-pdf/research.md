@@ -65,6 +65,24 @@ O único texto que muda é uma tabela que perdeu uma coluna falsa, criada por um
 
 **O que ainda bloqueia:** fluxogramas, vão isolado em frase, cabeçalho de duas alturas em que as extrações leem ordens diferentes e fontes que perderam letras.
 
+## R-6 Recusas do portão que eram falsas (28/12/2026)
+
+- **Título de corrida com erro da CVM.** Alguns arquivos repetem, da página 2 em diante, o título com um número trocado ("DE 05 DE JUNHO" e "DE 08 DE JUNHO"). **Decision**: tirar a linha como cabeçalho só se ela for um título do mesmo tipo de ato, estiver no alto de todas as páginas a partir da 2 e diferir em um único número. Em arquivo de duas páginas, o número do ato tem de ser igual. **Alternativa descartada**: aceitar dois números diferentes, porque pode ser outro ato.
+- **Outros cabeçalhos**: ofício com data e "fls. 2/5" ou "página 02", com a página certa; edital sem a sigla ou o "Nº"; minuta com o ano em branco; cabeçalho do SEI que a outra extração guarda em duas partes.
+- **Notas de rodapé**: a nota que continua da página anterior, abaixo do filete, faz parte das notas; número sem chamada legível só é aceito se seguir o da última nota provada; endereço que não coube ao lado da marca é lido na linha de baixo. O portão passou a exigir um parágrafo para cada nota, porque duas notas grudadas passavam sem aviso.
+- **Índices**: números com letras ("OB1 – OB21") e com pontos ("4.37 – 4.53") vão para depois do título inteiro, se a outra extração os mostrar ali.
+- **Anexos**: "Anexo I acrescentado pela Instrução…" é nota, não título; "Anexo 30-XLIV" é título.
+
+| Resultado em 28/12/2026 | Arquivos |
+|---|---:|
+| Recusados que passam a sair (de 337, com relatórios e outros anexos) | 45 |
+| Publicados que deixam de sair (de 453) | 0 |
+| Publicados cujo texto muda | 19 |
+
+Nos textos que mudam, o título da minuta ou do edital sai do meio de um parágrafo, ou uma nota grudada ganha o seu.
+
+**Continuam pendentes**: cabeçalho de tabela empilhado, fórmulas, assinaturas lado a lado no meio do texto, notas em algarismo romano e notas sem marca.
+
 ## UNVERIFIED
 
 1. Resultado das 249 no runner: depende da carga.

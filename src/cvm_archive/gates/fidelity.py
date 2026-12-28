@@ -238,7 +238,8 @@ def check_fidelity(source_text: str, markdown: str) -> tuple[str, ...]:
         if plain_start:
             failures.append("device-format")
         heading = re.match(r"^(ANEXO|T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O)\s+\S+", line.lstrip("# "), re.I)
-        if heading:
+        # A line that only tells which act added the annex is a note, not its title.
+        if heading and not re.match(r"Anexo (?:[IVXLCDM\d-]+ )?(?:acrescentad|inclu[íi]d|alterad|revogad)o ", line):
             kind = unicodedata.normalize("NFKD", heading[1]).encode("ascii", "ignore").decode().upper()
             level = {"ANEXO": 2, "TITULO": 2, "CAPITULO": 3, "SECAO": 4, "SUBSECAO": 5}[kind]
             if not line.startswith("#" * level + " "):
