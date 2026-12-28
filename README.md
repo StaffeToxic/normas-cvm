@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.116 atos publicados em 2.294 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 501 testes automatizados.
+> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.203 atos publicados em 2.387 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 501 testes automatizados.
 
 ---
 
@@ -27,22 +27,22 @@ Este repositório reúne essas informações a partir da fonte oficial da CVM, e
 
 ## Cobertura
 
-Situação da coleta em 27/12/2026:
+Situação da coleta em 28/12/2026:
 
 | Família | Catálogo CVM | Publicados | Pendentes | Fora do escopo | Publicados no escopo |
 |---|---:|---:|---:|---:|---:|
-| **Resoluções** | 254 | 184 | 70 | 0 | 72% |
-| **Instruções** | 627 | 521 | 106 | 0 | 83% |
-| **Deliberações** | 910 | 789 | 121 | 0 | 87% |
+| **Resoluções** | 254 | 188 | 66 | 0 | 74% |
+| **Instruções** | 627 | 531 | 96 | 0 | 85% |
+| **Deliberações** | 910 | 801 | 109 | 0 | 88% |
 | **Pareceres de Orientação** | 41 | 34 | 7 | 0 | 83% |
-| **Ofícios Circulares** | 604 | 370 | 234 | 0 | 61% |
-| **Notas Explicativas** | 77 | 69 | 8 | 0 | 90% |
-| **Atos Conjuntos** | 34 | 22 | 12 | 0 | 65% |
+| **Ofícios Circulares** | 604 | 404 | 200 | 0 | 67% |
+| **Notas Explicativas** | 77 | 72 | 5 | 0 | 94% |
+| **Atos Conjuntos** | 34 | 27 | 7 | 0 | 79% |
 | **Portarias** | 65 | 2 | 4 | 59 | 33% |
-| **Audiências e Consultas Públicas** | 345 | 122 | 223 | 0 | 35% |
+| **Audiências e Consultas Públicas** | 345 | 141 | 204 | 0 | 41% |
 | **Perguntas e Respostas** | 4 | 2 | 2 | 0 | 50% |
 | **Manuais e Guias** | 11 | 1 | 10 | 0 | 9% |
-| **Total** | **2.972** | **2.116** | **797** | **59** | **73%** |
+| **Total** | **2.972** | **2.203** | **710** | **59** | **76%** |
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
@@ -126,4 +126,4 @@ Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://
 
 ## English
 
-**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. 2,116 of the 2,913 acts in scope are published. Each text was checked automatically against the CVM file; a human comparison of samples has not been recorded yet. See the [coverage report](cobertura).
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. 2,203 of the 2,913 acts in scope are published. Each text was checked automatically against the CVM file; a human comparison of samples has not been recorded yet. See the [coverage report](cobertura).
