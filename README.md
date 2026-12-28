@@ -103,7 +103,7 @@ O exemplo acima é o cabeçalho da [primeira norma publicada](reguladores/cvm/re
 - RSS de legislação da CVM: <https://conteudo.cvm.gov.br/feed/legislacao.xml>
 - Diário Oficial da União, para a publicação original: <https://www.in.gov.br/>
 
-A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos. As coletas novas ficam na branch `data/coleta` até o mantenedor revisá-lo e integrá-lo à `main`.
+A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos. As coletas novas ficam na branch `data/coleta` até o mantenedor revisá-las e integrá-las à `main`.
 
 ## Limites
 
