@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T20:30:47.881534Z. Schema 2.0.
+Gerado em 2026-12-28T20:43:01.267793Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Ofício Circular | 604 | 404 | 199 | 0 | 1 | 0 |
+| Ofício Circular | 604 | 405 | 198 | 0 | 1 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -297,7 +297,7 @@ Gerado em 2026-12-28T20:30:47.881534Z. Schema 2.0.
 | cvm-oficio-circular-sin-5-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0524.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sin-5-2024.md |
 | cvm-oficio-circular-sin-6-2024 | pendente | portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0624.html |  |
 | cvm-oficio-circular-sin-7-2015 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0715.html |  |
-| cvm-oficio-circular-sin-7-2016 | pendente | portao-fidelidade: heading-format | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html |  |
+| cvm-oficio-circular-sin-7-2016 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html | reguladores/cvm/oficios-circulares/2016/cvm-oficio-circular-sin-7-2016.md |
 | cvm-oficio-circular-sin-7-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0724.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sin-7-2024.md |
 | cvm-oficio-circular-sin-8-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0823.html | reguladores/cvm/oficios-circulares/2023/cvm-oficio-circular-sin-8-2023.md |
 | cvm-oficio-circular-sin-8-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0824.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sin-8-2024.md |
@@ -615,13 +615,14 @@ Gerado em 2026-12-28T20:30:47.881534Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 118. Falhas HTTP: 0.
+Modo: completa. Requisições: 109. Falhas HTTP: 0.
 
 ## Divergências
 
 | Identidade | Declarações / motivo | Evidências oficiais |
 |---|---|---|
 | cvm-oficio-circular-snc-sse-sin-01-2025 | date: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-06-12'; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-01-24' | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html |
+| cvm-oficio-circular-snc-sse-sin-01-2025 | divergência oficial já registrada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html |
 
 ## Proveniência
 
@@ -916,7 +917,7 @@ Modo: completa. Requisições: 118. Falhas HTTP: 0.
 | cvm-oficio-circular-sin-5-2024 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0524.pdf : 99b478380f8f49284e06fe8b14d2929ef097ad1a7cf276012eebb6f195322e19 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0524.html : b2bee6a384c72b2564cc62499832b7832aecd3275494b0f3dc813166778a1f30 |
 | cvm-oficio-circular-sin-6-2024 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0624.pdf : 76b46996ff1649a9ba797a0e433da49d908494d85fe317c3198228e77e7060c2 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0624.html : 3fd5361eeb1b70b65b68d05569a834919ebee082d2cf93d63601058e28ba294a |
 | cvm-oficio-circular-sin-7-2015 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0715.pdf : 8142f7ace8846e52a52debc4381adc51c6905158fe979886bae571c5836fe02e ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0715.html : e28b72b02f5fba0f839308a6e002113894daf895a79a0a367448ebefb925724d |
-| cvm-oficio-circular-sin-7-2016 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0716.pdf : 2c64044a3468691aab7c9e71dd87f0e19a1ac2f38824d418f7337cded33dd3a4 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html : 7bf84f22277e679a5e0a27de474fc01cd71fc7382eddf344908435c3ec07d126 |
+| cvm-oficio-circular-sin-7-2016 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0716.pdf : 2c64044a3468691aab7c9e71dd87f0e19a1ac2f38824d418f7337cded33dd3a4 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html : 7bf84f22277e679a5e0a27de474fc01cd71fc7382eddf344908435c3ec07d126 |
 | cvm-oficio-circular-sin-7-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0724.pdf : 6c3361fdd12fa61311dedbfab156a3a42ab8373082f5a9b19185197feed13c9b ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0724.html : 256e557ca7c69c6d9dfe7631661e3502c6651d55f0c42ff05d7d371894afe616 |
 | cvm-oficio-circular-sin-8-2023 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0823.pdf : da9c04a18d2093b62da99ffc38d19000a409b8eb1319443578af6fceada505e4 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0823.html : 6257a3b709a5be184bcecb323bb7f4f6e7d79ff116e84bbee1ee891f6b867c5a |
 | cvm-oficio-circular-sin-8-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0824.pdf : 65d9196dbd7b3d43e56d71516be994f2e320a4c6fd0a10b60b883e7cb022a98f ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0824.html : 135c9b3fefe73e5159a0407fd00bf57825b8539363bad9d242ba332fa8b9d5bc |
