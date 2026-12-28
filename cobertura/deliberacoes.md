@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T05:13:57.853871Z. Schema 2.0.
+Gerado em 2026-12-28T05:16:35.631741Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -257,7 +257,7 @@ Gerado em 2026-12-28T05:13:57.853871Z. Schema 2.0.
 | cvm-deliberacao-320-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli320.html | reguladores/cvm/deliberacoes/1999/cvm-deliberacao-320-1999.md |
 | cvm-deliberacao-321-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli321.html | reguladores/cvm/deliberacoes/1999/cvm-deliberacao-321-1999.md |
 | cvm-deliberacao-322-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli322.html | reguladores/cvm/deliberacoes/1999/cvm-deliberacao-322-1999.md |
-| cvm-deliberacao-323-1999 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html |  |
+| cvm-deliberacao-323-1999 | pendente | portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html |  |
 | cvm-deliberacao-324-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli324.html | reguladores/cvm/deliberacoes/1999/cvm-deliberacao-324-1999.md |
 | cvm-deliberacao-325-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli325.html | reguladores/cvm/deliberacoes/1999/cvm-deliberacao-325-1999.md |
 | cvm-deliberacao-326-2000 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli326.html | reguladores/cvm/deliberacoes/2000/cvm-deliberacao-326-2000.md |
@@ -921,7 +921,7 @@ Gerado em 2026-12-28T05:13:57.853871Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 27. Falhas HTTP: 0.
+Modo: completa. Requisições: 20. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -1180,7 +1180,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-320-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli320.pdf : d77c51e9fd7c12842cd18c94453b6ae2ff613b212cb5bc403afe7744f839231f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli320.html : 96a134d373bf18288e68e3ef0f49246892777f265e1f38f2717ccb64cc6b72b4 |
 | cvm-deliberacao-321-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli321.pdf : cf960bc9bb6d248027151531869910135b9d54ae1805802d9acc709e14058ed2 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli321.html : df11987337a730a56f01fe22e66ba57416444bf0c7cb46341da2e03f4e597212 |
 | cvm-deliberacao-322-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli322.pdf : 12f55ca8628004844c8049c577dde514541c563d62fecef608d74e426b011c9d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli322.html : b1fbbd0e02879315e5ae220daf5ae1980bc7471ab8ccc411372f95a3f3779db2 |
-| cvm-deliberacao-323-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli323.pdf : 82cceaa1dc82cedcd974d00a67ce30eb6e466d44c4530702a594821473836467 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html : 9aa994d05b1f9375ba7a55832dd63750211ab2d212b890f981df729c4b1cd343 |
+| cvm-deliberacao-323-1999 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli323.pdf : 82cceaa1dc82cedcd974d00a67ce30eb6e466d44c4530702a594821473836467 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html : 9aa994d05b1f9375ba7a55832dd63750211ab2d212b890f981df729c4b1cd343 |
 | cvm-deliberacao-324-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli324.pdf : ae96c1f7af8bed8a3f3fcd2ab6291e6837d1e85329b12d78047a384caffa5d8b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli324.html : 3c483556a89a260f927c1e261438d1695bf0653ce3a17d7d36ce9369c85bd5ac |
 | cvm-deliberacao-325-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli325.pdf : 8c8ad1084756149edde160e4981d4969386bb80555616735bcd6669f09d5fae0 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli325.html : ecc74a06087a25bb89e9d9dfac3b063f9bfc64e73fb22a641bceacb1047a4162 |
 | cvm-deliberacao-326-2000 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli326.pdf : 3c41d62de88c8ac6273995c4d2654015e4b133eb63a9a0ccecab298cda710242 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli326.html : f92a399ce7af1dce3b0e3c21cc43be264c137f2655375da2a4a1346d71573021 |

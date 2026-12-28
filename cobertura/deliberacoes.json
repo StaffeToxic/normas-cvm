@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T05:13:57.853871Z",
+  "gerado_em": "2026-12-28T05:16:35.631741Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 27,
+    "requisicoes": 20,
     "falhas_http": 0
   },
   "categorias": [
@@ -3739,7 +3739,7 @@
     {
       "id": "cvm-deliberacao-323-1999",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html",
       "urls_alternativas": [],
@@ -3747,7 +3747,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html": "9aa994d05b1f9375ba7a55832dd63750211ab2d212b890f981df729c4b1cd343",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli323.pdf": "82cceaa1dc82cedcd974d00a67ce30eb6e466d44c4530702a594821473836467"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-324-1999",
