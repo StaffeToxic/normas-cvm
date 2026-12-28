@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial feita, em revisão.** As onze famílias do catálogo da CVM foram visitadas: 2.116 atos publicados em 2.294 arquivos Markdown. Os textos estão na branch [`data/coleta`](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta) e entram na `main` depois da comparação de amostras com o texto oficial. O coletor tem 480 testes automatizados.
+> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.116 atos publicados em 2.294 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 480 testes automatizados.
 
 ---
 
@@ -27,7 +27,7 @@ Este repositório reúne essas informações a partir da fonte oficial da CVM, e
 
 ## Cobertura
 
-Situação da coleta em 27/12/2026, na branch `data/coleta`:
+Situação da coleta em 27/12/2026:
 
 | Família | Catálogo CVM | Publicados | Pendentes | Fora do escopo | Publicados no escopo |
 |---|---:|---:|---:|---:|---:|
@@ -46,7 +46,7 @@ Situação da coleta em 27/12/2026, na branch `data/coleta`:
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
-Cada pendência tem o motivo registrado. Os mais comuns são tabela que não se reproduz com segurança, imagem com conteúdo, data diferente da que a CVM informa e página escaneada. O detalhe por ato está em [cobertura/](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
+Cada pendência tem o motivo registrado. Os mais comuns são tabela que não se reproduz com segurança, imagem com conteúdo, data diferente da que a CVM informa e página escaneada. O detalhe por ato está em [cobertura/](cobertura).
 
 ## Formato
 
@@ -103,7 +103,7 @@ O exemplo acima é o cabeçalho da [primeira norma publicada](reguladores/cvm/re
 - RSS de legislação da CVM: <https://conteudo.cvm.gov.br/feed/legislacao.xml>
 - Diário Oficial da União, para a publicação original: <https://www.in.gov.br/>
 
-A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos. O resultado fica na branch `data/coleta` até o mantenedor revisá-lo e integrá-lo à `main`.
+A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, identifica-se no User-Agent e não acessa caminhos excluídos. As coletas novas ficam na branch `data/coleta` até o mantenedor revisá-lo e integrá-lo à `main`.
 
 ## Limites
 
@@ -126,4 +126,4 @@ Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://
 
 ## English
 
-**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. This is under review: 2,116 of the 2,913 acts in scope are published in the `data/coleta` branch and will be merged after a human comparison of samples, so `main` has only Resolution 249. See the [coverage report](https://github.com/StaffeToxic/normas-cvm/tree/data/coleta/cobertura).
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. 2,116 of the 2,913 acts in scope are published. Each text was checked automatically against the CVM file; a human comparison of samples has not been recorded yet. See the [coverage report](cobertura).
