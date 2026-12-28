@@ -176,13 +176,13 @@ class TableGateTests(unittest.TestCase):
     def test_borders_that_the_file_does_not_draw(self):
         cells = self.good.tables[0].cells
         (page, left, top, right, bottom), = cells[0]
-        middle = (left + right) / 2
+        middle, outline = (left + right) / 2, gate._outlines(cells)[page]
         moved = ((page, left, top, middle, bottom),)
         self.refuse(tables=(DrawnTable((moved, *cells[1:])),))
-        self.assertFalse(gate._is_drawn(moved[0], gate.rulings(self.data)[page - 1]))
+        self.assertFalse(gate._is_drawn(moved[0], gate.rulings(self.data)[page - 1], outline))
         whole = (page, left, top, right, cells[-1][0][4])
-        self.assertFalse(gate._is_drawn(whole, gate.rulings(self.data)[page - 1]))
-        self.assertTrue(gate._is_drawn(cells[0][0], gate.rulings(self.data)[page - 1]))
+        self.assertFalse(gate._is_drawn(whole, gate.rulings(self.data)[page - 1], outline))
+        self.assertTrue(gate._is_drawn(cells[0][0], gate.rulings(self.data)[page - 1], outline))
 
     def test_column_border_in_another_place(self):
         edge = self.good.tables[0].cells[0][0][3]
@@ -195,10 +195,25 @@ class TableGateTests(unittest.TestCase):
     def test_border_across_a_reported_cell(self):
         frame = [(0, 0, 100, 0.5), (0, 40, 100, 40.5), (0, 0, 0.5, 40), (100, 0, 100.5, 40)]
         cell = (1, 0, 0, 100, 40)
-        self.assertTrue(gate._is_drawn(cell, frame))
-        self.assertFalse(gate._is_drawn(cell, [*frame, (0, 20, 100, 20.5)]))
-        self.assertFalse(gate._is_drawn(cell, [*frame, (50, 0, 50.5, 40)]))
-        self.assertFalse(gate._is_drawn(cell, frame[:3]))
+        outline = (0, 0, 200, 40)
+        self.assertTrue(gate._is_drawn(cell, frame, outline))
+        self.assertFalse(gate._is_drawn(cell, [*frame, (0, 20, 100, 20.5)], outline))
+        self.assertFalse(gate._is_drawn(cell, [*frame, (50, 0, 50.5, 40)], outline))
+        # Only the side on the outline of the table may be open.
+        self.assertFalse(gate._is_drawn(cell, frame[:3], outline))
+        self.assertTrue(gate._is_drawn(cell, frame[:3], (0, 0, 100, 40)))
+        self.assertFalse(gate._is_drawn(cell, frame[1:3], (0, 0, 100, 40)))
+
+    def test_corner_without_borders(self):
+        cells = [((1, 0, 0, 50, 20),), *(((1, 50 * column, 20 * row, 50 * column + 50, 20 * row + 20),)
+                                          for row in range(3) for column in range(3) if row or column)]
+        lines = [(50, 0, 150, 0.5), *((0, y, 150, y + 0.5) for y in (20, 40, 60)), (0, 20, 0.5, 60), *((x, 0, x + 0.5, 60) for x in (50, 100, 150))]
+        self.assertTrue(gate._corners_are_blank(cells, [lines], [[(60, 5, 90, 15, "Taxa")]]))
+        self.assertFalse(gate._corners_are_blank(cells, [lines], [[(10, 5, 40, 15, "Taxa")]]))
+        # The same place in the middle of the first row is not a corner.
+        lines = [(0, 0, 50, 0.5), (100, 0, 150, 0.5), *((0, y, 150, y + 0.5) for y in (40, 60)), (0, 20, 50, 20.5), (100, 20, 150, 20.5),
+                 (0, 0, 0.5, 60), (150, 0, 150.5, 60), (50, 20, 50.5, 60), (100, 20, 100.5, 60)]
+        self.assertFalse(gate._corners_are_blank(cells, [lines], [[]]))
 
     def test_order_inside_a_cell(self):
         old = "PERCENTUAL EM RELAÇÃO AO"

@@ -296,13 +296,35 @@ class DrawnTableTests(unittest.TestCase):
 
     def test_doubtful_borders_are_refused(self):
         open_side = [line for line in self.lines() if line != (200, 0, 200.5, 40)] + [(200, 0, 200.5, 20)]
+        open_side = [line for line in open_side if line != (0, 40, 200, 40.5)] + [(0, 40, 100, 40.5)]
+        middle = [(0, 0, 100, 0.5), (200, 0, 300, 0.5), (0, 20, 100, 20.5), (200, 20, 300, 20.5), (0, 40, 300, 40.5), (0, 60, 300, 60.5),
+                  (0, 0, 0.5, 60), (300, 0, 300.5, 60), (100, 20, 100.5, 60), (200, 20, 200.5, 60)]
         partial = [line for line in self.lines() if line != (100, 0, 100.5, 40)] + [(100, 0, 100.5, 30)]
         corner = [(0, 0, 200, 0.5), (0, 40, 200, 40.5), (0, 0, 0.5, 40), (200, 0, 200.5, 40), (100, 0, 100.5, 20), (100, 20, 200, 20.5)]
-        for name, lines in (("open side", open_side), ("partial border", partial), ("not a rectangle", corner)):
+        for name, lines in (("open side", open_side), ("open middle", middle), ("partial border", partial), ("not a rectangle", corner)):
             with self.subTest(name), self.assertRaises(UnreadableTable):
                 find_tables(1, lines)
         with self.assertRaises(UnreadableTable):
             find_tables(1, self.lines() + self.lines(xs=(300, 400, 500)))
+
+    def test_corner_without_borders_is_an_empty_cell(self):
+        lines = [(100, 0, 300, 0.5), *((0, y, 300, y + 0.5) for y in (20, 40, 60)), (0, 20, 0.5, 60), *((x, 0, x + 0.5, 60) for x in (100, 200, 300))]
+        # Two sides of the corner are open; a table of two rows of boxes does not prove a grid.
+        tables = find_tables(1, lines)
+        texts = table_cells(tables, self.words((110, 5, "2020"), (210, 5, "2021"), (10, 25, "Taxa"), (110, 25, "1"), (210, 25, "2")))
+        self.assertEqual(texts, [["", "2020", "2021", "Taxa", "1", "2", "", "", ""]])
+        with self.assertRaises(UnreadableTable):
+            table_cells(tables, self.words((10, 5, "Nota")))
+        with self.assertRaises(UnreadableTable):
+            find_tables(1, [(100, 0, 200, 0.5), (0, 20, 200, 20.5), (0, 40, 200, 40.5), (0, 20, 0.5, 40), (100, 0, 100.5, 20), (200, 0, 200.5, 40)])
+
+    def test_missing_part_of_the_outline(self):
+        lines = [(100, 0, 200, 0.5), (0, 20, 200, 20.5), (0, 40, 200, 40.5), *((x, 0, x + 0.5, 40) for x in (0, 100, 200))]
+        self.assertEqual([len(table.cells) for table in find_tables(1, lines)], [4])
+
+    def test_double_border_is_one(self):
+        lines = self.lines() + [(0, 24, 200, 24.5)]
+        self.assertEqual([len(table.cells) for table in find_tables(1, lines)], [4])
 
     def test_frame_and_underline_are_not_tables(self):
         self.assertEqual(find_tables(1, self.lines(xs=(0, 200), ys=(0, 40))), [])
@@ -324,8 +346,12 @@ class DrawnTableTests(unittest.TestCase):
         self.assertEqual((len(table.cells), texts), (8, list("ABCDEFGH")))
         table, texts = join_pages(above, ["A", "B", "C", "valor em"], below, ["", "reais", "G", "H"])
         with self.assertRaises(UnreadableTable):
-            join_pages(above, ["", "B", "C", "valor em"], below, ["", "reais", "", "H"])
-        for cells, more in ((["x", "y", "Taxa de", "Z"], ["custódia", "", "outra", "K"]),
+            join_pages(above, ["", "B", "C", "valor"], below, ["", "reais", "", "H"])
+        # "Taxa de" cannot end a cell, whatever the other rows are like.
+        self.assertEqual(len(join_pages(above, ["x", "y", "Taxa de", "Z"], below, ["custódia", "", "outra", "K"])[1]), 6)
+        # An item number opens a row when every row is one item.
+        self.assertEqual(len(join_pages(above, ["i. um", "B", "ii. dois", ""], below, ["iii. três", "", "iv. quatro", "K"])[1]), 8)
+        for cells, more in ((["x", "y", "Taxa", "Z"], ["custódia", "", "outra", "K"]),
                             (["A", "B", "C", "D"], ["E", "", "G", "H"])):
             with self.subTest(cells), self.assertRaises(UnreadableTable):
                 join_pages(above, cells, below, more)

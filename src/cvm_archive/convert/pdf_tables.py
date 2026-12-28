@@ -17,6 +17,8 @@ __all__ = ["UnreadableTable", "word_lines", "cell_words", "extent", "find_tables
 
 #: Lines closer than this, in points, are one border.
 _NEAR = 3.0
+#: No text fits between two lines this close: they are the two strokes of a double border.
+_DOUBLE = 5.0
 
 
 class UnreadableTable(ValueError):
@@ -64,40 +66,82 @@ def _connected(horizontal, vertical):
 
 
 def _positions(borders) -> list[float]:
-    found: list[float] = []
+    groups: list[list[float]] = []
     for position in sorted(border[0] for border in borders):
-        if not found or position - found[-1] > _NEAR:
-            found.append(position)
-    return found
+        if groups and position - groups[-1][0] <= _DOUBLE:
+            groups[-1].append(position)
+        else:
+            groups.append([position])
+    return [group[0] if group[-1] - group[0] <= _NEAR else (group[0] + group[-1]) / 2 for group in groups]
 
 
-def _wall(borders, position: float, start: float, end: float) -> bool:
-    """Tell whether a border closes this side; half a border is neither yes nor no."""
-    covered = sum(max(0.0, min(end, stop) - max(start, begin))
-                  for at, begin, stop in borders if abs(at - position) <= _NEAR)
+def _wall(borders, position: float, start: float, end: float, frame: bool = False) -> bool:
+    """Tell whether a border closes this side; half a border is neither yes nor no.
+
+    In a ``frame`` of one column it divides nothing: the text goes on beside it.
+    """
+    covered, reached = 0.0, start
+    for begin, stop in sorted((begin, min(end, stop)) for at, begin, stop in borders if abs(at - position) <= _NEAR):
+        covered += max(0.0, stop - max(begin, reached))
+        reached = max(reached, stop)
     share = covered / (end - start)
     if share >= 0.8:
         return True
-    if share <= 0.2:
+    if share <= 0.2 or frame and share <= 0.7:
         return False
     raise UnreadableTable("incomplete border")
 
 
-def _grid_cells(horizontal, vertical) -> list[tuple[float, float, float, float]]:
+def _open_corners(rows: int, columns: int, right, below) -> set[tuple[int, int]]:
+    """Return the places outside the borders at the corners of a grid, such as the one above the row labels.
+
+    Boxes joined by arrows also leave places open, so the rest of the grid must be a table by itself.
+    """
+    beside = lambda r, c: (((r, c - 1), right[r, c]), ((r, c + 1), right[r, c + 1]), ((r - 1, c), below[r, c]), ((r + 1, c), below[r + 1, c]))
+    inside = lambda spot: 0 <= spot[0] < rows and 0 <= spot[1] < columns
+    outside = {(r, c) for r in range(rows) for c in range(columns) if any(not wall and not inside(spot) for spot, wall in beside(r, c))}
+    queue = list(outside)
+    while queue:
+        fresh = {spot for spot, wall in beside(*queue.pop()) if not wall and inside(spot)} - outside
+        outside |= fresh
+        queue.extend(fresh)
+    for r, c in outside:
+        # Each open place reaches a corner through open places only, along its row and its column.
+        across = [all((r, other) in outside for other in side) for side in (range(c), range(c, columns))]
+        along = [all((other, c) in outside for other in side) for side in (range(r), range(r, rows))]
+        if not any(across) or not any(along):
+            raise UnreadableTable("open side")
+    if outside:
+        whole = [1 + sum(right[r, c] for c in range(1, columns)) for r in range(rows) if not any((r, c) in outside for c in range(columns))]
+        if not (whole and max(whole) >= 3 or sum(count >= 2 for count in whole) >= 2):
+            raise UnreadableTable("open side")
+    return outside
+
+
+def _grid_cells(horizontal, vertical) -> tuple[list[tuple[float, float, float, float]], list[tuple[float, float, float, float]]]:
+    """Return the cells in reading order, and which of them are corners without borders."""
     xs, ys = _positions(vertical), _positions(horizontal)
     if len(xs) < 2 or len(ys) < 2:
-        return []
+        return [], []
     columns, rows = len(xs) - 1, len(ys) - 1
     right = {(row, column): _wall(vertical, xs[column], ys[row], ys[row + 1])
              for row in range(rows) for column in range(columns + 1)}
-    below = {(row, column): _wall(horizontal, ys[row], xs[column], xs[column + 1])
+    below = {(row, column): _wall(horizontal, ys[row], xs[column], xs[column + 1], columns == 1)
              for row in range(rows + 1) for column in range(columns)}
-    if not all(right[row, column] for row in range(rows) for column in (0, columns)) or not all(
-            below[row, column] for row in (0, rows) for column in range(columns)):
-        raise UnreadableTable("open side")
-    cells, seen = [], set()
+    # A cell with its three other sides is closed, even without its part of the outline.
+    for row, column in ((r, c) for r in range(rows) for c in range(columns)):
+        sides = [(right, (row, column)), (right, (row, column + 1)), (below, (row, column)), (below, (row + 1, column))]
+        lacking = [(walls, place) for walls, place in sides if not walls[place]]
+        if len(lacking) == 1:
+            walls, place = lacking[0]
+            if place[1] in (0, columns) if walls is right else place[0] in (0, rows):
+                walls[place] = True
+    outside = _open_corners(rows, columns, right, below)
+    cells, seen = [], set(outside)
     for row in range(rows):
         for column in range(columns):
+            if (row, column) in outside:
+                cells.append((xs[column], ys[row], xs[column + 1], ys[row + 1]))
             if (row, column) in seen:
                 continue
             region, queue = set(), [(row, column)]
@@ -114,7 +158,7 @@ def _grid_cells(horizontal, vertical) -> list[tuple[float, float, float, float]]
                 raise UnreadableTable("cell is not a rectangle")
             seen |= region
             cells.append((xs[column], ys[row], xs[last_column + 1], ys[last_row + 1]))
-    return cells
+    return cells, [(xs[column], ys[row], xs[column + 1], ys[row + 1]) for row, column in sorted(outside)]
 
 
 def extent(table: DrawnTable) -> tuple[float, float, float, float]:
@@ -128,10 +172,10 @@ def find_tables(page: int, lines) -> list[DrawnTable]:
     """Return the tables of a page from top to bottom."""
     tables = []
     for horizontal, vertical in _connected(_borders(lines, 0), _borders(lines, 1)):
-        cells = _grid_cells(horizontal, vertical)
+        cells, blank = _grid_cells(horizontal, vertical)
         # A single cell is a frame around ordinary text.
         if len(cells) > 1:
-            tables.append(DrawnTable(tuple(((page, *cell),) for cell in cells)))
+            tables.append(DrawnTable(tuple(((page, *cell),) for cell in cells), tuple((page, *cell) for cell in blank)))
     tables.sort(key=lambda table: extent(table)[1])
     if any(extent(above)[3] > extent(below)[1] for above, below in zip(tables, tables[1:])):
         raise UnreadableTable("tables side by side or nested")
@@ -147,8 +191,10 @@ def table_cells(tables: list[DrawnTable], words) -> list[list[str]]:
             _, top, _, bottom = extent(table)
             if not top <= y <= bottom:
                 continue
-            for ((_, left, upper, right, lower),), inside in zip(table.cells, filled):
+            for ((page, left, upper, right, lower),), inside in zip(table.cells, filled):
                 if left <= x <= right and upper <= y <= lower:
+                    if (page, left, upper, right, lower) in table.blank:
+                        raise UnreadableTable("open side")
                     if word[0] < left - 1 or word[2] > right + 1:
                         raise UnreadableTable("text crosses a border")
                     inside.append(word)
@@ -171,17 +217,35 @@ def _continues(above: str, below: str) -> bool:
     return bool(_LOWERCASE.match(below))
 
 
+#: A sentence never ends with one of these words.
+_HANGING_RE = re.compile(r"(?:^|\s)(?:[ao]s?|[dn][ao]s?|de|em|com|para|por|pel[ao]s?|ao?s?|à|às|e|ou|que|sem|sob|sobre|entre|um|uma)$|\w,$")
+_ITEM_RE = re.compile(r"(?:[ivxl]+|[a-z])[.)]\s")
+
+
+def _hangs(text: str) -> bool:
+    """Tell whether a text stops in the middle of a sentence, whatever comes next."""
+    return bool(_HANGING_RE.search(text)) or text.rfind("(") > text.rfind(")") and not text.endswith((".", ";", ":"))
+
+
 def _is_split_row(above: list[str], below: list[str], others: list[list[str]]) -> bool:
     """Tell whether two rows around a page break are one, from every column.
 
     ``others`` are the remaining rows with the same columns. When they show that
     the sign found is also normal between two rows, the table is refused.
     """
+    if any(one and two and _hangs(one) for one, two in zip(above, below)) and all(
+            not two or one and (_hangs(one) or _continues(one, two)) for one, two in zip(above, below)):
+        return True
+    # When every row is one item of a list, an item number opens a new row.
+    items = [column for column, text in enumerate(below) if _ITEM_RE.match(text)]
+    if items and others and not any(re.search(r"\n" + _ITEM_RE.pattern, row[column]) for row in [above, *others] for column in items) and any(
+            _ITEM_RE.match(above[column]) for column in items):
+        return False
     blank_label = bool(above[0]) and not below[0] and any(below)
-    lowercase = any(one and _LOWERCASE.match(two) and _continues(one, two) for one, two in zip(above, below))
+    lowercase = any(one and _LOWERCASE.match(two) and not items and _continues(one, two) for one, two in zip(above, below))
     if (blank_label or lowercase) and all(_continues(one, two) for one, two in zip(above, below)):
         if (blank_label and any(not row[0] for row in others)) or (
-                not blank_label and any(_LOWERCASE.match(row[column]) for row in others
+                not blank_label and any(_LOWERCASE.match(row[column]) and not _ITEM_RE.match(row[column]) for row in others
                                         for column, text in enumerate(below) if _LOWERCASE.match(text))):
             raise UnreadableTable("unclear row at a page break")
         return True
@@ -201,6 +265,11 @@ def join_pages(above: DrawnTable, texts: list[str], below: DrawnTable, more: lis
     small, large = sorted((edges, others), key=len)
     nearest = {edge: min(large, key=lambda other: abs(other - edge)) for edge in small}
     if any(abs(edge - other) > _NEAR for edge, other in nearest.items()):
+        return None
+
+    # A corner without borders closes the table above, or opens the one below.
+    if any(box[4] == max(cell[-1][4] for cell in above.cells if cell[-1][0] == box[0]) and box[0] == above.cells[-1][-1][0] for box in above.blank) or any(
+            box[2] == below.cells[0][0][2] for box in below.blank):
         return None
 
     def aligned(table):
@@ -230,7 +299,7 @@ def join_pages(above: DrawnTable, texts: list[str], below: DrawnTable, more: lis
             texts[i] = "\n".join(reconstruct_pdf_paragraphs([texts[i], more[j]]))
         lower = [cell for index, cell in enumerate(lower) if index not in first]
         more = [text for index, text in enumerate(more) if index not in first]
-    return DrawnTable((*upper, *lower)), texts + more
+    return DrawnTable((*upper, *lower), below.blank), texts + more
 
 
 def word_lines(words) -> list[list]:

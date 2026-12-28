@@ -431,10 +431,14 @@ def join_pdf_lines(lines: list[str]) -> str:
 
 #: The document system stamps this below each page of the letters it issues.
 _SEI_FOOTER = (r"[^\W\d][\w -]* \d+ \(\d+\) SEI \d{{5}}\.\d{{6}}/\d{{4}}-\d{{2}} / pg\. {page}"
-               r"|(?:https://)?sei\.cvm\.gov\.br/\S+ {page}/{total}"
-               r"|{page} of {total} \d{{2}}/\d{{2}}/\d{{4}} \d{{2}}:\d{{2}}")
+               # The name of the document may have any sign, but the line ends with its process and its page.
+               r"|Of[ií]cio-(?:Circular|Conjunto) \d+ .{{0,120}}\(\d+\) SEI \d{{5}}\.\d{{6}}/\d{{4}}-\d{{2}} / pg\. {page}"
+               r"|(?:https://)?(?:sei|super)\.cvm\.gov\.br/\S+ {page}/{total}"
+               r"|https://(?:sei|super)\.cvm\.gov\.br/sei/controlador\.php\S+(?:…|\.\.\.) (?:{page}|\d{{2}}/\d{{2}}/\d{{4}})"
+               r"|{page} (?:of|de) {total} \d{{1,2}}/\d{{1,2}}/\d{{4}},? \d{{2}}:\d{{2}}")
 _SEI_HEADER = (r"\d{2}/\d{2}/(?:\d{4}|\d{2})(?:,? \d{2}:\d{2})? (?:SEI/CVM - \d+ - Of[ií]cio[\w -]*|:: SEI / CVM [-\u00ad] \d+ [-\u00ad] Of[ií]cio[\w \u00ad-]* ::)"
-               r"|SEI/CVM - \d+ - Of[ií]cio-Circular https://super\.cvm\.gov\.br/\S+")
+               r"|SEI/CVM - \d+ - Of[ií]cio-Circular https://(?:sei|super)\.cvm\.gov\.br/\S+"
+               r"|:: SEI / CVM [-\u00ad] \d+ [-\u00ad] Of[ií]cio[\w \u00ad-]* :: (?:https://sei\.cvm\.gov\.br/\S+|P[áa]gina \d+ de \d+)")
 
 
 #: The draft inside a call for comments repeats its own title, with the number still blank, on each page.
@@ -511,12 +515,11 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
 
 def _title_key(text: str) -> str:
     """Reduce a title to its letters and numbers: the pages of one file write "Nº 8" and "No 08"."""
-    # The guidance opinions add "CVM" on some pages of the same file.
-    text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
     # The pages of one call write "SDM Nº 02/2012", "SDM Nº 02/12" and "Nº 02/12".
-    text = re.sub(r"^(EDITAL DE \w+ PÚBLICA)(?: [A-Z]{2,4})?( N\S*\s*\d+\s*/\s*)(?:20)?(\d{2})$", r"\1\2\3", text, flags=re.IGNORECASE)
+    text = re.sub(r"^(EDITAL DE \w+ PÚBLICA)(?: [A-Z]{2,4})?( N\S*\s*\d+\s*/\s*)(?:20)?(\d{2})(?=$| \d{1,3}$)", r"\1\2\3", text, flags=re.IGNORECASE)
     text = re.sub(r"(?<!\d)0+(?=\d)", "", unicodedata.normalize("NFKC", text.replace("°", "º")).casefold())
-    return re.sub(r"\W", "", text)
+    # Some guidance opinions and deliberations add "CVM" on some pages of the same file.
+    return re.sub(r"^(parecerdeorientação|deliberação)cvm", r"\1", re.sub(r"\W", "", text))
 
 
 def _starts_block(line: str, current: list[str]) -> bool:
