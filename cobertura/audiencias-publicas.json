@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T06:44:08.138301Z",
+  "gerado_em": "2026-12-28T20:58:03.716017Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 302,
+    "requisicoes": 232,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Audiência Pública",
       "catalogo_total": 345,
       "catalogo_metodo": "enumeração",
-      "publicados": 141,
-      "pendentes": 204,
+      "publicados": 150,
+      "pendentes": 195,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -64,9 +64,11 @@
     },
     {
       "id": "cvm-audiencia-publica-sdm-1-2008",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: heading-format",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2008/cvm-audiencia-publica-sdm-1-2008.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2008/sdm0108.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -75,7 +77,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2008/sdm0108-prorrogacao.pdf": "7749af3063edb1000b6f4e8b45cd32024786be80dc6fcf12570d03c83dba479e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2008/sdm0108-relatorio.pdf": "06d514ab7318b7bc7a1902e0836ed861ff18e4feef17ec550ce24ab1695e971d"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-1-2009",
@@ -216,9 +218,11 @@
     },
     {
       "id": "cvm-audiencia-publica-sdm-1-2018",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2018/cvm-audiencia-publica-sdm-1-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2018/sdm0118.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -227,7 +231,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2018/sdm0118Aviso_de_Prorrogacao.pdf": "72543dad404a56cd04f2bddb83ddc5bab0a49a5c7132d575994092e240dc603a",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2018/sdm0118relatorio_de_analise.pdf": "f6c5ec758792530ae303c6f66b1aca91d45f2dd32c3b3791613606460c81daf5"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-1-2019",
@@ -260,9 +264,11 @@
     },
     {
       "id": "cvm-audiencia-publica-sdm-1-2021",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: heading-format",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2021/cvm-audiencia-publica-sdm-1-2021.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2021/sdm0121.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -270,7 +276,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2021/SDM0121Edital.pdf": "77ba4c61b8248bf091ce605e2b37fa10150b4e6d6dc8efc4167aceddf771cfb5",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2021/sdm0121_relatorio.pdf": "c03b36596295344a6e00bbe1ea8a3627dc5ad7496b2935202c0c2a0783b7248d"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-10-2005",
@@ -367,7 +373,7 @@
     {
       "id": "cvm-audiencia-publica-sdm-10-2016",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: heading-format, pdf-tabela, pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-cabecalho-no-corpo, pdf-sequencia",
+      "motivo": "portao-fidelidade: pdf-tabela, pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2016/sdm1016.html",
       "urls_alternativas": [],
@@ -377,7 +383,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2016/Aviso_de_prorrogacao_AP_SDM_10_2016.pdf": "30dfdfcc5d23893e61a9e3a694b985fdef8141dfabe4ead11f5b0d1e536a6602",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2016/sdm1016_Relatorio_de_analise.pdf": "fe84284d91a9aef53d7b6a665cec34f01863ab093cb919dc730fdb42b627218c"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-11-2005",
@@ -476,7 +482,7 @@
     {
       "id": "cvm-audiencia-publica-sdm-12-2011",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: heading-format, pdf-tabela, pdf-nota-no-meio, pdf-sequencia",
+      "motivo": "portao-fidelidade: pdf-tabela, pdf-nota-no-meio, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2011/sdm1211.html",
       "urls_alternativas": [],
@@ -1078,9 +1084,11 @@
     },
     {
       "id": "cvm-audiencia-publica-sdm-3-2021",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2021/cvm-audiencia-publica-sdm-3-2021.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2021/sdm0321.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -1506,9 +1514,11 @@
     },
     {
       "id": "cvm-audiencia-publica-sdm-5-2017",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2017/cvm-audiencia-publica-sdm-5-2017.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2017/sdm0517.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -1517,7 +1527,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/Aviso_de_prorrogacao_AP_SDM_05_2017.pdf": "e4496f9c3c8399fa5f08b0240a4b82cd982fda7172294a6cb28759e97278526c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2018/sdm0517Relatorio_de_Analise_sdm_052017.pdf": "38c92781dfa1e515a4cb5d4454a87c1be82b786d6c129b3768e609309632a082"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-5-2018",
@@ -1537,7 +1547,7 @@
     {
       "id": "cvm-audiencia-publica-sdm-5-2019",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio",
+      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2019/sdm0519.html",
       "urls_alternativas": [],
@@ -1547,7 +1557,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2019/sdm0519_aviso_de_prorrogacao.pdf": "16c22ed34de4ec9c105a73dab17710b68ae8e495b43e2600760c8422d699a99c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2019/sdm0519_relatorio.pdf": "096218370353c3c9214b84dea1a98a5add9020e8e990f5fd41764fd6419bf5d8"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-5-2020",
@@ -1966,7 +1976,7 @@
     {
       "id": "cvm-audiencia-publica-sdm-7-2020",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, pdf-sequencia",
+      "motivo": "portao-fidelidade: pdf-nota-no-meio",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2020/sdm0720.html",
       "urls_alternativas": [],
@@ -1975,7 +1985,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2020/sdm0720_edital.pdf": "4498fca81ef82af629afd21ec90bf385508f7c8a00485c8929fecf2b3f82c649",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2020/sdm0720_relatorio.pdf": "64c31f3d9738e9fc55a405f39a6e335edbdc77a6daf2387613c6c43066aa4df9"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-7-2021",
@@ -2022,9 +2032,11 @@
     },
     {
       "id": "cvm-audiencia-publica-sdm-8-2007",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-nota-no-meio",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2007/cvm-audiencia-publica-sdm-8-2007.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2007/sdm0807.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2033,7 +2045,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2007/sdm0807-edital-prorrogacao.pdf": "2938b6bbc96ddd3e379025070516adef77e169749cdb8ce4f793118dd98228f8",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2007/sdm0807-relatorio.pdf": "7bcc80e8d9a3c0e40d9628b40c02ee78a28ce55924a0570bd573ed5cc7b23dad"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-8-2010",
@@ -2094,9 +2106,11 @@
     },
     {
       "id": "cvm-audiencia-publica-sdm-8-2014",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2014/cvm-audiencia-publica-sdm-8-2014.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2014/sdm0814.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2104,7 +2118,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2014/sdm0814-edital.pdf": "2d26e606f89f14879793a103cdbd71c3430c367ca5d33b4c1a384d9c2ec977c7",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2014/sdm0814-relatorio.doc": "98d531c7d05e5e08a46ef0c812d5353589bca9f0fcc67639ab77dc5ff2ca952f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-sdm-8-2016",
@@ -4486,9 +4500,11 @@
     },
     {
       "id": "cvm-consulta-publica-sdm-1-2024",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2024/cvm-consulta-publica-sdm-1-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2024/sdm0124.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -4586,7 +4602,7 @@
     {
       "id": "cvm-consulta-publica-sdm-3-2025",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-cabecalho-no-corpo, pdf-sequencia",
+      "motivo": "portao-fidelidade: pdf-nota-no-meio",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2025/sdm0325.html",
       "urls_alternativas": [],
@@ -4675,9 +4691,11 @@
     },
     {
       "id": "cvm-consulta-publica-sdm-6-2023",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-nota-no-meio",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2023/cvm-consulta-publica-sdm-6-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2023/sdm0623.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -4686,7 +4704,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2023/sdm0623_Prorrogacao.pdf": "5a5fe9ae18ed8419f933046d3fa2894b85b91f3f1131530c3b7fac2f269b1da3",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2023/Relatorio_da_Consulta_Publica_SDM_06_2023.pdf": "781eabb0ffecdeb638015836ff41891f8355cfe7a8a17304f491714382567070"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-consulta-publica-sdm-6-2025",
