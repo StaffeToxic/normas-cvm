@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T05:12:55.978273Z",
+  "gerado_em": "2026-12-28T07:31:52.628505Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 9,
+    "requisicoes": 86,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Instrução",
       "catalogo_total": 627,
       "catalogo_metodo": "enumeração",
-      "publicados": 530,
-      "pendentes": 97,
+      "publicados": 531,
+      "pendentes": 96,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2105,10 +2105,11 @@
     },
     {
       "id": "cvm-instrucao-223-1994",
-      "estado": "pendente",
-      "motivo": "publicação original: tabela-nao-reproduzida",
+      "estado": "publicado",
+      "motivo": null,
       "arquivos": [
-        "reguladores/cvm/instrucoes/1994/cvm-instrucao-223-1994.consolidada.md"
+        "reguladores/cvm/instrucoes/1994/cvm-instrucao-223-1994.consolidada.md",
+        "reguladores/cvm/instrucoes/1994/cvm-instrucao-223-1994.md"
       ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst223.html",
       "urls_alternativas": [],
@@ -2117,7 +2118,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst223consolid.pdf": "9a45a1ecd4fbae83f8abbfbeb667bc5feb8b47f3152f55b7ce601305cf00ec38",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst223.pdf": "cdc74de0f51a348f5de5274ab1b373c288deaffa1d093c28996813157047ed8e"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-224-1994",
@@ -2167,8 +2168,10 @@
     {
       "id": "cvm-instrucao-227-1994",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida",
-      "arquivos": [],
+      "motivo": "publicação original: portao-fidelidade: pdf-cabecalho-no-corpo",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/1994/cvm-instrucao-227-1994.consolidada.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst227.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2176,7 +2179,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst227consolid.pdf": "c7a1a6d37b4718a7b7442f0a902fea931dd13328581b903181633eb323f57063",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst227.pdf": "d9aa8bbe325652e318e4ba8469cf352df19a10ee1f8383ed350ffcc38f1570c9"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-228-1994",
@@ -2500,8 +2503,10 @@
     {
       "id": "cvm-instrucao-247-1996",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida",
-      "arquivos": [],
+      "motivo": "consolidada: tachado-ambiguo",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/1996/cvm-instrucao-247-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst247.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2509,7 +2514,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst247consolid.pdf": "bc50a71b1e367eb8a6866612b2155ca2b82ed87422a5ec7ee5bc4d64d2fdd38b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst247.pdf": "f3621fea7d290ffce4f8c587df264abeb5c12403e5e3e792379d0c3721b334e6"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-248-1996",
@@ -2728,7 +2733,7 @@
     {
       "id": "cvm-instrucao-260-1997",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida",
+      "motivo": "consolidada: tachado-ambiguo; publicação original: portao-fidelidade: device-format, heading-format, pdf-ordem-divergente",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst260.html",
       "urls_alternativas": [],
@@ -2737,7 +2742,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst260consolid.pdf": "d908f5d56941678c5cebcdbcd6bbe0b6eb667b098964c3a57c3adc6680a0a216",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst260.pdf": "4bcad283de33c6cffc36568bb6a1f98fadde9f92932f88806b4763243baa305f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-261-1997",
@@ -3633,8 +3638,10 @@
     {
       "id": "cvm-instrucao-312-1999",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida",
-      "arquivos": [],
+      "motivo": "consolidada: tachado-ambiguo",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/1999/cvm-instrucao-312-1999.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst312.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -3642,7 +3649,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst312consolid.pdf": "0e6c51365e6a3add099d0688cc7b67297be7bdd2cfe0f330926b6430a1270b5f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst312.pdf": "353637eec358c1abb6d04e29f986afeba730f4d69a0b55b73ddd21c5e487b312"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-313-1999",
@@ -5115,8 +5122,10 @@
     {
       "id": "cvm-instrucao-400-2003",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida",
-      "arquivos": [],
+      "motivo": "consolidada: tachado-ambiguo",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2003/cvm-instrucao-400-2003.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst400.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -5124,7 +5133,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst400consolid2.pdf": "4d93a6ce36975be95519f7fa403f79b22a5ee0d13a5253dfd961b13e79321c22",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst400.pdf": "49361f83d2144b66ce1313dcb61b3c611c64ab871846600c58a09a28bba5129d"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-401-2003",
