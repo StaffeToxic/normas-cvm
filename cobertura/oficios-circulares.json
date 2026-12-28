@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T06:21:43.661609Z",
+  "gerado_em": "2026-12-28T20:30:47.881534Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 7,
+    "requisicoes": 118,
     "falhas_http": 0
   },
   "categorias": [
@@ -8674,14 +8674,6 @@
     {
       "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
       "descricao": "date: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-06-12'; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-01-24'",
-      "evidencias": [
-        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
-        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html"
-      ]
-    },
-    {
-      "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
-      "descricao": "divergência oficial já registrada",
       "evidencias": [
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html"
