@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T04:56:24.634829Z. Schema 2.0.
+Gerado em 2026-12-28T05:12:55.978273Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Instrução | 627 | 529 | 98 | 0 | 0 | 0 |
+| Instrução | 627 | 530 | 97 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -585,7 +585,7 @@ Gerado em 2026-12-28T04:56:24.634829Z. Schema 2.0.
 | cvm-instrucao-616-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst616.html | reguladores/cvm/instrucoes/2019/cvm-instrucao-616-2019.md |
 | cvm-instrucao-617-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst617.html | reguladores/cvm/instrucoes/2019/cvm-instrucao-617-2019.md |
 | cvm-instrucao-618-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst618.html | reguladores/cvm/instrucoes/2020/cvm-instrucao-618-2020.md |
-| cvm-instrucao-619-2020 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html |  |
+| cvm-instrucao-619-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html | reguladores/cvm/instrucoes/2020/cvm-instrucao-619-2020.md |
 | cvm-instrucao-62-1987 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst062.html | reguladores/cvm/instrucoes/1987/cvm-instrucao-62-1987.md |
 | cvm-instrucao-620-2020 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst620.html |  |
 | cvm-instrucao-621-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst621.html | reguladores/cvm/instrucoes/2020/cvm-instrucao-621-2020.md |
@@ -638,7 +638,7 @@ Gerado em 2026-12-28T04:56:24.634829Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 116. Falhas HTTP: 0.
+Modo: completa. Requisições: 9. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -1225,7 +1225,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-616-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst616.pdf : 0bcc4f3927b3e25a03c69ccaa7d4d52e2b2a0c80cbb1d1fd51f1dc5a23608895 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst616.html : 0b31f1a41612d0de20b5c79c823f43f0c48d3110204ba5dfaf48ea66319d6352 |
 | cvm-instrucao-617-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst617.pdf : df1b612ebe65106edcdd9139a7e773fe5a939a7b32e4e8e568ecec2565ed001f ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst617.html : ab818b3f696dbd889e0d3cece8e2248b29884f3c32c78ac4f0cff2b13fcaa77b |
 | cvm-instrucao-618-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst618.pdf : 41471007c4504a6970e7cadbb243c6b6ddecbc30c27f0cddcd2e7fcd22cfca88 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst618.html : 46dbd51db8ce1c36e5102ac65739dfe2a0d3144e6e8f5a6f7983dec09ff4e1d8 |
-| cvm-instrucao-619-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst619.pdf : d5dcfb8cadd1009ad7c0448ccc4c5d8ab0ac35595d13ab9a464a83c52c70d01f ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html : 353a95cf94c45da96f15842683a652c69894407b96d8c0d28925e5823f394391 |
+| cvm-instrucao-619-2020 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst619.pdf : d5dcfb8cadd1009ad7c0448ccc4c5d8ab0ac35595d13ab9a464a83c52c70d01f ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html : 353a95cf94c45da96f15842683a652c69894407b96d8c0d28925e5823f394391 |
 | cvm-instrucao-62-1987 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst062.pdf : 73f1457035bf5209fd83dc465216211434c8a8699b4cb95806a766fd4b112c6e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst062.html : 4b473a6e8a98978926a3fc3beee579dac4b1ff188d3cc731f84bb7738f29346a |
 | cvm-instrucao-620-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst620.pdf : 657029baf75e4203443074fd15f84a91735a233b87be5fb3c7484d731c710265 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst620.html : b60f9a87a58f8f8ba7defbe030f8726d1fe84985ff7aa36f3b19df6cb91dc4d8 |
 | cvm-instrucao-621-2020 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst621.pdf : 0d99fb4cba8238981fbf166da96413a3330c3c1b54824aa552c30c011882a818 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst621.html : 98df8febf6176b94c80d614a47e0c186cc74a4e60dede72bfae1ed1a13e8b2b7 |

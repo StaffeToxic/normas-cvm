@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T04:56:24.634829Z",
+  "gerado_em": "2026-12-28T05:12:55.978273Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 116,
+    "requisicoes": 9,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Instrução",
       "catalogo_total": 627,
       "catalogo_metodo": "enumeração",
-      "publicados": 529,
-      "pendentes": 98,
+      "publicados": 530,
+      "pendentes": 97,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -8772,16 +8772,18 @@
     },
     {
       "id": "cvm-instrucao-619-2020",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2020/cvm-instrucao-619-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html": "353a95cf94c45da96f15842683a652c69894407b96d8c0d28925e5823f394391",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst619.pdf": "d5dcfb8cadd1009ad7c0448ccc4c5d8ab0ac35595d13ab9a464a83c52c70d01f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-62-1987",
