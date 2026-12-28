@@ -132,6 +132,20 @@ A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, ide
 
 ## Limites
 
+### Por que nem todos os atos estão aqui
+
+O acervo não cobre 100% do catálogo da CVM: em 28/12/2026 faltavam 710 atos, 24% do escopo. Um ato só é publicado quando o texto convertido pode ser conferido automaticamente com o arquivo oficial. Quando a conferência não é possível, ele fica **pendente**, em vez de sair com texto duvidoso. Os casos principais são:
+
+- **Páginas escaneadas**: o arquivo traz a foto da página, sem texto, e a leitura automática (OCR) pode trocar letras e números.
+- **Fluxogramas, fórmulas e imagens com conteúdo**: não há como passá-los para texto sem perder informação.
+- **Tabelas complexas**: sem bordas claras, ou com cabeçalhos empilhados, um valor poderia parar na coluna errada.
+- **Texto que não confere com o PDF**: ordem de leitura ambígua, texto riscado sem marcação clara ou fonte que perdeu letras.
+- **Dados que não batem na fonte**: a data ou o número dentro do arquivo difere do que a CVM informa na página.
+
+Parte dessas pendências deve cair com melhorias no conversor. Outra parte dependeria de transcrição e conferência por uma pessoa, o que ainda não é feito. Se a norma que você procura não está aqui, consulte o portal da CVM: o endereço e o motivo de cada pendência estão em [cobertura/](cobertura).
+
+### Outros limites
+
 - **Este acervo não substitui o Diário Oficial da União nem o portal da CVM.** Conversões de PDF podem conter erros; `formato_fonte: "pdf"` identifica esses textos. Na dúvida, prevalece a fonte oficial indicada em `fonte`.
 - Tabelas de PDF são reconstruídas pelas bordas desenhadas no arquivo. Sem bordas, só o alinhamento é preservado. Quando nem isso pode ser conferido, como em fluxogramas e texto em duas colunas, a norma fica pendente.
 - Um texto consolidado reflete o que a CVM publicava na data de `baixado_em`; ele não prova qual redação vigorava em data passada.
@@ -151,4 +165,4 @@ Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://
 
 ## English
 
-**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. 2,203 of the 2,913 acts in scope are published. Each text was checked automatically against the CVM file; a human comparison of samples has not been recorded yet. See the [coverage report](cobertura).
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. 2,203 of the 2,913 acts in scope are published. The rest is pending because the text could not be checked safely: scanned pages, flowcharts, formulas, complex tables or data that differ from the CVM page. Each published text was checked automatically against the CVM file; a human comparison of samples has not been recorded yet. See the [coverage report](cobertura).
