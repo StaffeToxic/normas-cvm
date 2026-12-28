@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T05:25:51.129487Z. Schema 2.0.
+Gerado em 2026-12-28T05:36:07.183075Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 798 | 112 | 0 | 0 | 0 |
+| Deliberação | 910 | 801 | 109 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -791,8 +791,8 @@ Gerado em 2026-12-28T05:25:51.129487Z. Schema 2.0.
 | cvm-deliberacao-801-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli801.html | reguladores/cvm/deliberacoes/2018/cvm-deliberacao-801-2018.md |
 | cvm-deliberacao-802-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli802.html | reguladores/cvm/deliberacoes/2018/cvm-deliberacao-802-2018.md |
 | cvm-deliberacao-803-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/Deli803.html | reguladores/cvm/deliberacoes/2018/cvm-deliberacao-803-2018.md |
-| cvm-deliberacao-804-2018 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html |  |
-| cvm-deliberacao-805-2018 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html |  |
+| cvm-deliberacao-804-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html | reguladores/cvm/deliberacoes/2018/cvm-deliberacao-804-2018.md |
+| cvm-deliberacao-805-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html | reguladores/cvm/deliberacoes/2018/cvm-deliberacao-805-2018.md |
 | cvm-deliberacao-806-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli806.html | reguladores/cvm/deliberacoes/2018/cvm-deliberacao-806-2018.md |
 | cvm-deliberacao-807-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli807.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-807-2019.md |
 | cvm-deliberacao-808-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli808.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-808-2019.md |
@@ -821,12 +821,12 @@ Gerado em 2026-12-28T05:25:51.129487Z. Schema 2.0.
 | cvm-deliberacao-829-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/Deli829.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-829-2019.md |
 | cvm-deliberacao-83-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli083.html | reguladores/cvm/deliberacoes/1990/cvm-deliberacao-83-1990.md |
 | cvm-deliberacao-830-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli830.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-830-2019.md |
-| cvm-deliberacao-831-2019 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html |  |
+| cvm-deliberacao-831-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-831-2019.md |
 | cvm-deliberacao-832-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli832.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-832-2019.md |
 | cvm-deliberacao-833-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli833.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-833-2019.md |
 | cvm-deliberacao-834-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli834.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-834-2019.md |
 | cvm-deliberacao-835-2019 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli835.html |  |
-| cvm-deliberacao-836-2019 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html |  |
+| cvm-deliberacao-836-2019 | pendente | portao-fidelidade: pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html |  |
 | cvm-deliberacao-837-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli837.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-837-2019.md |
 | cvm-deliberacao-838-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/Deli838.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-838-2019.md |
 | cvm-deliberacao-839-2019 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli839.html | reguladores/cvm/deliberacoes/2019/cvm-deliberacao-839-2019.md |
@@ -921,7 +921,7 @@ Gerado em 2026-12-28T05:25:51.129487Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 104. Falhas HTTP: 0.
+Modo: completa. Requisições: 29. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -1714,8 +1714,8 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-801-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli801.pdf : cdee3153b79fa5c8a32843dcf5a29bc04ce7466f25df7d8f98ba6d4a491131ea ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli801.html : e8b2f49ced44ade60b178ea245053439a29d71bf8dea9c49a14914ffbbdb4156 |
 | cvm-deliberacao-802-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli802.pdf : 3e688335f3dc2b7c98fa1e2a6e3a777c7838c3fcc371ea48e97261a0b369394d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli802.html : f0865a203af05f2af8c68aedc9f6ed0ee10d1893264b901ba98fc5452ba006eb |
 | cvm-deliberacao-803-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli803.pdf : 503a662ab9db52b634e6527f1f25a2e312bcb577950bcb61a5449169e6b64e11 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/Deli803.html : 793cb108b51f55c1e5fa2849075afa0ba53825ab840ac5ddc04dfbbf33b6d3f7 |
-| cvm-deliberacao-804-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli804.pdf : 09f52425d1fb89c0fb7054c175a1de6b60a8b4a4c45e2a08e3d21a13d5d74cec ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html : 70fdcdd306a14ad3c52812a1645c08601fd52431a4a0137073a5f7e940d6a4d9 |
-| cvm-deliberacao-805-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli805.pdf : 66d40a14c535fc783997ef499f3eecb8ef106cbf06ba629095f5044075ebbbaa ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html : 95bc74080930e6f8729c26831f8ce3759393614372a6d1a3c81c19764828a54d |
+| cvm-deliberacao-804-2018 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli804.pdf : 09f52425d1fb89c0fb7054c175a1de6b60a8b4a4c45e2a08e3d21a13d5d74cec ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html : 70fdcdd306a14ad3c52812a1645c08601fd52431a4a0137073a5f7e940d6a4d9 |
+| cvm-deliberacao-805-2018 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli805.pdf : 66d40a14c535fc783997ef499f3eecb8ef106cbf06ba629095f5044075ebbbaa ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html : 95bc74080930e6f8729c26831f8ce3759393614372a6d1a3c81c19764828a54d |
 | cvm-deliberacao-806-2018 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli806.pdf : 4c22a7650f3d3ccc5eb80f4c489513e0c058693081e0b3a37ee43ef149630ab0 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli806.html : 7df5d0b1b46bf1a533ac7afa2371ab99c5c5170cddb08355ac6627987d404762 |
 | cvm-deliberacao-807-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli807.pdf : 8213e1904f2e835270e0f1b9169631e9bb302bcd6d52c24ce38634fbc9f0cb7c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli807.html : b4e0b7e4d8261f5265301ec0819558bf04d5ff3bbf197f63d67832ad2de9453e |
 | cvm-deliberacao-808-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli808.pdf : 2138d8e7e7986535bc0fa52d32b4f4c6e4b3f002290f95541c29a0c602b5021f ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli808.html : 5d14fc9263cfa10db838899f9c3b6b0574c6b0212afaf789ae16509f6b185d11 |
@@ -1744,12 +1744,12 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-829-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli829.pdf : 60201d7fd399c4b5e76a29656acae4a191a0270ec7853980f82f58241af6fb7d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/Deli829.html : e76c74b57f8b696bf73cec2740abd5faa9d0d0a20f18c1d430ec358adfcde2f6 |
 | cvm-deliberacao-83-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli083.pdf : 2a71a90ac17e7b292f4d494b99e0497026d0ffdfb2b958a9cec83b3c72fc3411 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli083.html : 49167f7530e00969ab0b1626784efc8acbcf04d591054d726408e7c9508a4bb2 |
 | cvm-deliberacao-830-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli830.pdf : 0085c5f8fe5fd5a728067dc5b723daf30986c1bb654a419786055be32fcdf4e6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli830.html : e72af9d69ab081aa8ae044001e6bc4beb62cbf6e4a28dc1dce610294ad49469d |
-| cvm-deliberacao-831-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli831.pdf : 14e93ce0ac96ce72949bb64fa4ab22ce844603242738264c31ab4d317d740867 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html : b190436cdd951230a1b51edafac9093426c7ffe5f026c74db1e9f7bf7e0b062c |
+| cvm-deliberacao-831-2019 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli831.pdf : 14e93ce0ac96ce72949bb64fa4ab22ce844603242738264c31ab4d317d740867 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html : b190436cdd951230a1b51edafac9093426c7ffe5f026c74db1e9f7bf7e0b062c |
 | cvm-deliberacao-832-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli832.pdf : 0b5cc03864ca37c43218e319a96672e13797c5e8b8ef1db1cb298bf1385eab78 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli832.html : 7c6a2c1f21f9cbd6c5ff04307d4390dfb839833cd9f88feee3433088414bcf62 |
 | cvm-deliberacao-833-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli833.pdf : 3c1ff3031b2819c26c0161b11929514084e497c832a931ce0b6e3a0ddb84b239 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli833.html : 23b8b2f5a83ddf143ba34a906faa019715e257566479cb8e64b2cc6d4bc9e564 |
 | cvm-deliberacao-834-2019 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli834.pdf : 13755d7ca5712e78f667671c549dceb4adfab0faf363a19b234fd73f2b2999b5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli834.html : 85010ca41fd2f6cdcf06dda4048c4b4dc072ef0ebf5013338ca6be8ceb58f5a5 |
 | cvm-deliberacao-835-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli835.pdf : 370fc94b5d003b701a5b353a8855140fdeea667990891b722357639dc0cdf7bc ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli835.html : 4706e1d1818a03270c0f1005759892c7737f7657e83054f3a542dd4905db4349 |
-| cvm-deliberacao-836-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli836.pdf : 65460dde5e693a59da5c0b802271114f0490ab3d9f1ea7cd24c7b13161083cc5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html : bb4e1feca3737f3360bb57914c2d4d57281fc36783b5a267177e500b7113c6e0 |
+| cvm-deliberacao-836-2019 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli836.pdf : 65460dde5e693a59da5c0b802271114f0490ab3d9f1ea7cd24c7b13161083cc5 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html : bb4e1feca3737f3360bb57914c2d4d57281fc36783b5a267177e500b7113c6e0 |
 | cvm-deliberacao-837-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli837.pdf : 0aee8d417654d15aece4cddda74e5933dd630a692a3b6dc34803b008f4a3707a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli837.html : d63bc024768cfd99786d7a4f5e3e27f73ee72bea66009b0987535aaf0aa5923b |
 | cvm-deliberacao-838-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli838.pdf : d8a355cd66e81f3810e1c8174fa79c05931008b191bcce1ebceada2d4bef2c1c ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/Deli838.html : 541c37b067aea3b65bd612ce156969254a678442abad5573793e94f4bc205f2c |
 | cvm-deliberacao-839-2019 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli839.pdf : d341d8e743a9c7ee96ca94dd92ab842d77e7054e2f0ca1882189878d21998079 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli839.html : 464336caef857b465859fe5214bda85b5cf639287c8d9640b7b022e6606c5d05 |

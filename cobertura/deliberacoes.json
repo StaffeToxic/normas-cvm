@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T05:25:51.129487Z",
+  "gerado_em": "2026-12-28T05:36:07.183075Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 104,
+    "requisicoes": 29,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 798,
-      "pendentes": 112,
+      "publicados": 801,
+      "pendentes": 109,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -11612,29 +11612,33 @@
     },
     {
       "id": "cvm-deliberacao-804-2018",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2018/cvm-deliberacao-804-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html": "70fdcdd306a14ad3c52812a1645c08601fd52431a4a0137073a5f7e940d6a4d9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli804.pdf": "09f52425d1fb89c0fb7054c175a1de6b60a8b4a4c45e2a08e3d21a13d5d74cec"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-805-2018",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2018/cvm-deliberacao-805-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html": "95bc74080930e6f8729c26831f8ce3759393614372a6d1a3c81c19764828a54d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli805.pdf": "66d40a14c535fc783997ef499f3eecb8ef106cbf06ba629095f5044075ebbbaa"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-806-2018",
@@ -12054,16 +12058,18 @@
     },
     {
       "id": "cvm-deliberacao-831-2019",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2019/cvm-deliberacao-831-2019.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html": "b190436cdd951230a1b51edafac9093426c7ffe5f026c74db1e9f7bf7e0b062c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli831.pdf": "14e93ce0ac96ce72949bb64fa4ab22ce844603242738264c31ab4d317d740867"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-832-2019",
@@ -12126,7 +12132,7 @@
     {
       "id": "cvm-deliberacao-836-2019",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html",
       "urls_alternativas": [],
@@ -12134,7 +12140,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html": "bb4e1feca3737f3360bb57914c2d4d57281fc36783b5a267177e500b7113c6e0",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli836.pdf": "65460dde5e693a59da5c0b802271114f0490ab3d9f1ea7cd24c7b13161083cc5"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-837-2019",
