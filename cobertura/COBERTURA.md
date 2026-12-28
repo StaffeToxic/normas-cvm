@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T07:19:01.287005Z. Schema 2.0.
+Gerado em 2026-12-28T19:36:27.039135Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Resolução | 254 | 188 | 66 | 0 | 0 | 0 |
+| Resolução | 254 | 191 | 63 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -108,7 +108,7 @@ Gerado em 2026-12-28T07:19:01.287005Z. Schema 2.0.
 | cvm-resolucao-187-2023 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol187.docx: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html |  |
 | cvm-resolucao-188-2023 | pendente | tachado-ambiguo | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html |  |
 | cvm-resolucao-189-2023 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html |  |
-| cvm-resolucao-19-2021 | pendente | consolidada: portao-fidelidade: pdf-sobrescrito-isolado; publicação original: portao-fidelidade: pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html |  |
+| cvm-resolucao-19-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-19-2021.consolidada.md, reguladores/cvm/resolucoes/2021/cvm-resolucao-19-2021.md |
 | cvm-resolucao-190-2023 | pendente | portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol190.html |  |
 | cvm-resolucao-191-2023 | pendente | tachado-ambiguo | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol191.html |  |
 | cvm-resolucao-192-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol192.html | reguladores/cvm/resolucoes/2023/cvm-resolucao-192-2023.md |
@@ -118,7 +118,7 @@ Gerado em 2026-12-28T07:19:01.287005Z. Schema 2.0.
 | cvm-resolucao-196-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol196.html | reguladores/cvm/resolucoes/2023/cvm-resolucao-196-2023.md |
 | cvm-resolucao-197-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html | reguladores/cvm/resolucoes/2023/cvm-resolucao-197-2023.md |
 | cvm-resolucao-198-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-198-2024.md |
-| cvm-resolucao-199-2024 | pendente | portao-fidelidade: pdf-nota-no-meio | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html |  |
+| cvm-resolucao-199-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-199-2024.md |
 | cvm-resolucao-2-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html | reguladores/cvm/resolucoes/2020/cvm-resolucao-2-2020.md |
 | cvm-resolucao-20-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol020.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-20-2021.consolidada.md, reguladores/cvm/resolucoes/2021/cvm-resolucao-20-2021.md |
 | cvm-resolucao-200-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-200-2024.md |
@@ -131,7 +131,7 @@ Gerado em 2026-12-28T07:19:01.287005Z. Schema 2.0.
 | cvm-resolucao-207-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol207.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-207-2024.md |
 | cvm-resolucao-208-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol208.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-208-2024.md |
 | cvm-resolucao-209-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol209.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-209-2024.consolidada.md, reguladores/cvm/resolucoes/2024/cvm-resolucao-209-2024.md |
-| cvm-resolucao-21-2021 | pendente | consolidada: portao-fidelidade: pdf-sobrescrito-isolado; publicação original: portao-fidelidade: pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol021.html |  |
+| cvm-resolucao-21-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol021.html | reguladores/cvm/resolucoes/2021/cvm-resolucao-21-2021.consolidada.md, reguladores/cvm/resolucoes/2021/cvm-resolucao-21-2021.md |
 | cvm-resolucao-210-2024 | pendente | publicação original: tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol210.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-210-2024.consolidada.md |
 | cvm-resolucao-211-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol211.html | reguladores/cvm/resolucoes/2024/cvm-resolucao-211-2024.md |
 | cvm-resolucao-212-2024 | pendente | imagem-nao-classificada: Diagrama, Esquemático Descrição gerada automaticamente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol212.html |  |
@@ -242,7 +242,7 @@ Gerado em 2026-12-28T07:19:01.287005Z. Schema 2.0.
 | cvm-resolucao-79-2022 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol079.html | reguladores/cvm/resolucoes/2022/cvm-resolucao-79-2022.md |
 | cvm-resolucao-8-2020 | pendente | consolidada: ocr-pendente | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol008.html | reguladores/cvm/resolucoes/2020/cvm-resolucao-8-2020.md |
 | cvm-resolucao-80-2022 | pendente | consolidada: tabela-nao-reproduzida; publicação original: portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol080.html |  |
-| cvm-resolucao-81-2022 | pendente | consolidada: tachado-ambiguo; publicação original: portao-fidelidade: pdf-sobrescrito-isolado, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol081.html |  |
+| cvm-resolucao-81-2022 | pendente | consolidada: tachado-ambiguo; publicação original: portao-fidelidade: pdf-sobrescrito-isolado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol081.html |  |
 | cvm-resolucao-82-2022 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol082.html | reguladores/cvm/resolucoes/2022/cvm-resolucao-82-2022.md |
 | cvm-resolucao-83-2022 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol083.html | reguladores/cvm/resolucoes/2022/cvm-resolucao-83-2022.md |
 | cvm-resolucao-84-2022 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/resolucoes/resol084.html | reguladores/cvm/resolucoes/2022/cvm-resolucao-84-2022.md |
@@ -265,7 +265,7 @@ Gerado em 2026-12-28T07:19:01.287005Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 129. Falhas HTTP: 0.
+Modo: completa. Requisições: 120. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -385,7 +385,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-resolucao-196-2023 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol196.pdf : 51362e2f4dba7b542e63c268d8880717b53182d809ceedd1916c7a38824ce9a7 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol196.html : 44ea778d25c7c47bc0e851de93142f512f22f8673a596636718be0bb6f9d8d4a |
 | cvm-resolucao-197-2023 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol197.pdf : 014a572304ca9915103da15aa131ff28f61d3b3bbb71c4ebd0183baff480fa38 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html : e26d115351e926f1748a81044ac65b6548218ed02402b8c74c43055860a567b5 |
 | cvm-resolucao-198-2024 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol198.pdf : b282ec8c73203151f3f56dad767881829696e5589f85b0f78dd38e46c9659c14 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html : 21c8f8b89e341df3a0234c29b448cf59b0093807316ce2bc6588926f07d44190 |
-| cvm-resolucao-199-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol199.pdf : fad5a1b6dd436ee4caaaefb1ad4a45a0379b586cb243cbc066df425b5ca9d414 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html : 73ccc1c77b17ee676fa7d81307096b28698af76bda33f3988f55605e2138b301 |
+| cvm-resolucao-199-2024 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol199.pdf : fad5a1b6dd436ee4caaaefb1ad4a45a0379b586cb243cbc066df425b5ca9d414 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html : 73ccc1c77b17ee676fa7d81307096b28698af76bda33f3988f55605e2138b301 |
 | cvm-resolucao-2-2020 | 2026-12-23 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol002.pdf : a986e29fb48ca35f4a618cf62e11d65926c719b43fc3754b24c992451f56c5bb ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html : 85e977afba5ffbc1b008e08668e252b6aa9c11eb32b0ff7d74f8b4803a25e8fb |
 | cvm-resolucao-20-2021 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol020.pdf : 27edaffb395be314cb417e8e36aecfa0f290ab6000bad5a64a96ab29b50d05a1 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol020consolid.pdf : 44c35bf72de29544a82aab3eb0543ca56f82344b8b684f2c293a128f94264268 ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol020.html : 2bf9d220f4fbda5be5983266072eec4c5035682ef92edb863b310cf7c14849d4 |
 | cvm-resolucao-200-2024 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol200.pdf : 0c389c9fd81824620028211dd0e7d71d6ab76beff6a5d78edd41c51c815c331f ; https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html : 7c2c1ee62cec6a0813944e253d30d5a030a4bc5ce35ef8451d9ff4a3556a080c |
