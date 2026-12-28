@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T07:31:52.628505Z",
+  "gerado_em": "2026-12-28T19:54:42.929191Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 86,
+    "requisicoes": 83,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Instrução",
       "catalogo_total": 627,
       "catalogo_metodo": "enumeração",
-      "publicados": 531,
-      "pendentes": 96,
+      "publicados": 533,
+      "pendentes": 94,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2167,10 +2167,11 @@
     },
     {
       "id": "cvm-instrucao-227-1994",
-      "estado": "pendente",
-      "motivo": "publicação original: portao-fidelidade: pdf-cabecalho-no-corpo",
+      "estado": "publicado",
+      "motivo": null,
       "arquivos": [
-        "reguladores/cvm/instrucoes/1994/cvm-instrucao-227-1994.consolidada.md"
+        "reguladores/cvm/instrucoes/1994/cvm-instrucao-227-1994.consolidada.md",
+        "reguladores/cvm/instrucoes/1994/cvm-instrucao-227-1994.md"
       ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst227.html",
       "urls_alternativas": [],
@@ -4455,9 +4456,10 @@
     },
     {
       "id": "cvm-instrucao-361-2002",
-      "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: heading-format",
+      "estado": "publicado",
+      "motivo": null,
       "arquivos": [
+        "reguladores/cvm/instrucoes/2002/cvm-instrucao-361-2002.consolidada.md",
         "reguladores/cvm/instrucoes/2002/cvm-instrucao-361-2002.md"
       ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst361.html",
@@ -4467,7 +4469,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst361consolid.pdf": "3853fbdc3b25f2563669be0656872ede6c5cc9fdb9ab882fcb4f1c992911409c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst361.pdf": "1bdb720ae151ba9165673c94ee954232f3ca044285aedd832ea64cae426c81a0"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-362-2002",
