@@ -1,0 +1,464 @@
+{
+  "schema_versao": "1.0",
+  "gerado_em": "2026-12-26T00:56:06.532571Z",
+  "metodo": "enumeracao",
+  "contador_divulgado": 65,
+  "total": 65,
+  "registros": [
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/Portaria2024_051.html",
+      "title": "Portaria CVM/PTE Nº 51/2024 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2024-05-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/Portaria2025_012.html",
+      "title": "Portaria CVM/PTE Nº 12/2025",
+      "category": "portarias",
+      "number": null,
+      "date": "2025-01-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/Portaria2025_014.html",
+      "title": "Portaria CVM/PTE Nº 14/2025",
+      "category": "portarias",
+      "number": null,
+      "date": "2025-01-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2001_150.html",
+      "title": "Portaria CVM/PTE Nº 150/2001",
+      "category": "portarias",
+      "number": null,
+      "date": "2001-08-13"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2013_110.html",
+      "title": "Portaria CVM/PTE Nº 110/2013",
+      "category": "portarias",
+      "number": null,
+      "date": "2013-07-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2016_056.html",
+      "title": "Portaria CVM/PTE Nº 56/2016",
+      "category": "portarias",
+      "number": null,
+      "date": "2016-03-09"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_005.html",
+      "title": "Portaria CVM/PTE Nº 5/2018",
+      "category": "portarias",
+      "number": null,
+      "date": "2018-02-01"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_022.html",
+      "title": "Portaria CVM/PTE Nº 22/2018",
+      "category": "portarias",
+      "number": null,
+      "date": "2018-02-28"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_132.html",
+      "title": "Portaria CVM/PTE Nº 132/2018",
+      "category": "portarias",
+      "number": null,
+      "date": "2018-09-13"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2019_123.html",
+      "title": "Portaria CVM/PTE Nº 123/2019",
+      "category": "portarias",
+      "number": null,
+      "date": "2019-07-05"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_104.html",
+      "title": "Portaria CVM/PTE Nº 104/2020",
+      "category": "portarias",
+      "number": null,
+      "date": "2020-09-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_108.html",
+      "title": "Portaria CVM/PTE Nº 108/2020",
+      "category": "portarias",
+      "number": null,
+      "date": "2020-09-28"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_121.html",
+      "title": "Portaria CVM/PTE Nº 121/2020",
+      "category": "portarias",
+      "number": null,
+      "date": "2020-10-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_010.html",
+      "title": "Portaria CVM/PTE Nº 10/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-01-22"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_061.html",
+      "title": "Portaria CVM/PTE Nº 61/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-03-18"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_101.html",
+      "title": "Portaria CVM/PTE Nº 101/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-05-19"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_114.html",
+      "title": "Portaria CVM/PTE Nº 114/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-06-25"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_126.html",
+      "title": "Portaria CVM/PTE Nº 126/2021 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-07-21"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_155.html",
+      "title": "Portaria CVM/PTE Nº 155/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_156.html",
+      "title": "Portaria CVM/PTE Nº 156/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_157.html",
+      "title": "Portaria CVM/PTE Nº 157/2021 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_158.html",
+      "title": "Portaria CVM/PTE Nº 158/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_159.html",
+      "title": "Portaria CVM/PTE Nº 159/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_160.html",
+      "title": "Portaria CVM/PTE Nº 160/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_161.html",
+      "title": "Portaria CVM/PTE Nº 161/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_163.html",
+      "title": "Portaria CVM/PTE Nº 163/2021 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_164.html",
+      "title": "Portaria CVM/PTE Nº 164/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-08-31"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_172.html",
+      "title": "Portaria CVM/PTE Nº 172/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-09-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_173.html",
+      "title": "Portaria CVM/PTE Nº 173/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-09-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_188.html",
+      "title": "Portaria CVM/PTE Nº 188/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-10-20"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_211.html",
+      "title": "Portaria CVM/PTE Nº 211/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-12-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_212.html",
+      "title": "Portaria CVM/PTE Nº 212/2021 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-12-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2021_216.html",
+      "title": "Portaria CVM/PTE Nº 216/2021",
+      "category": "portarias",
+      "number": null,
+      "date": "2021-12-28"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_004.html",
+      "title": "Portaria CVM/PTE Nº 4/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-01-04"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_051.html",
+      "title": "Portaria CVM/PTE Nº 51/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-03-30"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_060.html",
+      "title": "Portaria CVM/PTE Nº 60/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-04-20"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_063.html",
+      "title": "Portaria CVM/PTE Nº 63/2022 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-05-03"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_071.html",
+      "title": "Portaria CVM/PTE Nº 71/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-05-13"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_091.html",
+      "title": "Portaria CVM/PTE Nº 91/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-07-06"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_100.html",
+      "title": "Portaria CVM/PTE Nº 100/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-07-12"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_101.html",
+      "title": "Portaria CVM/PTE Nº 101/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-07-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_102.html",
+      "title": "Portaria CVM/PTE Nº 102/2022 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-07-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_103.html",
+      "title": "Portaria CVM/PTE Nº 103/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-07-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_111.html",
+      "title": "Portaria CVM/PTE Nº 111/2022 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-07-21"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_123.html",
+      "title": "Portaria CVM/PTE Nº 123/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-08-30"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_147.html",
+      "title": "Portaria CVM/PTE Nº 147/2022 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-11-18"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2022_161.html",
+      "title": "Portaria CVM/PTE Nº 161/2022",
+      "category": "portarias",
+      "number": null,
+      "date": "2022-12-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_010.html",
+      "title": "Portaria CVM/PTE Nº 10/2023",
+      "category": "portarias",
+      "number": null,
+      "date": "2023-01-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_068.html",
+      "title": "Portaria CVM/PTE Nº 68/2023",
+      "category": "portarias",
+      "number": null,
+      "date": "2023-06-07"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_138.html",
+      "title": "Portaria CVM/PTE Nº 138/2023",
+      "category": "portarias",
+      "number": null,
+      "date": "2023-08-30"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_140.html",
+      "title": "Portaria CVM/PTE Nº 140/2023",
+      "category": "portarias",
+      "number": null,
+      "date": "2023-09-04"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_181.html",
+      "title": "Portaria CVM/PTE Nº 181/2023 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2023-12-20"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2023_182.html",
+      "title": "Portaria CVM/PTE Nº 182/2023 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2023-12-20"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_111.html",
+      "title": "Portaria CVM/PTE Nº 111/2024 (Revogada)",
+      "category": "portarias",
+      "number": null,
+      "date": "2024-10-25"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_123.html",
+      "title": "Portaria CVM/PTE Nº 123/2024",
+      "category": "portarias",
+      "number": null,
+      "date": "2024-12-04"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2024_132.html",
+      "title": "Portaria CVM/PTE Nº 132/2024",
+      "category": "portarias",
+      "number": null,
+      "date": "2024-12-20"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_017.html",
+      "title": "Portaria CVM/PTE Nº 17/2025",
+      "category": "portarias",
+      "number": null,
+      "date": "2025-02-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_026.html",
+      "title": "Portaria CVM/PTE Nº 26/2025",
+      "category": "portarias",
+      "number": null,
+      "date": "2025-03-07"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_031.html",
+      "title": "Portaria CVM/PTE Nº 31/2025",
+      "category": "portarias",
+      "number": null,
+      "date": "2025-03-14"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_071.html",
+      "title": "Portaria CVM/PTE Nº 71/2025",
+      "category": "portarias",
+      "number": null,
+      "date": "2025-06-02"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2025_114.html",
+      "title": "Portaria CVM/PTE Nº 114/2025",
+      "category": "portarias",
+      "number": null,
+      "date": "2025-09-19"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_081.html",
+      "title": "Portaria CVM/PTE Nº 81/2026",
+      "category": "portarias",
+      "number": null,
+      "date": "2026-04-15"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_139.html",
+      "title": "Portaria CVM/PTE Nº 139/2026",
+      "category": "portarias",
+      "number": null,
+      "date": "2026-06-12"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_176.html",
+      "title": "Portaria CVM/PTE Nº 176/2026",
+      "category": "portarias",
+      "number": null,
+      "date": "2026-07-15"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2026_177.html",
+      "title": "Portaria CVM/PTE Nº 177/2026",
+      "category": "portarias",
+      "number": null,
+      "date": "2026-07-15"
+    }
+  ]
+}

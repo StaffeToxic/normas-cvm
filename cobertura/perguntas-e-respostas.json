@@ -1,0 +1,72 @@
+{
+  "schema_versao": "2.0",
+  "gerado_em": "2026-12-26T01:00:34.807770Z",
+  "coleta": {
+    "modo": "completa",
+    "requisicoes": 5,
+    "falhas_http": 0
+  },
+  "categorias": [
+    {
+      "tipo": "Perguntas e Respostas",
+      "catalogo_total": 4,
+      "catalogo_metodo": "enumeração",
+      "publicados": 2,
+      "pendentes": 2,
+      "indisponiveis": 0,
+      "divergentes": 0,
+      "fora_de_escopo": 0
+    }
+  ],
+  "documentos": [
+    {
+      "id": "cvm-perguntas-e-respostas-atendimento-cvm",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/perguntas-e-respostas/cvm-perguntas-e-respostas-atendimento-cvm.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/perguntas_frequentes/atendimento/q01.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/perguntas_frequentes/atendimento/q01.html": "1c13f9f10b4ae2b0034214fb8d1fc6d01490385d5d481d3a5feabfe00cf5eec7"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-perguntas-e-respostas-fundo-157-perguntas-frequentes",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/perguntas-e-respostas/cvm-perguntas-e-respostas-fundo-157-perguntas-frequentes.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/investidor/fundo157/Fundo157-FAQ.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/investidor/fundo157/Fundo157-FAQ.pdf": "496a4a5a1b3e76e66be110ab3a0767a8651d4a60aa309d6acae79c6a7ee0688e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "fonte-gov-br-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://www.gov.br/cvm/pt-br/acesso-a-informacao-cvm/perguntas-frequentes-da-cvm",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "fonte-gov-br-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://www.gov.br/cvm/pt-br/assuntos/regulados/taxa-de-fiscalizacao/perguntas-frequentes",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    }
+  ],
+  "divergencias": []
+}

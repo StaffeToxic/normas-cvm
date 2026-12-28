@@ -1,0 +1,155 @@
+{
+  "schema_versao": "2.0",
+  "gerado_em": "2026-12-26T01:01:41.530314Z",
+  "coleta": {
+    "modo": "completa",
+    "requisicoes": 12,
+    "falhas_http": 0
+  },
+  "categorias": [
+    {
+      "tipo": "Manual",
+      "catalogo_total": 11,
+      "catalogo_metodo": "enumeração",
+      "publicados": 1,
+      "pendentes": 10,
+      "indisponiveis": 0,
+      "divergentes": 0,
+      "fora_de_escopo": 0
+    }
+  ],
+  "documentos": [
+    {
+      "id": "cvm-guia-administradores-de-carteira-envio-do-formulario-de-referencia",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/Guia_administradores_de_carteira__Envio_do_Formulario_de_Referencia.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/Guia_administradores_de_carteira__Envio_do_Formulario_de_Referencia.pdf": "3539555b4a459deeb738073d84c4b99003f51280e4b5824bb665cfcfb72b3314"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-guia-consultor-envio-do-formulario-de-referencia",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/consultores/Guia_2consultor__Envio_do_Formulario_de_Referencia.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/consultores/Guia_2consultor__Envio_do_Formulario_de_Referencia.pdf": "b081c9a16d1f3a4ec0885cb273b73461ac5a9706d98bcb78ace118972a2d3bd8"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-guia-envio-da-declaracao-eletronica-de-conformidade",
+      "estado": "pendente",
+      "motivo": "artefato https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf: imagem-nao-verificada; artefato https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/consultores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf: imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf",
+      "urls_alternativas": [
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/consultores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf"
+      ],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf": "699b576769910241969a07ae2526717497438cc4c1b501fc311cac92c4fc4a65",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/consultores/Guia__Envio_da_Declaracao_Eletronica_de_Conformidade.pdf": "699b576769910241969a07ae2526717497438cc4c1b501fc311cac92c4fc4a65"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-guia-para-atualizacao-cadastral-de-intermediarios-na-cvm-na-forma-da-instrucao-cvm-510",
+      "estado": "pendente",
+      "motivo": "ocr-pendente",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/corretoras/guiacvmatualizacaocadastralintermediarios.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/corretoras/guiacvmatualizacaocadastralintermediarios.pdf": "d6a0a4ad5ce35d852a5a7b4da03ce351a1125dc5593219f35aecbd9a1336ee6b"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-guia-para-credenciamento-de-administrador-de-carteira-pessoa-juridica",
+      "estado": "pendente",
+      "motivo": "imagem-nao-verificada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-acvm-credenciamento.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-acvm-credenciamento.pdf": "bfdf25c8b84607af1f1bb743361cc1bace4fa31134e5c78b26f8de92513e89c6"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-manual-de-envio-de-informacoes-periodicas-e-eventuais",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/manuais/cvm-manual-de-envio-de-informacoes-periodicas-e-eventuais.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/companhias/Manual-Sistema-de-Envio-de-Informacoes-Periodicas-e-Eventuais.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/companhias/Manual-Sistema-de-Envio-de-Informacoes-Periodicas-e-Eventuais.pdf": "1411e6c2b43631fca7b171549ba07346c533db36818aaa5ca1fb61ddc5c239cc"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "identidade-nao-confirmada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-administradores-de-carteira-envio-informe-cadastral-cvmweb.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-administradores-de-carteira-envio-informe-cadastral-cvmweb.pdf": "081150c9e03d3340d4be728f73f178173f5de52307c3f1e4cb0ffd584a07cbe2"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "identidade-nao-confirmada",
+      "arquivos": [],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-adminsitradores-de-carteira-envio-fr-cvmweb.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/administradores/guia-adminsitradores-de-carteira-envio-fr-cvmweb.pdf": "6cc3845f24ea1ed07e856d99c624c6e3803567fa20c467c0cb22db91429b277e"
+      },
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "fonte-gov-br-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/auditores-independentes/copy_of_ManualInfoAudiAuditorRegistradov2.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "fonte-gov-br-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/auditores-independentes/copy_of_ManualInfoAudiSolicitanteNovoRegistrov2.pdf",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    },
+    {
+      "id": null,
+      "estado": "pendente",
+      "motivo": "fonte-gov-br-revisao-manual",
+      "arquivos": [],
+      "fonte_cvm": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/auditores-independentes/resumo-comentado-das-normas-de-registro-e-atuacao-dos-auditores-independentes",
+      "urls_alternativas": [],
+      "sha256_fontes": {},
+      "verificado_em": "2026-12-26"
+    }
+  ],
+  "divergencias": []
+}

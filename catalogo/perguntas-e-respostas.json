@@ -1,0 +1,37 @@
+{
+  "schema_versao": "1.0",
+  "gerado_em": "2026-12-26T01:00:34.807770Z",
+  "metodo": "enumeracao",
+  "contador_divulgado": null,
+  "total": 4,
+  "registros": [
+    {
+      "url": "https://conteudo.cvm.gov.br/export/sites/cvm/menu/investidor/fundo157/Fundo157-FAQ.pdf",
+      "title": "FUNDO 157 – PERGUNTAS FREQUENTES",
+      "category": "perguntas-e-respostas",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/perguntas_frequentes/atendimento/q01.html",
+      "title": "Atendimento CVM",
+      "category": "perguntas-e-respostas",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://www.gov.br/cvm/pt-br/acesso-a-informacao-cvm/perguntas-frequentes-da-cvm",
+      "title": "Perguntas Frequentes da CVM",
+      "category": "perguntas-e-respostas",
+      "number": null,
+      "date": null
+    },
+    {
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/regulados/taxa-de-fiscalizacao/perguntas-frequentes",
+      "title": "Perguntas Frequentes: Taxa de Fiscalização",
+      "category": "perguntas-e-respostas",
+      "number": null,
+      "date": null
+    }
+  ]
+}
