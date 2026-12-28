@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T10:03:34.687106Z",
+  "gerado_em": "2026-12-28T07:10:18.087008Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 26,
+    "requisicoes": 16,
     "falhas_http": 0
   },
   "categorias": [
@@ -67,7 +67,7 @@
     {
       "id": "cvm-parecer-de-orientacao-12-1987",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare012.html",
       "urls_alternativas": [],
@@ -75,7 +75,7 @@
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare012.html": "c1b6ee925101c985fba0192d850ff8a3b7831cc06b445351322796801c9285af",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare012.pdf": "5c4e4b0ebda1ee6bcd4fdd631d8570e2ac216d6d200100b3bd6917215bc814b5"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-parecer-de-orientacao-13-1987",
@@ -95,7 +95,7 @@
     {
       "id": "cvm-parecer-de-orientacao-14-1987",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare014.html",
       "urls_alternativas": [],
@@ -103,7 +103,7 @@
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare014.html": "a09053e056b708bc6289a881a5a718e60e5d5c82ca7732d2fc73d2e5f55a378c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare014.pdf": "b824d0ee88f43b00da73d7bedca973cd8cb28fc6d12505554047db3ea184c7d7"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-parecer-de-orientacao-15-1987",

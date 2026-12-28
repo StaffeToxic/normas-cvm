@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T07:18:04.040627Z",
+  "gerado_em": "2026-12-28T05:36:07.183075Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 79,
+    "requisicoes": 29,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 789,
-      "pendentes": 121,
+      "publicados": 801,
+      "pendentes": 109,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -3739,7 +3739,7 @@
     {
       "id": "cvm-deliberacao-323-1999",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html",
       "urls_alternativas": [],
@@ -3747,7 +3747,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html": "9aa994d05b1f9375ba7a55832dd63750211ab2d212b890f981df729c4b1cd343",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli323.pdf": "82cceaa1dc82cedcd974d00a67ce30eb6e466d44c4530702a594821473836467"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-324-1999",
@@ -5004,16 +5004,18 @@
     },
     {
       "id": "cvm-deliberacao-40-1986",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1986/cvm-deliberacao-40-1986.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html": "686b12c1175702adfad7111d5f5dc18389411bd72962f4b39eaeb3395380c4b3",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli040.pdf": "a78d1fa6b6c20ad7d632e1e3beb76fcc4f05a8642336b871adb8f8d2b5966f8d"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-400-2001",
@@ -7101,7 +7103,7 @@
     {
       "id": "cvm-deliberacao-527-2007",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: heading-format, pdf-ordem-divergente, pdf-cabecalho-no-corpo, artifact-act-date",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli527.html",
       "urls_alternativas": [],
@@ -7109,7 +7111,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli527.html": "5405e617c9582dd561ef72fa6ea848cc9799a6bb4ce771fd869f5990dc932ac5",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli527.pdf": "f33def52d8c0c21f528b74ab89a9249af04b24291b9002cb7766eb857f8b942d"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-528-2007",
@@ -7715,7 +7717,7 @@
     {
       "id": "cvm-deliberacao-564-2008",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: heading-format, pdf-ordem-divergente, artifact-act-date",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli564.html",
       "urls_alternativas": [],
@@ -7723,7 +7725,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli564.html": "e581745ad210cc1eec4c9505a7477d5a4fbda3a630fa1751bea0013dcbfc977f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli564.pdf": "ee67fb328e686aa4cef5ef52413e0513e457eaa077e953b5bbc08fe29e52a2f8"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-565-2008",
@@ -7903,7 +7905,7 @@
     {
       "id": "cvm-deliberacao-576-2009",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli576.html",
       "urls_alternativas": [],
@@ -7911,7 +7913,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli576.html": "1189290313d8077140d4f6f9133358e1c162124d26f21b83fa080b523f5cc046",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli576.pdf": "ce67a35f9b4184ce48132292d53598633ec3c35238645a40298aa70491b2955a"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-577-2009",
@@ -8206,7 +8208,7 @@
     {
       "id": "cvm-deliberacao-595-2009",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: tabela-nao-reproduzida",
+      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: portao-fidelidade: pdf-ordem-divergente, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli595.html",
       "urls_alternativas": [],
@@ -8215,7 +8217,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli595consolid.pdf": "3e7cbc44cb152b0ad0cf052efd2326694ccc20c64fc4d8902f84a81fa8f62805",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli595.pdf": "5c96e618716798cb96fe6b5a8739a27554fb146df865ea745ea7a39f38eeb0bd"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-596-2009",
@@ -8434,16 +8436,18 @@
     },
     {
       "id": "cvm-deliberacao-609-2009",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-609-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html": "fe2ba019b21744d1399800411d46b4e379be3e9b66e865d3443c88ad7f0dca8d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli609.pdf": "d5b5a00da489a9a9356d682a1c9f6ded487196ccb45df696022091cc809a4d63"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-61-1988",
@@ -8505,16 +8509,18 @@
     },
     {
       "id": "cvm-deliberacao-613-2009",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-613-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html": "63d48c596574dca3f7749b93f81bfb0d3259040d34f244f64c57dcb1e8ee7a30",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli613.pdf": "24ac6ba57bd8c32f9134119e63462b9bde5ec218b3f676a998fd79ea03cf5426"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-614-2009",
@@ -8534,7 +8540,7 @@
     {
       "id": "cvm-deliberacao-615-2009",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html",
       "urls_alternativas": [],
@@ -8542,7 +8548,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html": "a3f43a98e42faefaa14201776b45a216b7f425db5f41f8cf10478ed55c1b896e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli615.pdf": "d5d5c3727ce6a7604ca0f0014602fbb73a0f62e5e7019ae1b8b022d0b48201b8"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-616-2009",
@@ -8632,16 +8638,18 @@
     },
     {
       "id": "cvm-deliberacao-621-2009",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-621-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli621.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli621.html": "b51008a34ec7e4d76a24a2b2d2d50b62f90516674115dc26976f65c66d2cfdb9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli621.pdf": "dc22a9d946f4c136026011367c842f1d5a6126dc923e826b59d9cf99f94afc8c"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-622-2010",
@@ -8869,7 +8877,7 @@
     {
       "id": "cvm-deliberacao-636-2010",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sobrescrito-isolado, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html",
       "urls_alternativas": [],
@@ -8877,7 +8885,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html": "049463d137c54a9a5baaed6c7d71eaf4d327329eba3ca7b6ba408c934189fc93",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli636.pdf": "bfb79b3868528c40c1111c34d6d802283f4020e026c4ca1876079d9b6212ffea"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-637-2010",
@@ -8912,7 +8920,7 @@
     {
       "id": "cvm-deliberacao-639-2010",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html",
       "urls_alternativas": [],
@@ -8920,7 +8928,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html": "89d326ce16250f2601b54933366f521d247c6f8d63feec134ef553c1fd9d0f37",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli639.pdf": "facc85ad919bd50942733602733e7e8862e421b3925ea5114e11f6eb56969c06"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-64-1988",
@@ -8955,7 +8963,7 @@
     {
       "id": "cvm-deliberacao-641-2010",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html",
       "urls_alternativas": [],
@@ -8963,7 +8971,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html": "4ef4992d955d3da5d39f3ebaf93654e807f4e1493aba3616656ae87874304841",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli641.pdf": "e31bff9d5ae44fbc4f5f5f4e871c672d8992bec1e7d89430521c4df9e917eee8"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-642-2010",
@@ -9482,7 +9490,7 @@
     {
       "id": "cvm-deliberacao-675-2011",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-ordem-divergente",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli675.html",
       "urls_alternativas": [],
@@ -9490,7 +9498,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli675.html": "f5e59add1bea7f9c02a0ac04639e8979a11302bde41f5e2680f9e82b12e33d7c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli675.pdf": "970c565ace3a3872a69033d32c5c656f7dde18ebec961b607bd33b324ad13696"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-676-2011",
@@ -9625,16 +9633,18 @@
     },
     {
       "id": "cvm-deliberacao-684-2012",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2012/cvm-deliberacao-684-2012.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli684.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli684.html": "2babc070b36eafce9ef4855d8b8ff9d942df6016468b3e825f26f49ba8d6c708",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli684.pdf": "7da6aa99ca33045721dcc2a617330b6a536beb444e1d9298278ba4e5571d3096"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-685-2012",
@@ -9741,29 +9751,33 @@
     },
     {
       "id": "cvm-deliberacao-691-2012",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2012/cvm-deliberacao-691-2012.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli691.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli691.html": "e23d75938d6e0c8e1fe5add7fc1ce94dcac870209954f7876b3b67e41c9a3f25",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli691.pdf": "8bf3907f335426e968fcc028f8fd088efa10477928f0add2f12955b31a3e73aa"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-692-2012",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2012/cvm-deliberacao-692-2012.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli692.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli692.html": "a13421844b8480248d6cd84be8b47178324e967851dacfc78cc80c5ab268cfb2",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli692.pdf": "366ff4ea2716c16704d4901290074b126597978d59d07e490b33751eb0e1c268"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-693-2012",
@@ -9796,7 +9810,7 @@
     {
       "id": "cvm-deliberacao-695-2012",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-extracao-divergente, pdf-ordem-divergente",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli695.html",
       "urls_alternativas": [],
@@ -9804,7 +9818,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli695.html": "1361d6f13ff3e7be6f5683bb377c34c96fb673c5cae459f5c560b732ae91042e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli695.pdf": "1fa29c72869db205a3c637aa90cb84a6ca0157a1819ef1ed0e208ade154e647c"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-696-2012",
@@ -10176,7 +10190,7 @@
     {
       "id": "cvm-deliberacao-718-2013",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "tachado-ambiguo",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli718.html",
       "urls_alternativas": [],
@@ -10184,7 +10198,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli718.html": "541a4d5c41519186a1027f43794639066f192b5c3ced6c2fa821c4895ef4e00c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli718.pdf": "2a4ad74770e63785cee481474681f9f1d778b41175afd4b8b3165421d1ee6a6d"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-719-2014",
@@ -11254,16 +11268,18 @@
     },
     {
       "id": "cvm-deliberacao-784-2017",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2017/cvm-deliberacao-784-2017.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli784.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli784.html": "77d69f148d16bcf44c4afacde3ffc5cdf1bd8f565200c45ec51082051d8ff066",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli784.pdf": "1b5e471a82af356951496b504a1480f0c081ae7c1d2201be5891c3e49674421f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-785-2017",
@@ -11431,16 +11447,18 @@
     },
     {
       "id": "cvm-deliberacao-795-2018",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2018/cvm-deliberacao-795-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli795.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli795.html": "75b286627c13e37842a3c54454d915dbfa02ec97800382fdfa3a2fda7dfe0313",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli795.pdf": "89b50b8147e17cad34469d21075ae95f53999f0e70c04172bb29b854275d6a24"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-796-2018",
@@ -11594,29 +11612,33 @@
     },
     {
       "id": "cvm-deliberacao-804-2018",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2018/cvm-deliberacao-804-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli804.html": "70fdcdd306a14ad3c52812a1645c08601fd52431a4a0137073a5f7e940d6a4d9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli804.pdf": "09f52425d1fb89c0fb7054c175a1de6b60a8b4a4c45e2a08e3d21a13d5d74cec"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-805-2018",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2018/cvm-deliberacao-805-2018.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html": "95bc74080930e6f8729c26831f8ce3759393614372a6d1a3c81c19764828a54d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli805.pdf": "66d40a14c535fc783997ef499f3eecb8ef106cbf06ba629095f5044075ebbbaa"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-806-2018",
@@ -12036,16 +12058,18 @@
     },
     {
       "id": "cvm-deliberacao-831-2019",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2019/cvm-deliberacao-831-2019.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli831.html": "b190436cdd951230a1b51edafac9093426c7ffe5f026c74db1e9f7bf7e0b062c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli831.pdf": "14e93ce0ac96ce72949bb64fa4ab22ce844603242738264c31ab4d317d740867"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-832-2019",
@@ -12108,7 +12132,7 @@
     {
       "id": "cvm-deliberacao-836-2019",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html",
       "urls_alternativas": [],
@@ -12116,7 +12140,7 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html": "bb4e1feca3737f3360bb57914c2d4d57281fc36783b5a267177e500b7113c6e0",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli836.pdf": "65460dde5e693a59da5c0b802271114f0490ab3d9f1ea7cd24c7b13161083cc5"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-837-2019",

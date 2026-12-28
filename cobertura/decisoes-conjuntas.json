@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T10:09:26.689793Z",
+  "gerado_em": "2026-12-28T07:14:05.972709Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 37,
+    "requisicoes": 25,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Decisão Conjunta",
       "catalogo_total": 34,
       "catalogo_metodo": "enumeração",
-      "publicados": 22,
-      "pendentes": 12,
+      "publicados": 27,
+      "pendentes": 7,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -80,7 +80,7 @@
     {
       "id": "cvm-decisao-conjunta-bacen-12-2002",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm12.html",
       "urls_alternativas": [],
@@ -88,7 +88,7 @@
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm12.html": "2533f7ba25fc1a6143453de37c0f9da003b6c3724e513ed11d3c634183208a44",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm12.pdf": "eb8deeb600804da6dd1c55ce37ff41bd8b6df960917929e5ce3c729dd5bba8a9"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-13-2003",
@@ -122,21 +122,23 @@
     },
     {
       "id": "cvm-decisao-conjunta-bacen-15-2005",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2005/cvm-decisao-conjunta-bacen-15-2005.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm15.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm15.html": "3ad773e564b2077a28562e3bc890987e1ac12859531a07f0eacca8ab02cbec89",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm15.pdf": "b6e82c32d7bef6788ca5cfb93acf161b913947cf84dfd7798f914bcfe4558384"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-16-2005",
       "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
+      "motivo": "portao-fidelidade: artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html",
       "urls_alternativas": [],
@@ -144,33 +146,37 @@
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html": "fcb2eaa109a90992d50f8e1f512297c8e961f04cca1f22663089bfbbb4c8ba56",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm16.pdf": "c6fa4d86dcb364159402c8309a4cb8d0f4e896861a1c3ccc43d6e1407a3bfdf8"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-17-2009",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2009/cvm-decisao-conjunta-bacen-17-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm17.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm17.html": "10364cd9251cb3569a1579dc2d8d477e3d1c5cc903cec9a7b4e23dd895b40f4d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm17.pdf": "46aeaae9de89fda34b4b4ba299d07a25388c527329cf08b5c3ab3d411105f5e9"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-18-2013",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2013/cvm-decisao-conjunta-bacen-18-2013.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm18.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm18.html": "7562b02bb54689f35e4678120a5c07511d3eba546c7d4de492655368afe10418",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm18.pdf": "4d813428245e7d3685ab5adbbd13dfec7370bab79307b987ab567d416af68dee"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-19-2017",
@@ -204,16 +210,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-bacen-3-1996",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/1996/cvm-decisao-conjunta-bacen-3-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm03.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm03.html": "6eba5ddb7c81ec61333f7822acd189822115349299fad0d87249d9006afc01ce",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm03.pdf": "c91b0d8759f56a6881cd1a60cfff427e0f3cd1e260e049fb84da173ad2121513"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-40-1991",
@@ -480,16 +488,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-spc-9-1999",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/1999/cvm-decisao-conjunta-spc-9-1999.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm09.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm09.html": "4bfc4f3d47b308308d17f93f797590f3b0f2d86c60552938c6afb74e24a90343",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm09.pdf": "037ce1c2fff0d50108b9056fb6caeb05d84c45ac7c3c7ebd55324eee6c2fb5bb"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": null,

@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-27T17:34:16.236449Z. Schema 2.0.
+Gerado em 2026-12-28T07:12:14.753983Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Nota Explicativa | 77 | 69 | 8 | 0 | 0 | 0 |
+| Nota Explicativa | 77 | 72 | 5 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ Gerado em 2026-12-27T17:34:16.236449Z. Schema 2.0.
 | cvm-nota-explicativa-29-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota029.html | reguladores/cvm/notas-explicativas/1984/cvm-nota-explicativa-29-1984.md |
 | cvm-nota-explicativa-3-1977 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota003.html | reguladores/cvm/notas-explicativas/1977/cvm-nota-explicativa-3-1977.md |
 | cvm-nota-explicativa-4-1977 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html | reguladores/cvm/notas-explicativas/1977/cvm-nota-explicativa-4-1977.md |
-| cvm-nota-explicativa-5-1978 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html |  |
+| cvm-nota-explicativa-5-1978 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html |  |
 | cvm-nota-explicativa-6-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota006.html | reguladores/cvm/notas-explicativas/1978/cvm-nota-explicativa-6-1978.md |
 | cvm-nota-explicativa-7-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html | reguladores/cvm/notas-explicativas/1978/cvm-nota-explicativa-7-1978.md |
 | cvm-nota-explicativa-8-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html | reguladores/cvm/notas-explicativas/1978/cvm-nota-explicativa-8-1978.md |
@@ -44,13 +44,13 @@ Gerado em 2026-12-27T17:34:16.236449Z. Schema 2.0.
 | cvm-nota-explicativa-instrucao-155-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota155.html | reguladores/cvm/notas-explicativas/1991/cvm-nota-explicativa-instrucao-155-1991.md |
 | cvm-nota-explicativa-instrucao-160-1991 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota160.html | reguladores/cvm/notas-explicativas/1991/cvm-nota-explicativa-instrucao-160-1991.md |
 | cvm-nota-explicativa-instrucao-189-1992 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota189.html |  |
-| cvm-nota-explicativa-instrucao-191-1992 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html |  |
+| cvm-nota-explicativa-instrucao-191-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html | reguladores/cvm/notas-explicativas/1992/cvm-nota-explicativa-instrucao-191-1992.md |
 | cvm-nota-explicativa-instrucao-192-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota192.html | reguladores/cvm/notas-explicativas/1992/cvm-nota-explicativa-instrucao-192-1992.md |
 | cvm-nota-explicativa-instrucao-204-1993 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota204.html | reguladores/cvm/notas-explicativas/1993/cvm-nota-explicativa-instrucao-204-1993.md |
-| cvm-nota-explicativa-instrucao-206-1994 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html |  |
+| cvm-nota-explicativa-instrucao-206-1994 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html | reguladores/cvm/notas-explicativas/1994/cvm-nota-explicativa-instrucao-206-1994.md |
 | cvm-nota-explicativa-instrucao-235-1995 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota235.html | reguladores/cvm/notas-explicativas/1995/cvm-nota-explicativa-instrucao-235-1995.md |
 | cvm-nota-explicativa-instrucao-237-1995 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota237.html | reguladores/cvm/notas-explicativas/1995/cvm-nota-explicativa-instrucao-237-1995.md |
-| cvm-nota-explicativa-instrucao-247-1996 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html |  |
+| cvm-nota-explicativa-instrucao-247-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html | reguladores/cvm/notas-explicativas/1996/cvm-nota-explicativa-instrucao-247-1996.md |
 | cvm-nota-explicativa-instrucao-308-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota308.html | reguladores/cvm/notas-explicativas/1999/cvm-nota-explicativa-instrucao-308-1999.md |
 | cvm-nota-explicativa-instrucao-315-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota315.html | reguladores/cvm/notas-explicativas/1999/cvm-nota-explicativa-instrucao-315-1999.md |
 | cvm-nota-explicativa-instrucao-346-2000 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota346.html | reguladores/cvm/notas-explicativas/2000/cvm-nota-explicativa-instrucao-346-2000.md |
@@ -88,7 +88,7 @@ Gerado em 2026-12-27T17:34:16.236449Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 24. Falhas HTTP: 0.
+Modo: completa. Requisições: 18. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -122,7 +122,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-nota-explicativa-29-1984 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota029.pdf : 86fdcb5fc03fa182ad9d4bf19e67349b144d9270dd583ab402d00e617ab635e3 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota029.html : e82ec775ec603300a7b8d11d8605284bd7726601af021fbaa695c87cc3d44369 |
 | cvm-nota-explicativa-3-1977 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota003.pdf : 82f03a6731edd360d9d8bd368ad4373f42e628f7ec4322f27909953b2e032775 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota003.html : 6f42d7ffd101b335296590090e27356c8aedfc46563365d6513a3ad1bc9aae67 |
 | cvm-nota-explicativa-4-1977 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota004.pdf : ec94b80a7e45447b1641b30972f7c6c1b11926752e7606e8eef64561ae9edf0c ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html : 4a4df1a602a52d446a04dd0ba1fa577a3729db184f77d2a653172d480141de45 |
-| cvm-nota-explicativa-5-1978 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota005.pdf : 037779d6112dde482c0550caa8aa20d7277d4b4a46093d920fa3040f66e57af9 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html : a208ef00116634dee631cc351c974676c1d01a2a4487a410fa4db1b420ec36af |
+| cvm-nota-explicativa-5-1978 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota005.pdf : 037779d6112dde482c0550caa8aa20d7277d4b4a46093d920fa3040f66e57af9 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html : a208ef00116634dee631cc351c974676c1d01a2a4487a410fa4db1b420ec36af |
 | cvm-nota-explicativa-6-1978 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota006.pdf : 26ac0ddb66a6650049716d69bdee18c67fd41dad4be684f311d490076feb3c99 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota006.html : c66d2105b6cecf8cd30d31e9b2233cb4aa7acd83b2ab4b75e967e3861cbead5f |
 | cvm-nota-explicativa-7-1978 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota007.pdf : 51a85c21ab4b9de7f4cd487f21652ab3aeafa40928d688f6825ec7d61d0e4c87 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html : b9be032405c2d6f104b34ab6264fca38245f8233d7f907ea0d3f6460414a5dc3 |
 | cvm-nota-explicativa-8-1978 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota008.pdf : d117fefe460d7a9b84497fa6228fd91fd742a660811eb83c2884f1733c748b9f ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html : db800b48a93a697c5f28dceca976360811cec0decef2792d8d185c4e9d42235b |
@@ -134,13 +134,13 @@ Nenhuma divergência registrada neste relatório.
 | cvm-nota-explicativa-instrucao-155-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota155.pdf : c41f1a178c9097ad5130538a75da6f28a984253e788d541b8d1eb257e5172210 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota155.html : 4c4c6d5efc0149c9a9b550a2f6cc0614d03f0e8d4a5789bf7aaf4b86f4a3ee7c |
 | cvm-nota-explicativa-instrucao-160-1991 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota160.pdf : d843f6cc58f40cad27e446ef45fa5269a55198a36765b0162b5629ce3c8fa234 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota160.html : b98c7d93c78fb802d9485116862c2a60642b9426816f57d3fa1a58623ebdcad9 |
 | cvm-nota-explicativa-instrucao-189-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota189.pdf : bbb8ea5874e0d52b127f404ef6e22802b610f749fd8964b837694888e3fc53ab ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota189.html : 6011da790ed617c0cee5b8832e8023f503b4dc3ed624aae33f46f7ade6ad8c3b |
-| cvm-nota-explicativa-instrucao-191-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota191.pdf : e15d04a2e3e66c38f67eaff64bab747db03c6ffa39baaf4a4d9a55b658cd8af3 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html : c7e7a8e51feebf6ebb5edca351204f34fc4ba11719ae14e74756fb524f1899fa |
+| cvm-nota-explicativa-instrucao-191-1992 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota191.pdf : e15d04a2e3e66c38f67eaff64bab747db03c6ffa39baaf4a4d9a55b658cd8af3 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota191.html : c7e7a8e51feebf6ebb5edca351204f34fc4ba11719ae14e74756fb524f1899fa |
 | cvm-nota-explicativa-instrucao-192-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota192.pdf : 0c6d6bf6be91b961e728b315eb6544d7ac488380378b83d6b8c4e9c5c2ad072e ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota192.html : 22f74f59dee27007399b5efef40a1802467b43c1938501a6d31497d2a52a67ad |
 | cvm-nota-explicativa-instrucao-204-1993 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota204.pdf : 9be5051fb4915d83618d30924bdf9ab5d17b06a812652b85eb0a392cd7ee170d ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota204.html : 8aa9c182069a8169ba96551a535ada78ab9cd8567044f67496575240516237f7 |
-| cvm-nota-explicativa-instrucao-206-1994 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota206.pdf : aec44ad56ce8060dbaf976e3b72b8415bcdd890310500d58496695aac9a61332 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html : 2677516aaff325beaa45a89732aab7b0264c0c22ddd8b559178d482dce8d7c84 |
+| cvm-nota-explicativa-instrucao-206-1994 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota206.pdf : aec44ad56ce8060dbaf976e3b72b8415bcdd890310500d58496695aac9a61332 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota206.html : 2677516aaff325beaa45a89732aab7b0264c0c22ddd8b559178d482dce8d7c84 |
 | cvm-nota-explicativa-instrucao-235-1995 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota235.pdf : c01e1991dcff13cfca16676fb4442118c0a1dc73656ffa5a61c17fb0daa715d1 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota235.html : 2edf9b9d2811702773a1819c17c3ea81c8043973b6d7bdb108a539afe2955689 |
 | cvm-nota-explicativa-instrucao-237-1995 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota237.pdf : 5bd201026d6d5a900a29889b58eb722b9c50009052a37d3cbc7aeeb8b74e52a4 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota237.html : 26a0d350ba79df954d19f1f7cd8080f0aa01759945490d5c479c4a7562ff7e8b |
-| cvm-nota-explicativa-instrucao-247-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota247.pdf : d64ec8748a7d4369d930b98826eb9993b51214f2a6fe064ef007f8c273406f3e ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html : 42dc9aee43ff48adc4710a3a606b6e24cd44088be147a73c62f47ec1a1ce23dd |
+| cvm-nota-explicativa-instrucao-247-1996 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota247.pdf : d64ec8748a7d4369d930b98826eb9993b51214f2a6fe064ef007f8c273406f3e ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota247.html : 42dc9aee43ff48adc4710a3a606b6e24cd44088be147a73c62f47ec1a1ce23dd |
 | cvm-nota-explicativa-instrucao-308-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota308.pdf : d713c09287ade2df5671dbf51517585f70205a88f55ef9d0bfe2d3d85cbc96c8 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota308.html : dc73422b0186a8bf35d18f354db08823ff9079df87dbcaa849de314adf56e155 |
 | cvm-nota-explicativa-instrucao-315-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota315.pdf : 344f78c8ef4a0288325448f0ef3d9f4f0f2b7d56ec1d813dab21bed15f4c7ce9 ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota315.html : 30c1e8296bf00475915742f9ab55160f43706008946e1083427e5839c1a99704 |
 | cvm-nota-explicativa-instrucao-346-2000 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota346.pdf : c3caeb1dcb260e01263e5432d68e42957f6c62a2ba2f2390e3f03477e168c29d ; https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota346.html : 842a2173d61639cb108e13d083024c73f7787a9b677498ceacd3043bbefe8ca4 |

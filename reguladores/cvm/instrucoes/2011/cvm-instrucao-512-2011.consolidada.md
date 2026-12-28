@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst512.html"
 sha256_fonte: "e1a93ffabeeeeae9870f77e6cf32532098c288e11ed5a98bbc13edeb5775a79b"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-26"
+baixado_em: "2026-12-28"
 anexos: [{"rotulo": "ANEXO 1 À INSTRUÇÃO CVM Nº 512, DE 20 DE DEZEMBRO DE 2011", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst512consolid.pdf", "sha256": "e1a93ffabeeeeae9870f77e6cf32532098c288e11ed5a98bbc13edeb5775a79b", "formato": "pdf"}, {"rotulo": "ANEXO V", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst512consolid.pdf", "sha256": "e1a93ffabeeeeae9870f77e6cf32532098c288e11ed5a98bbc13edeb5775a79b", "formato": "pdf"}, {"rotulo": "ANEXO 2 À INSTRUÇÃO CVM Nº 512, DE 20 DE DEZEMBRO DE 2011", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst512consolid.pdf", "sha256": "e1a93ffabeeeeae9870f77e6cf32532098c288e11ed5a98bbc13edeb5775a79b", "formato": "pdf"}]
 ---
 # Instrução CVM 512
@@ -158,25 +158,25 @@ PERFIL MENSAL DO [nome de fantasia do fundo] [CNPJ do fundo] Informações refer
 </table>
 
 <table>
-<tr><td>no preço das ações (IBOVESPA). Considerar o último dia útil do mês de referência.</td><td colspan="8"></td></tr>
-<tr><td>16) Qual a variação diária percentual esperada para o patrimônio do fundo caso ocorra uma variação negativa de 1% no principal fator de risco a que o fundo está exposto, caso não seja nenhum dos 3 citados anteriormente (juros, câmbio, bolsa). Considerar o último dia útil do mês de referência. Informar também qual foi o fator de risco considerado.</td><td colspan="4">Indicar o fator de risco.</td><td colspan="4">% PL numérico com duas casas decimais.</td></tr>
-<tr><td rowspan="7">17) Qual o valor nocional total de todos os contratos derivativos negociados em balcão mantidos pelo fundo, em % do patrimônio líquido, conforme tabela (informar valor numérico inteiro, contemplando a soma dos nocionais em módulo).</td><td colspan="4">Fator de Risco</td><td>Long</td><td colspan="2">Short</td><td>Colateral</td></tr>
-<tr><td colspan="4">IBOVESPA</td><td></td><td colspan="2"></td><td></td></tr>
-<tr><td colspan="4">Juros - Pré</td><td></td><td colspan="2"></td><td></td></tr>
-<tr><td colspan="4">Cupom Cambial</td><td></td><td colspan="2"></td><td></td></tr>
-<tr><td colspan="4">Dólar</td><td></td><td colspan="2"></td><td></td></tr>
-<tr><td colspan="4">Outros (especificar)</td><td></td><td colspan="2"></td><td></td></tr>
-<tr><td colspan="4">Totais</td><td></td><td colspan="2"></td><td></td></tr>
-<tr><td rowspan="3">18) Para operações cursadas em mercado de balcão, sem garantia de contraparte central, identifique os 3 maiores comitentes que atuaram como contraparte do fundo, informando o seu CPF/CNPJ, se é parte relacionada ao administrador ou gestor do fundo e o valor total das operações realizadas no mês por contraparte. O termo parte relacionada é aquele do artigo 86, § 1º, incs. II e III, da Instrução CVM nº 409, de 2004.</td><td>Comitente (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="4">% PL numérico com uma casa decimal</td></tr>
-<tr><td>Comitente (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="4">% PL numérico com uma casa decimal</td></tr>
-<tr><td>Comitente (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="4">% PL numérico com uma casa decimal</td></tr>
-<tr><td>19) Total dos ativos (em % do PL) em estoque de emissão de partes relacionadas. O termo parte relacionada é aquele do artigo 86, § 1º, incs. II e III, da Instrução CVM nº 409, de 2004.</td><td colspan="8">% PL numérico com uma casa decimal</td></tr>
-<tr><td rowspan="3">20) Relacionar os 3 maiores emissores de títulos de crédito privado que o fundo é credor, informando o CNPJ/CPF do emissor, se é parte relacionada ao administrador ou gestor do fundo, e o valor total aplicado pelo fundo, em % do seu patrimônio líquido. Considerar como de um mesmo emissor os ativos emitidos por partes relacionadas de um mesmo grupo econômico (informar CNPJ/CPF do emissor mais representativo). O termo parte relacionada é aquele do artigo 86, § 1º, incs. II e III, da Instrução CVM nº 409, de 2004.</td><td colspan="2">Emissor (CPF/CNPJ)</td><td colspan="4">Parte relacionada (S/N)</td><td colspan="2">% PL numérico com uma casa decimal</td></tr>
-<tr><td colspan="2">Emissor (CPF/CNPJ)</td><td colspan="4">Parte relacionada (S/N)</td><td colspan="2">% PL numérico com uma casa decimal</td></tr>
-<tr><td colspan="2">Emissor (CPF/CNPJ)</td><td colspan="4">Parte relacionada (S/N)</td><td colspan="2">% PL numérico com uma casa decimal</td></tr>
-<tr><td>21) Total dos ativos de crédito privado (em % do PL) em estoque.</td><td colspan="8">% PL numérico com uma casa decimal</td></tr>
-<tr><td>22) Caso o fundo cobre taxa de performance, informar se é vedada no regulamento a cobrança de taxa de performance quando o valor da cota do fundo for inferior ao seu valor por ocasião da última cobrança efetuada, na forma do disposto no § 2º do art. 62 da Instrução CVM nº 409, de 2004.</td><td colspan="8">(S/N)</td></tr>
-<tr><td>23) No caso de a resposta à pergunta anterior ser afirmativa, informar a data e o valor da cota do fundo quando da última cobrança de performance efetuada.</td><td colspan="3">Data no formato dd/mm/aaaa.</td><td colspan="5">Valor da cota, numérico com cinco casas decimais.</td></tr>
+<tr><td>no preço das ações (IBOVESPA). Considerar o último dia útil do mês de referência.</td><td colspan="7"></td></tr>
+<tr><td>16) Qual a variação diária percentual esperada para o patrimônio do fundo caso ocorra uma variação negativa de 1% no principal fator de risco a que o fundo está exposto, caso não seja nenhum dos 3 citados anteriormente (juros, câmbio, bolsa). Considerar o último dia útil do mês de referência. Informar também qual foi o fator de risco considerado.</td><td colspan="4">Indicar o fator de risco.</td><td colspan="3">% PL numérico com duas casas decimais.</td></tr>
+<tr><td rowspan="7">17) Qual o valor nocional total de todos os contratos derivativos negociados em balcão mantidos pelo fundo, em % do patrimônio líquido, conforme tabela (informar valor numérico inteiro, contemplando a soma dos nocionais em módulo).</td><td colspan="4">Fator de Risco</td><td>Long</td><td>Short</td><td>Colateral</td></tr>
+<tr><td colspan="4">IBOVESPA</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Juros - Pré</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Cupom Cambial</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Dólar</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Outros (especificar)</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Totais</td><td></td><td></td><td></td></tr>
+<tr><td rowspan="3">18) Para operações cursadas em mercado de balcão, sem garantia de contraparte central, identifique os 3 maiores comitentes que atuaram como contraparte do fundo, informando o seu CPF/CNPJ, se é parte relacionada ao administrador ou gestor do fundo e o valor total das operações realizadas no mês por contraparte. O termo parte relacionada é aquele do artigo 86, § 1º, incs. II e III, da Instrução CVM nº 409, de 2004.</td><td>Comitente (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="3">% PL numérico com uma casa decimal</td></tr>
+<tr><td>Comitente (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="3">% PL numérico com uma casa decimal</td></tr>
+<tr><td>Comitente (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="3">% PL numérico com uma casa decimal</td></tr>
+<tr><td>19) Total dos ativos (em % do PL) em estoque de emissão de partes relacionadas. O termo parte relacionada é aquele do artigo 86, § 1º, incs. II e III, da Instrução CVM nº 409, de 2004.</td><td colspan="7">% PL numérico com uma casa decimal</td></tr>
+<tr><td rowspan="3">20) Relacionar os 3 maiores emissores de títulos de crédito privado que o fundo é credor, informando o CNPJ/CPF do emissor, se é parte relacionada ao administrador ou gestor do fundo, e o valor total aplicado pelo fundo, em % do seu patrimônio líquido. Considerar como de um mesmo emissor os ativos emitidos por partes relacionadas de um mesmo grupo econômico (informar CNPJ/CPF do emissor mais representativo). O termo parte relacionada é aquele do artigo 86, § 1º, incs. II e III, da Instrução CVM nº 409, de 2004.</td><td colspan="2">Emissor (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="2">% PL numérico com uma casa decimal</td></tr>
+<tr><td colspan="2">Emissor (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="2">% PL numérico com uma casa decimal</td></tr>
+<tr><td colspan="2">Emissor (CPF/CNPJ)</td><td colspan="3">Parte relacionada (S/N)</td><td colspan="2">% PL numérico com uma casa decimal</td></tr>
+<tr><td>21) Total dos ativos de crédito privado (em % do PL) em estoque.</td><td colspan="7">% PL numérico com uma casa decimal</td></tr>
+<tr><td>22) Caso o fundo cobre taxa de performance, informar se é vedada no regulamento a cobrança de taxa de performance quando o valor da cota do fundo for inferior ao seu valor por ocasião da última cobrança efetuada, na forma do disposto no § 2º do art. 62 da Instrução CVM nº 409, de 2004.</td><td colspan="7">(S/N)</td></tr>
+<tr><td>23) No caso de a resposta à pergunta anterior ser afirmativa, informar a data e o valor da cota do fundo quando da última cobrança de performance efetuada.</td><td colspan="3">Data no formato dd/mm/aaaa.</td><td colspan="4">Valor da cota, numérico com cinco casas decimais.</td></tr>
 </table>
 
 Nota relativa aos FIC-FI: As questões 5, 6 e 11 a 16 não precisam ser respondidas pelos administradores dos fundos de investimento em cotas que atendam o disposto no caput do art. 115-A da Instrução CVM nº 409, de 2004
