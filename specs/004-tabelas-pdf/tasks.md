@@ -10,3 +10,5 @@
 - [ ] T008 Revisão humana da amostra (SC-004 da feature 003), incluindo ao menos três normas com tabela. Só o mantenedor libera.
 - [x] T043 Blocos de largura fixa em `convert/pdf_columns.py` e `gates/pdf_columns.py`; cantos abertos, bordas duplas, quebras de página, bordas do SEI e assinaturas com nota de publicação.
 - [x] T044 Depois do merge: repetir os pendentes na nuvem e abrir o PR de dados. Resultado: 87 atos a mais.
+- [x] T045 Recusas falsas do portão: títulos de corrida, notas, índices e anexos (R-6).
+- [ ] T047 Depois do merge: repetir os pendentes na nuvem e abrir o PR de dados. blockedBy=[merge]

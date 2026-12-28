@@ -102,7 +102,7 @@ _BODIES_RE = re.compile(r"\s*(?:[A-ZÀ-Ú]+ )+\s{2,}COMISSÃO DE VALORES MOBILI�
 _FIELD_RE = re.compile(r"[^:]+:|[\[(]\s*[\])]\s*\S.*")
 
 
-_WRAPPED_ENTRY_RE = re.compile(r"(\s*(?:(?=.*[^\W\d]{2})\S.*?\s+)?)(\d+[A-Z]*(?:\s*[-–]{1,2}\s*\d+[A-Z]*)*)\s*")
+_WRAPPED_ENTRY_RE = re.compile(r"(\s*(?:(?=.*[^\W\d]{2})\S.*?\s+)?)(?<![-–] )((?:[A-Z]{1,3}(?=\d+[A-Z]*\s*(?:[-–]|$)))?\d+(?:\.\d+)*[A-Z]*(?:\s*[-–]{1,2}\s*[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]*)*)\s*")
 
 
 def _join_wrapped_entry(line: str, following: list[str], raw: str = "", near: bool = True) -> tuple[str, int]:
@@ -122,7 +122,7 @@ def _join_wrapped_entry(line: str, following: list[str], raw: str = "", near: bo
     if not size:
         for taken in range(1, len(below) + 1):
             texts = [text for _, text in below[:taken]]
-            if not re.match(r"\w", texts[-1]) or gap.search(texts[-1]):
+            if not re.match(r"[\w(]", texts[-1]) or gap.search(texts[-1]):
                 break
             if "".join("".join([found[1], *texts, found[2]]).split()) in raw and "".join((line + texts[0]).split()) not in raw:
                 size = taken

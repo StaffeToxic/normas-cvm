@@ -124,7 +124,7 @@ _HEADING_RE = re.compile(
     r"\s+(?P<number>(?:[IVXLCDM]+|\d+)\b|[A-Z]\.(?=\s))",
     re.IGNORECASE,
 )
-_ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo\s+Normativo(?=\s+[IVXLCDM]+$)|Anexo(?=\s+[IVXLCDM]+\s+[–(][^.;:]{3,80}$|\s+(?:\d+|[IVXLCDM]+)(?:-[A-Z])?$|\s+[A-Z]\s+à\s+Resolução\s+CVM\s+nº\s+\d+,\s+de\s+[^.;:]{8,25}\d{4}(?:,\s+(?i:com\s+as?\s+altera)[^.;:]+)?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b"
+_ANNEX_RE = re.compile(r"^(?:ANEXO(?:\s+NORMATIVO)?|Anexo\s+Normativo(?=\s+[IVXLCDM]+$)|Anexo(?=\s+[IVXLCDM]+\s+[–(][^.;:]{3,80}$|\s+[A-Z]\s+–\s[^.;:]{3,80}$|\s+(?:\d+|[IVXLCDM]+)(?:-(?:[A-Z]|[IVXLC]+))?$|\s+[A-Z]\s+à\s+Resolução\s+CVM\s+nº\s+\d+,\s+de\s+[^.;:]{8,25}\d{4}(?:,\s+(?i:com\s+as?\s+altera)[^.;:]+)?$))\s+[“\"]?(?P<label>[IVXLCDM]+|[A-Z]|\d+)\b"
                        # The only annex of an act has no number, only a name.
                        r"|^ANEXO(?=\s+[A-ZÀ-Ý][A-ZÀ-Ý ,–-]{15,}$|\s+À\s+(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO)\s+CVM\b)")
 
@@ -339,7 +339,7 @@ _OPENING_TITLE_RE = re.compile(
     r"^(?:(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))?) CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO)(?= N)"
     r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)(?:[ -]| - )CONJUNT[AO](?: [A-Z]+/[A-Z]+)?) N[ºO°o.]*\s*|PORTARIA CVM/[A-Z]+/Nº )"
     r"\d+\s*,?\s+DE,?\s+\d{1,2}[ºo°]?\s+DE\s+[A-ZÇ]+\s+DE\s+\d{4}\s*\.?$|^NOTA EXPLICATIVA CVM Nº \d+(?:/\d{2})?\.?$"
-    r"|^EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA [A-Z/]+ N[ºO°o.]*\s*\d+/\d{2,4}$")
+    r"|^EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA(?: [A-Z/]+)?(?: N[ºO°o.]*)?\s*\d+/\d{2,4}\.?$")
 #: Older consolidated acts open with a banner before the title.
 _BANNER_RE = re.compile(r"^TEXTO INTEGRAL D[AO] ")
 
@@ -442,7 +442,7 @@ _SEI_HEADER = (r"\d{2}/\d{2}/(?:\d{4}|\d{2})(?:,? \d{2}:\d{2})? (?:SEI/CVM - \d+
 
 
 #: The draft inside a call for comments repeats its own title, with the number still blank, on each page.
-_DRAFT_TITLE_RE = re.compile(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO) CVM Nº \[[^\]\d]*\], DE \[[^\]\d]*\] DE \[[^\]\d]*\] DE \d{4}")
+_DRAFT_TITLE_RE = re.compile(r"(?:RESOLUÇÃO|INSTRUÇÃO|DELIBERAÇÃO) CVM Nº \[[^\]\d]*\], DE \[[^\]\d]*\] DE \[[^\]\d]*\] DE (?:\d{4}|\d{0,3}\[[^\]\d]*\])")
 
 
 def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]:
@@ -452,6 +452,7 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
     the text, where the publication gate can refuse it.
     """
     title = draft = None
+    known: set[str] = set()
     cleaned: list[str] = []
     edits: list[Edit] = []
     for number, page in enumerate(pages, 1):
@@ -469,7 +470,8 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
                 kind = "stray-letter"
             elif re.fullmatch(_SEI_HEADER, collapsed):
                 kind = "system-header"
-            elif number > 1 and title is not None and _title_key(collapsed) in (title, title + str(number)):
+            elif number > 1 and title is not None and (_title_key(collapsed) in (title, title + str(number)) or collapsed in known
+                                                       or _title_key(_numbered_title(collapsed, number, len(pages))) == title):
                 kind = "running-title"
             elif draft is not None and collapsed == draft:
                 kind = "draft-title"
@@ -482,12 +484,16 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
                 if opening and _BANNER_RE.match(collapsed):
                     # Some have only the banner, which contains the title.
                     collapsed = next((text for text in opening if _ACT_TITLE_RE.match(text)), _BANNER_RE.sub("", collapsed))
+                    # The banner may be cut before the year.
+                    if re.search(r"\bDE$", collapsed) and len(opening) > 1 and re.match(r"\d{4}\b", opening[1]):
+                        collapsed += " " + opening[1]
                 if opening and _ACT_TITLE_RE.match(collapsed):
                     title = _title_key(collapsed)
                     # A consolidated act adds the amending acts after the date, only on the first page.
                     dated = re.match(r".*?\bDE\s+\d{4}(?=\W+COM\b)", collapsed, re.I)
                     if dated:
                         title = _title_key(dated[0])
+                    known = _variant_titles(pages, dated[0] if dated else collapsed)
                 break
             edits.append(Edit(number, kind, collapsed))
             start = index + 1
@@ -513,10 +519,33 @@ def strip_page_furniture(pages: list[str]) -> tuple[list[str], tuple[Edit, ...]]
     return cleaned, tuple(edits)
 
 
+def _numbered_title(text: str, number: int, total: int) -> str:
+    """Take off the date and the page that some letters add to their title, or return nothing."""
+    found = re.fullmatch(r"(OF[ÍI]CIO-CIRCULAR/.+?/\d{4})(?:, de \d\d/\d\d/\d{4})? – (?:fls\.|página) 0*(\d+)(?:/(\d+))?\.?", text, re.I)
+    return found[1] if found and int(found[2]) == number and found[3] in (None, str(total)) else ""
+
+
+def _variant_titles(pages: list[str], title: str) -> set[str]:
+    """Return the title that every page after the first repeats, when it has one other number than the act.
+
+    Several files were typed over the one of another day: "DE 05 DE JUNHO" is "DE 08 DE JUNHO" from the second page on.
+    """
+    def parts(text: str) -> list[str]:
+        return re.findall(r"\d+|\D+", _title_key(text))
+
+    tops = [{line for line in [collapse_whitespace(line) for line in page.split("\n") if line.strip()][:8]
+             if _ACT_TITLE_RE.match(line)} for page in pages[1:]]
+    act = parts(title)
+    return {line for line in (set.intersection(*tops) if tops else ()) if len(parts(line)) == len(act) and [
+        one.isdecimal() and other.isdecimal() for one, other in zip(parts(line), act) if one != other] == [True]
+        # One page does not repeat the title: there the number of the act has to be right.
+        and (len(pages) > 2 or parts(line)[1] == act[1])}
+
+
 def _title_key(text: str) -> str:
     """Reduce a title to its letters and numbers: the pages of one file write "Nº 8" and "No 08"."""
     # The pages of one call write "SDM Nº 02/2012", "SDM Nº 02/12" and "Nº 02/12".
-    text = re.sub(r"^(EDITAL DE \w+ PÚBLICA)(?: [A-Z]{2,4})?( N\S*\s*\d+\s*/\s*)(?:20)?(\d{2})(?=$| \d{1,3}$)", r"\1\2\3", text, flags=re.IGNORECASE)
+    text = re.sub(r"^(EDITAL DE \w+ PÚBLICA)(?: [A-Z]{2,4}(?= ))?(?: N\D{0,3})?\s*(\d+\s*/\s*)(?:20)?(\d{2})(?=\.?$| \d{1,3}$)", r"\1 nº \2\3", text, flags=re.IGNORECASE)
     text = re.sub(r"(?<!\d)0+(?=\d)", "", unicodedata.normalize("NFKC", text.replace("°", "º")).casefold())
     # Some guidance opinions and deliberations add "CVM" on some pages of the same file.
     return re.sub(r"^(parecerdeorientação|deliberação)cvm", r"\1", re.sub(r"\W", "", text))
