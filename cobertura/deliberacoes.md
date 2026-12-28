@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-27T07:18:04.040627Z. Schema 2.0.
+Gerado em 2026-12-28T05:13:57.853871Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 789 | 121 | 0 | 0 | 0 |
+| Deliberação | 910 | 790 | 120 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -342,7 +342,7 @@ Gerado em 2026-12-27T07:18:04.040627Z. Schema 2.0.
 | cvm-deliberacao-398-2001 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli398.html | reguladores/cvm/deliberacoes/2001/cvm-deliberacao-398-2001.md |
 | cvm-deliberacao-399-2001 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli399.html | reguladores/cvm/deliberacoes/2001/cvm-deliberacao-399-2001.md |
 | cvm-deliberacao-4-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli004.html | reguladores/cvm/deliberacoes/1979/cvm-deliberacao-4-1979.md |
-| cvm-deliberacao-40-1986 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html |  |
+| cvm-deliberacao-40-1986 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html | reguladores/cvm/deliberacoes/1986/cvm-deliberacao-40-1986.md |
 | cvm-deliberacao-400-2001 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli400.html | reguladores/cvm/deliberacoes/2001/cvm-deliberacao-400-2001.md |
 | cvm-deliberacao-401-2001 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli401.html | reguladores/cvm/deliberacoes/2001/cvm-deliberacao-401-2001.md |
 | cvm-deliberacao-402-2001 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli402.html | reguladores/cvm/deliberacoes/2001/cvm-deliberacao-402-2001.md |
@@ -921,7 +921,7 @@ Gerado em 2026-12-27T07:18:04.040627Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 79. Falhas HTTP: 0.
+Modo: completa. Requisições: 27. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -1265,7 +1265,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-deliberacao-398-2001 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli398.pdf : 0195718873c5641f197aeb41e6cbddcf2b1328f69adb877470c34acb3b466ed2 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli398.html : 513c5ad5122aa918269b87fbc21a2d454face5d0f9e497c223f053deda09819c |
 | cvm-deliberacao-399-2001 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli399.pdf : ab1dada23b5dbf7a49a6b4c9f77f9427eecaab5f78a06b4d377292c573f15c8a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli399.html : 34c31735fdf82f7cecea02a76469f691059ce79bab172ac4f1c8459ae28d687b |
 | cvm-deliberacao-4-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli004.pdf : 3995160544bdfa8f72d3a8e1d1baa39aaad9449a95790adc6f4f041131a4249a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli004.html : 90fef9972ee0e24805701b97bb6eaa3e923487da3cc8a09f9d0ea9385963c1e2 |
-| cvm-deliberacao-40-1986 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli040.pdf : a78d1fa6b6c20ad7d632e1e3beb76fcc4f05a8642336b871adb8f8d2b5966f8d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html : 686b12c1175702adfad7111d5f5dc18389411bd72962f4b39eaeb3395380c4b3 |
+| cvm-deliberacao-40-1986 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli040.pdf : a78d1fa6b6c20ad7d632e1e3beb76fcc4f05a8642336b871adb8f8d2b5966f8d ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html : 686b12c1175702adfad7111d5f5dc18389411bd72962f4b39eaeb3395380c4b3 |
 | cvm-deliberacao-400-2001 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli400.pdf : fd93e3e243998f85d2571d065ec28227f5f2c30ac5aebc038145fb6e784565e7 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli400.html : f4a3bf4731fb6b9cd5906f5bede36d9f543a0aa9fe031d39d9118f3b87997a42 |
 | cvm-deliberacao-401-2001 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli401.pdf : aa39148147446722f1fd890e4ebea0bc84906de066d96b77aefea2b02a937976 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli401.html : 381e9c8e43b478a8d35ad1ad344b377c4868128670df0aa2ba3ee63d21bbcb77 |
 | cvm-deliberacao-402-2001 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli402.pdf : a35f19d96792b5223d03c9a793399e33509e478e5f0f937f50b8e33e14b433d7 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli402.html : 5217502b531617796166f187eec5681fc06ffe5e2ca8735d6752bce00304e2ca |

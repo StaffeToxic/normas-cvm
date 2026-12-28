@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-27T07:18:04.040627Z",
+  "gerado_em": "2026-12-28T05:13:57.853871Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 79,
+    "requisicoes": 27,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 789,
-      "pendentes": 121,
+      "publicados": 790,
+      "pendentes": 120,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -5004,16 +5004,18 @@
     },
     {
       "id": "cvm-deliberacao-40-1986",
-      "estado": "pendente",
-      "motivo": "tabela-nao-reproduzida",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1986/cvm-deliberacao-40-1986.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli040.html": "686b12c1175702adfad7111d5f5dc18389411bd72962f4b39eaeb3395380c4b3",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli040.pdf": "a78d1fa6b6c20ad7d632e1e3beb76fcc4f05a8642336b871adb8f8d2b5966f8d"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-400-2001",
