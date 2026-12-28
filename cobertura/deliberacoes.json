@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T05:36:07.183075Z",
+  "gerado_em": "2026-12-28T20:11:55.711035Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 29,
+    "requisicoes": 81,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 801,
-      "pendentes": 109,
+      "publicados": 805,
+      "pendentes": 105,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -7890,9 +7890,12 @@
     },
     {
       "id": "cvm-deliberacao-575-2009",
-      "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date; publicação original: portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-575-2009.consolidada.md",
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-575-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli575.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -7900,13 +7903,15 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli575consolid.pdf": "c5a9754c3320f7b70cdbfe813ed4af3ee3f96e0d1af7c2f306b129795c30542b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli575.pdf": "e06469547ff06468a2d41ceb3f6dbfe9b61ef7f4f65aeff8ae35506c36e8a9b4"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-576-2009",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-576-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli576.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -7917,16 +7922,18 @@
     },
     {
       "id": "cvm-deliberacao-577-2009",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-577-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli577.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli577.html": "7da4d64e3a65f1cc01cd0c1c2d9f9db07581a34bef8e337887dae65e7e551f28",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli577.pdf": "52aecfa614ea99957de16e840b45b87c186c7b02b12d4c05732140686dc1454b"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-578-2009",
@@ -8234,16 +8241,18 @@
     },
     {
       "id": "cvm-deliberacao-597-2009",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-nota-no-meio",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2009/cvm-deliberacao-597-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli597.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli597.html": "ec436b2f29adda15d8eb445b315db3875cf0f06a8440a190d9b37d4f14b6caa9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli597.pdf": "7b2b7017141df5c1f2518abaf64fcc0a976b143783c22c954ace0904319f6ef2"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-deliberacao-598-2009",
