@@ -74,9 +74,11 @@ class DrawnTable:
 
     Each cell lists its ``(page, left, top, right, bottom)`` boxes in points:
     one, or more when a page break splits the row. Cells are in reading order.
+    ``blank`` has the boxes at a corner of the grid that the file leaves without borders.
     """
 
     cells: tuple[tuple[tuple[int, float, float, float, float], ...], ...]
+    blank: tuple[tuple[int, float, float, float, float], ...] = ()
 
 
 @dataclass(frozen=True, slots=True)

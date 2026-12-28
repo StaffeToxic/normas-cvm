@@ -16,6 +16,8 @@ __all__ = ["split_signers"]
 
 _OFFICE_RE = re.compile(r"\b(?:Presidente|Diretora?|Ministr[oa]|(?:Sub)?secret[áa]ri[oa]|Superintendente|Gerente)\b", re.I)
 _SIGNED_RE = re.compile(r"(?:Original\s+)?assinado\s+(?:eletronicamente\s+|digitalmente\s+)?por", re.I)
+#: The older joint acts say below the signatures where they were published.
+_NOTE_RE = re.compile(r"\(?\s*Publicad[ao] no D\.?\s?O\.?\s?U\.? de \d.{0,45}", re.I)
 #: The free space between the columns, in points, and the most lines a signature takes.
 _GUTTER, _ROWS = 9, 6
 
@@ -53,6 +55,12 @@ def split_signers(page: str, words, ignored=()) -> str:
     lines = [sorted(line) for line in word_lines(words)]
     while lines and " ".join(word[4] for word in lines[-1]) in ignored:
         lines.pop()
+    written = page.rstrip().split("\n")
+    if lines and _NOTE_RE.fullmatch(" ".join(written[-1].split())) and "".join(written[-1].split()) == "".join(word[4] for word in lines[-1]):
+        note = " ".join(written.pop().split())
+        lines.pop()
+        above = split_signers("\n".join(written), [word for line in lines for word in line])
+        return page if above == "\n".join(written) else f"{above}\n\n{note}"
     for size in range(min(_ROWS, len(lines)), 1, -1):
         block = lines[-size:]
         # A department may have a number ("Acompanhamento de Empresas 5"); any other number may be a value.

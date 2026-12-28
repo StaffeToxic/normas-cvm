@@ -19,6 +19,7 @@ import math
 import re
 import statistics
 
+from cvm_archive.convert.pdf_columns import lift_columns, render_columns
 from cvm_archive.convert.pdf_notes import place_notes, split_notes
 from cvm_archive.convert.pdf_signers import split_signers
 from cvm_archive.convert.pdf_strikes import UnclearStrike, mark_struck, struck_characters, without_strikes
@@ -64,10 +65,13 @@ _OFFICE_RE = re.compile(r"(?:Presidente|Diretora?|Superintendente|Gerente|Chefe|
 _MARKER_GAP_RE = re.compile(
     r"^\s*[“\"]?(?:Art\.\s*\S+|o|\(\d+\)|Assunto:|Objeto:|§\s*\S+|Par[áa]grafo\s+[úu]nico\.|[IVXLCDM]+(?:-[A-Z])?\s*[-–—.]?|[a-z][.)-]|[A-Z]\)|\(\*+\)|\d+-[A-Z]\.|\d+(?=\s+[A-ZÀ-Ú][^|]{8,}:$)|[ivxl]+[.)]|\([a-z]+\)|[^\w\s\[(]|\d+(?:\.\d+)*[.)]"
     r"|(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]{1,2})(?:\.\d+)*[.)]"
+    r"|[A-Z]\.|\d+(?:\.\d+)*-(?=\s+[^\W\d])|[IVXLCDM]+\)"
     # A number such as "3.3" opens a title without figures.
     r"|\d+(?:\.\d+)+(?=\s+[A-ZÀ-Ú][^\d|]{12,}$)"
     # So does "6.1" a phrase of a list, which ends as one.
     r"|\d+(?:\.\d+)+(?=\s+[a-zà-ú][^|]{10,}[;.]$)"
+    # An item may have nothing but the sign of an omitted or eliminated text.
+    r"|\d+[A-Z]{0,2}(?=\s+(?:\(\.\.\.\)|[\[(](?:[Ee]liminad|[Rr]evogad)[oa]s?[\])])\.?$)"
     # An item number without punctuation counts only before a long sentence.
     r"|(?:[A-Z]{2}\s)?[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}(?=\s+[“\"]?[A-ZÀ-Ú].{45}))\s+"
 )
@@ -186,9 +190,102 @@ def _justified_lines(words) -> set[str]:
     found = set()
     for line in word_lines(words):
         gaps = [after[0] - before[2] for before, after in zip(line, line[1:])]
+        if len(gaps) > 5 and re.fullmatch(r"\d+\.", line[0][4]):
+            gaps = gaps[1:]
         # A short line needs equal gaps, and no numbers that could be the values of a row.
         equal = len(gaps) == 3 and max(gaps) <= 1.05 * min(gaps) and not any(re.search(r"\d", word[4]) for word in line[1:])
         if equal or (len(gaps) >= 4 and max(gaps) <= 1.6 * statistics.median(gaps)):
+            found.add("".join(word[4] for word in line))
+    return found
+
+
+def _crosses(line, left: float, right: float) -> bool:
+    """Tell whether the words of a line run over a place, with no more than ordinary spaces in it."""
+    size = line[0][3] - line[0][1]
+    ends = [(before[2], after[0]) for before, after in zip(line, line[1:])]
+    return line[0][0] < left and line[-1][2] > right and all(
+        min(right, stop) - max(left, start) <= 0.8 * size for start, stop in ends)
+
+
+def _neighbours(lines, number: int, reach: float) -> list:
+    """Return the lines right above and right below, when they are near enough to be of the same block."""
+    middle = lambda line: statistics.median((word[1] + word[3]) / 2 for word in line)
+    size = max(word[3] - word[1] for word in lines[number])
+    return [lines[other] for other in (number - 1, number + 1)
+            if 0 <= other < len(lines) and abs(middle(lines[other]) - middle(lines[number])) < reach * size]
+
+
+#: The label of an item: "(a)", "3.1.", "IN5", "AG24", "19D".
+_LABEL_RE = re.compile(r"[“\"]?\(?(?:[A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2}|[a-z]|[ivxl]+)[.)]?|[•●▪–-]")
+
+
+def _flowing_lines(words) -> set[str]:
+    """Return the lines whose wide gaps are inside a paragraph.
+
+    Either the lines beside them run across the same place, or a long line fills the
+    column with one gap that no line beside it repeats. Between two columns the gap would go on.
+    """
+    lines, found = word_lines(words), set()
+    ends = [line[-1][2] for line in lines]
+    for number, line in enumerate(lines):
+        size = max(word[3] - word[1] for word in line)
+        gaps = [(index, before[2], after[0]) for index, (before, after) in enumerate(zip(line, line[1:]), 1) if after[0] - before[2] > 0.8 * size]
+        # The space after the label of an item belongs to the item.
+        long = len(re.findall(r"[^\W\d]{2,}", " ".join(word[4] for word in line))) >= 8
+        if gaps and gaps[0][0] == 1 and _LABEL_RE.fullmatch(line[0][4]) and (long or line[0][4][-1] in ".)"):
+            gaps.pop(0)
+        if line[0][4] in ("Art.", "Art", "§") and long:
+            gaps = [gap for gap in gaps if gap[0] > 3 or line[gap[0] - 1][4][-1].isalpha() and len(line[gap[0] - 1][4]) > 1]
+        near = _neighbours(lines, number, 2.2)
+        full = sum(abs(end - line[-1][2]) <= 3 for end in ends) > 1 and line[-1][2] >= max(ends) - 6
+        wide = [gap for gap in gaps if gap[2] - gap[1] > 1.2 * size]
+        for index, left, right in gaps:
+            rest = " ".join(word[4] for word in line[index:])
+            # A figure alone after the gap may be the value of a row.
+            if not re.search(r"[^\W\d]{2,}|^[aeo]$", rest):
+                break
+            across = [_crosses(other, left, right) for other in near]
+            # The last line of a paragraph may end before the gap, and the first may begin after it.
+            short = [other[-1][2] < left or other[0][0] > right for other in near]
+            if any(across) and all(one or two for one, two in zip(across, short)):
+                continue
+            repeated = any(min(right, after[0]) - max(left, before[2]) > 0.8 * size for other in _neighbours(lines, number, 4)
+                           for before, after in zip(other, other[1:]))
+            if repeated or not long or len(wide) > 1 or right - left > 3 * size or not (
+                    full or index >= 8 and re.match(r"(?:de|d[ao]s?|e|em|n[ao]s?|com|para|por|que)\b", rest)):
+                break
+        else:
+            found.add("".join(word[4] for word in line))
+    return found
+
+
+def _headings(words) -> set[str]:
+    """Return the items whose only gap is between the label and a text without columns, beside running text."""
+    lines, found = word_lines(words), set()
+
+    def labelled(line) -> int:
+        """Return how many words the label of a line has, when a gap divides it from the rest."""
+        size = max(word[3] - word[1] for word in line)
+        for count in (1, 2):
+            if len(line) > count and all(re.search(r"\d", word[4]) and _LABEL_RE.fullmatch(word[4]) for word in line[:count]):
+                if line[count][0] - line[count - 1][2] > 0.8 * size:
+                    return count
+        return 0
+
+    for number, line in enumerate(lines):
+        count = labelled(line)
+        if not count:
+            continue
+        size, title = max(word[3] - word[1] for word in line), " ".join(word[4] for word in line[count:])
+        gaps = [after[0] - before[2] for before, after in zip(line[count:], line[count + 1:])]
+        near = _neighbours(lines, number, 5)
+        # The row of a table would have a gap at the same place in the row beside it.
+        rows = any(labelled(other) for other in near)
+        beside = any(len(other) >= 8 for other in near) or len(re.findall(r"[^\W\d]{2,}", title)) >= 2
+        # A number and a phrase say the same in one line as in two columns.
+        rows = rows and (len(re.findall(r"[^\W\d]{2,}", title)) < 2 or bool(re.search(r"\d", title)))
+        if near and beside and not rows and max(gaps, default=0) < 0.8 * size and "|" not in title and re.search(
+                r"[^\W\d]{2,}", title) and not re.search(r"\d\)?$", title):
             found.add("".join(word[4] for word in line))
     return found
 
@@ -256,23 +353,27 @@ def _is_known_image(words, height: float, top: float, bottom: float) -> bool:
     return addresses or _is_signature_seal(words, top, bottom) or _is_drawn_signature(words, top, bottom)
 
 
+def _suspects(page: str, words=None, known=frozenset()) -> set[str]:
+    """Return the lines with a column gap, without spaces; doubts are included."""
+    lines = [line for line in page.split("\n")
+             # "* * *" marks the end of a text.
+             if "|" in line or not re.fullmatch(r"[\s*]+", line) and _COLUMN_GAP_RE.search(re.sub(r"(?:(?<=\.{5})\s+[”\"])?\s+(?:\(NR\)|[eE])$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
+    suspects = {"".join(line.split()) for line in lines} - known
+    # A table has more than one line. A single gap between long halves of a lone line is spacing.
+    if len(suspects) == 1 and len(lines) == 1:
+        halves = re.split(r"\s{3,}", lines[0].strip())
+        counts = [len(re.findall(r"[^\W\d]{2,}", half)) for half in halves]
+        if len(halves) == 2 and (min(counts) >= 4 or counts[0] >= 4 and re.search(r"[.;]$", halves[0]) and re.match(r"[A-ZÀ-Ú]", halves[1])):
+            return set()
+    if suspects and words and suspects <= (spread := _justified_lines(words) | _flowing_lines(words) | _headings(words)):
+        return set()
+    return suspects - spread if suspects and words else suspects
+
+
 def _has_complex_table(pages: list[str], words=(), known=frozenset()) -> bool:
-    """Suspect a table wherever a line has a column gap; doubts stay pending."""
+    """Suspect a table wherever a line has a column gap."""
     pages = [_without_summary(pages[0]), *pages[1:]] if pages else pages
-    for number, page in enumerate(pages):
-        lines = [line for line in page.split("\n")
-                 # "* * *" marks the end of a text.
-                 if "|" in line or not re.fullmatch(r"[\s*]+", line) and _COLUMN_GAP_RE.search(re.sub(r"(?:(?<=\.{5})\s+[”\"])?\s+(?:\(NR\)|[eE])$", "", _MARKER_GAP_RE.sub("", line, count=1).strip()))]
-        suspects = {"".join(line.split()) for line in lines} - known
-        # A table has more than one line. A single gap between long halves of a lone line is spacing.
-        if len(suspects) == 1 and len(lines) == 1:
-            halves = re.split(r"\s{3,}", lines[0].strip())
-            counts = [len(re.findall(r"[^\W\d]{2,}", half)) for half in halves]
-            if len(halves) == 2 and (min(counts) >= 4 or counts[0] >= 4 and re.search(r"[.;]$", halves[0]) and re.match(r"[A-ZÀ-Ú]", halves[1])):
-                continue
-        if suspects and not (number < len(words) and suspects <= _justified_lines(words[number])):
-            return True
-    return False
+    return any(_suspects(page, words[number] if number < len(words) else None, known) for number, page in enumerate(pages))
 
 
 #: Stands for a rebuilt table while the text around it is formatted.
@@ -298,6 +399,22 @@ def _lift_tables(data: bytes, pages: list[str], words, drawn) -> tuple[list[str]
             page = "\n".join(parts)
         lifted.append(page)
     return lifted, tables, texts
+
+
+#: The placeholders of the blocks in fixed width come after those of the tables.
+_COLUMNS = 1_000_000
+
+
+def _lift_columns(pages: list[str], words, drawn, known, struck, blocks: list[str]) -> list[str]:
+    """Replace the lines whose columns have no borders with placeholders."""
+    lifted = list(pages)
+    summary = _without_summary(pages[0])
+    for number, page in enumerate(pages):
+        suspects = _suspects(summary if not number else page, words[number], known)
+        if suspects:
+            lifted[number] = lift_columns(page, suspects, _suspects(page, None, known), words[number], drawn[number], struck[number],
+                                          lambda index: _PLACEHOLDER.format(_COLUMNS + index), blocks)
+    return lifted
 
 
 def _join_split_tables(paragraphs: list[str], tables: list, texts: list) -> tuple[list[str], list, list]:
@@ -438,12 +555,12 @@ def convert_pdf(
     heights = page_heights(pdf_bytes)
     if not all(_is_known_image(words[page - 1], heights[page - 1], top, bottom) for page, top, bottom in images):
         reason = "imagem-nao-verificada"
-    elif _has_complex_table(cleaned, words, entries):
-        reason = "tabela-nao-reproduzida"
     if reason:
         return Conversion(source_text=raw_text, markdown="", pending_reason=reason, edits=edits)
 
+    blocks: list[str] = []
     try:
+        cleaned = _lift_columns(cleaned, words, drawn, entries, struck, blocks)
         paragraphs, order = _paragraphs(cleaned, words, drawn, edits, struck)
         paragraphs, tables, texts = _join_split_tables(paragraphs, tables, texts)
     except UnreadableTable as exc:
@@ -469,4 +586,7 @@ def convert_pdf(
             markdown = markdown.replace(mark, render_table(table, cells, marks))
         except UnclearStrike as exc:
             return Conversion(source_text=raw_text, markdown="", warnings=(str(exc),), pending_reason="tachado-ambiguo", edits=edits)
+    for index, block in enumerate(blocks):
+        mark = _PLACEHOLDER.format(_COLUMNS + index)
+        source_text, markdown = source_text.replace(mark, block), markdown.replace(mark, render_columns(block))
     return Conversion(source_text=source_text, markdown=markdown, edits=edits, tables=tuple(tables))

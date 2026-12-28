@@ -13,6 +13,7 @@ import statistics
 import unicodedata
 
 from cvm_archive.gates.fidelity import _markdown_parts, _read_html, _tokens
+from cvm_archive.gates.pdf_columns import columns_match
 from cvm_archive.models import Conversion
 from cvm_archive.poppler import box_text, page_texts, region_text, rulings, word_boxes
 
@@ -36,7 +37,7 @@ _LETTERHEAD = (
 )
 _ACT_TITLE = re.compile(r"(?:(?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO|PARECER DE ORIENTAÇÃO)\s*CVM|(?:PARECER DE ORIENTAÇÃO|INSTRUÇÃO|DELIBERAÇÃO) Nº|OF[ÍI]CIO[\s/\u00ad-]*CIRCULAR"
                         r"|NOTA EXPLICATIVA(?: (?:À|A|DA|DE) (?:RESOLUÇÃO|INSTRU[ÇC]ÃO|DELIBERAÇÃO))? CVM"
-                        r"|(?:DECISÃO|RESOLUÇÃO|COMUNICADO)(?:[ -]| - )CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
+                        r"|(?:DECIS[ÃA]O|RESOLUÇÃO|COMUNICADO)(?:[ -]| - )CONJUNT[AO]|PORTARIA[ /]CVM/[A-Z]+|EDITAL DE (?:CONSULTA|AUDIÊNCIA) PÚBLICA|MANUAL DE|GUIA|FUNDO 157)\b", re.I)
 _ANNEX_TITLE = re.compile(r"ANEXO\s+(?:NORMATIVO\s+)?[“\"]?(?:[A-Z]|[IVXLCDM]+|\d+)[”\"]?(?:$|\s+(?:[–—-]\s+)?[ÀA-Z][^a-z]*$)")
 _EDGE = 3
 #: Superscripts extracted as a line of their own lost their place in the text.
@@ -53,15 +54,16 @@ def _compact(text: str) -> str:
 
 def _title_parts(text: str) -> list[str]:
     """Return the words of a title; the pages of one file write "Nº 8" and "No 08", or "12DE"."""
-    # The guidance opinions add "CVM" on some pages of the same file.
-    text = re.sub(r"(?<=PARECER DE ORIENTAÇÃO) CVM\b", "", text)
     # A call for comments may leave out its unit and the century of its year below the first page.
-    call = re.fullmatch(r"(EDITAL DE (?:AUDIÊNCIA|CONSULTA) PÚBLICA) (?:[A-Z]{2,4} )?(N\S*\s*\d+)\s*/\s*(?:20)?(\d\d)", text, re.I)
-    text = " ".join(call.groups()) if call else text
+    call = re.fullmatch(r"(EDITAL DE (?:AUDIÊNCIA|CONSULTA) PÚBLICA) (?:[A-Z]{2,4} )?(N\S*\s*\d+)\s*/\s*(?:20)?(\d\d)(?: (\d{1,3}))?", text, re.I)
+    text = " ".join(filter(None, call.groups())) if call else text
     # "D E 2 2" is a title in spaced letters; elsewhere only the space between two words may be missing.
     text = _compact(text) if re.fullmatch(r"(?:\S{1,2} )+\S{1,2}", text) else text
     text = re.sub(r"(?:\b|(?<=cvm))n[oº°]?[.\s]*(?=\d)", " ", text.lower())
-    return [part.lstrip("0") for part in re.findall(r"\d+|[^\W\d]+", re.sub(r"(?<=[^\W\d])\W+(?=[^\W\d])", "", text))]
+    text = re.sub(r"(?<=[^\W\d])\W+(?=[^\W\d])", "", text)
+    # Some guidance opinions and deliberations add "CVM" on some pages of the same file.
+    text = re.sub(r"^(parecerdeorientação|deliberação)cvm", r"\1", text)
+    return [part.lstrip("0") for part in re.findall(r"\d+|[^\W\d]+", text)]
 
 
 def _justified(kind: str, text: str, page: int, total: int, title: str, leading: bool, kept: set[str] = frozenset()) -> bool:
@@ -79,9 +81,11 @@ def _justified(kind: str, text: str, page: int, total: int, title: str, leading:
         same = _title_parts(dated[0] if dated else title)
         return leading and page > 1 and bool(_ACT_TITLE.match(title)) and _title_parts(text) in (same, [*same, str(page)])
     if kind == "system-footer":
-        stamp = re.fullmatch(r"\D+\d+ \(\d+\) SEI [\d./-]+ / pg\. (\d+)|(?:https://)?sei\.cvm\.gov\.br/controlador\.php\S+ (\d+/\d+)"
-                             r"|https://sei\.cvm\.gov\.br/sei/controlador\.php\S+ (\d+/\d+)", text)
-        printed = re.fullmatch(r"(\d+) of (\d+) \d\d/\d\d/\d{4} \d\d:\d\d", text)
+        if re.fullmatch(r"https://sei\.cvm\.gov\.br/sei/controlador\.php\S+\.\.\. \d\d/\d\d/\d{4}", text):
+            return not leading
+        stamp = re.fullmatch(r"(?:\D+\d+|Ofício-\w+ \d+ .+) \(\d+\) SEI [\d./-]+ / pg\. (\d+)|(?:https://)?sei\.cvm\.gov\.br/controlador\.php\S+ (\d+/\d+)"
+                             r"|https://\w+\.cvm\.gov\.br/sei/controlador\.php\S+ (\d+(?:/\d+)?)", text)
+        printed = re.fullmatch(r"(\d+) (?:of|de) (\d+) \d\d?/\d\d?/\d{4},? \d\d:\d\d", text)
         if printed:
             return not leading and printed.groups() == (str(page), str(total))
         return not leading and stamp is not None and (stamp[1] or stamp[2] or stamp[3]) in (str(page), f"{page}/{total}")
@@ -90,8 +94,11 @@ def _justified(kind: str, text: str, page: int, total: int, title: str, leading:
             r"(?:Sede: |(?:Superintendência )?Regional d[ea] (?:São Paulo|Brasília): )?(?:Rua Sete de Setembro, 111|Rua Cincinato Braga, 340|SCN Q)\b.* CEP: ?\d.* Tel\.: ?\(\d.*", text, re.I))
     if kind == "system-header":
         plain = text.replace("\u00ad", "-").replace(":: ", "").replace(" ::", "").replace("SEI / CVM", "SEI/CVM")
+        counted = re.fullmatch(r"SEI/CVM - \d+ - Ofício-Circular Página (\d+) de (\d+)", plain)
+        if counted:
+            return leading and counted.groups() == (str(page), str(total))
         return leading and bool(re.fullmatch(
-            r"\d\d/\d\d/(\d\d){1,2}(,? \d\d:\d\d)? SEI/CVM - \d+ - Ofício[^\d]*|SEI/CVM - \d+ - Ofício-Circular https://super\.cvm\.gov\.br/\S+", plain))
+            r"\d\d/\d\d/(\d\d){1,2}(,? \d\d:\d\d)? SEI/CVM - \d+ - Ofício[^\d]*|SEI/CVM - \d+ - Ofício-Circular https://(?:super|sei)\.cvm\.gov\.br/\S+", plain))
     if kind == "page-number":
         if leading:
             return page > 1 and text == str(page)
@@ -258,6 +265,11 @@ def _signer_columns(lines: list[str], words, edits) -> list[str]:
     rows = [sorted(row) for row in rows]
     while rows and " ".join(word[4] for word in rows[-1]) in taken:
         rows.pop()
+    # A note of publication may come below both signatures, over their whole width.
+    if rows and lines and re.match(r"\(? ?Publicad[ao] no D\.? ?O\.? ?U", lines[-1], re.I) and len(lines[-1]) < 75 and _compact(lines[-1]) == "".join(word[4] for word in rows[-1]):
+        words = [word for row in rows[:-1] for word in row]
+        above = _signer_columns(lines[:-1], words, ())
+        return lines if above == lines[:-1] else [*above, lines[-1]]
     office = re.compile(r"\b(?:presidente|diretora?|ministr[oa]|(?:sub)?secret[áa]ri[oa]|superintendente|gerente)\b", re.I)
     for start in range(max(0, len(rows) - 6), len(rows) - 1):
         block = rows[start:]
@@ -465,16 +477,53 @@ def _has_wall(lines, across: int, position: float, start: float, end: float) -> 
     return covered >= 0.75 * (end - start)
 
 
-def _is_drawn(box, lines) -> bool:
-    """Require the four borders of a cell and no other border across it."""
+def _is_drawn(box, lines, outline) -> bool:
+    """Require the borders of a cell and no other border across it; one side may be open if it is on the outline of the table."""
     _, left, top, right, bottom = box
-    if not (_has_wall(lines, 1, left, top, bottom) and _has_wall(lines, 1, right, top, bottom)
-            and _has_wall(lines, 0, top, left, right) and _has_wall(lines, 0, bottom, left, right)):
+    lacking = [side for side, wall in enumerate((_has_wall(lines, 1, left, top, bottom), _has_wall(lines, 0, top, left, right),
+                                                 _has_wall(lines, 1, right, top, bottom), _has_wall(lines, 0, bottom, left, right))) if not wall]
+    if len(lacking) > 1 or lacking and abs(box[lacking[0] + 1] - outline[lacking[0]]) > 3:
         return False
     inner_x = {(line[0] + line[2]) / 2 for line in lines if left + 4 < (line[0] + line[2]) / 2 < right - 4}
     inner_y = {(line[1] + line[3]) / 2 for line in lines if top + 4 < (line[1] + line[3]) / 2 < bottom - 4}
     return not (any(_has_wall(lines, 1, x, top, bottom) for x in inner_x)
                 or any(_has_wall(lines, 0, y, left, right) for y in inner_y))
+
+
+def _outlines(cells) -> dict[int, tuple[float, float, float, float]]:
+    """Return the outer limits of a table on each page."""
+    boxes = collections.defaultdict(list)
+    for cell in cells:
+        for box in cell:
+            boxes[box[0]].append(box[1:])
+    return {page: (min(box[0] for box in found), min(box[1] for box in found), max(box[2] for box in found), max(box[3] for box in found))
+            for page, found in boxes.items()}
+
+
+def _corners_are_blank(cells, drawn, words) -> bool:
+    """Accept a cell without its borders only in a corner of the table, without a word and beside a complete grid."""
+    outlines = _outlines(cells)
+    lacking = {index for index, cell in enumerate(cells) if any(
+        not 1 <= box[0] <= min(len(drawn), len(words)) or not _is_drawn(box, drawn[box[0] - 1], outlines[box[0]]) for box in cell)}
+    if not lacking:
+        return True
+    rows = collections.defaultdict(list)
+    for index, cell in enumerate(cells):
+        rows[cell[0][0], cell[0][2]].append(index)
+    ordered = [[index in lacking for index in sorted(rows[top], key=lambda index: cells[index][0][1])] for top in sorted(rows)]
+    whole = [len(row) for row in ordered if not any(row)]
+    if not whole or not (max(whole) >= 3 or sum(count >= 2 for count in whole) >= 2):
+        return False
+    for row in ordered:
+        # From one end or from both, never in the middle.
+        middle = "".join("-" if blank else "x" for blank in row).strip("-")
+        if "-" in middle or not middle:
+            return False
+    whole_rows = [number for number, row in enumerate(ordered) if not any(row)]
+    if any(any(row) for row in ordered[whole_rows[0]:whole_rows[-1] + 1]):
+        return False
+    return not any(left <= (word[0] + word[2]) / 2 <= right and top <= (word[1] + word[3]) / 2 <= bottom
+                   for index in lacking for page, left, top, right, bottom in cells[index] for word in words[page - 1])
 
 
 def _published_tables(markdown: str):
@@ -608,6 +657,9 @@ def _table_pages(data: bytes, conversion: Conversion) -> dict[int, list[tuple[fl
     drawn = [[line for line in lines if line[3] - line[1] >= line[2] - line[0] or not any(
         _bands(word, [line]) for word in page)] for lines, page in zip(rulings(data), words)]
     found = collections.defaultdict(list)
+    for table in conversion.tables:
+        if not _corners_are_blank(table.cells, drawn, words):
+            return None
     for index, (table, (whole, rows, texts)) in enumerate(zip(conversion.tables, published)):
         # Nothing may be written between the cells, and rows must start where the file starts them.
         tops = collections.Counter((cell[0][0], cell[0][2]) for cell in table.cells)
@@ -620,12 +672,12 @@ def _table_pages(data: bytes, conversion: Conversion) -> dict[int, list[tuple[fl
         order = [(cell[0][0], cell[0][2], cell[0][1]) for cell in table.cells]
         if order != sorted(order):
             return None
-        pieces = collections.defaultdict(list)
+        pieces, outlines = collections.defaultdict(list), _outlines(table.cells)
         for cell, (text, _, _) in zip(table.cells, texts):
             rest, expected = _compact(unicodedata.normalize("NFC", text)), collections.Counter()
             for box in cell:
                 page, left, top, right, bottom = box
-                if not 1 <= page <= min(len(drawn), len(words)) or not _is_drawn(box, drawn[page - 1]):
+                if not 1 <= page <= min(len(drawn), len(words)) or text and not _is_drawn(box, drawn[page - 1], outlines[page]):
                     return None
                 inside, previous = [], None
                 for word in words[page - 1]:
@@ -721,6 +773,8 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         remaining, moves = _place_notes(joined, starts, plain)
         # The characters before each place, which joining a mark to its note does not change.
         moves = [(number, _length(joined[number][:start]), _length(joined[number + 1][:size])) for number, start, size in moves]
+    if "<pre>" in conversion.markdown and not columns_match(conversion.markdown, word_boxes(data), rulings(data)):
+        failures.append("pdf-colunas")
     if not _strikes_match(data, edges, conversion, moves):
         failures.append("pdf-tachado")
     if any(_DETACHED.fullmatch(line) and not (line.isdecimal() and _is_whole_line(line, words))
@@ -728,7 +782,9 @@ def check_pdf(data: bytes, conversion: Conversion) -> tuple[str, ...]:
         failures.append("pdf-sobrescrito-isolado")
     if _note_inside_sentence(remaining):
         failures.append("pdf-nota-no-meio")
-    if _repeated_edges(edges):
+    # A title in spaced letters is a header wherever it is.
+    spaced = [_compact(line) for lines in edges for line in lines[:_EDGE] if re.fullmatch(r"(?:\S{1,2} ){15,}\S{1,2}", line)]
+    if _repeated_edges(edges) or any(_ACT_TITLE.match(re.sub(r"(?<=[OA])(?=CVMN)", " ", line)) for line in spaced):
         failures.append("pdf-cabecalho-no-corpo")
     # A table split by a page break is published whole, where it begins.
     written, seen = [], set()

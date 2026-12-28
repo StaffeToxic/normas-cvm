@@ -39,6 +39,32 @@ Das 74, 31 têm tabela. Nenhuma das 33 já publicadas na amostra deixou de passa
 
 **O que ainda bloqueia:** tabela sem borda ou com lado aberto, marca de nota em linha própria, índice com linha partida e imagem.
 
+## R-4 Tabela sem borda (28/12/2026)
+
+- **Decision**: publicar em bloco de largura fixa, com o espaçamento calculado pela posição das palavras. Nada vira célula.
+- **Rationale**: era o maior motivo de pendência. O alinhamento impresso é um fato do arquivo; o limite entre colunas, não. O bloco guarda o primeiro sem afirmar o segundo. O espaçamento do `pdftotext -layout` não serve direto: quando a linha é densa, ele escreve "110 510 450" com um espaço só, e o portão recusava.
+- **Alternatives**: inferir colunas (erra em célula vazia); manter pendente (o texto fica fora do acervo por causa de um quadro); imagem do trecho (não é texto).
+- **Limite**: quem lê por programa não recebe as células, só o alinhamento.
+
+## R-5 Grades com canto aberto (28/12/2026)
+
+- **Decision**: aceitar canto sem bordas só se estiver vazio e se o resto da grade se provar sozinho (uma linha completa com três células ou duas com duas).
+- **Rationale**: é o canto acima dos rótulos ou ao lado do total. Caixas de fluxograma também deixam lugares abertos, mas não formam essa grade e continuam pendentes.
+
+## Medição de 28/12/2026
+
+416 arquivos com `tabela-nao-reproduzida` e 352 já publicados, no Windows.
+
+| Resultado | Arquivos |
+|---|---:|
+| Pendentes que passam a sair | 102 |
+| Publicados que deixam de sair | 0 |
+| Publicados cujo texto muda | 1 |
+
+O único texto que muda é uma tabela que perdeu uma coluna falsa, criada por uma borda dupla. A comparação também pegou um erro durante o trabalho: um título em letras espaçadas voltou ao meio de uma frase e o portão não viu. O portão agora recusa esse caso.
+
+**O que ainda bloqueia:** fluxogramas, vão isolado em frase, cabeçalho de duas alturas em que as extrações leem ordens diferentes e fontes que perderam letras.
+
 ## UNVERIFIED
 
 1. Resultado das 249 no runner: depende da carga.

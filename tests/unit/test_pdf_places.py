@@ -114,6 +114,28 @@ class PageEdgeTests(unittest.TestCase):
                 edits = strip_page_furniture([f"{title}\nTexto.", f"{text}\nMais."])[1]
                 self.assertEqual([edit.kind for edit in edits], ["running-title"] if expected else [])
 
+    def test_running_title_of_a_deliberation_with_and_without_the_agency(self):
+        title = "DELIBERAÇÃO Nº 784, DE 29 DE NOVEMBRO DE 2017"
+        for text, expected in (("DELIBERAÇÃO CVM Nº 784, DE 29 DE NOVEMBRO DE 2017 2", True), ("DELIBERAÇÃO CVM Nº 785, DE 29 DE NOVEMBRO DE 2017 2", False)):
+            with self.subTest(text):
+                self.assertIs(gate._justified("running-title", text, 2, 2, title, True), expected)
+                self.assertEqual(bool(strip_page_furniture([f"{title}\nTexto.", f"{text}\nMais."])[1]), expected)
+
+    def test_edges_of_the_document_system(self):
+        for text, kind in (("1 of 2 17/1/2020 16:16", "system-footer"), ("1 de 2 20/10/2016 16:39", "system-footer"), ("1 of 2 11/10/2024, 15:02", "system-footer"),
+                           ("Ofício-Circular 2 Conjunto SMI / SIN (2497696) SEI 19957.016203/2025-11 / pg. 1", "system-footer"),
+                           ("https://super.cvm.gov.br/sei/controlador.php?acao=documento&infra_si… 1", "system-footer"),
+                           (":: SEI / CVM - 0343049 - Ofício-Circular :: Página 1 de 2", "system-header"),
+                           ("SEI/CVM - 1084483 - Ofício-Circular https://sei.cvm.gov.br/sei/controlador.php?acao=x...", "system-header")):
+            with self.subTest(text):
+                leading = kind == "system-header"
+                pages = [f"{text}\nTexto." if leading else f"Texto.\n{text}", "Mais."]
+                self.assertEqual([edit.kind for edit in strip_page_furniture(pages)[1]], [kind])
+                self.assertTrue(gate._justified(kind, text, 1, 2, "", leading))
+                self.assertFalse(gate._justified(kind, text, 1, 2, "", not leading))
+                if "SEI/CVM" not in text:
+                    self.assertFalse(gate._justified(kind, text, 2, 2, "", leading))
+
     def test_running_title_in_spaced_letters(self):
         title, spaced = "DELIBERAÇÃO CVM No 465, DE 22 DE DEZEMBRO DE 2003.", "D E L I B E R A Ç Ã O C V M N o 4 6 5 , D E 2 2 D E D E ZE M B R O D E 2 0 0 3"
         self.assertTrue(gate._justified("running-title", spaced, 2, 2, title, True))
