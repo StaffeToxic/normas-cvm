@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T20:58:03.716017Z",
+  "gerado_em": "2026-12-28T21:18:26.174829Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 232,
+    "requisicoes": 247,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Audiência Pública",
       "catalogo_total": 345,
       "catalogo_metodo": "enumeração",
-      "publicados": 150,
-      "pendentes": 195,
+      "publicados": 156,
+      "pendentes": 189,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2630,9 +2630,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-10-2011",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-sequencia",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2011/cvm-audiencia-publica-snc-10-2011.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2011/snc1011.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2640,7 +2642,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2011/ed1011snc.pdf": "0be6154c184c8bb9b447629aabd80b2c2c667d17390e84dd2cc9c42f4b1b18ad",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2011/Relatorio_AudPub_SNC_102011.pdf": "104d333d3a5a1babb2c4a0045e61046893df0c500ee283c71f6888f17e78f584"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-snc-10-2012",
@@ -2710,16 +2712,13 @@
     {
       "id": "cvm-audiencia-publica-snc-11-2011",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-ordem-divergente",
+      "motivo": "tabela-nao-reproduzida",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2011/snc1111.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2011/snc1111.html": "53619cf2dc3a6cb8f6611e5c3accf030b9d3333633cc38b7df667a3e847a0848",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2011/ed1111snc.pdf": "00f82c16129073eafd7d6d08e17d8717631a65cb6dd86d08f6adadaf0360addc",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2011/deli675-Relatorio-de-audiencia.pdf": "4f9ab76a8afde3131c5695d5fbffd57a5494e15b448b757d041adce58874dfbc",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2011/deli675_CPC00_R1_Termo_de_aprovacao.pdf": "cd6bb8ad475b302d2ef5595d78b9fc58541e05af5df4b45e4ce1c01f9e78d00f",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2011/Deli675CPC00_R1_Sumario.pdf": "e5cc9d8dee8caea7dd768895aadaef9b70f911fee803c42348ac2782f323c437"
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2011/ed1111snc.pdf": "00f82c16129073eafd7d6d08e17d8717631a65cb6dd86d08f6adadaf0360addc"
       },
       "verificado_em": "2026-12-28"
     },
@@ -2777,9 +2776,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-12-2010",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sequencia",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2010/cvm-audiencia-publica-snc-12-2010.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2010/snc1210.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2789,7 +2790,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/deli646_termo-aprovacao.pdf": "5a26dd754e43f11331d2b7a515acd773c60bedcddf83011443798916a7b33c13",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/deli646_Sumario.pdf": "78caae62cbfecb0bb9b98c5b07ff83739159b0120fc140270cd39a9ff53bc63c"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-snc-12-2011",
@@ -3046,9 +3047,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-16-2010",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sequencia",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2010/cvm-audiencia-publica-snc-16-2010.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2010/snc1610.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -3058,7 +3061,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/deli650-termo-aprovacao-CPC10_R1.pdf": "f8017fcc9e163502c007937243071c99f7790f019bd92ba509ffb4fb298a7efb",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/deli650_Sumario.pdf": "8df70ce7d8aad6a88baf1a8447fa2cb4cc3242c2150c232353ea08c8ad4694e1"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-snc-17-2009",
@@ -3313,7 +3316,7 @@
     {
       "id": "cvm-audiencia-publica-snc-2-2020",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-identity",
+      "motivo": "portao-fidelidade: artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html",
       "urls_alternativas": [],
@@ -3322,7 +3325,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed022020.pdf": "03cc4cb64aba07dbeb8c9e688b63146112aca83b6df26d0c3c03f83a90ef377f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0220RelatorioAP.pdf": "7e1fa8b55365c07b35602e6d9bb0f734b1a70d3e7dd51d910894cf7a28fdfa29"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-audiencia-publica-snc-2-2021",
@@ -3397,9 +3400,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-23-2009",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-ordem-divergente",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2009/cvm-audiencia-publica-snc-23-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2009/snc2309.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -3413,9 +3418,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-24-2009",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2009/cvm-audiencia-publica-snc-24-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2009/snc2409.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -3856,15 +3863,13 @@
     {
       "id": "cvm-audiencia-publica-snc-4-2010",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sobrescrito-isolado, pdf-sequencia",
+      "motivo": "tabela-nao-reproduzida",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2010/snc0410.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2010/snc0410.html": "515eca7437ddf76942828cfabf607c959b5a28e40f88565b3596af6178865d9f",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/ed0410snc.pdf": "4e2d315c5a112e18417022ed0ea63be842fb978cb7f19666f7e1bde8b4949f27",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/deli636-Relatorio-de-audiencia.pdf": "2b316a46418a5598d90669da4e3b23a9f4cbfd5178bac1c0ab0b1d39a284e884",
-        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/deli636-Sumario_CPC_41.pdf": "e16dd0191bd7783aba0d59d09f353b253c3914356d2fded2e6b74a4a3d462a86"
+        "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2010/ed0410snc.pdf": "4e2d315c5a112e18417022ed0ea63be842fb978cb7f19666f7e1bde8b4949f27"
       },
       "verificado_em": "2026-12-28"
     },
@@ -4814,7 +4819,7 @@
     {
       "id": "cvm-consulta-publica-snc-2-2023",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-tabela, pdf-edicao-nao-justificada, pdf-inicio-inesperado, pdf-sobrescrito-isolado, pdf-cabecalho-no-corpo, pdf-sequencia",
+      "motivo": "portao-fidelidade: pdf-tabela, pdf-ordem-divergente, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0223.html",
       "urls_alternativas": [],
@@ -5012,9 +5017,11 @@
     },
     {
       "id": "cvm-consulta-publica-snc-8-2023",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-nota-no-meio",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2023/cvm-consulta-publica-snc-8-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0823.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -5023,7 +5030,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823_RelatorioCP.pdf": "7d779d2c5909fd10d491c36df5f5adcda4b8c4f6d1f7b09687513e6e474bcc7d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823_TermoAprovacao.pdf": "4938005d6d39f8034d971fd2a4689ca27472f41aacb4cf2539f1ac91cabb6d8d"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": null,
