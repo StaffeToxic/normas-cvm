@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T21:18:26.174829Z",
+  "gerado_em": "2026-12-29T21:48:22.016980Z",
   "coleta": {
-    "modo": "completa",
-    "requisicoes": 247,
+    "modo": "documento",
+    "requisicoes": 6,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Audiência Pública",
       "catalogo_total": 345,
       "catalogo_metodo": "enumeração",
-      "publicados": 156,
-      "pendentes": 189,
+      "publicados": 157,
+      "pendentes": 188,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2557,9 +2557,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-1-2021",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2021/cvm-audiencia-publica-snc-1-2021.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0121.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2567,7 +2569,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/editalSNC0121.pdf": "0623cd784b8030e04d5f5d51def2a6c09f27a6b0b7ae94ab18fdbe80429f75e1",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/EdSNC0121RelatorioAP.pdf": "d3415e7635c5b64483ef4867e4c83d92cf17bf0cacab4d62e93242dbbeefbfc4"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-audiencia-publica-snc-1-2022",

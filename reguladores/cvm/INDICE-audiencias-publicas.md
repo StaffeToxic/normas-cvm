@@ -1,6 +1,6 @@
 # Índice: Audiências e Consultas Públicas
 
-[Todas as famílias](INDICE.md) · 156 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 157 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -46,6 +46,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 4 | Audiência Pública SDM 04/21 | — | não comprovada | Alterações pontuais na Resolução CVM no 31, de 19 de maio de 2021, para inclusão de previsão a respeito da constituição de gravames e ônus sobre cotas de fundos de investimento aberto. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-4-2021.md) |
 | 3 | Audiência Pública SDM 03/21 | — | não comprovada | Minutas de resoluções que estabelecem nova regulamentação sobre certificados de depósitos emitidos no Brasil com lastro em ações ou valores mobiliários representativos de dívida emitidos no exterior (BDR). | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-3-2021.md) |
 | 2 | Audiência Pública SNC 02/21 | — | não comprovada | Aprova do Documento de Revisão de Pronunciamentos Técnicos nº 19, emitido pelo Comitê de Pronunciamentos Contábeis - CPC. | [original](audiencias-publicas/2021/cvm-audiencia-publica-snc-2-2021.md) |
+| 1 | Audiência Pública SNC 01/21 | — | não comprovada | Aprova o Documento de Revisão de Pronunciamento Técnicos nº 18, emitido pelo Comitê de Pronunciamentos Contábeis - CPC | [original](audiencias-publicas/2021/cvm-audiencia-publica-snc-1-2021.md) |
 | 1 | Audiência Pública SDM 01/2021 | — | não comprovada | Alteração na Instrução CVM nº 480, de 7 de dezembro de 2009, para criação de um novo comunicado sobre demandas societárias. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-1-2021.md) |
 
 ## 2020
