@@ -1,6 +1,6 @@
 # Índice: Atos Conjuntos
 
-[Todas as famílias](INDICE.md) · 28 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 29 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -50,6 +50,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 16 | Decisão Conjunta BACEN/CVM 16/05 | 2005-12-28 | não comprovada | Revoga normas relativas a fundos de investimento, editadas pelo BACEN em conjunto com a CVM, sem função ou em decorrência da Lei 10303/01. | [original](decisoes-conjuntas/2005/cvm-decisao-conjunta-bacen-16-2005.md) |
 | 10 | Decisão Conjunta SPC/CVM 10/05 | 2005-09-22 | revogada | Dispõe sobre as condições para as entidades fechadas de previdência complementar integralizarem, com ações, cotas de fundos de investimento destinados, exclusivamente, a investidores qualificados e cotas de fundos de investimento em índice de mercado e dá outras providências. | [original](decisoes-conjuntas/2005/cvm-decisao-conjunta-spc-10-2005.md) |
 | 15 | Decisão Conjunta BACEN/CVM 15/05 | 2005-09-16 | não comprovada | Autoriza a intermediação de operações no mercado de câmbio por parte das sociedades distribuidoras de títulos e valores mobiliários, por meio de sistemas de negociação de ativos autorizados pelo BACEN ou pela CVM. | [original](decisoes-conjuntas/2005/cvm-decisao-conjunta-bacen-15-2005.md) |
 

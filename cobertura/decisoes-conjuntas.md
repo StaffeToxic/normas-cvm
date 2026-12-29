@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-29T21:55:16.137461Z. Schema 2.0.
+Gerado em 2026-12-29T21:56:19.807531Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Decisão Conjunta | 34 | 28 | 6 | 0 | 0 | 0 |
+| Decisão Conjunta | 34 | 29 | 5 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Gerado em 2026-12-29T21:55:16.137461Z. Schema 2.0.
 | cvm-decisao-conjunta-bacen-13-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm13.html | reguladores/cvm/decisoes-conjuntas/2003/cvm-decisao-conjunta-bacen-13-2003.md |
 | cvm-decisao-conjunta-bacen-13-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm13.html | reguladores/cvm/decisoes-conjuntas/2024/cvm-decisao-conjunta-bacen-13-2024.md |
 | cvm-decisao-conjunta-bacen-15-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm15.html | reguladores/cvm/decisoes-conjuntas/2005/cvm-decisao-conjunta-bacen-15-2005.md |
-| cvm-decisao-conjunta-bacen-16-2005 | pendente | portao-fidelidade: artifact-identity | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html |  |
+| cvm-decisao-conjunta-bacen-16-2005 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html | reguladores/cvm/decisoes-conjuntas/2005/cvm-decisao-conjunta-bacen-16-2005.md |
 | cvm-decisao-conjunta-bacen-17-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm17.html | reguladores/cvm/decisoes-conjuntas/2009/cvm-decisao-conjunta-bacen-17-2009.md |
 | cvm-decisao-conjunta-bacen-18-2013 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm18.html | reguladores/cvm/decisoes-conjuntas/2013/cvm-decisao-conjunta-bacen-18-2013.md |
 | cvm-decisao-conjunta-bacen-19-2017 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm19.html | reguladores/cvm/decisoes-conjuntas/2017/cvm-decisao-conjunta-bacen-19-2017.md |
@@ -63,7 +63,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-decisao-conjunta-bacen-13-2003 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm13.pdf : 8781fa42b2f005a52ed61748039053422bfd845a9f19e78358ee33d5edd8329f ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm13.html : bab71736b89d0a78d10cb09764598707cd19d8c291f7b75e76dd7b6a9e336aa9 |
 | cvm-decisao-conjunta-bacen-13-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/ResolucaoConjunta_2024_013_BACEN.pdf : 57d0db3bf8e43df865b08cd5573d1e27b5817bfb23ba0a2987843602b1fe5170 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm13.html : 0d935344788305a6a6a51d0de5741c1e0cb9a3705703a4a85ed08b616b101418 |
 | cvm-decisao-conjunta-bacen-15-2005 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm15.pdf : b6e82c32d7bef6788ca5cfb93acf161b913947cf84dfd7798f914bcfe4558384 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm15.html : 3ad773e564b2077a28562e3bc890987e1ac12859531a07f0eacca8ab02cbec89 |
-| cvm-decisao-conjunta-bacen-16-2005 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm16.pdf : c6fa4d86dcb364159402c8309a4cb8d0f4e896861a1c3ccc43d6e1407a3bfdf8 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html : fcb2eaa109a90992d50f8e1f512297c8e961f04cca1f22663089bfbbb4c8ba56 |
+| cvm-decisao-conjunta-bacen-16-2005 | 2026-12-29 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm16.pdf : c6fa4d86dcb364159402c8309a4cb8d0f4e896861a1c3ccc43d6e1407a3bfdf8 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html : fcb2eaa109a90992d50f8e1f512297c8e961f04cca1f22663089bfbbb4c8ba56 |
 | cvm-decisao-conjunta-bacen-17-2009 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm17.pdf : 46aeaae9de89fda34b4b4ba299d07a25388c527329cf08b5c3ab3d411105f5e9 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm17.html : 10364cd9251cb3569a1579dc2d8d477e3d1c5cc903cec9a7b4e23dd895b40f4d |
 | cvm-decisao-conjunta-bacen-18-2013 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm18.pdf : 4d813428245e7d3685ab5adbbd13dfec7370bab79307b987ab567d416af68dee ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm18.html : 7562b02bb54689f35e4678120a5c07511d3eba546c7d4de492655368afe10418 |
 | cvm-decisao-conjunta-bacen-19-2017 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/Decisao_Conjunta_19_BACENCVM.PDF : 902d3697ebbae3ff9f5f6d02b447405ee1fe0dbac73b0ab8fb9fc4bf77d8a406 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm19.html : 07ba0fde85a8a2e47e8014b5c311c77439777bd2231e3872016fb832189a8ef6 |
