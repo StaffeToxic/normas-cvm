@@ -1,6 +1,6 @@
 # Índice: Atos Conjuntos
 
-[Todas as famílias](INDICE.md) · 27 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 28 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -69,6 +69,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 12 | Decisão Conjunta BACEN/CVM 12/02 | 2002-09-20 | não comprovada | REVOGA o Comunicado Conjunto BACEN/CVM 29/90. | [original](decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-12-2002.md) |
 | 11 | Decisão Conjunta BACEN/CVM 11/02 | 2002-06-06 | não comprovada | Prorroga o prazo de que trata a Decisão Conjunta 10/02, do BACEN e da CVM, para elaboração de minuta de convênio a ser firmado entre as duas Autarquias. | [original](decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-11-2002.md) |
 | 10 | Decisão Conjunta BACEN/CVM 10/02 | 2002-05-02 | não comprovada | Dispõe sobre providências a serem adotadas pela CVM e pelo BACEN, em função da edição da Lei 10303/01 e da Lei 10411/02. | [original](decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-10-2002.md) |
 
