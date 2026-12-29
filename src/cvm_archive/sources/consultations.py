@@ -16,7 +16,7 @@ __all__ = ["consultation_identity", "parse_consultation_page"]
 
 PHASES = {"aberta para manifestacoes": "aberta", "em analise": "em análise", "norma publicada": "norma publicada",
           "encerrada sem edicao de norma": "encerrada sem norma"}
-_SECTIONS = {"edital", "tema", "prazo para manifestacao", "fase", "manifestacoes recebidas", "relatorio", "anexos", "norma editada"}
+_SECTIONS = {"edital", "tema", "prazo para manifestacao", "fase", "manifestacoes recebidas", "relatorio", "anexos", "norma editada", "norma proposta"}
 _TITLE_RE = re.compile(r"(Audiência|Consulta) Pública ([A-Z]{3}(?:/[A-Z]{3})*) (?:N[º°o.]*\s*)?(\d{1,3})/(\d{4}|\d{2})", re.I)
 #: The call itself is named after the consultation; the files listed with it are its annexes.
 _CALL_RE = re.compile(r"\s*(?:Edital\b|(?:Audiência|Consulta) Pública\b|S(?:DM|NC)\b)", re.I)
@@ -80,6 +80,10 @@ def parse_consultation_page(html: str, url: str) -> dict[str, object]:
     kind, unit, number, _ = consultation_identity(title)
     sections = _sections(article)
     phase = " ".join(page_tree._text(node) for node in sections.get("fase", ()))
+    phase = PHASES.get(page_tree._collapse(page_tree._normalize(phase)))
+    # Once the act is published, some pages keep it below "Norma proposta".
+    acts = [(name, link) for name in ("editada", "proposta") if name == "editada" or phase == "norma publicada"
+            for link in _links(sections.get("norma " + name, ()), url)]
     topic = " ".join(filter(None, (page_tree._text(node) for node in sections.get("tema", ()) if node.tag == "p")))
     listed = [link for link in _links(sections.get("edital", ()), url) if link["format"]]
     calls = [link for link in listed if _CALL_RE.match(link["label"])] if len(listed) > 1 else listed
@@ -91,9 +95,9 @@ def parse_consultation_page(html: str, url: str) -> dict[str, object]:
         "revoked": None, "revocation_evidence": None,
         "artifacts": [{**call, "version": page_tree.VERSION_ORIGINAL} for call in calls],
         "annexes": annexes,
-        "phase": PHASES.get(page_tree._collapse(page_tree._normalize(phase))),
-        "resulted_in": [{"title": link["label"], "url": link["url"], "context": "Norma editada: " + link["label"]}
-                        for link in _links(sections.get("norma editada", ()), url)],
+        "phase": phase,
+        "resulted_in": [{"title": link["label"], "url": link["url"], "context": f"Norma {name}: {link['label']}"}
+                        for name, link in acts],
         "submissions_url": url if "manifestacoes recebidas" in sections else None,
         "relations": {"altered_by": [], "revoked_by": []},
         "document_metadata": {"ementa": topic or None, "publication": None, "data_publication": None, "edition": None},

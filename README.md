@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.237 atos publicados em 2.429 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 519 testes automatizados.
+> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.237 atos publicados em 2.429 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 532 testes automatizados.
 
 ---
 
