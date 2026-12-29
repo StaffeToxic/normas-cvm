@@ -1,6 +1,6 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-29T21:57:14.212057Z",
+  "gerado_em": "2026-12-29T21:58:45.041461Z",
   "coleta": {
     "modo": "documento",
     "requisicoes": 5,
@@ -11,8 +11,8 @@
       "tipo": "Ofício Circular",
       "catalogo_total": 604,
       "catalogo_metodo": "enumeração",
-      "publicados": 408,
-      "pendentes": 195,
+      "publicados": 409,
+      "pendentes": 194,
       "indisponiveis": 0,
       "divergentes": 1,
       "fora_de_escopo": 0
@@ -8108,16 +8108,18 @@
     },
     {
       "id": "cvm-oficio-circular-sre-anual-2026",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2026/cvm-oficio-circular-sre-anual-2026.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-anual-2026-sre.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sre/oc-anual-2026-sre.html": "d2d1a45fc2e6b6022c874700e1fbbd54a6dc78d5a6ff827b7ca4164f6088f516",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sre/anexos/oc-anual-2026-sre.pdf": "5f612bddb737ecf1aaf74dadd93d0afd1b6610f9378d4dbbd86bd76d633f092a"
       },
-      "verificado_em": "2026-12-28"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-oficio-circular-sse-01-2021",
