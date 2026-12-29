@@ -144,6 +144,8 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("fetch-depth: 0", source)
         self.assertLess(source.index("collect.py prepare"), source.index("python -m pip install"))
         self.assertLess(source.index("collect.py prepare"), source.index("collect.py run"))
+        self.assertLess(source.index("collect.py run"), source.index("cvm_archive.cli index --root ."))
+        self.assertLess(source.index("cvm_archive.cli index --root ."), source.index("collect.py commit"))
         self.assertIn("CVM_COLLECT_LIMIT:", source)
         self.assertIn("python .github/scripts/collect.py run", source)
         self.assertIn("python .github/scripts/collect.py commit", source)

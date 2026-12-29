@@ -76,6 +76,9 @@ jobs:
       - name: Collect
         id: collect
         run: python .github/scripts/collect.py run
+      - name: Update the index
+        if: steps.collect.outputs.changed == 'true'
+        run: python -m cvm_archive.cli index --root .
       - name: Commit collected data
         if: steps.collect.outputs.changed == 'true'
         run: python .github/scripts/collect.py commit
