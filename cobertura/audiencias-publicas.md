@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-29T21:48:22.016980Z. Schema 2.0.
+Gerado em 2026-12-29T21:49:34.661052Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Audiência Pública | 345 | 157 | 188 | 0 | 0 | 0 |
+| Audiência Pública | 345 | 158 | 187 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -234,7 +234,7 @@ Gerado em 2026-12-29T21:48:22.016980Z. Schema 2.0.
 | cvm-audiencia-publica-snc-2-2017 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0217.html |  |
 | cvm-audiencia-publica-snc-2-2018 | publicado | não confirmado | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0218.html | reguladores/cvm/audiencias-publicas/2018/cvm-audiencia-publica-snc-2-2018.md |
 | cvm-audiencia-publica-snc-2-2019 | pendente | portao-fidelidade: consultation-phase | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0219.html |  |
-| cvm-audiencia-publica-snc-2-2020 | pendente | portao-fidelidade: artifact-identity | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html |  |
+| cvm-audiencia-publica-snc-2-2020 | publicado | não confirmado | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html | reguladores/cvm/audiencias-publicas/2020/cvm-audiencia-publica-snc-2-2020.md |
 | cvm-audiencia-publica-snc-2-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0221.html | reguladores/cvm/audiencias-publicas/2021/cvm-audiencia-publica-snc-2-2021.md |
 | cvm-audiencia-publica-snc-2-2022 | pendente | tachado-ambiguo | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0222.html |  |
 | cvm-audiencia-publica-snc-20-2009 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2009/snc2009.html |  |
@@ -592,7 +592,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-audiencia-publica-snc-2-2017 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2017/snc0217.html : 2bb27cf98d7612ee314b8db1fe8fd35bcf6d97bc83a5355dd848637c13b89254 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2017/ed0217snc.pdf : 7d0c141520b7de090aeb1979e23365afa4c24a39d044f82673d425e921af4e59 |
 | cvm-audiencia-publica-snc-2-2018 | 2026-12-28 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2018/snc0218.html : 344641c19c79db5796a770c5ea6c45930e62a095c6eddea5044f888b503df40e ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2018/edital0218_RelatorioAP.pdf : 4fc12c8647960771a0f327c1789cc8edfc5f1754b3d4bee1df3da14fe452efdf ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2018/edital0218snc.pdf : 625eea9011db845e8d4cf7c967dd0add395e571b5c4a403f2cef11cd3b21298a |
 | cvm-audiencia-publica-snc-2-2019 | 2026-12-28 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2019/snc0219.html : bd5c10251fe17dd90fa4bb66e3ff649b1a991d4e2d3f71d3fa45890f13f6a734 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2019/ed022019SNC.pdf : 9cc97d7d7ed519cf1b21b33c40997fec7d1ce2c7e852d3f67d3fe06e612e227e |
-| cvm-audiencia-publica-snc-2-2020 | 2026-12-28 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html : 3740d214d4331030ff6800b03d58f8d84ee52e6006a5d8af163d3af9c2a06531 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed022020.pdf : 03cc4cb64aba07dbeb8c9e688b63146112aca83b6df26d0c3c03f83a90ef377f ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0220RelatorioAP.pdf : 7e1fa8b55365c07b35602e6d9bb0f734b1a70d3e7dd51d910894cf7a28fdfa29 |
+| cvm-audiencia-publica-snc-2-2020 | 2026-12-29 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html : 3740d214d4331030ff6800b03d58f8d84ee52e6006a5d8af163d3af9c2a06531 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed022020.pdf : 03cc4cb64aba07dbeb8c9e688b63146112aca83b6df26d0c3c03f83a90ef377f ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0220RelatorioAP.pdf : 7e1fa8b55365c07b35602e6d9bb0f734b1a70d3e7dd51d910894cf7a28fdfa29 |
 | cvm-audiencia-publica-snc-2-2021 | 2026-12-28 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0221.html : fe400cd58ba88fc96023f4762339391f8fdef6de0fef55367e3943db0ef26e8d ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/ed0221_RelatorioAP.pdf : 393086f3195edd9dcee96472fcd6145d908d92f89fb766ba64433709727de433 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/ed0221_TermoAprovacao.pdf : fcab5514b07578c94bff2be62677627b24618b9e268917db9be2b31e3f3f2d45 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/edsnc0221.pdf : 05591d6db28c1ac9b7cc9c8bf7657deddadf93272b6196cbea47d1bc93792665 |
 | cvm-audiencia-publica-snc-2-2022 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2022/snc0222.html : f9f504ddc5e84e2ca877b6e26612513f24720d4baee9ecb70d9b102685ceb5b9 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2022/conspublicasnc0222.pdf : 4f579995d852e8f2e1056f35f1569e39bdc14f6272e2ebb0823067e61fda0ef1 |
 | cvm-audiencia-publica-snc-20-2009 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2009/snc2009.html : 13bc9aef16923c3aca9401db757c5d6b8f1ed99209f2e0050ead410524842660 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2009/ed2009snc.pdf : b317e2c0b29d7d7292fa57272e4e076732b8de7b65c3871839c94852936dcb77 |

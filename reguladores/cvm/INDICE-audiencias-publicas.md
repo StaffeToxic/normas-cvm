@@ -1,6 +1,6 @@
 # Índice: Audiências e Consultas Públicas
 
-[Todas as famílias](INDICE.md) · 157 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 158 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -56,6 +56,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 6 | Audiência Pública SDM 06/20 | — | não comprovada | Alterações nos dispositivos da Instrução CVM nº 358 que tratam de vedação ao uso indevido de informações privilegiadas, de vedação autônoma à negociação de valores mobiliários, dos planos de investimento e da obrigatoriedade da política de divulgação de informações. | [original](audiencias-publicas/2020/cvm-audiencia-publica-sdm-6-2020.md) |
 | 4 | Audiência Pública SDM 04/2020 | — | não comprovada | Minuta de instrução sobre participação e votação a distância em assembleias de titulares de debêntures de emissão de companhias abertas que tenham sido ofertadas publicamente ou admitidas à negociação em mercados de valores mobiliários. | [original](audiencias-publicas/2020/cvm-audiencia-publica-sdm-4-2020.md) |
 | 3 | Audiência Pública SDM 03/2020 | — | não comprovada | Alterações na Instrução CVM nº 481, de 17 de dezembro de 2009, que dispõe sobre informações, pedidos públicos de procuração, participação e votação a distância em assembleias de acionistas. | [original](audiencias-publicas/2020/cvm-audiencia-publica-sdm-3-2020.md) |
+| 2 | Audiência Pública SNC 02/20 | — | não comprovada | Revisão de Pronunciamentos Técnicos CPC Nº 16 – Benefícios relacionados à Covid-19 concedidos para arrendatários em contratos de arrendamento. | [original](audiencias-publicas/2020/cvm-audiencia-publica-snc-2-2020.md) |
 
 ## 2019
 
