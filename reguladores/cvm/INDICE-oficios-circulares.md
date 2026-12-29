@@ -1,6 +1,6 @@
 # Índice: Ofícios Circulares
 
-[Todas as famílias](INDICE.md) · 404 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 407 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -285,6 +285,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 08 | Ofício-Circular CVM/SIN Nº 08/16 | 2016-12-16 | não comprovada | Apresenta o padrão XML a ser utilizado por representantes de Investidores Não Residentes para envio de informações periódicas semestrais. | [original](oficios-circulares/2016/cvm-oficio-circular-sin-08-2016.md) |
 | 05 | Ofício-Circular CVM/SMI-SIN 05/16 | 2016-11-25 | não comprovada | Ofício-Circular de comunicação aos diretores responsáveis pela Instrução CVM 301/99 acerca de comunicados publicados pelo Grupo de Ação Financeira contra a Lavagem de DInheiro e o Financiamento de Terrorismo (GAFI/FATF). | [original](oficios-circulares/2016/cvm-oficio-circular-smi-sin-05-2016.md) |
 | 1 | Ofício-Circular n. 1/2016/CVM/SOI/GOI-1 | 2016-10-20 | não comprovada | Suspensão temporária da obrigação de envio periódico de arquivos. | [original](oficios-circulares/2016/cvm-oficio-circular-soi-goi-1-1-2016.md) |
+| 7 | Ofício-Circular CVM/SIN nº 7/2016 | 2016-10-06 | não comprovada | Esclarecimentos acerca do envio de informações periódicas e eventuais relativas a Fundos de Investimento Imobiliário. | [original](oficios-circulares/2016/cvm-oficio-circular-sin-7-2016.md) |
 | 04 | Ofício-Circular CVM/SEP 04/16 | 2016-09-26 | não comprovada | Atualização do Sistema Empresas.NET - Versão 10.0 | [original](oficios-circulares/2016/cvm-oficio-circular-sep-04-2016.md) |
 | 04 | Ofício-Circular CVM/SMI-SIN Nº04/2016 | 2016-08-09 | não comprovada | Ofício-Circular de comunicação aos diretores responsáveis pela Instrução CVM 301/99 acerca de comunicados publicados pelo Grupo de Ação Financeira contra a Lavagem de DInheiro e o Financiamento de Terrorismo (GAFI/FATF). | [original](oficios-circulares/2016/cvm-oficio-circular-smi-sin-04-2016.md) |
 | 05 | Ofício-Circular CVM/SIN 05/16 | 2016-07-12 | não comprovada | Dispõe sobre a autorização para investimentos em fundos de índices internacionais por fundos de investimentos em índices de mercado. | [original](oficios-circulares/2016/cvm-oficio-circular-sin-05-2016.md) |
@@ -294,6 +295,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 01 | Ofício-Circular CVM/SIN/SRE 01/16 | 2016-05-16 | não comprovada | Esclarecimentos sobre interação de dispositivos das Instruções CVM 476/09 e 555/14 no que concerne classificação dos investidores e participação destes em distribuições públicas com esforços restritos. | [original](oficios-circulares/2016/cvm-oficio-circular-sin-sre-01-2016.md) |
 | 03 | Ofício-Circular CVM/SMI-SIN 03/16 | 2016-03-31 | não comprovada | Ofício-Circular de comunicação aos diretores responsáveis pela Instrução CVM 301/99 acerca de comunicados publicados pelo Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF). | [original](oficios-circulares/2016/cvm-oficio-circular-smi-sin-03-2016.md) |
 | 02 | Ofício-Circular CVM/SIN 02/2016 | 2016-03-31 | não comprovada | Ofício-circular com orientação sobre procedimentos operacionais aplicáveis aos investidores não residentes não requalificados, nos termos da Resolução CMN nº 4373/14 e Instrução CVM 560/15. | [original](oficios-circulares/2016/cvm-oficio-circular-sin-02-2016.md) |
+| 01 | Ofício-Circular CVM/SNC/SEP 01/16 | 2016-02-18 | não comprovada | Orientação quanto a aspectos relevantes a serem observados na elaboração das Demonstrações Contábeis para o exercício social encerrado em 31/12/2015. | [original](oficios-circulares/2016/cvm-oficio-circular-snc-sep-01-2016.md) |
 | 01 | Ofício-Circular CVM/SEP 01/16 | 2016-02-05 | não comprovada | Atualização do Sistema Empresas.NET - Versão 9.0.0.1 | [original](oficios-circulares/2016/cvm-oficio-circular-sep-01-2016.md) |
 | 01 | Ofício-Circular CVM/SNC/GNA 01/16 | 2016-01-21 | não comprovada | Esclarecimentos relacionados à atuação do auditor no âmbito do mercado de valores mobiliários. | [original](oficios-circulares/2016/cvm-oficio-circular-snc-gna-01-2016.md) |
 | 02 | Ofício-Circular CVM/SMI/SIN 02/16 | 2016-01-19 | não comprovada | Comunicações relativas aos arts. 7º e 7º-A da Instrução CVM nº 301/99. | [original](oficios-circulares/2016/cvm-oficio-circular-smi-sin-02-2016.md) |
@@ -416,6 +418,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 03 | Ofício-Circular CVM/SIN/SNC 03/09 | 2009-10-08 | não comprovada | Constituição de Provisão para Direitos Creditórios de Liquidação Duvidosa em Carteiras de FIDC. | [original](oficios-circulares/2009/cvm-oficio-circular-sin-snc-03-2009.md) |
+| 12 | Ofício-Circular CVM/SNC 12/09 | 2009-09-02 | não comprovada | Demonstrações Contábeis encerradas em 31 de dezembro de 2009 - Atuação dos Auditores Independentes. | [original](oficios-circulares/2009/cvm-oficio-circular-snc-12-2009.md) |
 | 02 | Ofício-Circular CVM/SMI 02/09 | 2009-08-17 | não comprovada | Esclarecimentos sobre o Cadastro de Clientes. | [original](oficios-circulares/2009/cvm-oficio-circular-smi-02-2009.md) |
 | 02 | Ofício-Circular CVM/SIN 02/09 | 2009-06-19 | não comprovada | Orientações sobre procedimentos relativos ao funcionamento de fundos de investimento, registro de investidor não residente e às atividades de administração de carteiras, consultoria e análise de valores mobiliários. | [original](oficios-circulares/2009/cvm-oficio-circular-sin-02-2009.md) |
 | 03 | Ofício-Circular CVM/SEP 03/09 | 2009-05-12 | não comprovada | Nova versão (9.1) do Sistema ITR/DFP/IAN (CVMWIN). | [original](oficios-circulares/2009/cvm-oficio-circular-sep-03-2009.md) |

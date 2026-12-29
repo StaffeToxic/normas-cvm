@@ -1,6 +1,6 @@
 # Índice: Audiências e Consultas Públicas
 
-[Todas as famílias](INDICE.md) · 141 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 156 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -25,12 +25,15 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 |---:|---|---|---|---|---|
 | 4 | Consulta Pública SDM 04/2024 | — | não comprovada | Alterações na regra relativa aos procedimentos de atuação sancionadora da CVM. | [original](audiencias-publicas/2024/cvm-consulta-publica-sdm-4-2024.md) |
 | 2 | Consulta Pública SDM 02/2024 | — | não comprovada | Regulamentação de modificações decorrentes da Lei nº 14.711, de 2023, relacionadas ao procedimento de emissão de debêntures e ao desmembramento, do valor nominal, de juros e demais direitos de debenturistas. | [original](audiencias-publicas/2024/cvm-consulta-publica-sdm-2-2024.md) |
+| 1 | Consulta Pública SDM 01/2024 | — | não comprovada | Ambiente experimental de Facilitação do Acesso a Capital e de Incentivos a Listagens - FÁCIL, voltado a companhias de menor porte. | [original](audiencias-publicas/2024/cvm-consulta-publica-sdm-1-2024.md) |
 
 ## 2023
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 8 | Consulta Pública SNC 08/23 | — | não comprovada | Aprova o Pronunciamento Técnico CPC 09 (R1) - Demonstração do Valor Adiionado. | [original](audiencias-publicas/2023/cvm-consulta-publica-snc-8-2023.md) |
 | 7 | Consulta Pública SDM 07/2023 | — | não comprovada | Minuta de alteração da Resolução CVM nº 175, de 2022, dispondo sobre os Fundos de Investimentos para Projetos de Reciclagem – ProRecicle. | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-7-2023.md) |
+| 6 | Consulta Pública SDM 06/2023 | — | não comprovada | Participação no capital social de entidades administradoras de mercados organizados e aprimoramentos à Resolução CVM nº 135, de 10 de junho de 2022. | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-6-2023.md) |
 | 4 | Consulta Pública SDM 04/2023 | — | não comprovada | Convite para apresentação de manifestações sobre as opções regulatórias relacionadas às repercussões da atuação dos influenciadores digitais sobre o mercado de capitais e eventuais aprimoramentos normativos. Análise de Impacto Regulatório: Influenciadores Digitais e o Mercado de Capitais Brasileiro | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-4-2023.md) |
 | 1 | Consulta Pública SNC 01/23 | — | não comprovada | Aprova o Pronunciamento Técnico CPC nº 18(R3), Investimento em Coligada e Empreendimento Controlado em Conjunto. | [original](audiencias-publicas/2023/cvm-consulta-publica-snc-1-2023.md) |
 
@@ -41,7 +44,9 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 9 | Audiência Pública SDM 09/21 | — | não comprovada | Alteração pontual nas Instruções CVM nº 367, de 29 de maio de 2002, e 480, de 7 de dezembro de 2009, para regulamentação da composição dos órgãos de administração de companhias abertas e de emissores com voto plural. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-9-2021.md) |
 | 7 | Audiência Pública SDM 07/21 | — | não comprovada | Alteração pontual nas Resoluções CVM nº 45 e 46 de 2021, para inclusão de prazo para devolução de pedido de vista. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-7-2021.md) |
 | 4 | Audiência Pública SDM 04/21 | — | não comprovada | Alterações pontuais na Resolução CVM no 31, de 19 de maio de 2021, para inclusão de previsão a respeito da constituição de gravames e ônus sobre cotas de fundos de investimento aberto. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-4-2021.md) |
+| 3 | Audiência Pública SDM 03/21 | — | não comprovada | Minutas de resoluções que estabelecem nova regulamentação sobre certificados de depósitos emitidos no Brasil com lastro em ações ou valores mobiliários representativos de dívida emitidos no exterior (BDR). | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-3-2021.md) |
 | 2 | Audiência Pública SNC 02/21 | — | não comprovada | Aprova do Documento de Revisão de Pronunciamentos Técnicos nº 19, emitido pelo Comitê de Pronunciamentos Contábeis - CPC. | [original](audiencias-publicas/2021/cvm-audiencia-publica-snc-2-2021.md) |
+| 1 | Audiência Pública SDM 01/2021 | — | não comprovada | Alteração na Instrução CVM nº 480, de 7 de dezembro de 2009, para criação de um novo comunicado sobre demandas societárias. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-1-2021.md) |
 
 ## 2020
 
@@ -72,12 +77,14 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 2 | Audiência Pública SNC 02/2018 | — | não comprovada | Aprova a Interpretação Técnica ICPC 22 do Comitê de Pronunciamentos Contábeis, que trata de incerteza sobre o tratamento de tributos sobre o lucro. | [original](audiencias-publicas/2018/cvm-audiencia-publica-snc-2-2018.md) |
 | 2 | Audiência Pública SDM 02/2018 | — | não comprovada | Minuta de instrução que institui novo marco sobre o rito dos procedimentos relativos à atuação sancionadora no âmbito da Comissão de Valores Mobiliários. | [original](audiencias-publicas/2018/cvm-audiencia-publica-sdm-2-2018.md) |
 | 1 | Audiência Pública SNC 01/2018 | — | não comprovada | Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 13 | [original](audiencias-publicas/2018/cvm-audiencia-publica-snc-1-2018.md) |
+| 1 | Audiência Pública SDM 01/2018 | — | não comprovada | Alteração da Instrução CVM nº 452, de 30 de abril de 2007, que dispõe sobre multas cominatórias, e da Deliberação CVM nº 463, de 25 de julho de 2003, que trata dos recursos ao Colegiado de decisões dos Superintendentes da CVM. | [original](audiencias-publicas/2018/cvm-audiencia-publica-sdm-1-2018.md) |
 
 ## 2017
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 6 | Audiência Pública SDM 06/2017 | — | não comprovada | Alteração na Instrução CVM nº 497, de 3 de junho de 2011, que dispõe sobre a atividade de agente autônomo de investimento. | [original](audiencias-publicas/2017/cvm-audiencia-publica-sdm-6-2017.md) |
+| 5 | Audiência Pública SDM 05/2017 | — | não comprovada | Alterações na Instrução nº 476, de 16 de janeiro de 2009, e na Instrução CVM nº 400, de 29 de dezembro de 2003. | [original](audiencias-publicas/2017/cvm-audiencia-publica-sdm-5-2017.md) |
 | 4 | Audiência Pública SNC 04/2017 | — | não comprovada | Aprova a Orientação Técnica OCPC 04 (R1) do Comitê de Pronunciamentos Contábeis, que trata da aplicação do Pronunciamento Técnico CPC 47 às entidades de incorporação imobiliárias brasileiras. | [original](audiencias-publicas/2017/cvm-audiencia-publica-snc-4-2017.md) |
 | 3 | Audiência Pública SNC 03/2017 | — | não comprovada | Aprova a Interpretação Técnica ICPC 21 do Comitê de Pronunciamentos Contábeis, que trata de transação em moeda estrangeira e adiantamento. | [original](audiencias-publicas/2017/cvm-audiencia-publica-snc-3-2017.md) |
 | 1 | Audiência Pública SDM 01/2017 | — | não comprovada | Minuta de Instrução sobre o regime dos Certificados de Recebíveis do Agronegócio objeto de oferta pública de distribuição. | [original](audiencias-publicas/2017/cvm-audiencia-publica-sdm-1-2017.md) |
@@ -104,6 +111,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 10 | Audiência Pública SDM 10/14 | — | não comprovada | Revogação da Instrução 306/99 - Proposta de que o administrador fiduciário deva ser instituição autorizada a funcionar pelo Banco Central | [original](audiencias-publicas/2014/cvm-audiencia-publica-sdm-10-2014.md) |
+| 8 | Audiência Pública SDM 08/14 | — | não comprovada | Alteração da Instrução 301/99 – Ajustes decorrentes da avaliação do Brasil pelo GAFI/FATF. | [original](audiencias-publicas/2014/cvm-audiencia-publica-sdm-8-2014.md) |
 | 6 | Audiência Pública SNC 06/14 | — | não comprovada | Minuta de Deliberação que aprova a Orientação Técnica OCPC 08 do Comitê de Pronunciamentos Contábeis, que trata do reconhecimento de determinados ativos ou passivos nos relatórios contábil-financeiros de propósito geral das distribuidoras de energia elétrica. | [original](audiencias-publicas/2014/cvm-audiencia-publica-snc-6-2014.md) |
 | 6 | Audiência Pública SDM 06/14 | — | não comprovada | Alteração da Instrução 426/05 – Divulgação das demonstrações financeiras e dos fatos relevantes do Fundo Garantidor de Parcerias Público-Privadas na rede mundial de computadores. | [original](audiencias-publicas/2014/cvm-audiencia-publica-sdm-6-2014.md) |
 | 5 | Audiência Pública SNC 05/14 | — | não comprovada | Minuta de Deliberação que aprova a Interpretação Técnica OCPC 07 do Comitê de Pronunciamentos Contábeis, que trata da evidenciação na divulgação dos relatórios contábil-financeiros de propósito geral. | [original](audiencias-publicas/2014/cvm-audiencia-publica-snc-5-2014.md) |
@@ -148,6 +156,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 14 | Audiência Pública SNC 14/11 | — | não comprovada | Minuta de Deliberação que aprova o Pronunciamento Técnico CPC 18(R1), Investimento em Coligada e em Controlada. | [original](audiencias-publicas/2011/cvm-audiencia-publica-snc-14-2011.md) |
 | 13 | Audiência Pública SDM 13/11 | — | não comprovada | Altera a Instrução 28/83, que dispõe sobre o exercício da função de agente fiduciário. | [original](audiencias-publicas/2011/cvm-audiencia-publica-sdm-13-2011.md) |
 | 11 | Audiência Pública SDM 11/11 | — | não comprovada | Minuta de Instrução que altera a Instrução 409/04, que dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento. | [original](audiencias-publicas/2011/cvm-audiencia-publica-sdm-11-2011.md) |
+| 10 | Audiência Pública SNC 10/11 | — | não comprovada | Alteração da Instrução 308/99. | [original](audiencias-publicas/2011/cvm-audiencia-publica-snc-10-2011.md) |
 | 10 | Audiência Pública SDM 10/11 | — | não comprovada | Minuta de Instrução que especifica o conteúdo do Perfil Mensal e altera o teor do Informe Diário dos fundos de investimento, previstos na Instrução CVM nº 409, de 18 de agosto de 2004. | [original](audiencias-publicas/2011/cvm-audiencia-publica-sdm-10-2011.md) |
 | 9 | Audiência Pública SDM 09/11 | — | não comprovada | Alteração da Instrução que dispõe sobre o cancelamento de ofício e a suspensão do registro de sociedades beneficiárias de recursos oriundos de incentivos fiscais. | [original](audiencias-publicas/2011/cvm-audiencia-publica-sdm-9-2011.md) |
 | 8 | Audiência Pública SNC 08/11 | — | não comprovada | Minuta de Deliberação que aprova o Pronunciamento Técnico CPC 20(R1) Custos de Empréstimos. | [original](audiencias-publicas/2011/cvm-audiencia-publica-snc-8-2011.md) |
@@ -164,8 +173,10 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 16 | Audiência Pública SNC 16/10 | — | não comprovada | Minuta de Deliberação que aprova o Pronunciamento Técnico CPC 10(R1) - Pagamento Baseado em Ações. | [original](audiencias-publicas/2010/cvm-audiencia-publica-snc-16-2010.md) |
 | 15 | Audiência Pública SNC 15/10 | — | não comprovada | Minuta de Deliberação que aprova o Pronunciamento Técnico CPC 43 (R1) - Adoção Inicial dos Proonunciamentos Técnicos CPC 15 a 40 | [original](audiencias-publicas/2010/cvm-audiencia-publica-snc-15-2010.md) |
 | 13 | Audiência Pública SNC 13/10 | — | não comprovada | Minuta de Instrução que dispõe sobre a divulgação voluntária, pelas companhias abertas, de informações de natureza não contábil denominadas LAJIDA (EBITDA) e LAJIR (EBIT). | [original](audiencias-publicas/2010/cvm-audiencia-publica-snc-13-2010.md) |
+| 12 | Audiência Pública SNC 12/10 | — | não comprovada | Minuta de Deliberação que aprova o Pronunciamento Técnico CPC 07(R1), Subvenção e Assistência Governamentais. | [original](audiencias-publicas/2010/cvm-audiencia-publica-snc-12-2010.md) |
 | 11 | Audiência Pública SNC 11/10 | — | não comprovada | Minuta de Deliberação que aprova o Pronunciamento Técnico CPC 06(R1), Operações de Arrendamento Mercantil. | [original](audiencias-publicas/2010/cvm-audiencia-publica-snc-11-2010.md) |
 | 9 | Audiência Pública SNC 09/10 | — | não comprovada | Minuta de Deliberação que aprova o Pronunciamento Técnico CPC 04(R1), Ativo Intangível. | [original](audiencias-publicas/2010/cvm-audiencia-publica-snc-9-2010.md) |
 | 8 | Audiência Pública SDM 08/10 | — | não comprovada | Alteração das Instruções 400/03, 476/09 e 480/09. | [original](audiencias-publicas/2010/cvm-audiencia-publica-sdm-8-2010.md) |
@@ -186,6 +197,8 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 31 | Audiência Pública SNC 31/09 | — | não comprovada | Minuta de Deliberação que referenda a Interpretação Técnica ICPC 11 emitida pelo Comitê de Pronunciamentos Contábeis intitulada "Recebimento em Transferência de Ativos dos Clientes". | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-31-2009.md) |
 | 27 | Audiência Pública SNC 27/09 | — | não comprovada | Minuta de Deliberação que referenda a Interpretação Técnica ICPC 10, emitida pelo Comitê de Pronunciamentos Contábeis intitulada "Esclarecimentos sobre os Pronunciamentos Técnicos CPC 27, Ativo Imobilizado e CPC 28, Propriedade para Investimento". | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-27-2009.md) |
 | 25 | Audiência Pública SNC 25/09 | — | não comprovada | Minutas de Deliberações que referendam os Pronunciamentos Técnicos CPC 18, que trata de "Investimento em Coligada", CPC 19, que trata de"Participação em Empreendimento Controlado em Conjunto (Joint Venture)", CPC 35, que trata de "Demonstrações Separadas", e CPC 36, que trata de "Demonstrações Consolidadas". | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-25-2009.md) |
+| 24 | Audiência Pública SNC 24/09 | — | não comprovada | Minuta de Deliberação que referenda o Pronunciamento CPC 40 emitido pelo Comitê de Pronunciamentos Contábeis intitulado “Instrumentos Financeiros: Evidenciação”. | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-24-2009.md) |
+| 23 | Audiência Pública SNC 23/09 | — | não comprovada | Minuta de Deliberação que referenda o Pronunciamento CPC 39 emitido pelo Comitê de Pronunciamentos Contábeis intitulado “Instrumentos Financeiros: Apresentação”. | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-23-2009.md) |
 | 18 | Audiência Pública SNC 18/09 | — | não comprovada | Minuta de Deliberação que referenda o Pronunciamento Técnico CPC 30 emitido pelo Comitê de Pronunciamentos Contábeis intitulado “Receitas”. | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-18-2009.md) |
 | 15 | Audiência Pública SNC 15/09 | — | não comprovada | Minuta de Deliberação que referenda o Pronunciamento CPC 31 emitido pelo Comitê de Pronunciamentos Contábeis intitulado “Ativo Não Circulante Mantido Para Venda e Operação Descontinuada”. | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-15-2009.md) |
 | 12 | Audiência Pública SNC 12/09 | — | não comprovada | Minuta de Deliberação que referenda o Pronunciamento CPC 24 emitido pelo Comitê de Pronunciamentos Contábeis intitulado “Evento Subsequente”. | [original](audiencias-publicas/2009/cvm-audiencia-publica-snc-12-2009.md) |
@@ -214,6 +227,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 4 | Audiência Pública SNC 04/08 | — | não comprovada | Minuta de Deliberação que referenda o Pronunciamento CPC 04 emitido pelo Comitê de Pronunciamentos Contábeis intitulado “Ativos Intangíveis” | [original](audiencias-publicas/2008/cvm-audiencia-publica-snc-4-2008.md) |
 | 4 | Audiência Pública SDM 04/08 | — | não comprovada | Minuta de Instrução Sobre o Procedimento Simplificado para Registro de Ofertas Públicas de Distribuição de Valores Mobiliários. | [original](audiencias-publicas/2008/cvm-audiencia-publica-sdm-4-2008.md) |
 | 3 | Audiência Pública SDM 03/08 | — | não comprovada | Minuta de Instrução sobre a atividade de analista de valores mobiliários. | [original](audiencias-publicas/2008/cvm-audiencia-publica-sdm-3-2008.md) |
+| 1 | Audiência Pública SDM 01/08 | — | não comprovada | Nova Minuta de Instrução sobre Fundos de Investimento Imobiliário. | [original](audiencias-publicas/2008/cvm-audiencia-publica-sdm-1-2008.md) |
 
 ## 2007
 
@@ -221,6 +235,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 |---:|---|---|---|---|---|
 | 12 | Audiência Pública SDM 12/07 | — | não comprovada | Processos Administrativos Sancionadores. | [original](audiencias-publicas/2007/cvm-audiencia-publica-sdm-12-2007.md) |
 | 10 | Audiência Pública SDM 10/07 | — | não comprovada | Aprovação de contratos derivativos pela CVM. | [original](audiencias-publicas/2007/cvm-audiencia-publica-sdm-10-2007.md) |
+| 8 | Audiência Pública SDM 08/07 | — | não comprovada | Altera a Instrução 301/99, e dispõe acerca dos procedimentos a serem observados para o acompanhamento de operações realizadas por pessoas politicamente expostas. | [original](audiencias-publicas/2007/cvm-audiencia-publica-sdm-8-2007.md) |
 | 7 | Audiência Pública SDM 07/07 | — | não comprovada | Minuta de Instrução sobre o Fundo de Investimento em Participações em Infra-Estrutura (FIP-IE). | [original](audiencias-publicas/2007/cvm-audiencia-publica-sdm-7-2007.md) |
 | 5 | Audiência Pública SNC 05/07 | — | não comprovada | Dispõe sobre a "Estrutura Conceitual para a Elaboração e Apresentação das Demonstrações Contábeis", em conjunto com o CPC. | [original](audiencias-publicas/2007/cvm-audiencia-publica-snc-5-2007.md) |
 | 5 | Audiência Pública SDM 05/07 | — | não comprovada | Aperfeiçoamento da regulação da CVM sobre a aplicação de recursos no exterior por parte dos fundos de investimento. | [original](audiencias-publicas/2007/cvm-audiencia-publica-sdm-5-2007.md) |
