@@ -194,9 +194,7 @@ Valor Presente Do Faturamento (1.869.000/1,4209) $ 1.315.364
 
 Valor Ajuste (Rec./Fin.Coml. Do Período 33d) $ 553.636
 
-Desta maneira, o faturamento do mês refletirá uma receita de vendas brutas, a valor presente, de $
-
-1.315.364. De outro lado, haverá o registro de uma receita financeira nominal comercial de $ 553.636, a ser apropriada ao resultado ao longo de 33 (trinta e três) dias, considerando uma parcela, portanto, dentro do próprio mês de faturamento. Se as vendas ocorreram, em média, no meio do mês, assumindo-se uma distribuição normalizada dentro do período, aquela parcela seria calculada para um período equivalente a 15 dias, conforme comentado no item 3.1.2.
+Desta maneira, o faturamento do mês refletirá uma receita de vendas brutas, a valor presente, de $ 1.315.364. De outro lado, haverá o registro de uma receita financeira nominal comercial de $ 553.636, a ser apropriada ao resultado ao longo de 33 (trinta e três) dias, considerando uma parcela, portanto, dentro do próprio mês de faturamento. Se as vendas ocorreram, em média, no meio do mês, assumindo-se uma distribuição normalizada dentro do período, aquela parcela seria calculada para um período equivalente a 15 dias, conforme comentado no item 3.1.2.
 
 A alternativa "b" refere-se ao desconto das transações ocorridas ao longo de uma quinzena. Tomando os valores da tabela anteriormente apresentada, os cálculos seriam os seguintes para cada quinzena:
 
