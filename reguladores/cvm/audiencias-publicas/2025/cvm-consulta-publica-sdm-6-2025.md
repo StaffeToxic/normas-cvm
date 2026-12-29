@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2025/sdm0625.
 sha256_fonte: "81bab64dfe3b33e4e584bd10c0f11bd22005c3a6941db1103ec5f974d9009041"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-27"
+baixado_em: "2026-12-29"
 anexos: []
 fase: "em análise"
 resultou_em: []
@@ -239,7 +239,9 @@ Assinado eletronicamente por
 
 ANTONIO CARLOS BERWANGER
 
-Superintendente de Desenvolvimento de Mercado RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
+Superintendente de Desenvolvimento de Mercado
+
+RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
 
 Altera o Anexo Normativo III da Resolução CVM nº 175, de 23 de dezembro de 2022.
 
@@ -264,8 +266,6 @@ I – definições especificamente aplicáveis às operações de securitizaçã
 II – emissão de cotas, vedada a emissão de cotas de classe aberta;
 
 III – resgate e amortização de cotas subordinadas e mezanino;
-
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
 
 IV – distribuição de cotas para o público em geral;
 
@@ -299,8 +299,6 @@ II – deve conter informações sobre a existência de programa de recompras e 
 
 **§ 3º** É vedado às classes de cotas de que trata o § 1º recomprar suas próprias cotas:
 
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
-
 I – sempre que o gestor tenha conhecimento de informação ainda não divulgada ao mercado relativa a ativo investido que possa alterar substancialmente o valor da cota ou influenciar na decisão do cotista de comprar, vender ou manter suas cotas; e
 
 II – de forma a influenciar o regular funcionamento do mercado.” (NR)
@@ -330,8 +328,6 @@ XIII – número máximo de representantes de cotistas a eventualmente serem ele
 **§ 4º** O regulamento que fizer uso da prerrogativa de que trata o § 3º deve dispor acerca de medidas destinadas a salvaguardar os interesses dos cotistas dissidentes.” (NR)
 
 “Art. 13. ............................................
-
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
 
 . ...........................................................
 
@@ -375,8 +371,6 @@ I-A – 25% (vinte e cinco por cento), no mínimo, das cotas emitidas, quando a 
 
 II – metade, no mínimo, das cotas emitidas, quando a classe de cotas tiver até cem cotistas.
 
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
-
 . ........................................................... ” (NR)
 
 “Art. 20. ............................................
@@ -411,8 +405,6 @@ d) opinião sobre as demonstrações contábeis da classe de cotas, fazendo cons
 
 **§ 1º** O administrador é obrigado, por meio de comunicação por escrito, a colocar à disposição dos representantes dos cotistas em, no máximo, noventa dias a contar do encerramento do exercício social, as demonstrações contábeis e o formulário de que trata o inciso VI, alínea “d”, do caput.
 
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
-
 **§ 2º** Os representantes dos cotistas podem solicitar ao administrador e gestor esclarecimentos ou informações, desde que relativas à sua função fiscalizadora.
 
 . ........................................................... ” (NR)
@@ -442,8 +434,6 @@ RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
 “Art. 30. ............................................
 
 . ...........................................................
-
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
 
 II – providenciar a averbação, no cartório de registro de imóveis, das restrições determinadas pelo art. 7º da Lei nº 8.668, de 25 de junho de 1993, fazendo constar nas matrículas dos bens imóveis e direitos integrantes da carteira que tais ativos:
 
@@ -477,8 +467,6 @@ I – análise e acompanhamento de projetos imobiliários; e
 
 II – administração dos bens imóveis da carteira da classe de cotas, incluindo, mas não se limitando à sua comercialização.
 
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
-
 **Parágrafo único.** Caso a política de investimento da classe admita a aplicação de recursos em bens imóveis, o regulamento pode prever que o poder previsto no caput pertence ao administrador fiduciário.” (NR)
 
 “Art. 30-B. Em acréscimo às obrigações dispostas no art. 105 da parte geral da Resolução, cabe ao gestor:
@@ -505,7 +493,7 @@ II – diligenciar para que sejam mantidos, às suas expensas, atualizados e em 
 
 . ........................................................... ” (NR)
 
-“Art. 35. Caso o administrador renuncie às suas funções ou entre em processo de liquidação, correrão por sua conta os emolumentos e demais despesas relativas à RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●] transferência, ao seu sucessor, da propriedade fiduciária dos bens imóveis da carteira de ativos.” (NR)
+“Art. 35. Caso o administrador renuncie às suas funções ou entre em processo de liquidação, correrão por sua conta os emolumentos e demais despesas relativas à transferência, ao seu sucessor, da propriedade fiduciária dos bens imóveis da carteira de ativos.” (NR)
 
 “Art. 36. .............................................
 
@@ -533,7 +521,7 @@ II – o prazo concedido aos administradores para adaptação ao novo conteúdo 
 
 . ...........................................................
 
-II – ações, debêntures, bônus de subscrição, seus cupons, direitos e recibos de subscrição, certificados de depósito de valores mobiliários, cotas de fundos de investimento, notas promissórias, notas comerciais e quaisquer outros valores mobiliários, desde que emitidos RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●] por emissores registrados na CVM e cujas atividades preponderantes sejam permitidas aos FII;
+II – ações, debêntures, bônus de subscrição, seus cupons, direitos e recibos de subscrição, certificados de depósito de valores mobiliários, cotas de fundos de investimento, notas promissórias, notas comerciais e quaisquer outros valores mobiliários, desde que emitidos por emissores registrados na CVM e cujas atividades preponderantes sejam permitidas aos FII;
 
 . ...........................................................
 
@@ -566,8 +554,6 @@ VII-A – cotas de FIDC que tenham como política de investimento a aquisição 
 VI – gastos necessários à manutenção, conservação e reparos de imóveis integrantes do patrimônio; e
 
 . ........................................................... ” (NR)
-
-RESOLUÇÃO CVM Nº [●], DE [●] DE [●] DE [●]
 
 “Art. 44. Em acréscimo ao disposto no Capítulo XII da parte geral da Resolução, nas operações de que trata este Capítulo cabe ao gestor:
 

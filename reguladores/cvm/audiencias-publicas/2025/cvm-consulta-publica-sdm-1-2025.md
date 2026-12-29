@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2025/sdm0125.
 sha256_fonte: "cc3befb549d4cf1a74eabf72d725b1eb8cd10eb022e484928018de09f6d20a9f"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-28"
+baixado_em: "2026-12-29"
 anexos: [{"rotulo": "Aviso de Prorrogação da Consulta Pública SDM 01/2025", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2025/20250624_Edital_de_Prorrogacao_da_CP.pdf", "sha256": "17154fd889d29b4d4d3a5269155003917d8476821a2fa8ba81559eb2141e3d71", "formato": "pdf"}]
 fase: "em análise"
 resultou_em: []
@@ -121,9 +121,11 @@ A CVM tem interesse em comentários sobre essa uniformização de conceitos e, e
 
 Em relação ao conteúdo propriamente dito da divulgação de atingimento de participação relevante, a Minuta A essencialmente replica as exigências atualmente contidas no art. 12 da Resolução 44, com inovações pontuais para fins de esclarecimento, a saber:
 
-concorrentes e do próprio emissor e, por consequência, possivelmente frustraria a estratégia de efetuar sucessivas aquisições isoladas a preços reduzidos. Por isso, uma estratégia muitas vezes verificada nesses cenários é a aquisição em mercado de parcela inferior a 5%, seguida pelo lançamento de uma OPA – a qual, por força das regras de preço uniforme e rateio, dentre outras, propicia que alienantes das ações capturem e dividam equitativamente entre si o prêmio que o adquirente se dispõe a pagar pelo bloco de ações. 3
+concorrentes e do próprio emissor e, por consequência, possivelmente frustraria a estratégia de efetuar sucessivas aquisições isoladas a preços reduzidos. Por isso, uma estratégia muitas vezes verificada nesses cenários é a aquisição em mercado de parcela inferior a 5%, seguida pelo lançamento de uma OPA – a qual, por força das regras de preço uniforme e rateio, dentre outras, propicia que alienantes das ações capturem e dividam equitativamente entre si o prêmio que o adquirente se dispõe a pagar pelo bloco de ações.
 
-**Art. 32** da Resolução 215. 4 Por exemplo, casos de (i) OPA voluntárias estatutárias em decorrência do atingimento de participação acionária e de (ii) OPA por aumento de participação.
+3 Art. 32 da Resolução 215.
+
+4 Por exemplo, casos de (i) OPA voluntárias estatutárias em decorrência do atingimento de participação acionária e de (ii) OPA por aumento de participação.
 
 a) o atual art. 12, caput, inciso III, foi decomposto em incisos separados (IV e V) do art. 34 da Minuta A para maior clareza quanto à necessidade de reporte de posições decorrentes de empréstimo de ações;
 
