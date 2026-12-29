@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota016.ht
 sha256_fonte: "5c8300b0dbf957d3daf86c08d2d35c88ac12ab594f44e1d8d8f2d1208f0f7462"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-26"
+baixado_em: "2026-12-29"
 anexos: []
 natureza: null
 ---
@@ -59,9 +59,7 @@ Note-se que este dispositivo não impede que a assembléia geral dentro de sua c
 
 Os diversos critérios de ampla divulgação adotados na Instrução têm por escopo informar o mercado acerca do fato relevante ao longo de todo o processo da operação, alertando-o para as conseqüências da decisão tomada pelos administradores e possibilitando uma adequação aferição de seus efeitos.
 
-Ocorrências identificadas como condições artificiais de demanda, de oferta ou de preço das ações ou ainda as consideradas práticas não eqüitativas já estão definidas na INSTRUÇÃO CVM Nº 8, de
-
-08.10.79. Ainda assim impõe-se repeti-las no art. 2º, " c" , a título de vedação, porquanto a aquisição das próprias ações está, em todos os seus fatores constitutivos, agravada com a pena de nulidade imposta pela LEI Nº 6.404/76.
+Ocorrências identificadas como condições artificiais de demanda, de oferta ou de preço das ações ou ainda as consideradas práticas não eqüitativas já estão definidas na INSTRUÇÃO CVM Nº 8, de 08.10.79. Ainda assim impõe-se repeti-las no art. 2º, " c" , a título de vedação, porquanto a aquisição das próprias ações está, em todos os seus fatores constitutivos, agravada com a pena de nulidade imposta pela LEI Nº 6.404/76.
 
 A amplitude desta alínea do art. 2º, que em cada caso poderá suscitar interpretações, invoca a responsabilidade da administração pública que, no exercício da parcela do poder discricinário que lhe cabe, está sujeita a freios inibitórios ditados pelo direito público, interessado em evitar excessos ou desvios de poder. A liberdade limitada da atuação administrativa é antes para defender as instituições e os direitos dos cidadãos, do que para coibi-los ou obstá-los.
 
