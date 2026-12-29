@@ -565,6 +565,8 @@ def _starts_block(line: str, current: list[str]) -> bool:
     # The accounting standards attached to a resolution begin with the name of their committee.
     if _ANNEX_RE.match(previous) and line.startswith("COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS"):
         return True
+    if line == "ÍNDICE" and re.match(r"OF[ÍI]CIO[ -]CIRCULAR\b", previous):
+        return True
     # Word bullets come out as characters of the Symbol and Wingdings private range.
     if re.match(r"[•▪●\uf000-\uf0ff]\s", line):
         return True
