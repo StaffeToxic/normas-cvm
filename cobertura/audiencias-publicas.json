@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-29T21:52:17.156204Z",
+  "gerado_em": "2026-12-29T21:53:55.853635Z",
   "coleta": {
     "modo": "documento",
-    "requisicoes": 6,
+    "requisicoes": 7,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Audiência Pública",
       "catalogo_total": 345,
       "catalogo_metodo": "enumeração",
-      "publicados": 160,
-      "pendentes": 185,
+      "publicados": 161,
+      "pendentes": 184,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -5010,9 +5010,11 @@
     },
     {
       "id": "cvm-consulta-publica-snc-7-2023",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2023/cvm-consulta-publica-snc-7-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -5021,7 +5023,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_RelatorioCP.pdf": "3f8197565c5584968b8e9c4afaa425dffcbf8224deb03609daae168eb7f06868",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_TermoAprovacao.pdf": "73ade39aa9a310856eea98c014542213cd38693b699a55025f11974c96f7b096"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-consulta-publica-snc-8-2023",

@@ -18,7 +18,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | [Notas Explicativas](INDICE-notas-explicativas.md) | 72 | 1977 a 2022 |
 | [Atos Conjuntos](INDICE-decisoes-conjuntas.md) | 27 | 1990 a 2024 |
 | [Portarias](INDICE-portarias.md) | 2 | 2022 a 2023 |
-| [Audiências e Consultas Públicas](INDICE-audiencias-publicas.md) | 160 | 2005 a 2026 |
+| [Audiências e Consultas Públicas](INDICE-audiencias-publicas.md) | 161 | 2005 a 2026 |
 | [Perguntas e Respostas](INDICE-perguntas-e-respostas.md) | 2 | — |
 | [Manuais e Guias](INDICE-manuais.md) | 1 | — |
-| **Total** | **2287** | |
+| **Total** | **2288** | |

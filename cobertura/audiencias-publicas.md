@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-29T21:52:17.156204Z. Schema 2.0.
+Gerado em 2026-12-29T21:53:55.853635Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Audiência Pública | 345 | 160 | 185 | 0 | 0 | 0 |
+| Audiência Pública | 345 | 161 | 184 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -348,7 +348,7 @@ Gerado em 2026-12-29T21:52:17.156204Z. Schema 2.0.
 | cvm-consulta-publica-snc-5-2023 | pendente | tachado-ambiguo | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0523.html |  |
 | cvm-consulta-publica-snc-5-2026 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0526.html |  |
 | cvm-consulta-publica-snc-6-2023 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0623.html |  |
-| cvm-consulta-publica-snc-7-2023 | pendente | portao-fidelidade: consultation-phase | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html |  |
+| cvm-consulta-publica-snc-7-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html | reguladores/cvm/audiencias-publicas/2023/cvm-consulta-publica-snc-7-2023.md |
 | cvm-consulta-publica-snc-8-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0823.html | reguladores/cvm/audiencias-publicas/2023/cvm-consulta-publica-snc-8-2023.md |
 | não confirmado | pendente | identidade-nao-confirmada | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2010/snc0110fundos.html |  |
 | não confirmado | pendente | identidade-nao-confirmada | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2011/snc0111fundos.html |  |
@@ -356,7 +356,7 @@ Gerado em 2026-12-29T21:52:17.156204Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: documento. Requisições: 6. Falhas HTTP: 0.
+Modo: documento. Requisições: 7. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -706,7 +706,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-consulta-publica-snc-5-2023 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0523.html : a41245a4267f910891d94964cd269c0806ad0aff5184830cfd9e695984ab9dce ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0523.pdf : 3b067e4140a084bac9318f92c06b53d8cdd4a5c1fce7a536600d0990e9dc1f52 |
 | cvm-consulta-publica-snc-5-2026 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0526.html : 7af72bfa373878293b13aeb740bea11d4fd9f4e223f4f7b7a19500bc16294a90 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2026/edsnc0526.pdf : de2215ae95a86a2ef1d3ff34c13f1bfc1623eaecbc6a74e52e8bdfd768f6fe6b |
 | cvm-consulta-publica-snc-6-2023 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0623.html : 9954849fa7fc1eb938c9a613c05a85016ae27da1b1c0292e5c115173748c932b ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0623.pdf : e5451a8ffc0c8c95fb195ffb5fd6e6c1f13b0563fa1c28c1ca84eaf82fdaa4e2 |
-| cvm-consulta-publica-snc-7-2023 | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html : 6ee522e78f27a74f1e60c500c6c194eff15009d8eced049b3bf9474c3d58ec4e ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723.pdf : 0d9f543b5e6bcf964caa6670c12356aafc7b4cd78d02e3e3a0206debaf7ade16 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_RelatorioCP.pdf : 3f8197565c5584968b8e9c4afaa425dffcbf8224deb03609daae168eb7f06868 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_TermoAprovacao.pdf : 73ade39aa9a310856eea98c014542213cd38693b699a55025f11974c96f7b096 |
+| cvm-consulta-publica-snc-7-2023 | 2026-12-29 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html : 6ee522e78f27a74f1e60c500c6c194eff15009d8eced049b3bf9474c3d58ec4e ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723.pdf : 0d9f543b5e6bcf964caa6670c12356aafc7b4cd78d02e3e3a0206debaf7ade16 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_RelatorioCP.pdf : 3f8197565c5584968b8e9c4afaa425dffcbf8224deb03609daae168eb7f06868 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_TermoAprovacao.pdf : 73ade39aa9a310856eea98c014542213cd38693b699a55025f11974c96f7b096 |
 | cvm-consulta-publica-snc-8-2023 | 2026-12-28 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0823.html : be02fd3a3c51364e90a92878058f7f99287db959b2dd5c1dedf830bddac1deb4 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823.pdf : bdf8914ba568cf43194fea6a6e0498ad9834cffe7edefcdce1c6bae9c2d5ccc4 ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823_RelatorioCP.pdf : 7d779d2c5909fd10d491c36df5f5adcda4b8c4f6d1f7b09687513e6e474bcc7d ; https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0823_TermoAprovacao.pdf : 4938005d6d39f8034d971fd2a4689ca27472f41aacb4cf2539f1ac91cabb6d8d |
 | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2010/snc0110fundos.html | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2010/snc0110fundos.html : f7af42a29e347310522bb2acf852e1b59329036d78fa7538538c183df28c8d17 |
 | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2011/snc0111fundos.html | 2026-12-27 |  | https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2011/snc0111fundos.html : ad8a67f37971ee969a4550351cfd2372c6d9f4aa6106c8233bc9c9268b99f971 |

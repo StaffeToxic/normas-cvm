@@ -1,6 +1,6 @@
 # Índice: Audiências e Consultas Públicas
 
-[Todas as famílias](INDICE.md) · 160 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 161 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -32,6 +32,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 8 | Consulta Pública SNC 08/23 | — | não comprovada | Aprova o Pronunciamento Técnico CPC 09 (R1) - Demonstração do Valor Adiionado. | [original](audiencias-publicas/2023/cvm-consulta-publica-snc-8-2023.md) |
+| 7 | Consulta Pública SNC 07/23 | — | não comprovada | Aprova o Documento de Revisão de Pronunciamentos Técnicos CPC nº 24, emitido pelo Comitê de Pronunciamentos Contábeis. | [original](audiencias-publicas/2023/cvm-consulta-publica-snc-7-2023.md) |
 | 7 | Consulta Pública SDM 07/2023 | — | não comprovada | Minuta de alteração da Resolução CVM nº 175, de 2022, dispondo sobre os Fundos de Investimentos para Projetos de Reciclagem – ProRecicle. | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-7-2023.md) |
 | 6 | Consulta Pública SDM 06/2023 | — | não comprovada | Participação no capital social de entidades administradoras de mercados organizados e aprimoramentos à Resolução CVM nº 135, de 10 de junho de 2022. | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-6-2023.md) |
 | 4 | Consulta Pública SDM 04/2023 | — | não comprovada | Convite para apresentação de manifestações sobre as opções regulatórias relacionadas às repercussões da atuação dos influenciadores digitais sobre o mercado de capitais e eventuais aprimoramentos normativos. Análise de Impacto Regulatório: Influenciadores Digitais e o Mercado de Capitais Brasileiro | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-4-2023.md) |
