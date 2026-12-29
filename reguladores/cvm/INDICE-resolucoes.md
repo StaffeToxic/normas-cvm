@@ -1,6 +1,6 @@
 # Índice: Resoluções
 
-[Todas as famílias](INDICE.md) · 192 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 195 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -67,6 +67,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 202 | Resolução CVM 202 | 2024-05-10 | não comprovada | Prorroga determinados prazos com vencimento nos meses de maio e junho de 2024 em razão do estado de calamidade decorrente de eventos climáticos no Estado do Rio Grande do Sul. | [original](resolucoes/2024/cvm-resolucao-202-2024.md) |
 | 201 | Resolução CVM 201 | 2024-03-27 | não comprovada | Altera a Resolução CVM nº 24, de 5 de março de 2021. | [original](resolucoes/2024/cvm-resolucao-201-2024.md) |
 | 200 | Resolução CVM 200 | 2024-03-12 | não comprovada | Altera a Resolução CVM nº 175, de 23 de dezembro de 2022. | [original](resolucoes/2024/cvm-resolucao-200-2024.md) |
+| 199 | Resolução CVM 199 | 2024-02-09 | não comprovada | Aprova o Pronunciamento Técnico CPC 09 (R1) – Demonstração do Valor Adicionado, emitido pelo Comitê de Pronunciamentos Contábeis. | [original](resolucoes/2024/cvm-resolucao-199-2024.md) |
 | 198 | Resolução CVM 198 | 2024-01-31 | não comprovada | Altera a Resolução CVM nº 80, de 29 de março de 2022. | [original](resolucoes/2024/cvm-resolucao-198-2024.md) |
 
 ## 2023
@@ -211,7 +212,9 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 25 | Resolução CVM 25 | 2021-03-30 | não comprovada | Dispõe sobre regra transitória para aplicação do disposto no art. 124, § 1º, II da Lei nº 6.404, de 15 de dezembro de 1976. | [original](resolucoes/2021/cvm-resolucao-25-2021.md) |
 | 23 | Resolução CVM 23 | 2021-02-25 | não comprovada | Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e as responsabilidades dos administradores das entidades auditadas no relacionamento com os auditores independentes. | [original](resolucoes/2021/cvm-resolucao-23-2021.md) |
 | 22 | Resolução CVM 22 | 2021-02-25 | não comprovada | Dispõe sobre a administração e as operações de Planos de Poupança e Investimento – PAIT, fixa o patrimônio líquido da instituição administradora e revoga a Instrução CVM nº 61, de 17 de fevereiro de 1987, e a Instrução CVM nº 87, de 3 de novembro de 1988. | [original](resolucoes/2021/cvm-resolucao-22-2021.md) |
+| 21 | Resolução CVM 21 | 2021-02-25 | não comprovada | Dispõe sobre o exercício profissional de administração de carteiras de valores mobiliários e revoga a Instrução CVM nº 426, de 28 de dezembro de 2005, a Instrução CVM nº 557, de 27 de janeiro de 2015, a Instrução CVM nº 558, de 26 de março de 2015, a Instrução CVM nº 597, de 26 de abril de 2018, a Deliberação CVM nº 51, de 25 de junho de 1987, a Deliberação CVM nº 740, de 11 de novembro de 2015 e a Deliberação CVM nº 764, de 4 de abril de 2017. | [original](resolucoes/2021/cvm-resolucao-21-2021.md) · [consolidado](resolucoes/2021/cvm-resolucao-21-2021.consolidada.md) |
 | 20 | Resolução CVM 20 | 2021-02-25 | não comprovada | Dispõe sobre a atividade de analista de valores mobiliários e revoga a Deliberação CVM nº 633, de 6 de julho de 2010, e a Instrução CVM nº 598, de 3 de maio de 2018. | [original](resolucoes/2021/cvm-resolucao-20-2021.md) · [consolidado](resolucoes/2021/cvm-resolucao-20-2021.consolidada.md) |
+| 19 | Resolução CVM 19 | 2021-02-25 | não comprovada | Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017. | [original](resolucoes/2021/cvm-resolucao-19-2021.md) · [consolidado](resolucoes/2021/cvm-resolucao-19-2021.consolidada.md) |
 | 18 | Resolução CVM 18 | 2021-02-11 | revogada | Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 17 emitido pelo Comitê de Pronunciamentos Contábeis – CPC. | [original](resolucoes/2021/cvm-resolucao-18-2021.md) |
 | 17 | Resolução CVM 17 | 2021-02-09 | não comprovada | Dispõe sobre o exercício da função de agente fiduciário e revoga a Instrução CVM nº 583, de 20 de dezembro de 2016. | [original](resolucoes/2021/cvm-resolucao-17-2021.md) · [consolidado](resolucoes/2021/cvm-resolucao-17-2021.consolidada.md) |
 | 15 | Resolução CVM 15 | 2021-01-19 | não comprovada | Altera a Resolução CVM nº 8, de 14 de outubro de 2020. | [original](resolucoes/2021/cvm-resolucao-15-2021.md) |
