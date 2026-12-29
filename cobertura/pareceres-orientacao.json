@@ -1,6 +1,6 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T07:10:18.087008Z",
+  "gerado_em": "2026-12-28T21:39:51.619862Z",
   "coleta": {
     "modo": "completa",
     "requisicoes": 16,
@@ -537,7 +537,7 @@
     {
       "id": "cvm-parecer-de-orientacao-41-2023",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-sequencia",
+      "motivo": "portao-fidelidade: pdf-sobrescrito-isolado, pdf-sequencia",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html",
       "urls_alternativas": [],
@@ -545,7 +545,7 @@
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html": "0d2736e1be66a38108fc5d99d0b34a0cc424f862278e586f94520d6433067899",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/Pare041.pdf": "ff2f2685d46e7fe8c1dbec95491e275c51be652900bc67d8e9ea1d48154ada96"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-parecer-de-orientacao-5-1979",

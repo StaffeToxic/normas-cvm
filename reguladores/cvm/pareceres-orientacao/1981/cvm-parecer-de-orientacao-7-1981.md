@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare007.
 sha256_fonte: "2d611e6fd7b4b865300f98f2acff00ca8a6cd140ef272c0b391074333aa40d34"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-29"
 anexos: []
 ---
 # Parecer de Orientação CVM 7
@@ -86,7 +86,7 @@ b) considerar o IOF como acréscimo ao custo de aquisição do bem importado (es
 
 1\. As alternativas opcionais, instituídas pela Instrução Normativa SRF nº 131, visam única e exclusivamente facilitar a atuação fiscalizadora exercida pela Secretaria da Receita Federal. A adoção de qualquer das alternativas na escrituração mercantil, acarreta distorção na configuração da posição financeira apresentada no Balanço Patrimonial e na determinação dos resultados apresentados em cada exercício.
 
- Primeira Alternativa
+▪ Primeira Alternativa
 
 A contabilização do IOF como despesa tributária no exercício em que ocorrer a liquidação do contrato de câmbio resulta nas conseqüências a seguir:
 
@@ -100,7 +100,7 @@ Resultado do ExercÍcio
 
 1\. O IOF estará sendo contabilizado como despesa em exercício não coincidente com o exercício em que o bem importado estiver sendo contabilizado em custo de vendas ou não coincidente com o exercício em que estiver sendo contabilizada quota de depreciação.
 
- Segunda Alternativa
+▪ Segunda Alternativa
 
 A contabilização do IOF como parte integrante do custo de aquisição mediante contrapartida com uma conta separada de provisão pagamento do IOF resulta das conseqüências a seguir:
 

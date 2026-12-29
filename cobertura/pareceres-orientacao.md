@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T07:10:18.087008Z. Schema 2.0.
+Gerado em 2026-12-28T21:39:51.619862Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -43,7 +43,7 @@ Gerado em 2026-12-28T07:10:18.087008Z. Schema 2.0.
 | cvm-parecer-de-orientacao-39-2021 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare039.html | reguladores/cvm/pareceres-orientacao/2021/cvm-parecer-de-orientacao-39-2021.md |
 | cvm-parecer-de-orientacao-4-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare004.html | reguladores/cvm/pareceres-orientacao/1979/cvm-parecer-de-orientacao-4-1979.md |
 | cvm-parecer-de-orientacao-40-2022 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare040.html | reguladores/cvm/pareceres-orientacao/2022/cvm-parecer-de-orientacao-40-2022.md |
-| cvm-parecer-de-orientacao-41-2023 | pendente | portao-fidelidade: pdf-sobrescrito-isolado, pdf-nota-no-meio, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html |  |
+| cvm-parecer-de-orientacao-41-2023 | pendente | portao-fidelidade: pdf-sobrescrito-isolado, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html |  |
 | cvm-parecer-de-orientacao-5-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare005.html | reguladores/cvm/pareceres-orientacao/1979/cvm-parecer-de-orientacao-5-1979.md |
 | cvm-parecer-de-orientacao-6-1980 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare006.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare006.doc: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare006.html |  |
 | cvm-parecer-de-orientacao-7-1981 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare007.html | reguladores/cvm/pareceres-orientacao/1981/cvm-parecer-de-orientacao-7-1981.md |
@@ -97,7 +97,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-parecer-de-orientacao-39-2021 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare039.pdf : cf0bd8fdd7da6598d50ea78e6de4f8c7a71a88f3d313a46b5c5f4d795d5e163e ; https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare039.html : 7939ce3d43f953baeb921e056c8ff344857ec36d0c301792d4fa5da517590b4b |
 | cvm-parecer-de-orientacao-4-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare004.pdf : 7f382c42d108971e8e08d5b843ddd1c192b9a4ba7e6d7a9be52e6320fab96381 ; https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare004.html : 2741498dd3b88540126c0704010e209b72473ad4f13fdc7e89c79e9f82bb2f63 |
 | cvm-parecer-de-orientacao-40-2022 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/Pare040.pdf : e5b54c00e0f67ac444392a343e510832ec70c4d814e03316b1b3490a03788a90 ; https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare040.html : 7d3bfad5d0a2ee1e6881f8b9be3779c913e024c4653b8bc2d4d9a613ce56127b |
-| cvm-parecer-de-orientacao-41-2023 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/Pare041.pdf : ff2f2685d46e7fe8c1dbec95491e275c51be652900bc67d8e9ea1d48154ada96 ; https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html : 0d2736e1be66a38108fc5d99d0b34a0cc424f862278e586f94520d6433067899 |
+| cvm-parecer-de-orientacao-41-2023 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/Pare041.pdf : ff2f2685d46e7fe8c1dbec95491e275c51be652900bc67d8e9ea1d48154ada96 ; https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare041.html : 0d2736e1be66a38108fc5d99d0b34a0cc424f862278e586f94520d6433067899 |
 | cvm-parecer-de-orientacao-5-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare005.pdf : a98daa860045093c746170fde2c9a1893eed281010ab190cc0dcc336f6dfe7ea ; https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare005.html : fe009f2fbbfc66c484898ae6fd2addce0940bcbf0a85b497d7a8ccf0f3b7c713 |
 | cvm-parecer-de-orientacao-6-1980 | 2026-12-25 |  | https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare006.html : 261752901d0dce3cde0a00a57813058d5c34955c31da6845de16b7baf7e5a15c |
 | cvm-parecer-de-orientacao-7-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare007.pdf : 2d611e6fd7b4b865300f98f2acff00ca8a6cd140ef272c0b391074333aa40d34 ; https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare007.html : 561771a11fa26a52bbe618c8b8de30909708966298f0a604a3e5892819fb013e |

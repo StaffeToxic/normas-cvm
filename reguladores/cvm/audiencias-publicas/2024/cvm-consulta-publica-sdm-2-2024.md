@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2024/sdm0224.
 sha256_fonte: "185185ae1155c9ada249422df3ceddde57dec926412932759571a91d83fc66a4"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-28"
+baixado_em: "2026-12-29"
 anexos: [{"rotulo": "Relatório da Consulta Pública SDM 02/2024", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2024/sdm0224_Relatorio.pdf", "sha256": "e618039989eb53f0b7ea008d94f1b014a51f24380df52b7d9bbba2991d6d0b6a", "formato": "pdf"}]
 fase: "norma publicada"
 resultou_em: [{"id": null, "titulo": "Resolução CVM 226", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol226.pdf", "contexto": "Norma editada: Resolução CVM 226"}]
@@ -127,7 +127,9 @@ Presidente
 
 EDUARDA CASTELLO BRANCO PAIXÃO
 
-Superintendente de Desenvolvimento de Mercado em exercício RESOLUÇÃO CVM Nº [N], DE [D] DE [MÊS POR EXTENSO] DE [AAAA]
+Superintendente de Desenvolvimento de Mercado em exercício
+
+RESOLUÇÃO CVM Nº [N], DE [D] DE [MÊS POR EXTENSO] DE [AAAA]
 
 Altera as Resoluções CVM nº 80, de 29 de março de 2022, e CVM nº 160, de 13 de julho de 2022.
 
@@ -156,8 +158,6 @@ V-A – atos que formalizem deliberações tomadas pela diretoria sobre emissão
 “Art. 34. ..............................................
 
 ............................................................
-
-RESOLUÇÃO CVM Nº [N], DE [D] DE [MÊS POR EXTENSO] DE [AAAA]
 
 V-A – atos que formalizem deliberações tomadas pela diretoria sobre emissão de debêntures, em até 7 (sete) dias úteis contados de sua realização;
 
@@ -188,8 +188,6 @@ VI – cópia do documento que formaliza a emissão, devidamente registrado na f
 VI – divulgar a ocorrência de fato relevante conforme definido na regulamentação específica da CVM;
 
 VII – divulgar em sua página na rede mundial de computadores o relatório anual e demais comunicações enviadas pelo agente de notas promissórias de longo prazo e pelo agente fiduciário na mesma data do seu recebimento, observado ainda o disposto no inciso IV do caput deste artigo;
-
-RESOLUÇÃO CVM Nº [N], DE [D] DE [MÊS POR EXTENSO] DE [AAAA]
 
 VIII – divulgar os atos societários de emissão de debêntures que venham a ser ofertadas publicamente, em até 7 (sete) dias úteis; e
 

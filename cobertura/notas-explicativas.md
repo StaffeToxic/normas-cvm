@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T07:12:14.753983Z. Schema 2.0.
+Gerado em 2026-12-28T21:41:57.104443Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -32,7 +32,7 @@ Gerado em 2026-12-28T07:12:14.753983Z. Schema 2.0.
 | cvm-nota-explicativa-29-1984 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota029.html | reguladores/cvm/notas-explicativas/1984/cvm-nota-explicativa-29-1984.md |
 | cvm-nota-explicativa-3-1977 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota003.html | reguladores/cvm/notas-explicativas/1977/cvm-nota-explicativa-3-1977.md |
 | cvm-nota-explicativa-4-1977 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html | reguladores/cvm/notas-explicativas/1977/cvm-nota-explicativa-4-1977.md |
-| cvm-nota-explicativa-5-1978 | pendente | portao-fidelidade: pdf-ordem-divergente, pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html |  |
+| cvm-nota-explicativa-5-1978 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html |  |
 | cvm-nota-explicativa-6-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota006.html | reguladores/cvm/notas-explicativas/1978/cvm-nota-explicativa-6-1978.md |
 | cvm-nota-explicativa-7-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html | reguladores/cvm/notas-explicativas/1978/cvm-nota-explicativa-7-1978.md |
 | cvm-nota-explicativa-8-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html | reguladores/cvm/notas-explicativas/1978/cvm-nota-explicativa-8-1978.md |
@@ -88,7 +88,7 @@ Gerado em 2026-12-28T07:12:14.753983Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 18. Falhas HTTP: 0.
+Modo: completa. Requisições: 12. Falhas HTTP: 0.
 
 ## Divergências
 

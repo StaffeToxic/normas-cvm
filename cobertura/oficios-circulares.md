@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T06:21:43.661609Z. Schema 2.0.
+Gerado em 2026-12-29T16:29:53.040794Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Ofício Circular | 604 | 404 | 199 | 0 | 1 | 0 |
+| Ofício Circular | 604 | 407 | 196 | 0 | 1 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -297,7 +297,7 @@ Gerado em 2026-12-28T06:21:43.661609Z. Schema 2.0.
 | cvm-oficio-circular-sin-5-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0524.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sin-5-2024.md |
 | cvm-oficio-circular-sin-6-2024 | pendente | portao-fidelidade: pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0624.html |  |
 | cvm-oficio-circular-sin-7-2015 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0715.html |  |
-| cvm-oficio-circular-sin-7-2016 | pendente | portao-fidelidade: heading-format | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html |  |
+| cvm-oficio-circular-sin-7-2016 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html | reguladores/cvm/oficios-circulares/2016/cvm-oficio-circular-sin-7-2016.md |
 | cvm-oficio-circular-sin-7-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0724.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sin-7-2024.md |
 | cvm-oficio-circular-sin-8-2023 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0823.html | reguladores/cvm/oficios-circulares/2023/cvm-oficio-circular-sin-8-2023.md |
 | cvm-oficio-circular-sin-8-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0824.html | reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sin-8-2024.md |
@@ -465,7 +465,7 @@ Gerado em 2026-12-28T06:21:43.661609Z. Schema 2.0.
 | cvm-oficio-circular-snc-06-2008 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0608.html | reguladores/cvm/oficios-circulares/2008/cvm-oficio-circular-snc-06-2008.md |
 | cvm-oficio-circular-snc-07-2008 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0708.html |  |
 | cvm-oficio-circular-snc-118-1996 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-11896.html | reguladores/cvm/oficios-circulares/1996/cvm-oficio-circular-snc-118-1996.md |
-| cvm-oficio-circular-snc-12-2009 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-1209.html |  |
+| cvm-oficio-circular-snc-12-2009 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-1209.html | reguladores/cvm/oficios-circulares/2009/cvm-oficio-circular-snc-12-2009.md |
 | cvm-oficio-circular-snc-gna-01-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0110.html | reguladores/cvm/oficios-circulares/2010/cvm-oficio-circular-snc-gna-01-2010.md |
 | cvm-oficio-circular-snc-gna-01-2013 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0113.html |  |
 | cvm-oficio-circular-snc-gna-01-2016 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0116.html | reguladores/cvm/oficios-circulares/2016/cvm-oficio-circular-snc-gna-01-2016.md |
@@ -488,7 +488,7 @@ Gerado em 2026-12-28T06:21:43.661609Z. Schema 2.0.
 | cvm-oficio-circular-snc-sep-01-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0110.html | reguladores/cvm/oficios-circulares/2010/cvm-oficio-circular-snc-sep-01-2010.md |
 | cvm-oficio-circular-snc-sep-01-2011 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0111.html | reguladores/cvm/oficios-circulares/2011/cvm-oficio-circular-snc-sep-01-2011.md |
 | cvm-oficio-circular-snc-sep-01-2013 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0113.html |  |
-| cvm-oficio-circular-snc-sep-01-2016 | pendente | portao-fidelidade: pdf-cabecalho-no-corpo | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0116.html |  |
+| cvm-oficio-circular-snc-sep-01-2016 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0116.html | reguladores/cvm/oficios-circulares/2016/cvm-oficio-circular-snc-sep-01-2016.md |
 | cvm-oficio-circular-snc-sep-01-2017 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0117.html |  |
 | cvm-oficio-circular-snc-sep-01-2018 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0118.html |  |
 | cvm-oficio-circular-snc-sep-01-2019 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/Oc-snc-sep-0119.html |  |
@@ -615,7 +615,7 @@ Gerado em 2026-12-28T06:21:43.661609Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 7. Falhas HTTP: 0.
+Modo: incremental. Requisições: 167. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -917,7 +917,7 @@ Modo: completa. Requisições: 7. Falhas HTTP: 0.
 | cvm-oficio-circular-sin-5-2024 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0524.pdf : 99b478380f8f49284e06fe8b14d2929ef097ad1a7cf276012eebb6f195322e19 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0524.html : b2bee6a384c72b2564cc62499832b7832aecd3275494b0f3dc813166778a1f30 |
 | cvm-oficio-circular-sin-6-2024 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0624.pdf : 76b46996ff1649a9ba797a0e433da49d908494d85fe317c3198228e77e7060c2 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0624.html : 3fd5361eeb1b70b65b68d05569a834919ebee082d2cf93d63601058e28ba294a |
 | cvm-oficio-circular-sin-7-2015 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0715.pdf : 8142f7ace8846e52a52debc4381adc51c6905158fe979886bae571c5836fe02e ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0715.html : e28b72b02f5fba0f839308a6e002113894daf895a79a0a367448ebefb925724d |
-| cvm-oficio-circular-sin-7-2016 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0716.pdf : 2c64044a3468691aab7c9e71dd87f0e19a1ac2f38824d418f7337cded33dd3a4 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html : 7bf84f22277e679a5e0a27de474fc01cd71fc7382eddf344908435c3ec07d126 |
+| cvm-oficio-circular-sin-7-2016 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0716.pdf : 2c64044a3468691aab7c9e71dd87f0e19a1ac2f38824d418f7337cded33dd3a4 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0716.html : 7bf84f22277e679a5e0a27de474fc01cd71fc7382eddf344908435c3ec07d126 |
 | cvm-oficio-circular-sin-7-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0724.pdf : 6c3361fdd12fa61311dedbfab156a3a42ab8373082f5a9b19185197feed13c9b ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0724.html : 256e557ca7c69c6d9dfe7631661e3502c6651d55f0c42ff05d7d371894afe616 |
 | cvm-oficio-circular-sin-8-2023 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0823.pdf : da9c04a18d2093b62da99ffc38d19000a409b8eb1319443578af6fceada505e4 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0823.html : 6257a3b709a5be184bcecb323bb7f4f6e7d79ff116e84bbee1ee891f6b867c5a |
 | cvm-oficio-circular-sin-8-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0824.pdf : 65d9196dbd7b3d43e56d71516be994f2e320a4c6fd0a10b60b883e7cb022a98f ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0824.html : 135c9b3fefe73e5159a0407fd00bf57825b8539363bad9d242ba332fa8b9d5bc |
@@ -1085,7 +1085,7 @@ Modo: completa. Requisições: 7. Falhas HTTP: 0.
 | cvm-oficio-circular-snc-06-2008 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-0608.pdf : 1b3819d1f411270263071a263f7db962dc3ab7e5eb9b52039c0b14f8360f86c5 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0608.html : 485502e8977624ccd642d1622b366b545507a530a351aaeaeb854d69bc33df54 |
 | cvm-oficio-circular-snc-07-2008 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-0708.pdf : e6555d04ef977b1bd01e524049c4ee02057f39364673fa35d8d3e21906572a2d ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0708.html : 4ba884df50a668f457a5bf2e451ba4a81ad14f7e6609c2a23854772ba26b7993 |
 | cvm-oficio-circular-snc-118-1996 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-11896.pdf : b53beb401b935f8232d5e27b66570233de8650694f839bf8ca9dfe791c822091 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-11896.html : dc46f5d5806c7330cbcb10f9b3ed551a543592bfd2ca5807304f6857d13899b1 |
-| cvm-oficio-circular-snc-12-2009 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-1209.pdf : 319b0ed3a8cf37ca3781937856a3a772767a7aa6398019d305a847a26df4b295 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-1209.html : 166b3580ecd25142a0e2082bf2347f5c4d296f865b2edb6feae3cd7b39a6f285 |
+| cvm-oficio-circular-snc-12-2009 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-1209.pdf : 319b0ed3a8cf37ca3781937856a3a772767a7aa6398019d305a847a26df4b295 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-1209.html : 166b3580ecd25142a0e2082bf2347f5c4d296f865b2edb6feae3cd7b39a6f285 |
 | cvm-oficio-circular-snc-gna-01-2010 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-gna-0110.pdf : 767338b1a255dc650bf24c7e99e43c7f394663d89372fed584243f23aae855c1 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0110.html : 2d998f08f727ffd9f9e1f1f7f7e74f5d66aad9d44e30f4e5bebbb7c5302529cf |
 | cvm-oficio-circular-snc-gna-01-2013 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-gna-0113.pdf : b0fd352eda7e3522ea69f893d62d4317df5437140bdb884988dc59eec58dc95a ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0113.html : 7dd30004857409e198f790b94adf8fea3545e5ddf2f69ac8a4d2221f929d8ae8 |
 | cvm-oficio-circular-snc-gna-01-2016 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-gna-0116.pdf : c55aa0924bbaad73ecc1262117e28ce7ddde315aba0b88da0cf4a08d56f800a1 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-gna-0116.html : 28384e6a3412775a49fea739835e2b2adac4d9b64576658250f90b3b40c71031 |
@@ -1108,7 +1108,7 @@ Modo: completa. Requisições: 7. Falhas HTTP: 0.
 | cvm-oficio-circular-snc-sep-01-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0110.pdf : 16b50fe1082cd4f4a44e2e120d0e60f384a072650e815ae315130b9a05d445de ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0110.html : 6d852d4f1f6810a5a6fca11d738b8594294e48ed2f93b7918a2c228c95c8f867 |
 | cvm-oficio-circular-snc-sep-01-2011 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0111.pdf : e5cc1afe8e48fc3cc0d176fde7198a7bf3e111ae6b945af17d6b2fa50b21f9d7 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0111.html : b12cf582f11975d9789534771118951f009dcda22cc776656f6e48c75050a782 |
 | cvm-oficio-circular-snc-sep-01-2013 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0113.pdf : c130ff4214f00266693e8fd4cbee432056b1d4ce8b4f5c7acd9c456a11eb97bc ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0113.html : fe3ef81961835467b298c9a52e3ed79f41c9abca72d585985393da610a819519 |
-| cvm-oficio-circular-snc-sep-01-2016 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0116.pdf : bb98b22ef9d009b23c8470034fb348e366dd4639c6669db3f14c60556d27b1d1 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0116.html : c613c929d6ba693e02914b9139447eff927a85c81596a13b5aa4cff85b741799 |
+| cvm-oficio-circular-snc-sep-01-2016 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0116.pdf : bb98b22ef9d009b23c8470034fb348e366dd4639c6669db3f14c60556d27b1d1 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0116.html : c613c929d6ba693e02914b9139447eff927a85c81596a13b5aa4cff85b741799 |
 | cvm-oficio-circular-snc-sep-01-2017 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0117.pdf : c1fcaffb625b1ba6aa8beaf6c387401f7c122d6c19d310eb28b3a477cef10f63 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0117.html : bb09780cb0839c1f60d75222a8325651098b3f0a10cf82c166d6784a0f7f4fbe |
 | cvm-oficio-circular-snc-sep-01-2018 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0118.pdf : 80a1870b4ba370b68066d4a95da7be5454cd6ddcc92d179fcaeadc399824e9be ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0118.html : b28102d5da86c80ad031182c3628c4c41a0b5c055e407804174aa9f4d54cd4de |
 | cvm-oficio-circular-snc-sep-01-2019 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0119.pdf : 4d3dc05a385671da25c02c42bd78acf992e2f28fd0d32fe19a7cda640adbde78 ; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/Oc-snc-sep-0119.html : ed505b9f32e041b06005aee586bdaeddb6f42248bf9681752b189491c964a88d |

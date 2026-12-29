@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare021.
 sha256_fonte: "5767e94b1b9dcd34166d12b90cdb4bc909f73980da27d3aff232db6b4073f548"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-25"
+baixado_em: "2026-12-29"
 anexos: []
 ---
 # Parecer de Orientação CVM 21
@@ -114,27 +114,27 @@ f) analisar informações externas que possam suscitar dúvidas quanto à contin
 
 g) verificar se existem fatores atenuantes relacionados com os problemas de insolvência, tais como, por exemplo:
 
- existência de ativos não operacionais com boa probabilidade de venda;
+▪ existência de ativos não operacionais com boa probabilidade de venda;
 
- capacidade de adiar a reposição de ativos ou de contratar "leasing";
+▪ capacidade de adiar a reposição de ativos ou de contratar "leasing";
 
- possibilidade de se utilizar de ativos para a obtenção de descontos, cauções, vinculações, "sale lease back" ou negociações similares;
+▪ possibilidade de se utilizar de ativos para a obtenção de descontos, cauções, vinculações, "sale lease back" ou negociações similares;
 
- existência de linhas de crédito não utilizadas ou capacidade de obtenção de novos empréstimos;
+▪ existência de linhas de crédito não utilizadas ou capacidade de obtenção de novos empréstimos;
 
- capacidade de renovar ou adiar os vencimentos de empréstimos existentes;
+▪ capacidade de renovar ou adiar os vencimentos de empréstimos existentes;
 
- possibilidade de negociar reestruturação de dívidas e de outros compromissos.
+▪ possibilidade de negociar reestruturação de dívidas e de outros compromissos.
 
- capacidade de adiar despesas de manutenção ou pesquisa e desenvolvimento ou de negociar novas parcerias;
+▪ capacidade de adiar despesas de manutenção ou pesquisa e desenvolvimento ou de negociar novas parcerias;
 
- possibilidade de reduzir custos indiretos de fabricação e despesas gerais e administrativas;
+▪ possibilidade de reduzir custos indiretos de fabricação e despesas gerais e administrativas;
 
- flexibilidade na distribuição de dividendos;
+▪ flexibilidade na distribuição de dividendos;
 
- capacidade de obter recursos adicionais de capital;
+▪ capacidade de obter recursos adicionais de capital;
 
- possibilidade de aumentar a distribuição de dividendos de controladas ou outros investimentos.
+▪ possibilidade de aumentar a distribuição de dividendos de controladas ou outros investimentos.
 
 Os auditores independentes deverão considerar, ainda, se há adequada revelação dos fatos relacionados aos itens acima referidos, mesmo quando existirem fatores atenuantes, fazendo a devida menção em seu parecer, quando concluírem que não há revelação adequada ou que os riscos de descontinuidade são julgados significativos.
 

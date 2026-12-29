@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/audiencias_publicas/ap_sdm/2021/sdm0421.
 sha256_fonte: "c87652b5c444b7ab7d484120af7daaa99703eb947e6008ee27e5b79f6ecf40e9"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-27"
+baixado_em: "2026-12-29"
 anexos: [{"rotulo": "Relatório da Audiência Pública SDM 04/21", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2021/sdm0421_Relatorio.pdf", "sha256": "16a1eb15425799eb508b47e2b7a382e845500e2cb569d6556d2981eb4cee14c6", "formato": "pdf"}]
 fase: "norma publicada"
 resultou_em: [{"id": null, "titulo": "Resolução CVM 174", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_sdm/anexos/2021/sdm0421_norma_resol174.pdf", "contexto": "Norma editada: Resolução CVM 174"}]
@@ -101,7 +101,9 @@ Assinado eletronicamente por
 
 ANTONIO CARLOS BERWANGER
 
-Superintendente de Desenvolvimento de Mercado RESOLUÇÃO CVM Nº […], DE […] DE […] DE […]
+Superintendente de Desenvolvimento de Mercado
+
+RESOLUÇÃO CVM Nº […], DE […] DE […] DE […]
 
 Altera a Resolução CVM nº 31, de 19 de maio de 2021.
 

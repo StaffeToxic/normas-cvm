@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T07:31:52.628505Z",
+  "gerado_em": "2026-12-28T21:48:31.008799Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 86,
+    "requisicoes": 106,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Instrução",
       "catalogo_total": 627,
       "catalogo_metodo": "enumeração",
-      "publicados": 531,
-      "pendentes": 96,
+      "publicados": 536,
+      "pendentes": 91,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2167,10 +2167,11 @@
     },
     {
       "id": "cvm-instrucao-227-1994",
-      "estado": "pendente",
-      "motivo": "publicação original: portao-fidelidade: pdf-cabecalho-no-corpo",
+      "estado": "publicado",
+      "motivo": null,
       "arquivos": [
-        "reguladores/cvm/instrucoes/1994/cvm-instrucao-227-1994.consolidada.md"
+        "reguladores/cvm/instrucoes/1994/cvm-instrucao-227-1994.consolidada.md",
+        "reguladores/cvm/instrucoes/1994/cvm-instrucao-227-1994.md"
       ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst227.html",
       "urls_alternativas": [],
@@ -4455,9 +4456,10 @@
     },
     {
       "id": "cvm-instrucao-361-2002",
-      "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: heading-format",
+      "estado": "publicado",
+      "motivo": null,
       "arquivos": [
+        "reguladores/cvm/instrucoes/2002/cvm-instrucao-361-2002.consolidada.md",
         "reguladores/cvm/instrucoes/2002/cvm-instrucao-361-2002.md"
       ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst361.html",
@@ -4467,7 +4469,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst361consolid.pdf": "3853fbdc3b25f2563669be0656872ede6c5cc9fdb9ab882fcb4f1c992911409c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst361.pdf": "1bdb720ae151ba9165673c94ee954232f3ca044285aedd832ea64cae426c81a0"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-362-2002",
@@ -6325,21 +6327,25 @@
     {
       "id": "cvm-instrucao-471-2008",
       "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date; publicação original: conversor-pendente",
-      "arquivos": [],
+      "motivo": "publicação original: conversor-pendente",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2008/cvm-instrucao-471-2008.consolidada.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst471.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst471.html": "47ece29042949ebfdc533a3102620caec3d2defb26f48f6623e039e58dd4769a",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst471consolid.pdf": "06e0c72f91c3ef0a433e3f648f5661a26cce5a270c49f05ba33c3a5533cc2178"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-472-2008",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: portao-fidelidade: heading-format",
-      "arquivos": [],
+      "motivo": "consolidada: tabela-nao-reproduzida",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2008/cvm-instrucao-472-2008.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst472.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -6347,7 +6353,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst472consolid.pdf": "98f9188dd0da753ca232dbea6154f146a639e9f081caf279ffe759f57285e304",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst472.pdf": "00bec49ddcbd3c1d6feb33ebbcb4f57a7b395c3e5580f65acc167fc35838353f"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-473-2008",
@@ -6474,8 +6480,10 @@
     {
       "id": "cvm-instrucao-480-2009",
       "estado": "pendente",
-      "motivo": "consolidada: tabela-nao-reproduzida; publicação original: portao-fidelidade: pdf-sobrescrito-isolado",
-      "arquivos": [],
+      "motivo": "consolidada: tabela-nao-reproduzida",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2009/cvm-instrucao-480-2009.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst480.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -6651,16 +6659,18 @@
     },
     {
       "id": "cvm-instrucao-491-2011",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2011/cvm-instrucao-491-2011.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst491.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst491.html": "1d2434258102e646b617c4c03fc8eac83304a21e676787dd301f956b51666acf",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst491.pdf": "46d2c7330b0be17db02bbe51229a9779bc3c743f2a5e010681e52f1c059463ef"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-492-2011",
@@ -7147,9 +7157,11 @@
     },
     {
       "id": "cvm-instrucao-520-2012",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: heading-format",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2012/cvm-instrucao-520-2012.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst520.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -7616,16 +7628,18 @@
     },
     {
       "id": "cvm-instrucao-549-2014",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-cabecalho-no-corpo, artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2014/cvm-instrucao-549-2014.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst549.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst549.html": "9b1a451424f068ac600a61a92bca862121a414c8a7d9f10ba745f73e1931b9cc",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst549.pdf": "07ddfb6ab26c41ecb2c34626b78398d02294bd9e572570c5d1da58052d8edf36"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-55-1986",
@@ -8254,8 +8268,10 @@
     {
       "id": "cvm-instrucao-588-2017",
       "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: heading-format; publicação original: portao-fidelidade: heading-format, pdf-ordem-divergente",
-      "arquivos": [],
+      "motivo": "publicação original: portao-fidelidade: pdf-ordem-divergente",
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2017/cvm-instrucao-588-2017.consolidada.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst588.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -8263,7 +8279,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst588consolid.pdf": "e016030f2a74fc84634826feaf5d29f37ad2e90fb8249a17f6a1b1e861b9c55d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst588.pdf": "efb000fb555059ef959f6d4ab82290c6b3800ae1c651758258a2b6004b4706d6"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-28"
     },
     {
       "id": "cvm-instrucao-589-2017",

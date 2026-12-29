@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T07:12:14.753983Z",
+  "gerado_em": "2026-12-28T21:41:57.104443Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 18,
+    "requisicoes": 12,
     "falhas_http": 0
   },
   "categorias": [
@@ -382,7 +382,7 @@
     {
       "id": "cvm-nota-explicativa-5-1978",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-ordem-divergente, pdf-inicio-inesperado, pdf-cabecalho-no-corpo, artifact-identity",
+      "motivo": "tabela-nao-reproduzida",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html",
       "urls_alternativas": [],
