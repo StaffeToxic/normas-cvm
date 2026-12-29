@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-29T16:29:53.040794Z",
+  "gerado_em": "2026-12-29T21:57:14.212057Z",
   "coleta": {
-    "modo": "incremental",
-    "requisicoes": 167,
+    "modo": "documento",
+    "requisicoes": 5,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Ofício Circular",
       "catalogo_total": 604,
       "catalogo_metodo": "enumeração",
-      "publicados": 407,
-      "pendentes": 196,
+      "publicados": 408,
+      "pendentes": 195,
       "indisponiveis": 0,
       "divergentes": 1,
       "fora_de_escopo": 0
@@ -3260,16 +3260,18 @@
     },
     {
       "id": "cvm-oficio-circular-sin-05-2014",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2014/cvm-oficio-circular-sin-05-2014.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0514.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0514.html": "7b26cb934c9b963e105a5fe4e1f1a7b0948924fed0a187ebce362bfccd71a141",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0514.pdf": "51e3fca58695dc50427596b88e326637c6f856420c78de2810180c9081f27cbb"
       },
-      "verificado_em": "2026-12-28"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-oficio-circular-sin-05-2015",
@@ -8680,14 +8682,6 @@
     {
       "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
       "descricao": "date: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-06-12'; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-01-24'",
-      "evidencias": [
-        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
-        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html"
-      ]
-    },
-    {
-      "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
-      "descricao": "divergência oficial já registrada",
       "evidencias": [
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html"

@@ -1,6 +1,6 @@
 # Índice: Ofícios Circulares
 
-[Todas as famílias](INDICE.md) · 407 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 408 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -323,6 +323,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 05 | Ofício-Circular CVM/SMI/SIN 05/14 | 2014-12-02 | não comprovada | Comunicados publicados pelo GAFI/FATF. | [original](oficios-circulares/2014/cvm-oficio-circular-smi-sin-05-2014.md) |
+| 05 | Ofício-Circular CVM/SIN 05/14 | 2014-11-21 | não comprovada | Orientações sobre procedimentos relativos ao funcionamento de fundos de investimento, registro de investidor não residente e às atividades de administração de carteiras, consultoria e análise de valores mobiliários. | [original](oficios-circulares/2014/cvm-oficio-circular-sin-05-2014.md) |
 | 04 | Ofício-Circular CVM/SIN 04/14 | 2014-09-15 | não comprovada | Informações Constantes do Perfil Mensal dos Fundos de Investimento. | [original](oficios-circulares/2014/cvm-oficio-circular-sin-04-2014.md) |
 | 03 | Ofício-Circular CVM/SEP 03/14 | 2014-09-15 | não comprovada | Companhias incentivadas - envio de informações periódicas e eventuais. | [original](oficios-circulares/2014/cvm-oficio-circular-sep-03-2014.md) |
 | 04 | Ofício-Circular CVM/SMI/SIN 04/14 | 2014-09-02 | não comprovada | Comunicados publicados pelo GAFI/FATF. | [original](oficios-circulares/2014/cvm-oficio-circular-smi-sin-04-2014.md) |
