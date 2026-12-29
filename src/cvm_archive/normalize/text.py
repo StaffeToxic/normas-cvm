@@ -569,7 +569,8 @@ def _starts_block(line: str, current: list[str]) -> bool:
     if re.match(r"[•▪●\uf000-\uf0ff]\s", line):
         return True
     # Form fields often have no punctuation: the numbering itself shows where the next one begins.
-    if re.match(r"\d+(?:\.\d+)+\.\s+[A-ZÀ-Ú]", line) and not re.search(r"(?:\b(?:ite(?:m|ns)|e|ou|a)|,)$", previous, re.I):
+    # After "de", "em" or "$" the number is a date or an amount of the same sentence.
+    if re.match(r"\d+(?:\.\d+)+\.\s+[A-ZÀ-Ú]", line) and not re.search(r"(?:\b(?:ite(?:m|ns)|e|ou|a|de|em)|[,$])$", previous, re.I):
         return True
     letter = re.match(r"([a-z])\)\s", line)
     if letter and re.match(r"\d+(?:\.\d+)+\.\s" if letter[1] == "a" else rf"{chr(ord(letter[1]) - 1)}\)\s", current[0]):
