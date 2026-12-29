@@ -18,6 +18,8 @@ STATES = {
     "publicado": "publicados", "pendente": "pendentes", "indisponivel": "indisponiveis",
     "divergente": "divergentes", "fora-de-escopo": "fora_de_escopo",
 }
+#: What a page in conflict says when only its record, and not the page, was read.
+KNOWN_CONFLICT = "divergência oficial já registrada"
 RECORD_FIELDS = {"id", "estado", "motivo", "arquivos", "fonte_cvm", "urls_alternativas", "sha256_fontes", "verificado_em"}
 
 
@@ -108,7 +110,7 @@ def aggregate_aliases(records: dict[str, dict], prepared: dict[str, dict[str, by
                                   else f'artefato {record["fonte_cvm"]}: {record["motivo"] or record["estado"]}'
                                   for _, record in group if record["estado"] != "publicado"})
         if any(record["estado"] == "divergente" for _, record in group):
-            conflicting.append("divergência oficial já registrada")
+            conflicting.append(KNOWN_CONFLICT)
         if conflicting:
             row.update(estado="divergente", motivo="fontes-oficiais-conflitantes", arquivos=[])
             findings.append({"id": row["id"], "descricao": "; ".join(sorted(set(conflicting))), "evidencias": pages})

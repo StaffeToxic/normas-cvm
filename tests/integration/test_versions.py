@@ -23,8 +23,8 @@ def metadata_page(content):
             '<section class="contentArticle"><p>Tue Oct 13 18:00:00 BRT 2026</p>' + content + '</section></article>')
 
 
-def alias_client(root, *, conflict=False):
-    client, entries = synthetic(root)
+def alias_client(root, *, conflict=False, count=1):
+    client, entries = synthetic(root, count)
     first = entries[0].url
     alias = first.replace("/resol001.html", "/alias/resol001.html")
     client.replies[alias] = client.replies[first]
@@ -35,7 +35,7 @@ def alias_client(root, *, conflict=False):
     catalog = json.loads(path.read_bytes())
     catalog["registros"].append({**catalog["registros"][0], "url": alias})
     catalog["registros"].sort(key=lambda row: row["url"])
-    catalog["total"] = catalog["contador_divulgado"] = 2
+    catalog["total"] = catalog["contador_divulgado"] = count + 1
     path.write_text(json.dumps(catalog), encoding="utf-8")
     return client, first, alias
 
@@ -190,6 +190,19 @@ class VersionTests(unittest.TestCase):
             report = json.loads((root / "cobertura/cobertura.json").read_bytes())
             self.assertEqual(report["documentos"][0]["estado"], "publicado")
             self.assertEqual(report["divergencias"], [])
+
+    def test_a_conflict_already_recorded_is_not_recorded_again(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client, first, _ = alias_client(root, conflict=True, count=2)
+            args = ["collect", "--category", "resolucoes", "--output", str(root)]
+            self.assertEqual(command(args, client)[0], 0)
+            before = json.loads((root / "cobertura/cobertura.json").read_bytes())["divergencias"]
+            self.assertEqual(len(before), 1)
+            # This pass reads another act, and neither page of the conflict.
+            self.assertEqual(command([*args, "--document", first.replace("resol001", "resol002")], client)[0], 0)
+            self.assertEqual(json.loads((root / "cobertura/cobertura.json").read_bytes())["divergencias"], before)
+
     def test_original_and_consolidated_html_are_distinct_files_and_hashes(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)

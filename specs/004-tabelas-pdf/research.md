@@ -83,6 +83,12 @@ Nos textos que mudam, o título da minuta ou do edital sai do meio de um parágr
 
 **Continuam pendentes**: cabeçalho de tabela empilhado, fórmulas, assinaturas lado a lado no meio do texto, notas em algarismo romano e notas sem marca.
 
+## R-7 Títulos e fases escritos de outro jeito
+
+- **Decision**: reconhecer a seção "Norma proposta" das consultas, "DECISAO-CONJUNTA" sem acento, "ANUAL-2026" com hífen, o edital sem "Nº" e o "ÍNDICE" logo abaixo do título de um ofício. Com a fase "norma publicada", o ato listado em "Norma proposta" entra em `resultou_em`, com esse rótulo no contexto.
+- **Rationale**: número, ano, tipo e unidade continuam iguais nas duas fontes; só a grafia muda. Nas páginas com fase "Norma publicada", os links de "Norma proposta" levam às normas já editadas.
+- **Alternatives**: aceitar qualquer título com o mesmo número. Descartado: a Deliberação 168/1994 tem um arquivo que se intitula "Instrução", o Ofício SNC/SEP 1/2024 traz "SNC/GNC" e o Ofício SMI 7/2020 não traz a unidade. Os três seguem pendentes.
+
 ## UNVERIFIED
 
 1. Resultado das 249 no runner: depende da carga.

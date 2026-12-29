@@ -24,7 +24,7 @@ from cvm_archive.gates.metadata import TYPES, confirmed_id, valid_date, valid_ur
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, CatalogEntry, Conversion
 from cvm_archive.poppler import PopplerError, find_tool
-from cvm_archive.publish.coverage import aggregate_aliases, build_coverage, coverage_files, coverage_paths, pending_entry, validate_coverage
+from cvm_archive.publish.coverage import KNOWN_CONFLICT, aggregate_aliases, build_coverage, coverage_files, coverage_paths, pending_entry, validate_coverage
 from cvm_archive.publish.index import build_index
 from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_html_source, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, render_document
 from cvm_archive.publish.transaction import promote, safe_target
@@ -655,6 +655,9 @@ def _collect(args, client, stamp: str) -> dict:
     grouped, alias_updates, alias_findings = aggregate_aliases(records, prepared, lambda name: safe_target(root, name).read_bytes(), views)
     updates.update(alias_updates)
     findings.extend(finding for finding in alias_findings if finding not in findings)
+    # A page that was not read again only repeats that there is a conflict; its description is already here.
+    described = {finding["id"] for finding in findings if finding["descricao"] != KNOWN_CONFLICT}
+    findings = [finding for finding in findings if finding["descricao"] != KNOWN_CONFLICT or finding["id"] not in described]
     report = build_coverage(grouped, len(grouped), stamp,
                             {"modo": "incremental" if args.incremental else "documento" if args.document else "completa", **_metrics(client)}, existing=previous,
                             divergences=sorted(findings, key=lambda item: (item["id"] or "", item["evidencias"], item["descricao"])),

@@ -262,7 +262,7 @@ def letter_identity(epigraph: str) -> tuple[str | None, str | None, str | None]:
     """
     rest = re.sub(r"(?i)^of[íi]cio[\s/-]*circular(?:[\s-]*conjunto)?", "", epigraph.strip().replace("\u00ad", "-"))
     number = re.search(r"(?<!\d)(\d{1,4})\s*/\s*(\d{4}|\d{2})(?!\d)", rest)
-    annual = re.search(r"(?i)\banual\s+(\d{4})\b", rest)
+    annual = re.search(r"(?i)\banual[\s-]+(\d{4})\b", rest)
     found = number or annual
     if found is None or number and annual:
         return None, None, None
