@@ -1,6 +1,6 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-29T21:51:09.922796Z",
+  "gerado_em": "2026-12-29T21:52:17.156204Z",
   "coleta": {
     "modo": "documento",
     "requisicoes": 6,
@@ -11,8 +11,8 @@
       "tipo": "Audiência Pública",
       "catalogo_total": 345,
       "catalogo_metodo": "enumeração",
-      "publicados": 159,
-      "pendentes": 186,
+      "publicados": 160,
+      "pendentes": 185,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -4250,9 +4250,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-6-2020",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2020/cvm-audiencia-publica-snc-6-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0620.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -4260,7 +4262,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/edSNC062020.pdf": "d2653dff2881424b1f42ef9b9d7b6f5409956d69014eddfba0abb64f0340604e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/EdSNC0620RelatorioAP.pdf": "301ab337016a73d9c3ed3c4f44942b36e49936ad9f94ba0deac81751a0f1c3f3"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-audiencia-publica-snc-7-2008",
