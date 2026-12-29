@@ -25,6 +25,7 @@ from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, CatalogEntry, Conversion
 from cvm_archive.poppler import PopplerError, find_tool
 from cvm_archive.publish.coverage import aggregate_aliases, build_coverage, coverage_files, coverage_paths, pending_entry, validate_coverage
+from cvm_archive.publish.index import build_index
 from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_html_source, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, render_document
 from cvm_archive.publish.transaction import promote, safe_target
 from cvm_archive.sources import DocumentConflictError, DocumentParseError, enumerate_catalog, parse_document_page
@@ -707,6 +708,8 @@ def main(argv=None, *, client=None, now=None) -> int:
             command.add_argument("--limit", type=_positive)
     verify = commands.add_parser("verify")
     verify.add_argument("--root", required=True)
+    index = commands.add_parser("index")
+    index.add_argument("--root", required=True)
     try:
         args = parser.parse_args(argv)
         if args.command == "verify":
@@ -721,6 +724,11 @@ def main(argv=None, *, client=None, now=None) -> int:
             result["violacoes"].extend(f"folder of an unknown family: {name}" for name in sorted(folders - SUPPORTED_CATEGORIES))
             print(json.dumps(result, ensure_ascii=False))
             return 2 if result["violacoes"] else 0
+        if args.command == "index":
+            root = Path(args.root)
+            files = build_index(root)
+            print(json.dumps({"changed": promote(root, files), "arquivos": len(files)}))
+            return 0
         if args.command == "collect" and args.incremental and args.document:
             raise ValueError("--incremental and --document are mutually exclusive")
         if args.command == "collect" and args.pending and (args.incremental or args.document):

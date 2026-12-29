@@ -106,7 +106,9 @@ O exemplo acima traz os campos principais do cabeçalho da [primeira norma publi
 
 ## Como usar
 
-Clone o repositório e busque nos textos:
+Para achar uma norma por número, assunto ou data, abra o [índice](reguladores/cvm/INDICE.md).
+
+Para buscar dentro dos textos, clone o repositório:
 
 ```bash
 git clone https://github.com/StaffeToxic/normas-cvm.git
