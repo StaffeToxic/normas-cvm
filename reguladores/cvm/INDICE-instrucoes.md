@@ -1,6 +1,6 @@
 # Índice: Instruções
 
-[Todas as famílias](INDICE.md) · 580 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 583 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -245,6 +245,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 437 | Instrução CVM 437 | 2006-07-05 | revogada | Altera a Instrução 387/03. | [original](instrucoes/2006/cvm-instrucao-437-2006.md) |
 | 436 | Instrução CVM 436 | 2006-07-05 | revogada | Acrescenta o Anexo III e altera a Instrução 361/02. | [original](instrucoes/2006/cvm-instrucao-436-2006.md) |
 | 435 | Instrução CVM 435 | 2006-07-05 | revogada | Altera as Instruções 209/94, 356/01, 391/03, 398/03, e 399/03. | [original](instrucoes/2006/cvm-instrucao-435-2006.md) |
+| 433 | Instrução CVM 433 | 2006-06-05 | revogada | Altera a Instrução 260/97. | [original](instrucoes/2006/cvm-instrucao-433-2006.md) |
 | 432 | Instrução CVM 432 | 2006-06-01 | revogada | Dispõe sobre a constituição, a administração, o funcionamento dos fundos de investimento destinados à garantia de locação imobiliária e a cessão fiduciária, em garantia de locação imobiliária, de cotas de emissão de outros fundos de investimento. | [original](instrucoes/2006/cvm-instrucao-432-2006.md) |
 | 431 | Instrução CVM 431 | 2006-05-29 | revogada | Altera as Instruções 331/00 e 332/00. | [original](instrucoes/2006/cvm-instrucao-431-2006.md) · [consolidado](instrucoes/2006/cvm-instrucao-431-2006.consolidada.md) |
 | 430 | Instrução CVM 430 | 2006-03-30 | revogada | Revoga o § 5º do art. 3º da Instrução 388/03. | [original](instrucoes/2006/cvm-instrucao-430-2006.md) |
@@ -260,6 +261,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 425 | Instrução CVM 425 | 2005-10-31 | revogada | Altera o prazo estabelecido no art. 5º da Instrução 419/05, com a redação que lhe foi dada pela Instrução 421/05. | [original](instrucoes/2005/cvm-instrucao-425-2005.md) |
 | 424 | Instrução CVM 424 | 2005-10-04 | revogada | Dispõe sobre o cadastramento de bancos comerciais, bancos múltiplos sem carteira de investimentos na CVM, da Caixa Econômica Federal e das cooperativas de crédito, como condição para exercício das atividades que menciona. Revoga a Instrução 417/05. | [original](instrucoes/2005/cvm-instrucao-424-2005.md) · [consolidado](instrucoes/2005/cvm-instrucao-424-2005.consolidada.md) |
 | 423 | Instrução CVM 423 | 2005-09-28 | revogada | Dispõe sobre o envio de informações e o registro na CVM dos Fundos de Aposentadoria Programada Individual - FAPI. | [original](instrucoes/2005/cvm-instrucao-423-2005.md) · [consolidado](instrucoes/2005/cvm-instrucao-423-2005.consolidada.md) |
+| 422 | Instrução CVM 422 | 2005-09-20 | revogada | Dispõe acerca da emissão de Nota Comercial do Agronegócio para distribuição pública e dos registros de oferta pública de distribuição e de emissora desse valor mobiliário. | [original](instrucoes/2005/cvm-instrucao-422-2005.md) · [consolidado](instrucoes/2005/cvm-instrucao-422-2005.consolidada.md) |
 | 421 | Instrução CVM 421 | 2005-07-26 | revogada | Prorroga prazo estabelecido no art. 5º da Instrução 419/05. | [original](instrucoes/2005/cvm-instrucao-421-2005.md) |
 | 420 | Instrução CVM 420 | 2005-06-24 | revogada | Dispõe sobre o recolhimento da Taxa de Fiscalização de Títulos e Valores Mobiliários instituída pela Lei nº 7.940/89, altera a Instrução 110/89 e revoga a Instrução 112/90, a Instrução 128/90 e a Instrução 219/94. | [original](instrucoes/2005/cvm-instrucao-420-2005.md) |
 | 419 | Instrução CVM 419 | 2005-05-02 | revogada | Dispõe sobre o cadastramento de investidores não-residentes, altera e acrescenta dispositivo à Instrução 387/03, e acrescenta dispositivo à Instrução 325/00. | [original](instrucoes/2005/cvm-instrucao-419-2005.md) · [consolidado](instrucoes/2005/cvm-instrucao-419-2005.consolidada.md) |
@@ -279,6 +281,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 410 | Instrução CVM 410 | 2004-11-09 | revogada | Altera a Instrução 273/98. | [original](instrucoes/2004/cvm-instrucao-410-2004.md) |
 | 409 | Instrução CVM 409 | 2004-08-18 | revogada | Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento. Revoga as Instruções 149/91; 171/92; 178/92; 302/99; 303/99; 304/99; 386/03; 403/04. | [original](instrucoes/2004/cvm-instrucao-409-2004.md) |
 | 408 | Instrução CVM 408 | 2004-08-18 | revogada | Dispõe sobre a inclusão de Entidades de Propósito Específico - EPE nas demonstrações contábeis consolidadas das companhias abertas. | [original](instrucoes/2004/cvm-instrucao-408-2004.md) |
+| 407 | Instrução CVM 407 | 2004-05-10 | revogada | Altera a Instrução 405/04. | [original](instrucoes/2004/cvm-instrucao-407-2004.md) |
 | 406 | Instrução CVM 406 | 2004-04-27 | revogada | Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações que obtenham apoio financeiro de organismos de fomento. | [original](instrucoes/2004/cvm-instrucao-406-2004.md) · [consolidado](instrucoes/2004/cvm-instrucao-406-2004.consolidada.md) |
 | 405 | Instrução CVM 405 | 2004-02-27 | revogada | Dispõe sobre o envio de informações e o registro na CVM dos fundos de investimento que especifica. | [original](instrucoes/2004/cvm-instrucao-405-2004.md) · [consolidado](instrucoes/2004/cvm-instrucao-405-2004.consolidada.md) |
 | 403 | Instrução CVM 403 | 2004-01-30 | revogada | Dispõe sobre a contratação de terceiros para a prestação de serviços, diretamente pelos Fundos de Investimento Financeiro-FIFs; nos Fundos de Aplicação em Cotas de Fundos de Investimento Financeiro-FAQ-FIF; nos Fundos de Investimento no Exterior - FIEX e nos Fundos de Investimentos em Títulos e Valores Mobiliários - FITVM. | [original](instrucoes/2004/cvm-instrucao-403-2004.md) |

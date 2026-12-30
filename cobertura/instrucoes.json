@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-30T03:16:23.061924Z",
+  "gerado_em": "2026-12-30T03:23:45.534479Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 77,
+    "requisicoes": 100,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Instrução",
       "catalogo_total": 627,
       "catalogo_metodo": "enumeração",
-      "publicados": 544,
-      "pendentes": 83,
+      "publicados": 547,
+      "pendentes": 80,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -5247,16 +5247,18 @@
     },
     {
       "id": "cvm-instrucao-407-2004",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2004/cvm-instrucao-407-2004.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html": "a185a22c7812e7f001515e36e32454c08ad088db18c4f8378bb75e4f067bc9e9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst407.pdf": "a9d8fb759e34733b95698baa45600e463e10a7d011de3f365f5a670ddba6c3ae"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-408-2004",
@@ -5504,9 +5506,12 @@
     },
     {
       "id": "cvm-instrucao-422-2005",
-      "estado": "pendente",
-      "motivo": "consolidada: portao-fidelidade: artifact-act-date; publicação original: portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2005/cvm-instrucao-422-2005.consolidada.md",
+        "reguladores/cvm/instrucoes/2005/cvm-instrucao-422-2005.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -5514,7 +5519,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422consolid.pdf": "057ad042141f1ecda7fc633046be899228f0d7713171a128a98d659f9f1cd5ac",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422.pdf": "f7c77be1968442de21b6b5aa5fe9507b7133b30ca4af1d86c4b89c14615aa462"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-423-2005",
@@ -5692,16 +5697,18 @@
     },
     {
       "id": "cvm-instrucao-433-2006",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2006/cvm-instrucao-433-2006.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html": "5d814c1935ce36b841a20623970995247f2c266f8b210551a758347d9a52bbf0",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst433.pdf": "1ece0f7cdcc804b45044c6ad5c03307dfe3bda89a08ecabf41f55aca66245320"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-434-2006",
@@ -9611,6 +9618,23 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst396.pdf"
       ],
       "descricao": "data do ato: a página da CVM declara '2003-10-08'; o texto do ato declara '2003-10-10'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-407-2004",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst407.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2004-05-07'; o texto do ato declara '2004-05-10'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-422-2005",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422consolid.pdf",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2005-09-08'; o texto do ato declara '2005-09-20'; publicada a data do texto"
     },
     {
       "id": "cvm-instrucao-79-1988",
