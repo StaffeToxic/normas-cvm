@@ -1,6 +1,6 @@
 # Índice: Deliberações
 
-[Todas as famílias](INDICE.md) · 815 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 820 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -805,6 +805,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 186 | Deliberação CVM 186 | 1995-12-08 | não comprovada | Cria a Comissão Consultiva de Assuntos Internacionais. Revoga as Deliberações 167/94; 169/94. | [original](deliberacoes/1995/cvm-deliberacao-186-1995.md) |
+| 185 | Deliberação CVM 185 | 1995-10-30 | revogada | Dispõe sobre a concessão de autorização para emissão de ações do BRAZIL FUND INC. | [original](deliberacoes/1995/cvm-deliberacao-185-1995.md) |
 | 184 | Deliberação CVM 184 | 1995-10-09 | revogada | Altera a estrutura organizacional da CVM, estabelecendo componentes, siglas e subordinação. Revoga a Deliberação 180/95. | [original](deliberacoes/1995/cvm-deliberacao-184-1995.md) |
 | 183 | Deliberação CVM 183 | 1995-06-19 | revogada | Aprova Pronunciamento do IBRACON sobre Reavaliação de Ativos. | [original](deliberacoes/1995/cvm-deliberacao-183-1995.md) |
 | 182 | Deliberação CVM 182 | 1995-04-07 | revogada | Operações com Opções não padronizadas. | [original](deliberacoes/1995/cvm-deliberacao-182-1995.md) |
@@ -891,6 +892,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 119 | Deliberação CVM 119 | 1991-05-21 | não comprovada | Altera em parte a Deliberação 83/90. | [original](deliberacoes/1991/cvm-deliberacao-119-1991.md) |
 | 118 | Deliberação CVM 118 | 1991-05-02 | não comprovada | Altera a composição da Comissão de Assuntos Jurídicos do Mercado de Valores Mobiliários. Revoga a Deliberação 93/90. | [original](deliberacoes/1991/cvm-deliberacao-118-1991.md) |
 | 116 | Deliberação CVM 116 | 1991-04-26 | não comprovada | Constitui grupo de trabalho para colaborar com a CVM no desenvolvimento dos estudos e elaboração dos projetos normativos referentes ao Fundo Agro-Pastoril. | [original](deliberacoes/1991/cvm-deliberacao-116-1991.md) |
+| 117 | Deliberação CVM 117 | 1991-04-25 | não comprovada | Delega competência aos Gerentes de Acompanhamento de Mercado e de Fiscalização Externa da Delegacia Regional de São Paulo para autorizar viagens a serviço. Revoga a Deliberação 101/90. | [original](deliberacoes/1991/cvm-deliberacao-117-1991.md) |
 | 115 | Deliberação CVM 115 | 1991-04-24 | revogada | Transfere para a GMC as funções inerentes à administração do registro de auditores independentes. Delega competência ao SMI para o fim de baixar Atos Declaratórios. Mantém na SNC as demais atividades de acompanhamento de desempenho dos auditores independentes. Revoga a Deliberação 33/86. | [original](deliberacoes/1991/cvm-deliberacao-115-1991.md) |
 | 114 | Deliberação CVM 114 | 1991-04-24 | não comprovada | Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações das companhias abertas ao MVM. | [original](deliberacoes/1991/cvm-deliberacao-114-1991.md) |
 | 113 | Deliberação CVM 113 | 1991-04-18 | não comprovada | Altera, em parte, a Deliberação 83/90. | [original](deliberacoes/1991/cvm-deliberacao-113-1991.md) |
@@ -970,6 +972,8 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 56 | Deliberação CVM 56 | 1987-11-23 | não comprovada | Divulga fatos aos participantes do mercado (MANASA) e mantém suspensas as negociações das ações em Bolsa de Valores e fixa prazo até 30.11.87 para apresentação de Edital de Oferta Pública por parte de todos os adquirentes do controle acionário. | [original](deliberacoes/1987/cvm-deliberacao-56-1987.md) |
 | 55 | Deliberação CVM 55 | 1987-11-04 | revogada | Delega competência ao Superintendente de Relações com o Mercado e Intermediários para o fim de autorizar a constituição dos Fundos Mútuos de Ações. | [original](deliberacoes/1987/cvm-deliberacao-55-1987.md) |
 | 54 | Deliberação CVM 54 | 1987-09-22 | revogada | Delega competência ao Superintendente de Relações com o Mercado e Intermediários para o fim de autorizar a constituição das Sociedades de Investimento - Capital Estrangeiro. | [original](deliberacoes/1987/cvm-deliberacao-54-1987.md) |
+| 53 | Deliberação CVM 53 | 1987-08-11 | não comprovada | Suspende até 31.10.87 a concessão de novas autorizações para a constituição e funcionamento de Sociedades e Fundos de Investimento - Capital Estrangeiro. | [original](deliberacoes/1987/cvm-deliberacao-53-1987.md) |
+| 52 | Deliberação CVM 52 | 1987-07-06 | revogada | Delega competência ao SIN para o fim de autorizar a constituição dos Fundos de Investimento-Capital Estrangeiro. | [original](deliberacoes/1987/cvm-deliberacao-52-1987.md) |
 | 51 | Deliberação CVM 51 | 1987-06-25 | revogada | Dispõe sobre a concessão de autorização para a constituição e administração de carteira de títulos e valores mobiliários de que trata a Instrução 67/87. | [original](deliberacoes/1987/cvm-deliberacao-51-1987.md) · [consolidado](deliberacoes/1987/cvm-deliberacao-51-1987.consolidada.md) |
 | 50 | Deliberação CVM 50 | 1987-06-09 | revogada | Multa Cominatória. | [original](deliberacoes/1987/cvm-deliberacao-50-1987.md) |
 | 49 | Deliberação CVM 49 | 1987-06-09 | revogada | Dispõe sobre a multa cominatória a que está sujeita a companhia aberta que não efetuar o grupamento de suas ações ou a padronização das respectivas cautelas. | [original](deliberacoes/1987/cvm-deliberacao-49-1987.md) |
@@ -992,6 +996,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 36 | Deliberação CVM 36 | 1986-07-28 | revogada | Suspende por dez dias os processos de registro de emissões primárias e de distribuições secundárias de valores mobiliários. | [original](deliberacoes/1986/cvm-deliberacao-36-1986.md) |
 | 35 | Deliberação CVM 35 | 1986-07-18 | revogada | Delega competência ao SMI para autorizar a constituição de clube de investimento com número superior a 150 pessoas. (Não publicada) | [original](deliberacoes/1986/cvm-deliberacao-35-1986.md) |
 | 34 | Deliberação CVM 34 | 1986-07-04 | revogada | Altera em parte a Estrutura Organizacional interna da CVM. | [original](deliberacoes/1986/cvm-deliberacao-34-1986.md) |
+| 33 | Deliberação CVM 33 | 1986-06-03 | revogada | Delega competência ao SNC para o fim de baixar Atos Declaratórios. Revoga a Deliberação 22/85. | [original](deliberacoes/1986/cvm-deliberacao-33-1986.md) |
 | 32 | Deliberação CVM 32 | 1986-05-14 | revogada | Altera em parte a Estrutura Organizacional interna da CVM. | [original](deliberacoes/1986/cvm-deliberacao-32-1986.md) |
 | 31 | Deliberação CVM 31 | 1986-03-18 | revogada | Esclarece as companhias abertas e demais participantes do MVM acerca dos efeitos a serem considerados na aplicação do Decreto-Lei 2.284/86. | [original](deliberacoes/1986/cvm-deliberacao-31-1986.md) |
 | 30 | Deliberação CVM 30 | 1986-02-17 | revogada | Dispensa, durante o ano de 1986, o registro de emissão previsto no artigo 19 da Lei 64.04/76, para as emissões de ações efetivadas por companhia de pequeno e médio porte definida no art. 4º do Decreto 92.181/85. | [original](deliberacoes/1986/cvm-deliberacao-30-1986.md) |
