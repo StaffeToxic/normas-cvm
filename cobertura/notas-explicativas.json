@@ -1,6 +1,6 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T21:41:57.104443Z",
+  "gerado_em": "2026-12-30T03:36:24.498602Z",
   "coleta": {
     "modo": "completa",
     "requisicoes": 12,
@@ -11,8 +11,8 @@
       "tipo": "Nota Explicativa",
       "catalogo_total": 77,
       "catalogo_metodo": "enumeração",
-      "publicados": 72,
-      "pendentes": 5,
+      "publicados": 73,
+      "pendentes": 4,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -987,16 +987,18 @@
     },
     {
       "id": "cvm-nota-explicativa-instrucao-73-1987",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/notas-explicativas/1987/cvm-nota-explicativa-instrucao-73-1987.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota073.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota073.html": "190028a24fd0e1f6ad9b8e846503bc43e21580c54be7b0732ff4fc45f3b375bd",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/notas-explicativas/anexos/nota073.pdf": "cacf95ed16a33448608531d9bb57c77c61414ebb1f1241c24d27815b94b749be"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-nota-explicativa-instrucao-77-1988",
