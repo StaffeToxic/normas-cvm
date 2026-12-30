@@ -26,7 +26,7 @@ from cvm_archive.models import Artifact, CatalogEntry, Conversion
 from cvm_archive.poppler import PopplerError, find_tool
 from cvm_archive.publish.coverage import KNOWN_CONFLICT, aggregate_aliases, build_coverage, coverage_files, coverage_paths, pending_entry, validate_coverage
 from cvm_archive.publish.index import build_index
-from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_html_source, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, render_document
+from cvm_archive.publish.markdown import PublicationError, check_embedded_annexes, check_html_source, check_identity, decode_html, decode_html_bytes, document_path, embedded_annexes, parse_document, printed_date, render_document
 from cvm_archive.publish.transaction import promote, safe_target
 from cvm_archive.sources import DocumentConflictError, DocumentParseError, enumerate_catalog, parse_document_page
 from cvm_archive.sources.catalog import SUPPORTED_CATEGORIES
@@ -397,7 +397,7 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         record["motivo"] = "integra-nao-encontrada"
         return record, {}
     uncertain = [item for item in artifacts if item["version"] is None]
-    files = {}
+    files, dates = {}, {}
     pending = [("artefato " + item["url"], item["pending_reason"]) for item in uncertain]
     versions = sorted({artifact["version"] for artifact in artifacts if artifact["version"] is not None})
     for version in versions:
@@ -452,6 +452,8 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
             continue
         fields = _metadata(page, artifact, page_artifact.url, version, source_format)
         fields["anexos"] = embedded_annexes(source_text, artifact.url, artifact.sha256, source_format)
+        # The act tells its own date; the page often lists the day it was published or posted.
+        fields["data"] = printed_date(source_text, fields) or fields["data"]
         annexes = []
         try:
             # The report and the annexes of a consultation are cited with their hash, not copied.
@@ -469,6 +471,10 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
         except PublicationError as exc:
             pending.append((version, "portao-fidelidade: " + str(exc)))
             continue
+        if dates and fields["data"] not in dates:
+            pending.append((version, "data-divergente-entre-versoes"))
+            continue
+        dates.setdefault(fields["data"], []).append(artifact.url)
         name = document_path(fields)
         previous = safe_target(root, name)
         if previous.is_file() and _same_publication(previous.read_bytes(), data):
@@ -478,6 +484,10 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
             data = previous.read_bytes()
             record["sha256_fontes"][artifact.url] = parse_document(data)[0]["sha256_fonte"]
         files[name] = data
+    for date, sources in dates.items():
+        if date != page["date"]:
+            findings.append({"id": record["id"], "evidencias": [page_artifact.url, *sources],
+                             "descricao": f"data do ato: a página da CVM declara {page['date']!r}; o texto do ato declara {date!r}; publicada a data do texto"})
     record["arquivos"] = sorted(files)
     if pending:
         record["motivo"] = "; ".join(version + ": " + reason for version, reason in pending) if files or len(versions) > 1 or uncertain else pending[0][1]

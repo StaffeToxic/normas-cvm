@@ -9,7 +9,7 @@ from pathlib import PurePosixPath
 
 from cvm_archive.gates.fidelity import check_fidelity, check_html_structure, read_html_text
 from cvm_archive.gates.faq import check_faq, faq_subject
-from cvm_archive.gates.metadata import FIELDS, TYPES, slug, validate_metadata
+from cvm_archive.gates.metadata import FIELDS, TYPES, slug, valid_date, validate_metadata
 from cvm_archive.gates.pdf import check_pdf
 from cvm_archive.models import Artifact, Conversion
 from cvm_archive.poppler import PopplerError
@@ -69,6 +69,24 @@ def _same_date(day: str, month: str, year: str, date: str | None) -> bool:
     return any(month[prefix + drop:] == expected[prefix + skip:] for drop, skip in ((0, 1), (1, 0), (1, 1)))
 
 
+def _title_date(line: str, end: int) -> tuple[str, str, str] | None:
+    """Return the date printed next to the number of a title, which ends at ``end``; farther on, a date belongs to a cited act."""
+    found = re.search(r"\b(\d{1,2})[ºo°]?\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line[end:], re.I)
+    return found.groups() if found and found.start() <= 40 else None
+
+
+def _dateline(source_text: str) -> str | None:
+    """Return the date printed after the place in the opening of a letter; a date without the place may be of a cited act."""
+    opening = " ".join([line.strip() for line in source_text.splitlines() if line.strip()][:4])
+    found = re.search(r"\b(?:Rio de Janeiro|São Paulo|Brasília)\b(?:[ ,/(-]*(?:RJ|SP|DF)\b\)?)?[ ,.-]*(?:(\d{1,2})[ºo°]?\s+de\s+("
+                      + "|".join(_MONTHS) + r")(?:\s+de)?\s+(\d{4})|(\d{2})/(\d{2})/(\d{4}))\b", opening, re.I)
+    if not found:
+        return None
+    if found[4]:
+        return f"{found[6]}-{found[5]}-{found[4]}"
+    return f"{found[3]}-{_MONTHS.index(found[2].lower()) + 1:02d}-{int(found[1]):02d}"
+
+
 def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
     """Compare the title that opens a note, a joint act, an ordinance or a call with the metadata."""
     line = next((line.strip() for line in source_text.splitlines() if line.strip()), "")
@@ -93,8 +111,8 @@ def _check_opening(source_text: str, metadata: dict) -> tuple[str, ...]:
                  rf"(?:(?:CVM/{body}|{body}/CVM) )?(?:N[º°o.]*)?")
     found = re.match(rf"{words}\s*0*(\d+)\b", line, re.I)
     errors = [] if found and found[1] == number else ["artifact-identity"]
-    date = re.search(r"\bDE\s+(\d{1,2})[ºo°]?\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line, re.I)
-    if date and not _same_date(*date.groups(), metadata["data"]):
+    date = _title_date(line, found.end()) if found else None
+    if date and not _same_date(*date, metadata["data"]):
         errors.append("artifact-act-date")
     return tuple(errors)
 
@@ -109,7 +127,11 @@ def _check_letter(source_text: str, metadata: dict) -> tuple[str, ...]:
     if (unit is None or sorted(unit.split("/")) != sorted(str(metadata["unidade"]).split("/")) or year != metadata["data"][:4]
             or (number and str(int(number))) != (metadata["numero"] and str(int(metadata["numero"])))):
         errors.append("artifact-identity")
-    if date and metadata["data"] != f"{date[3]}-{_MONTHS.index(date[2].lower()) + 1:02d}-{int(date[1]):02d}":
+    printed = _dateline(source_text)
+    if printed:
+        if printed != metadata["data"]:
+            errors.append("artifact-act-date")
+    elif date and metadata["data"] != f"{date[3]}-{_MONTHS.index(date[2].lower()) + 1:02d}-{int(date[1]):02d}":
         errors.append("artifact-act-date")
     return tuple(errors)
 
@@ -140,12 +162,32 @@ def check_identity(source_text: str, metadata: dict) -> tuple[str, ...]:
     if set(epigraphs) != {metadata["numero"]}:
         errors.append("artifact-identity")
     for line in source_text.splitlines():
-        if re.match(pattern, line, re.I):
-            act_date = re.search(r"\bDE\s+(\d{1,2})\s+DE\s+(\w+)\s+DE\s+(\d{4})\b", line, re.I)
-            if act_date:
-                if not _same_date(*act_date.groups(), metadata["data"]):
-                    errors.append("artifact-act-date")
+        title = re.match(pattern, line, re.I)
+        date = _title_date(line, title.end()) if title else None
+        if date and not _same_date(*date, metadata["data"]):
+            errors.append("artifact-act-date")
     return tuple(errors)
+
+
+def printed_date(source_text: str, metadata: dict) -> str | None:
+    """Return the date the act prints as its own, when it is all that differs from the page of the CVM.
+
+    Any other doubt gives nothing, and the act waits: two dates, another year, a date that does not
+    exist or one after the publication.
+    """
+    if set(check_identity(source_text, metadata)) != {"artifact-act-date"}:
+        return None
+    if metadata["tipo"] == "Ofício Circular":
+        date = _dateline(source_text)
+    else:
+        line = next(line.strip() for line in source_text.splitlines() if line.strip())
+        number = re.search(rf"\b0*{re.escape(str(metadata['numero']).split()[-1])}\b", line)
+        day, month, year = (_title_date(line, number.end()) if number else None) or ("0", "", "")
+        date = f"{year}-{_MONTHS.index(month.lower()) + 1:02d}-{int(day):02d}" if month.lower() in _MONTHS else None
+    if (not valid_date(date) or date[:4] != metadata["data"][:4] or check_identity(source_text, {**metadata, "data": date})
+            or metadata["data_publicacao"] and date > metadata["data_publicacao"]):
+        return None
+    return date
 
 
 def embedded_annexes(source_text: str, source_url: str, source_hash: str, source_format: str) -> list[dict]:

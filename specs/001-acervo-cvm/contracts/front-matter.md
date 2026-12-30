@@ -30,7 +30,7 @@ termina com uma quebra de linha.
 | `orgao` | string | sim | `"Comissão de Valores Mobiliários"`; em atos conjuntos, todos os órgãos separados por ` / ` |
 | `unidade` | string \| null | sim | superintendência emissora (`SEP`, `SIN`, `SNC/SSE`…) quando a fonte informar; em ato conjunto, a sigla do outro órgão (`BACEN`, `SPC`…); em portaria, o gabinete (`PTE`); senão `null` |
 | `numero` | string \| null | sim | como na fonte, sem zeros à esquerda (`"175"`, `"02/2024"` para ofícios). Nota explicativa sem número próprio usa o ato que explica (`"Instrução 204"`) |
-| `data` | date \| null | sim | data do ato (`AAAA-MM-DD`), da epígrafe ou da página; `null` se ausente |
+| `data` | date \| null | sim | data do ato (`AAAA-MM-DD`): a impressa na epígrafe, se diferir da página (a divergência vai para a cobertura); senão, a da página; `null` se ausente |
 | `revogada` | bool \| null | sim | `true`/`false` só com evidência na página oficial; senão `null` |
 | `revogada_por` | lista de Relação | sim | vazia se nenhuma encontrada na fonte |
 | `alterada_por` | lista de Relação | sim | vazia se nenhuma encontrada na fonte |
