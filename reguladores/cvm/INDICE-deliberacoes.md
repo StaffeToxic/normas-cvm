@@ -1,6 +1,6 @@
 # Índice: Deliberações
 
-[Todas as famílias](INDICE.md) · 820 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 822 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -702,6 +702,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 279 | Deliberação CVM 279 | 1998-09-17 | não comprovada | Revoga a Deliberação 277/98 que suspendeu a venda e a distribuição dos títulos ou contratos de investimento coletivo da Embrapek - Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A. | [original](deliberacoes/1998/cvm-deliberacao-279-1998.md) |
 | 278 | Deliberação CVM 278 | 1998-09-11 | não comprovada | Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Newsky Bancorp S/A não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. | [original](deliberacoes/1998/cvm-deliberacao-278-1998.md) |
 | 277 | Deliberação CVM 277 | 1998-08-28 | revogada | Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A. | [original](deliberacoes/1998/cvm-deliberacao-277-1998.md) |
+| 276 | Deliberação CVM 276 | 1998-08-25 | não comprovada | Cria a Comissão Consultiva sobre Regulação de Fundos de Investimento Imobiliário. | [original](deliberacoes/1998/cvm-deliberacao-276-1998.md) |
 | 275 | Deliberação CVM 275 | 1998-08-21 | não comprovada | Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Marta Maria Hanser não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. | [original](deliberacoes/1998/cvm-deliberacao-275-1998.md) |
 | 274 | Deliberação CVM 274 | 1998-08-21 | não comprovada | Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio Luiz Fadul e. Maria de Fátima Costa Brazão não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. | [original](deliberacoes/1998/cvm-deliberacao-274-1998.md) |
 | 273 | Deliberação CVM 273 | 1998-08-20 | revogada | Aprova o Pronunciamento do IBRACON sobre a Contabilização do Imposto de Renda e da Contribuição Social. | [original](deliberacoes/1998/cvm-deliberacao-273-1998.md) |
@@ -784,6 +785,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 205 | Deliberação CVM 205 | 1996-11-14 | não comprovada | Cria a Comissão Consultiva sobre Regulação de Instrumentos de investimento Coletivo. | [original](deliberacoes/1996/cvm-deliberacao-205-1996.md) |
 | 204 | Deliberação CVM 204 | 1996-11-08 | não comprovada | Cria a Comissão Consultiva sobre a Política de Divulgação de informações das Companhias Abertas ao mercado de Valores Mobiliários. Revoga a Deliberação 96/90. | [original](deliberacoes/1996/cvm-deliberacao-204-1996.md) |
 | 203 | Deliberação CVM 203 | 1996-10-28 | não comprovada | Revoga a Deliberação 200/96 e determina que a Trikem S/A divulgue fato relevante. | [original](deliberacoes/1996/cvm-deliberacao-203-1996.md) |
+| 202 | Deliberação CVM 202 | 1996-10-25 | revogada | Estabelece procedimentos a serem seguidos nos pedidos de recurso ao Colegiado de decisões dos Superintendentes da CVM. Revoga as Deliberações 07/79; 97/90; 152/92. | [original](deliberacoes/1996/cvm-deliberacao-202-1996.md) |
 | 201 | Deliberação CVM 201 | 1996-10-15 | não comprovada | Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da Cia. Energética de Minas Gerais - CEMIG. | [original](deliberacoes/1996/cvm-deliberacao-201-1996.md) |
 | 200 | Deliberação CVM 200 | 1996-10-14 | revogada | Suspende o registro da distribuição pública das debêntures de emissão da TRIKEM S/A. | [original](deliberacoes/1996/cvm-deliberacao-200-1996.md) |
 | 199 | Deliberação CVM 199 | 1996-08-29 | não comprovada | Altera a Composição da Comissão Consultiva de Assuntos Internacionais. Altera a Deliberação 186/95. | [original](deliberacoes/1996/cvm-deliberacao-199-1996.md) |

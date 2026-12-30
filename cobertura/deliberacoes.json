@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-30T02:52:11.574324Z",
+  "gerado_em": "2026-12-30T02:54:47.989638Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 25,
+    "requisicoes": 20,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 814,
-      "pendentes": 96,
+      "publicados": 816,
+      "pendentes": 94,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -1742,16 +1742,18 @@
     },
     {
       "id": "cvm-deliberacao-202-1996",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1996/cvm-deliberacao-202-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli202.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli202.html": "fe720ccc2d1ee4104aef6821ec846ed04fa14cdafeb096ca712a2afc7179c372",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli202.pdf": "30c188621fbc8cb9ccc02b6011a397b8f1f76cc4c87272a4d2e8ceacab50a707"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-203-1996",
@@ -2953,16 +2955,18 @@
     },
     {
       "id": "cvm-deliberacao-276-1998",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/1998/cvm-deliberacao-276-1998.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli276.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli276.html": "29c4ef95dbe60a662eaf63a2737c8ee583781dc84c779c504c03c8a20f5f1df0",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli276.pdf": "ed5a041d2acb01b12fbb1f973225a66b49ea631dbe46e15c9972e86886e5740c"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-277-1998",
@@ -13545,6 +13549,22 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli185.pdf"
       ],
       "descricao": "data do ato: a página da CVM declara '1995-10-20'; o texto do ato declara '1995-10-30'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-deliberacao-202-1996",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli202.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli202.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1996-10-23'; o texto do ato declara '1996-10-25'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-deliberacao-276-1998",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli276.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli276.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1998-08-21'; o texto do ato declara '1998-08-25'; publicada a data do texto"
     },
     {
       "id": "cvm-deliberacao-33-1986",
