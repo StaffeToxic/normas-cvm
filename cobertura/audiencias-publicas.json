@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T21:18:26.174829Z",
+  "gerado_em": "2026-12-29T22:00:56.468015Z",
   "coleta": {
-    "modo": "completa",
-    "requisicoes": 247,
+    "modo": "documento",
+    "requisicoes": 6,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Audiência Pública",
       "catalogo_total": 345,
       "catalogo_metodo": "enumeração",
-      "publicados": 156,
-      "pendentes": 189,
+      "publicados": 162,
+      "pendentes": 183,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -2543,9 +2543,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-1-2020",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2020/cvm-audiencia-publica-snc-1-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0120.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2553,13 +2555,15 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed012020pdf.pdf": "10282e846e4d891819b33c6d633bb6fb454bd014aee656e0c2c13af80d9ca4b9",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0120RelatorioAP.pdf": "7c0512abbef4f3f298ff09e7a9b47aebfae1e2656a8e239361b4af3b04dc06cd"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-audiencia-publica-snc-1-2021",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2021/cvm-audiencia-publica-snc-1-2021.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2021/snc0121.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -2567,7 +2571,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/editalSNC0121.pdf": "0623cd784b8030e04d5f5d51def2a6c09f27a6b0b7ae94ab18fdbe80429f75e1",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2021/EdSNC0121RelatorioAP.pdf": "d3415e7635c5b64483ef4867e4c83d92cf17bf0cacab4d62e93242dbbeefbfc4"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-audiencia-publica-snc-1-2022",
@@ -3315,9 +3319,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-2-2020",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2020/cvm-audiencia-publica-snc-2-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0220.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -3325,7 +3331,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed022020.pdf": "03cc4cb64aba07dbeb8c9e688b63146112aca83b6df26d0c3c03f83a90ef377f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0220RelatorioAP.pdf": "7e1fa8b55365c07b35602e6d9bb0f734b1a70d3e7dd51d910894cf7a28fdfa29"
       },
-      "verificado_em": "2026-12-28"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-audiencia-publica-snc-2-2021",
@@ -4139,9 +4145,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-5-2020",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2020/cvm-audiencia-publica-snc-5-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0520.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -4149,7 +4157,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/edSNC052020.pdf": "7d8643757179db77184a39df381871893ead1ef204bd6cbb0e9f3efeb308b8ff",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/ed0520_RelAudPublica.pdf": "78d1fb4010e498ac725c89cdb17214a54e447f5a22d37504173f952a7506d635"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-audiencia-publica-snc-6-2008",
@@ -4244,9 +4252,11 @@
     },
     {
       "id": "cvm-audiencia-publica-snc-6-2020",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2020/cvm-audiencia-publica-snc-6-2020.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2020/snc0620.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -4254,7 +4264,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/edSNC062020.pdf": "d2653dff2881424b1f42ef9b9d7b6f5409956d69014eddfba0abb64f0340604e",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2020/EdSNC0620RelatorioAP.pdf": "301ab337016a73d9c3ed3c4f44942b36e49936ad9f94ba0deac81751a0f1c3f3"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-audiencia-publica-snc-7-2008",
@@ -5002,9 +5012,11 @@
     },
     {
       "id": "cvm-consulta-publica-snc-7-2023",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: consultation-phase",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/audiencias-publicas/2023/cvm-consulta-publica-snc-7-2023.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2023/snc0723.html",
       "urls_alternativas": [],
       "sha256_fontes": {
@@ -5013,7 +5025,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_RelatorioCP.pdf": "3f8197565c5584968b8e9c4afaa425dffcbf8224deb03609daae168eb7f06868",
         "https://conteudo.cvm.gov.br/export/sites/cvm/audiencias_publicas/ap_snc/anexos/2023/edsnc0723_TermoAprovacao.pdf": "73ade39aa9a310856eea98c014542213cd38693b699a55025f11974c96f7b096"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-consulta-publica-snc-8-2023",

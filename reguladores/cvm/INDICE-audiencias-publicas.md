@@ -1,6 +1,6 @@
 # Índice: Audiências e Consultas Públicas
 
-[Todas as famílias](INDICE.md) · 156 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 162 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -32,6 +32,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 8 | Consulta Pública SNC 08/23 | — | não comprovada | Aprova o Pronunciamento Técnico CPC 09 (R1) - Demonstração do Valor Adiionado. | [original](audiencias-publicas/2023/cvm-consulta-publica-snc-8-2023.md) |
+| 7 | Consulta Pública SNC 07/23 | — | não comprovada | Aprova o Documento de Revisão de Pronunciamentos Técnicos CPC nº 24, emitido pelo Comitê de Pronunciamentos Contábeis. | [original](audiencias-publicas/2023/cvm-consulta-publica-snc-7-2023.md) |
 | 7 | Consulta Pública SDM 07/2023 | — | não comprovada | Minuta de alteração da Resolução CVM nº 175, de 2022, dispondo sobre os Fundos de Investimentos para Projetos de Reciclagem – ProRecicle. | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-7-2023.md) |
 | 6 | Consulta Pública SDM 06/2023 | — | não comprovada | Participação no capital social de entidades administradoras de mercados organizados e aprimoramentos à Resolução CVM nº 135, de 10 de junho de 2022. | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-6-2023.md) |
 | 4 | Consulta Pública SDM 04/2023 | — | não comprovada | Convite para apresentação de manifestações sobre as opções regulatórias relacionadas às repercussões da atuação dos influenciadores digitais sobre o mercado de capitais e eventuais aprimoramentos normativos. Análise de Impacto Regulatório: Influenciadores Digitais e o Mercado de Capitais Brasileiro | [original](audiencias-publicas/2023/cvm-consulta-publica-sdm-4-2023.md) |
@@ -46,15 +47,20 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 4 | Audiência Pública SDM 04/21 | — | não comprovada | Alterações pontuais na Resolução CVM no 31, de 19 de maio de 2021, para inclusão de previsão a respeito da constituição de gravames e ônus sobre cotas de fundos de investimento aberto. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-4-2021.md) |
 | 3 | Audiência Pública SDM 03/21 | — | não comprovada | Minutas de resoluções que estabelecem nova regulamentação sobre certificados de depósitos emitidos no Brasil com lastro em ações ou valores mobiliários representativos de dívida emitidos no exterior (BDR). | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-3-2021.md) |
 | 2 | Audiência Pública SNC 02/21 | — | não comprovada | Aprova do Documento de Revisão de Pronunciamentos Técnicos nº 19, emitido pelo Comitê de Pronunciamentos Contábeis - CPC. | [original](audiencias-publicas/2021/cvm-audiencia-publica-snc-2-2021.md) |
+| 1 | Audiência Pública SNC 01/21 | — | não comprovada | Aprova o Documento de Revisão de Pronunciamento Técnicos nº 18, emitido pelo Comitê de Pronunciamentos Contábeis - CPC | [original](audiencias-publicas/2021/cvm-audiencia-publica-snc-1-2021.md) |
 | 1 | Audiência Pública SDM 01/2021 | — | não comprovada | Alteração na Instrução CVM nº 480, de 7 de dezembro de 2009, para criação de um novo comunicado sobre demandas societárias. | [original](audiencias-publicas/2021/cvm-audiencia-publica-sdm-1-2021.md) |
 
 ## 2020
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 6 | Audiência Pública SNC 06/20 | — | não comprovada | Aprova o Pronunciamento Técnico CPC 50 – Contratos de Seguro. | [original](audiencias-publicas/2020/cvm-audiencia-publica-snc-6-2020.md) |
 | 6 | Audiência Pública SDM 06/20 | — | não comprovada | Alterações nos dispositivos da Instrução CVM nº 358 que tratam de vedação ao uso indevido de informações privilegiadas, de vedação autônoma à negociação de valores mobiliários, dos planos de investimento e da obrigatoriedade da política de divulgação de informações. | [original](audiencias-publicas/2020/cvm-audiencia-publica-sdm-6-2020.md) |
+| 5 | Audiência Pública SNC 05/20 | — | não comprovada | Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 17 emitido pelo Comitê de Pronunciamentos Contábeis – CPC. | [original](audiencias-publicas/2020/cvm-audiencia-publica-snc-5-2020.md) |
 | 4 | Audiência Pública SDM 04/2020 | — | não comprovada | Minuta de instrução sobre participação e votação a distância em assembleias de titulares de debêntures de emissão de companhias abertas que tenham sido ofertadas publicamente ou admitidas à negociação em mercados de valores mobiliários. | [original](audiencias-publicas/2020/cvm-audiencia-publica-sdm-4-2020.md) |
 | 3 | Audiência Pública SDM 03/2020 | — | não comprovada | Alterações na Instrução CVM nº 481, de 17 de dezembro de 2009, que dispõe sobre informações, pedidos públicos de procuração, participação e votação a distância em assembleias de acionistas. | [original](audiencias-publicas/2020/cvm-audiencia-publica-sdm-3-2020.md) |
+| 2 | Audiência Pública SNC 02/20 | — | não comprovada | Revisão de Pronunciamentos Técnicos CPC Nº 16 – Benefícios relacionados à Covid-19 concedidos para arrendatários em contratos de arrendamento. | [original](audiencias-publicas/2020/cvm-audiencia-publica-snc-2-2020.md) |
+| 1 | Audiência Pública SNC 01/2020 | — | não comprovada | Revisão de Pronunciamentos Técnicos CPC Nº 15 – Reforma da Taxa de Juros de Referência. | [original](audiencias-publicas/2020/cvm-audiencia-publica-snc-1-2020.md) |
 
 ## 2019
 

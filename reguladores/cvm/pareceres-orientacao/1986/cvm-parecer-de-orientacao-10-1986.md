@@ -28,9 +28,7 @@ anexos: []
 
 PARECER DE ORIENTAÇÃO CVM Nº 10, DE 23 DE MAIO DE 1986.
 
-EMENTA: Procedimentos a serem observados pelas companhias abertas na elaboração das Demonstrações Financeiras Extraordinárias de
-
-28.02.86. Inteligência de dispositivos das Instruções CVM nºs 48 e 50, de 20.03 e 20.04.86, respectivamente..
+EMENTA: Procedimentos a serem observados pelas companhias abertas na elaboração das Demonstrações Financeiras Extraordinárias de 28.02.86. Inteligência de dispositivos das Instruções CVM nºs 48 e 50, de 20.03 e 20.04.86, respectivamente..
 
 ## 1. INTRODUÇÃO
 

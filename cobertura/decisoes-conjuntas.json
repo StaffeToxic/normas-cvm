@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T07:14:05.972709Z",
+  "gerado_em": "2026-12-29T21:56:19.807531Z",
   "coleta": {
-    "modo": "completa",
-    "requisicoes": 25,
+    "modo": "documento",
+    "requisicoes": 5,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Decisão Conjunta",
       "catalogo_total": 34,
       "catalogo_metodo": "enumeração",
-      "publicados": 27,
-      "pendentes": 7,
+      "publicados": 29,
+      "pendentes": 5,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -79,16 +79,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-bacen-12-2002",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-12-2002.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm12.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm12.html": "2533f7ba25fc1a6143453de37c0f9da003b6c3724e513ed11d3c634183208a44",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm12.pdf": "eb8deeb600804da6dd1c55ce37ff41bd8b6df960917929e5ce3c729dd5bba8a9"
       },
-      "verificado_em": "2026-12-28"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-13-2003",
@@ -137,16 +139,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-bacen-16-2005",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-identity",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/2005/cvm-decisao-conjunta-bacen-16-2005.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm16.html": "fcb2eaa109a90992d50f8e1f512297c8e961f04cca1f22663089bfbbb4c8ba56",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm16.pdf": "c6fa4d86dcb364159402c8309a4cb8d0f4e896861a1c3ccc43d6e1407a3bfdf8"
       },
-      "verificado_em": "2026-12-28"
+      "verificado_em": "2026-12-29"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-17-2009",
