@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.247 atos publicados em 2.439 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 532 testes automatizados.
+> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.247 atos publicados em 2.439 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 541 testes automatizados.
 
 ---
 
@@ -46,7 +46,7 @@ Situação da coleta em 29/12/2026:
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
-Cada pendência tem o motivo registrado. Os mais comuns são tabela que não se reproduz com segurança, texto recusado na conferência com o PDF, imagem com conteúdo, data diferente da que a CVM informa e página escaneada. O detalhe por ato está em [cobertura/](cobertura).
+Cada pendência tem o motivo registrado. Os mais comuns são tabela que não se reproduz com segurança, texto recusado na conferência com o PDF, imagem com conteúdo e página escaneada. Quando a data impressa no ato difere da que a página da CVM informa, vale a do ato, e o relatório registra as duas. O detalhe por ato está em [cobertura/](cobertura).
 
 ## Formato
 

@@ -203,6 +203,39 @@ class VersionTests(unittest.TestCase):
             self.assertEqual(command([*args, "--document", first.replace("resol001", "resol002")], client)[0], 0)
             self.assertEqual(json.loads((root / "cobertura/cobertura.json").read_bytes())["divergencias"], before)
 
+    def test_the_date_printed_in_the_act_is_published_and_both_are_reported(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client, entries = synthetic(root)
+            source = next(url for url in client.replies if url.endswith(".htm"))
+            client.replies[source] = client.replies[source].replace(b"DE 13 DE OUTUBRO", b"DE 8 DE OUTUBRO")
+            args = ["collect", "--category", "resolucoes", "--output", str(root)]
+            for _ in range(2):
+                self.assertEqual(command(args, client)[0], 0)
+                report = json.loads((root / "cobertura/cobertura.json").read_bytes())
+                record = report["documentos"][0]
+                self.assertEqual(record["estado"], "publicado")
+                self.assertIn('\ndata: "2026-10-08"\n', (root / record["arquivos"][0]).read_text(encoding="utf-8"))
+                self.assertEqual(len(report["divergencias"]), 1)
+                self.assertIn("'2026-10-13'", report["divergencias"][0]["descricao"])
+                self.assertIn("'2026-10-08'", report["divergencias"][0]["descricao"])
+                self.assertEqual(report["divergencias"][0]["evidencias"], [entries[0].url, source])
+
+    def test_versions_that_print_different_dates_leave_the_act_pending(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            client, entries = synthetic(root, consolidated=True)
+            original = next(url for url in client.replies if url.endswith(".htm"))
+            consolidated = original[:-4] + "consolid.htm"
+            client.replies[entries[0].url] = client.replies[entries[0].url].replace(b"consolid.pdf", b"consolid.htm")
+            client.replies[consolidated] = client.replies[original]
+            client.replies[original] = client.replies[original].replace(b"DE 13 DE OUTUBRO", b"DE 8 DE OUTUBRO")
+            self.assertEqual(command(["collect", "--category", "resolucoes", "--output", str(root)], client)[0], 0)
+            report = json.loads((root / "cobertura/cobertura.json").read_bytes())
+            self.assertEqual(report["documentos"][0]["estado"], "pendente")
+            self.assertIn("data-divergente-entre-versoes", report["documentos"][0]["motivo"])
+            self.assertEqual(report["divergencias"], [])
+
     def test_original_and_consolidated_html_are_distinct_files_and_hashes(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)

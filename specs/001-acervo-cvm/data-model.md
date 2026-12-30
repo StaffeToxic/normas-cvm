@@ -200,7 +200,7 @@ Segue o contrato atual de cobertura. O relatório é uma fotografia do catálogo
 - Uma coleta sem mudança semântica preserva todos os bytes públicos, inclusive `gerado_em`, `coleta` e `verificado_em`; contadores correntes ficam no log e stdout. Cobertura 1.1 esclarece essa política estrita para FR-023/US6; front matter continua 1.0.
 - Ausência de um item no catálogo não apaga automaticamente arquivo publicado nem cobertura anterior; a mudança vira revisão manual registrada.
 - `sha256_fontes` distingue origens: o hash do HTML do DOU, o do PDF da CVM e o do Markdown não são intercambiáveis.
-- Divergência entre páginas oficiais é registrada em `divergencias`, com as duas evidências; a coleta não escolhe uma delas.
+- Divergência entre páginas oficiais é registrada em `divergencias`, com as duas evidências; a coleta não escolhe uma delas. Exceção: a data impressa no próprio ato prevalece sobre a da página, com as duas registradas (R-8 de `specs/004-tabelas-pdf/research.md`).
 
 ## 8. Proveniência, licença e insumo auxiliar
 

@@ -17,7 +17,7 @@
 - **Relatório por família** em vez de um só com várias categorias. O relatório único faria a falha de uma família travar as outras. `cobertura/cobertura.json` continua sendo o das resoluções; as demais usam `cobertura/<família>.json`.
 - **Sem conversor novo nesta feature.** O que os atos antigos exigirem sai da medição da carga.
 - **Atos antigos, medidos em 131 PDFs oficiais.** O mesmo conversor serve desde 1978, com estes ajustes: ordinal digitado como letra ("Art. 1o"), faixa "TEXTO INTEGRAL DA…" antes do título das consolidadas e título repetido com outra grafia ("Nº 8" e "No 08"). O texto sai como está no arquivo; "1o" não vira "1º".
-- **Data divergente fica pendente.** Os pareceres 23, 25 e 30 têm uma data na página da CVM e outra no PDF. O coletor não escolhe entre as duas.
+- **Data divergente: vale a impressa no ato** (decisão do mantenedor em 29/12/2026, no lugar de "o coletor não escolhe entre as duas"). A página da CVM muitas vezes traz o dia da publicação. O ato sai com a data do próprio texto, e o relatório registra as duas. As condições estão na R-8 de `specs/004-tabelas-pdf/research.md`.
 
 ## Base
 
