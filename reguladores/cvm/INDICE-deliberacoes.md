@@ -1,6 +1,6 @@
 # Índice: Deliberações
 
-[Todas as famílias](INDICE.md) · 827 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 828 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -318,6 +318,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 652 | Deliberação CVM 652 | 2010-12-16 | revogada | Aprova a Interpretação Técnica ICPC 16 do Comitê de Pronunciamentos Contábeis, que trata da extinção de passivos financeiros com instrumentos patrimoniais. | [original](deliberacoes/2010/cvm-deliberacao-652-2010.md) |
 | 651 | Deliberação CVM 651 | 2010-12-16 | revogada | Aprova o Pronunciamento Técnico CPC 43(R1) do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial dos Pronunciamentos Técnicos CPC 15 a 41. Revoga a Deliberação 610/09. | [original](deliberacoes/2010/cvm-deliberacao-651-2010.md) |
 | 650 | Deliberação CVM 650 | 2010-12-16 | revogada | Aprova o Pronunciamento Técnico CPC 10(R1) do Comitê de Pronunciamentos Contábeis, que trata de Pagamento Baseado em Ações. Revoga a Deliberação 562/08. | [original](deliberacoes/2010/cvm-deliberacao-650-2010.md) |
+| 648 | Deliberação CVM 648 | 2010-12-14 | revogada | Dispõe sobre a regulamentação do disposto no Decreto nº 7.259, de 10 de agosto de 2010. | [original](deliberacoes/2010/cvm-deliberacao-648-2010.md) |
 | 646 | Deliberação CVM 646 | 2010-12-02 | revogada | Aprova o Pronunciamento Técnico CPC 07(R1) do Comitê de Pronunciamentos Contábeis, que trata de subvenção e assistência governamentais. Revoga a Deliberação 555/08. | [original](deliberacoes/2010/cvm-deliberacao-646-2010.md) |
 | 645 | Deliberação CVM 645 | 2010-12-02 | revogada | Aprova o Pronunciamento Técnico CPC 06(R1) do Comitê de Pronunciamentos Contábeis, que trata das operações de arrendamento mercantil. Revoga a Deliberação 554/08. | [original](deliberacoes/2010/cvm-deliberacao-645-2010.md) |
 | 644 | Deliberação CVM 644 | 2010-12-02 | revogada | Aprova o Pronunciamento Técnico CPC 04(R1) do Comitê de Pronunciamentos Contábeis sobre ativo intangível. Revoga a Deliberação 553/08. | [original](deliberacoes/2010/cvm-deliberacao-644-2010.md) |

@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-30T02:56:42.895457Z",
+  "gerado_em": "2026-12-30T03:03:03.488263Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 72,
+    "requisicoes": 80,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 821,
-      "pendentes": 89,
+      "publicados": 822,
+      "pendentes": 88,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -9096,16 +9096,18 @@
     },
     {
       "id": "cvm-deliberacao-648-2010",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2010/cvm-deliberacao-648-2010.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html": "857322dca0c31dfc0349ab5f169df8e0189a07218a699199ff90c5f7a68370ab",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli648.pdf": "e63c293250694c69fce3cfc2b70762f4f3a20fb5dc3f9407c7d51356ad4942b6"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-649-2010",
@@ -13631,6 +13633,14 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli565.pdf"
       ],
       "descricao": "data do ato: a página da CVM declara '2008-11-12'; o texto do ato declara '2008-12-17'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-deliberacao-648-2010",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli648.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2010-12-16'; o texto do ato declara '2010-12-14'; publicada a data do texto"
     }
   ]
 }

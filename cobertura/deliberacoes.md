@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-30T02:56:42.895457Z. Schema 2.0.
+Gerado em 2026-12-30T03:03:03.488263Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Deliberação | 910 | 821 | 89 | 0 | 0 | 0 |
+| Deliberação | 910 | 822 | 88 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -617,7 +617,7 @@ Gerado em 2026-12-30T02:56:42.895457Z. Schema 2.0.
 | cvm-deliberacao-645-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli645.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-645-2010.md |
 | cvm-deliberacao-646-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-646-2010.md |
 | cvm-deliberacao-647-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html |  |
-| cvm-deliberacao-648-2010 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html |  |
+| cvm-deliberacao-648-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-648-2010.md |
 | cvm-deliberacao-649-2010 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html |  |
 | cvm-deliberacao-65-1988 | pendente | artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli065.pdf: republicacao-revisao-manual; artefato https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli065.doc: republicacao-revisao-manual | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli065.html |  |
 | cvm-deliberacao-650-2010 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli650.html | reguladores/cvm/deliberacoes/2010/cvm-deliberacao-650-2010.md |
@@ -921,7 +921,7 @@ Gerado em 2026-12-30T02:56:42.895457Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 72. Falhas HTTP: 0.
+Modo: completa. Requisições: 80. Falhas HTTP: 0.
 
 ## Divergências
 
@@ -938,6 +938,7 @@ Modo: completa. Requisições: 72. Falhas HTTP: 0.
 | cvm-deliberacao-52-1987 | data do ato: a página da CVM declara '1987-06-06'; o texto do ato declara '1987-07-06'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli052.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli052.pdf |
 | cvm-deliberacao-53-1987 | data do ato: a página da CVM declara '1987-08-31'; o texto do ato declara '1987-08-11'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli053.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli053.pdf |
 | cvm-deliberacao-565-2008 | data do ato: a página da CVM declara '2008-11-12'; o texto do ato declara '2008-12-17'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli565.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli565.pdf |
+| cvm-deliberacao-648-2010 | data do ato: a página da CVM declara '2010-12-16'; o texto do ato declara '2010-12-14'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli648.pdf |
 
 ## Proveniência
 
@@ -1552,7 +1553,7 @@ Modo: completa. Requisições: 72. Falhas HTTP: 0.
 | cvm-deliberacao-645-2010 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli645.pdf : 097afcfbeca2d6f6b44e1bb30195c7cfbde7450cdcec72dfa435362fd7d4dd0b ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli645.html : 619f60908f378ee60cbb711a8c4d71939cf8118c6606aeb7f174f31403646f4d |
 | cvm-deliberacao-646-2010 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli646.pdf : baad739698a78fa21b4c3d9452a0ac4273001f1c803a2d127b53ed4e9cf36ee8 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html : aba80744358473cc0d65e23f0b4a31834894e6fdf1f02ae9eb63d557e084b756 |
 | cvm-deliberacao-647-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli647.pdf : 9eb01c3000ef099e27aadfd3c3fc49bf3dcdb8c91d4e1ae46ac3bba88d870c89 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html : 701bdbe7827bf2aaa343cd0863b32bd003b55aa23d6076f79f7b8783fe3bdf35 |
-| cvm-deliberacao-648-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli648.pdf : e63c293250694c69fce3cfc2b70762f4f3a20fb5dc3f9407c7d51356ad4942b6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html : 857322dca0c31dfc0349ab5f169df8e0189a07218a699199ff90c5f7a68370ab |
+| cvm-deliberacao-648-2010 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli648.pdf : e63c293250694c69fce3cfc2b70762f4f3a20fb5dc3f9407c7d51356ad4942b6 ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html : 857322dca0c31dfc0349ab5f169df8e0189a07218a699199ff90c5f7a68370ab |
 | cvm-deliberacao-649-2010 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli649.pdf : e734337f234665d716caf8618d0b2e76b6aa65bd652c24cff0b2b2ae270e4cff ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html : 306468b318b3a1d126e1befd7ae3a5b9c2095ef801c6e28a0e9cd6d383f91a57 |
 | cvm-deliberacao-65-1988 | 2026-12-26 |  | https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli065.html : b4b09dabd3a581e277dcd99a9178af43bf094058d839b4ee213db3e82e865e5f |
 | cvm-deliberacao-650-2010 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli650.pdf : bfa542243eb0db11aaaa93ff0e8acda0f57a30f39719a8582a90b0e743d1901a ; https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli650.html : 6260dc72e1ec9f04427f2be80a1cbae27badcc8be2848456c1576eb31c0101e5 |
