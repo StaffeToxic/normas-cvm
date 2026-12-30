@@ -1,6 +1,6 @@
 # Índice: Pareceres de Orientação
 
-[Todas as famílias](INDICE.md) · 34 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 37 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -63,6 +63,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 30 | Parecer de Orientação CVM 30 | 1996-09-30 | não comprovada | nteligência do § 1º do art. 100 da Lei 6.404/76. Fornecimentos de certidões dos assentamentos constantes dos livros mencionados nos números I a IV do art. 100. | [original](pareceres-orientacao/1996/cvm-parecer-de-orientacao-30-1996.md) |
 | 29 | Parecer de Orientação CVM 29 | 1996-04-11 | não comprovada | Orienta as companhias abertas, fundos de investimentos imobiliários e demais entidades reguladas pela CVM quanto à elaboração e à divulgação voluntária de demonstrações financeiras e informações periódicas em moeda de capacidade aquisitiva constante. | [original](pareceres-orientacao/1996/cvm-parecer-de-orientacao-29-1996.md) |
 
 ## 1995
@@ -82,12 +83,14 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 26 | Parecer de Orientação CVM 26 | 1992-04-07 | não comprovada | Impossibilidade de negociação de ações endossáveis e ao portador a partir de 14.04.92, em face do disposto no art. 4º da Lei nº 8.021/90. | [original](pareceres-orientacao/1992/cvm-parecer-de-orientacao-26-1992.md) |
+| 25 | Parecer de Orientação CVM 25 | 1992-03-12 | não comprovada | Interpretação do art. 30 da Instrução 177/92. | [original](pareceres-orientacao/1992/cvm-parecer-de-orientacao-25-1992.md) |
 | 24 | Parecer de Orientação CVM 24 | 1992-01-15 | não comprovada | Procedimentos a serem observados pelas companhias abertas e respectivos auditores independentes aplicáveis às demonstrações contábeis relativas aos exercícios sociais encerrados a partir de dezembro de 1991. | [original](pareceres-orientacao/1992/cvm-parecer-de-orientacao-24-1992.md) |
 
 ## 1991
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 23 | Parecer de Orientação CVM 23 | 1991-07-31 | não comprovada | Aumentos de capital por subscrição pública. Dinâmica dos procedimentos necessarios a oferta pública e dos preços de colocacao de Ações. | [original](pareceres-orientacao/1991/cvm-parecer-de-orientacao-23-1991.md) |
 | 22 | Parecer de Orientação CVM 22 | 1991-01-16 | não comprovada | Procedimentos a serem observados pelas companhias abertas e auditores independentes aplicáveis às demonstrações financeiras relativas aos exercícios sociais encerrados a partir de dezembro de 1990. Complementação do Parecer de Orientação 021, sobre o mesmo assunto. | [original](pareceres-orientacao/1991/cvm-parecer-de-orientacao-22-1991.md) |
 
 ## 1990
