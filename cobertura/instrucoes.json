@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T21:48:31.008799Z",
+  "gerado_em": "2026-12-30T03:11:19.914471Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 106,
+    "requisicoes": 52,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Instrução",
       "catalogo_total": 627,
       "catalogo_metodo": "enumeração",
-      "publicados": 536,
-      "pendentes": 91,
+      "publicados": 540,
+      "pendentes": 87,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -609,7 +609,7 @@
     {
       "id": "cvm-instrucao-134-1990",
       "estado": "pendente",
-      "motivo": "publicação original: portao-fidelidade: artifact-act-date",
+      "motivo": "publicação original: data-divergente-entre-versoes",
       "arquivos": [
         "reguladores/cvm/instrucoes/1990/cvm-instrucao-134-1990.consolidada.md"
       ],
@@ -620,7 +620,7 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134consolid.pdf": "d4a04bc78c02000435bae9c0cc710ccfbea2a126afaacab3a9f1c63562a18ef2",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134.pdf": "273ad52c7e6b892ea1a09e906c8dcb5afdb9aaca2d03974e8deb4ccae1d563f0"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-135-1990",
@@ -1322,16 +1322,18 @@
     },
     {
       "id": "cvm-instrucao-177-1992",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/1992/cvm-instrucao-177-1992.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html": "76055801c92e5f93c0ba27a7a904a41e2654ee8424df1109a4059997e650b422",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst177.pdf": "f9b57340c6cac9542729bffb4da1688f94c41c26ec9ca0af57ef8c40deca3c1b"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-178-1992",
@@ -1441,16 +1443,18 @@
     },
     {
       "id": "cvm-instrucao-184-1992",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/1992/cvm-instrucao-184-1992.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html": "35763adeaa06d8d6458020f9c80c10b4584be86357edb933fd079d418c918f74",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst184.pdf": "3e58f91ae067afe44dea6846a6462214e265b1a880fc521c03e9e3f002e11ef6"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-185-1992",
@@ -1649,16 +1653,18 @@
     },
     {
       "id": "cvm-instrucao-197-1993",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/1993/cvm-instrucao-197-1993.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html": "865b3052a3940aa42b11d0bac0f607032e6eace182e9d62ee06e1cab369078f6",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst197.pdf": "132d077e2809ca1a478bdaad2a8c915b24ffc01a5dec6b589d653d6a9f6a3426"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-198-1993",
@@ -9202,16 +9208,18 @@
     },
     {
       "id": "cvm-instrucao-79-1988",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/1988/cvm-instrucao-79-1988.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html": "b6d57f1a6db3f6b3696ac59ad7e1fc8dd726f0aa7cd1ad01af55f9264f8ec0a3",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst079.pdf": "e6e8620ff6f48980eb69d4561d80d9e06e86d2f0a4683a92f6abea980c2ba40e"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-8-1979",
@@ -9547,5 +9555,38 @@
       "verificado_em": "2026-12-25"
     }
   ],
-  "divergencias": []
+  "divergencias": [
+    {
+      "id": "cvm-instrucao-177-1992",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst177.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1992-02-08'; o texto do ato declara '1992-02-06'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-184-1992",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst184.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1992-03-19'; o texto do ato declara '1992-02-19'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-197-1993",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst197.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1993-01-18'; o texto do ato declara '1993-01-19'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-79-1988",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst079.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1988-05-11'; o texto do ato declara '1988-05-31'; publicada a data do texto"
+    }
+  ]
 }

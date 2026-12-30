@@ -11,7 +11,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Família | Atos | Período |
 |---|---:|---|
 | [Resoluções](INDICE-resolucoes.md) | 195 | 2020 a 2026 |
-| [Instruções](INDICE-instrucoes.md) | 572 | 1978 a 2020 |
+| [Instruções](INDICE-instrucoes.md) | 576 | 1978 a 2020 |
 | [Deliberações](INDICE-deliberacoes.md) | 828 | 1978 a 2026 |
 | [Pareceres de Orientação](INDICE-pareceres-orientacao.md) | 34 | 1978 a 2022 |
 | [Ofícios Circulares](INDICE-oficios-circulares.md) | 409 | 1996 a 2026 |
@@ -21,4 +21,4 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | [Audiências e Consultas Públicas](INDICE-audiencias-publicas.md) | 162 | 2005 a 2026 |
 | [Perguntas e Respostas](INDICE-perguntas-e-respostas.md) | 2 | — |
 | [Manuais e Guias](INDICE-manuais.md) | 1 | — |
-| **Total** | **2307** | |
+| **Total** | **2311** | |

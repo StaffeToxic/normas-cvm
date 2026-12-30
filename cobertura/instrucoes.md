@@ -1,10 +1,10 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-28T21:48:31.008799Z. Schema 2.0.
+Gerado em 2026-12-30T03:11:19.914471Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Instrução | 627 | 536 | 91 | 0 | 0 | 0 |
+| Instrução | 627 | 540 | 87 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Gerado em 2026-12-28T21:48:31.008799Z. Schema 2.0.
 | cvm-instrucao-131-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst131.html | reguladores/cvm/instrucoes/1990/cvm-instrucao-131-1990.md |
 | cvm-instrucao-132-1990 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst132.html |  |
 | cvm-instrucao-133-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst133.html | reguladores/cvm/instrucoes/1990/cvm-instrucao-133-1990.md |
-| cvm-instrucao-134-1990 | pendente | publicação original: portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html | reguladores/cvm/instrucoes/1990/cvm-instrucao-134-1990.consolidada.md |
+| cvm-instrucao-134-1990 | pendente | publicação original: data-divergente-entre-versoes | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html | reguladores/cvm/instrucoes/1990/cvm-instrucao-134-1990.consolidada.md |
 | cvm-instrucao-135-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst135.html | reguladores/cvm/instrucoes/1990/cvm-instrucao-135-1990.md |
 | cvm-instrucao-136-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst136.html | reguladores/cvm/instrucoes/1990/cvm-instrucao-136-1990.md |
 | cvm-instrucao-137-1990 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst137.html | reguladores/cvm/instrucoes/1990/cvm-instrucao-137-1990.md |
@@ -94,7 +94,7 @@ Gerado em 2026-12-28T21:48:31.008799Z. Schema 2.0.
 | cvm-instrucao-174-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst174.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-174-1992.consolidada.md, reguladores/cvm/instrucoes/1992/cvm-instrucao-174-1992.md |
 | cvm-instrucao-175-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst175.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-175-1992.md |
 | cvm-instrucao-176-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst176.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-176-1992.md |
-| cvm-instrucao-177-1992 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html |  |
+| cvm-instrucao-177-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-177-1992.md |
 | cvm-instrucao-178-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst178.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-178-1992.md |
 | cvm-instrucao-179-1992 | pendente | consolidada: tachado-ambiguo | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst179.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-179-1992.md |
 | cvm-instrucao-18-1981 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst018.html | reguladores/cvm/instrucoes/1981/cvm-instrucao-18-1981.md |
@@ -102,7 +102,7 @@ Gerado em 2026-12-28T21:48:31.008799Z. Schema 2.0.
 | cvm-instrucao-181-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst181.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-181-1992.md |
 | cvm-instrucao-182-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst182.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-182-1992.md |
 | cvm-instrucao-183-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst183.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-183-1992.md |
-| cvm-instrucao-184-1992 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html |  |
+| cvm-instrucao-184-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-184-1992.md |
 | cvm-instrucao-185-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst185.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-185-1992.md |
 | cvm-instrucao-186-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst186.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-186-1992.consolidada.md, reguladores/cvm/instrucoes/1992/cvm-instrucao-186-1992.md |
 | cvm-instrucao-187-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst187.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-187-1992.md |
@@ -116,7 +116,7 @@ Gerado em 2026-12-28T21:48:31.008799Z. Schema 2.0.
 | cvm-instrucao-194-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst194.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-194-1992.md |
 | cvm-instrucao-195-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst195.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-195-1992.md |
 | cvm-instrucao-196-1992 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst196.html | reguladores/cvm/instrucoes/1992/cvm-instrucao-196-1992.md |
-| cvm-instrucao-197-1993 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html |  |
+| cvm-instrucao-197-1993 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html | reguladores/cvm/instrucoes/1993/cvm-instrucao-197-1993.md |
 | cvm-instrucao-198-1993 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst198.html | reguladores/cvm/instrucoes/1993/cvm-instrucao-198-1993.md |
 | cvm-instrucao-199-1993 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst199.html | reguladores/cvm/instrucoes/1993/cvm-instrucao-199-1993.md |
 | cvm-instrucao-2-1978 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst002.html | reguladores/cvm/instrucoes/1978/cvm-instrucao-2-1978.md |
@@ -612,7 +612,7 @@ Gerado em 2026-12-28T21:48:31.008799Z. Schema 2.0.
 | cvm-instrucao-76-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst076.html | reguladores/cvm/instrucoes/1988/cvm-instrucao-76-1988.md |
 | cvm-instrucao-77-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst077.html | reguladores/cvm/instrucoes/1988/cvm-instrucao-77-1988.md |
 | cvm-instrucao-78-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst078.html | reguladores/cvm/instrucoes/1988/cvm-instrucao-78-1988.md |
-| cvm-instrucao-79-1988 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html |  |
+| cvm-instrucao-79-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html | reguladores/cvm/instrucoes/1988/cvm-instrucao-79-1988.md |
 | cvm-instrucao-8-1979 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst008.html | reguladores/cvm/instrucoes/1979/cvm-instrucao-8-1979.md |
 | cvm-instrucao-80-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst080.html | reguladores/cvm/instrucoes/1988/cvm-instrucao-80-1988.md |
 | cvm-instrucao-81-1988 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html | reguladores/cvm/instrucoes/1988/cvm-instrucao-81-1988.md |
@@ -638,11 +638,16 @@ Gerado em 2026-12-28T21:48:31.008799Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: completa. Requisições: 106. Falhas HTTP: 0.
+Modo: completa. Requisições: 52. Falhas HTTP: 0.
 
 ## Divergências
 
-Nenhuma divergência registrada neste relatório.
+| Identidade | Declarações / motivo | Evidências oficiais |
+|---|---|---|
+| cvm-instrucao-177-1992 | data do ato: a página da CVM declara '1992-02-08'; o texto do ato declara '1992-02-06'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst177.pdf |
+| cvm-instrucao-184-1992 | data do ato: a página da CVM declara '1992-03-19'; o texto do ato declara '1992-02-19'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst184.pdf |
+| cvm-instrucao-197-1993 | data do ato: a página da CVM declara '1993-01-18'; o texto do ato declara '1993-01-19'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst197.pdf |
+| cvm-instrucao-79-1988 | data do ato: a página da CVM declara '1988-05-11'; o texto do ato declara '1988-05-31'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst079.pdf |
 
 ## Proveniência
 
@@ -687,7 +692,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-131-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst131.pdf : 41c19df0fa97b282fa2fa43df6e38dc046990d6b1dcba1dd1e4fc1601bc64328 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst131.html : 19c5a265fe6b72ee160c62389875228b0fe10699ece4159663f00e7dffa4efa3 |
 | cvm-instrucao-132-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst132.pdf : 9362ca8afffecc66a8d6cb989d38bda96ac861bd040a29bd0ec8d51fc7d899ea ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst132.html : 88b575b2cf0a69465890bb6ba07fd0182172b098ef01f5b1541ad704b9d0d6db |
 | cvm-instrucao-133-1990 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst133.pdf : 0ec4d60ce111a5e3a5b54f576feabfb6308acf426b5df5705183c3654d2aa61b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst133.html : 1f0d44ff38f57c4f5b252f094646968eb5542a69eb9b3847499fe484b12c6954 |
-| cvm-instrucao-134-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134.pdf : 273ad52c7e6b892ea1a09e906c8dcb5afdb9aaca2d03974e8deb4ccae1d563f0 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134consolid.pdf : d4a04bc78c02000435bae9c0cc710ccfbea2a126afaacab3a9f1c63562a18ef2 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html : 7211ae3c6df2045dfe3a15d9397920026f66e369a73fa534a261a685a177c591 |
+| cvm-instrucao-134-1990 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134.pdf : 273ad52c7e6b892ea1a09e906c8dcb5afdb9aaca2d03974e8deb4ccae1d563f0 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134consolid.pdf : d4a04bc78c02000435bae9c0cc710ccfbea2a126afaacab3a9f1c63562a18ef2 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html : 7211ae3c6df2045dfe3a15d9397920026f66e369a73fa534a261a685a177c591 |
 | cvm-instrucao-135-1990 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst135.pdf : 5d754977251126ac501d33449a7e7396cb2db88b67fb53a90ae61ecbabbc99c5 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst135.html : 57eb1c9a3db2ed57d93a2c15dca53dd98814a4cd4ce5a4f184cc163cc6260377 |
 | cvm-instrucao-136-1990 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst136.pdf : eec2073877d61512f68e9b4a6d38dcb9e7d94f6ca2f13ddebb0bfed37187ec15 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst136.html : 6a1587042b57fe4b360ee271a68aec6eb0654082268e2d1baf8e2d8a63275341 |
 | cvm-instrucao-137-1990 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst137.pdf : 548e402c3cbad2e7c06b87f00b38943d1477a0ef64081b5230fe13ae82829d17 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst137.html : a92db8ebc715731fd6e38eef4cab8f8f7cbdae5672559dd0cd09acd198793388 |
@@ -734,7 +739,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-174-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst174.pdf : 80c64132dd320e94cd859fb3e4473e93d1caf271e3aedaf9421221363cad8f8b ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst174consolid.pdf : 84ab7269f402f2e78926c4544402cbf7a8cb4690548bf303742e3a3740bece8a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst174.html : 33738e4f8d41027f58ad1d9a040261db9b38a644a8c4bce9bba9b430f62ab4ea |
 | cvm-instrucao-175-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst175.pdf : 1fc800c7ce5c7bf1e73290b91598d726b2036b6c682f21c11097ae528fc69112 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst175.html : 10b33bcb6e6c712d3b1978babbbf6150b2a7d64060891bf91da748e0b3f9081d |
 | cvm-instrucao-176-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst176.pdf : 3b49bffd9d96c363244bb3964c15ed23d05796d1acffb0c06582c59419cf1bd3 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst176.html : 741406b1da5669882ac2124f875058b9fb5f81e437a406cf6ed28b457bccb3fc |
-| cvm-instrucao-177-1992 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst177.pdf : f9b57340c6cac9542729bffb4da1688f94c41c26ec9ca0af57ef8c40deca3c1b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html : 76055801c92e5f93c0ba27a7a904a41e2654ee8424df1109a4059997e650b422 |
+| cvm-instrucao-177-1992 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst177.pdf : f9b57340c6cac9542729bffb4da1688f94c41c26ec9ca0af57ef8c40deca3c1b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html : 76055801c92e5f93c0ba27a7a904a41e2654ee8424df1109a4059997e650b422 |
 | cvm-instrucao-178-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst178.pdf : fcf457c24e7b10ed7cab96e9288849987598c5e096d126bdb91347ed87f2ac75 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst178.html : 7fe7454083df967eaa6355a1838a16b140337c8a6ed81d78cc203297f8b9714a |
 | cvm-instrucao-179-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst179.pdf : a8285b6dadb592d0e6dad563fff723e78186b65aee100eca573672abf3ff22cd ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst179consolid.pdf : 03506941446440a544320c2cdf1df023336840261861695ebf9600a9ba8928e6 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst179.html : 96340dcb1518d59f9aaf2f2368901e83a792af3141cf7ac98c3f970219b64cf2 |
 | cvm-instrucao-18-1981 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst018.pdf : a91776ec689d989307583f74e994955eedc6d064624910ddf1752c97b2f73d0a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst018.html : abf05446ed3c1547ba272cbe16371a61fa8b08eefa2374f0785cb5e5fa6b9e3e |
@@ -742,7 +747,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-181-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst181.pdf : e2caf3edf7a85ac8c783d63f30417e38cf202b503d0141636ea658db74d821df ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst181.html : 07d6780c7c691e12e74b04454f00da36e5a1d7fc777ca6530c4c68190d509dc4 |
 | cvm-instrucao-182-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst182.pdf : 2e44c0c167600184f25b20ca52a6840246ecd7bf774b0ead8d23d6c6d1d5d7d3 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst182.html : f40ee76fd097f8d811f1a63465ac6f1490b6fa9114bf82254de58d6eda27a8da |
 | cvm-instrucao-183-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst183.pdf : 916d70518c486e3daef514e47a1f946b639b1ad0aa7c603707976d256e3e9278 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst183.html : 596d0e93ccfbd3a14edbb131c55d8f84956d8332a30efad71c966c882ad6a85c |
-| cvm-instrucao-184-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst184.pdf : 3e58f91ae067afe44dea6846a6462214e265b1a880fc521c03e9e3f002e11ef6 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html : 35763adeaa06d8d6458020f9c80c10b4584be86357edb933fd079d418c918f74 |
+| cvm-instrucao-184-1992 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst184.pdf : 3e58f91ae067afe44dea6846a6462214e265b1a880fc521c03e9e3f002e11ef6 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html : 35763adeaa06d8d6458020f9c80c10b4584be86357edb933fd079d418c918f74 |
 | cvm-instrucao-185-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst185.pdf : d64523c5fc4276c722875accf3242fc41f06d23685fd8357e2c213a2ece44e14 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst185.html : 6d65cb79adafb7e84a43026ba247655afa5563ad17ef242b58300b659512a5cc |
 | cvm-instrucao-186-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst186.pdf : 36332d8e109f7b8132c431ef617e151bf0cabdfd6977fdc4f4789163e98d2c56 ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst186consolid.pdf : 1617d19a87ad662430a45fd08473c0936cff36cab904d6655b1ccc7d75482ac7 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst186.html : 6835271a5e295a2c80d85b4fd5887cd76f83d09fa8169a271060c83f01593d76 |
 | cvm-instrucao-187-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst187.pdf : af4fa6751e342c8045e8d374b24741ef0ccaa1ecff4450775e0ecc17bf02d293 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst187.html : e80f04567849f7800ee845b2e59e0d5664713b1d6668b20953a86e2a5ed261f1 |
@@ -756,7 +761,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-194-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst194.pdf : bcd719f9006e3d85813be6b607f72cf32f44cf60e7aec891108e2fb7d155c24f ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst194.html : f112da50e9436f8d81ffff46b3dba8bdb34c3650d462d17db1a59aaac85e8107 |
 | cvm-instrucao-195-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst195.pdf : d3b8675e0257ea7c13d57c831dadec684025992efdeffad4713e484781ae1a50 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst195.html : 9a31dbe57bbf253a59d21f062aa687e9e8dacffe450e40974830e821af81be27 |
 | cvm-instrucao-196-1992 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst196.pdf : 0dd451cebcbfe0fc0077d29a8182d2d618d1924298a905b2bdf6444b4969b3eb ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst196.html : 7e590d44f4e349560457bae52a3330110efae283c4a87c2744f15e25e1a9ea7e |
-| cvm-instrucao-197-1993 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst197.pdf : 132d077e2809ca1a478bdaad2a8c915b24ffc01a5dec6b589d653d6a9f6a3426 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html : 865b3052a3940aa42b11d0bac0f607032e6eace182e9d62ee06e1cab369078f6 |
+| cvm-instrucao-197-1993 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst197.pdf : 132d077e2809ca1a478bdaad2a8c915b24ffc01a5dec6b589d653d6a9f6a3426 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html : 865b3052a3940aa42b11d0bac0f607032e6eace182e9d62ee06e1cab369078f6 |
 | cvm-instrucao-198-1993 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst198.pdf : bcbe0d6f4cc504546577f173a7c476f7c2ad9705a2cf95e8d099008d1989d262 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst198.html : a424f8467cf9aba08788d97c214bcdd818bd5728dd9d6531f0c031f983ff7e1f |
 | cvm-instrucao-199-1993 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst199.pdf : 6db887e1da9e7a328e076ac92d3979449e6bee7003799713a293f2710c54bb75 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst199.html : 213a25c464f1d4cb327815184c06c78d98f80fef46472137ba1a81086fe6085e |
 | cvm-instrucao-2-1978 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst002.pdf : 299698bba1c9261b7c5a2a93d3695eacbda610dfaa49d6cbe955ba1a9a6efd18 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst002.html : b9f46176f694aae0ce5f60dc1ac1cbab85c8e42afae6de5e623f94fe8a12bfcf |
@@ -1252,7 +1257,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-instrucao-76-1988 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst076.pdf : de496b262b7fc42f73aadfa9fd522a3a23ba7f10f9cd7db958f75a298273505b ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst076.html : b96200e3755431c1372528dd36281d99044ac670f43e1aaa3aede527a7c45a1e |
 | cvm-instrucao-77-1988 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst077.pdf : 481943fa907bc9d168384272a0f0f28d77b44044aabf7163e9030c9f7297221a ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst077.html : 43234897fd596b78b1858cf0938a16adc9825b2f868b7fcf52010365b8785827 |
 | cvm-instrucao-78-1988 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst078.pdf : 906bdad0a5707a038d69d3b03551bac0ee5931b3eaa231a7b6d38809731b21b0 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst078.html : 1918100a6dc847dba7e08b43dfc4f14e45aeea0bd30f8b08d6d6d5089361a7eb |
-| cvm-instrucao-79-1988 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst079.pdf : e6e8620ff6f48980eb69d4561d80d9e06e86d2f0a4683a92f6abea980c2ba40e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html : b6d57f1a6db3f6b3696ac59ad7e1fc8dd726f0aa7cd1ad01af55f9264f8ec0a3 |
+| cvm-instrucao-79-1988 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst079.pdf : e6e8620ff6f48980eb69d4561d80d9e06e86d2f0a4683a92f6abea980c2ba40e ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html : b6d57f1a6db3f6b3696ac59ad7e1fc8dd726f0aa7cd1ad01af55f9264f8ec0a3 |
 | cvm-instrucao-8-1979 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst008.pdf : baaeba6b9baf7feef1e425e89f23029d753ed878a503fc63a655e57f36ffdc71 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst008.html : a42086b19b82bd0ba30fdc5a4500f206ae09126f805f42f76dc1a51a3838a149 |
 | cvm-instrucao-80-1988 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst080.pdf : a991f00b23bdfcc23f63c50b885543ffd6074b3d0cb01f166f79c6eb886d3081 ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst080.html : b7b2779d28bad14e99f3a2e828519870aeaac849b7a0f96d0a623fae1c725046 |
 | cvm-instrucao-81-1988 | 2026-12-25 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst081.pdf : eddfe25d733cd4b8d0e6559615f8df310ed2a63483bd06b8e5478f6edffc853d ; https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html : 1b8a23927c3240c32a1e77de85f308fb8ebda5bcc5dc106326fdb24f09d26cdb |

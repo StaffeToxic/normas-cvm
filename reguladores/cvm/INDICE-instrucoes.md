@@ -1,6 +1,6 @@
 # Índice: Instruções
 
-[Todas as famílias](INDICE.md) · 572 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 576 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -532,6 +532,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 200 | Instrução CVM 200 | 1993-08-03 | revogada | Fixa prazos para autorização pela CVM dos atos que especifica. | [original](instrucoes/1993/cvm-instrucao-200-1993.md) |
 | 199 | Instrução CVM 199 | 1993-06-23 | revogada | Permite a aquisição, por Fundos Mútuos de Investimento em ações e Fundos Mútuos de Investimento em ações - carteira livre, de certificados de depósito de ações emitidas por companhias com sede nos países signatários do Tratado de Assunção - MERCOSUL. | [original](instrucoes/1993/cvm-instrucao-199-1993.md) |
 | 198 | Instrução CVM 198 | 1993-03-01 | revogada | Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 188/92. | [original](instrucoes/1993/cvm-instrucao-198-1993.md) |
+| 197 | Instrução CVM 197 | 1993-01-19 | revogada | Dispõe sobre a aplicação dos arts 1º e 2º da Instrução 189/92 (reserva de reavaliação) e revoga a Instrução 192/92 (atualização monetária). | [original](instrucoes/1993/cvm-instrucao-197-1993.md) |
 
 ## 1992
 
@@ -548,12 +549,14 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 187 | Instrução CVM 187 | 1992-04-28 | revogada | Dispõe sobre a atualização monetária das demonstrações contábeis, a partir de janeiro de 1992. Revoga a Deliberação 139/91. | [original](instrucoes/1992/cvm-instrucao-187-1992.md) |
 | 186 | Instrução CVM 186 | 1992-03-17 | revogada | Dispõe sobre a constituição, o funcionamento e a administração dos fundos de investimento cultural e artístico. | [original](instrucoes/1992/cvm-instrucao-186-1992.md) · [consolidado](instrucoes/1992/cvm-instrucao-186-1992.consolidada.md) |
 | 185 | Instrução CVM 185 | 1992-02-27 | revogada | Dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei 6.385/76. Revoga as Instruções 03/78; 55/86. | [original](instrucoes/1992/cvm-instrucao-185-1992.md) |
+| 184 | Instrução CVM 184 | 1992-02-19 | revogada | Altera a Instrução 179/92 e dá outras providências (fluxo de informações para acompanhamento de mercado). | [original](instrucoes/1992/cvm-instrucao-184-1992.md) |
 | 183 | Instrução CVM 183 | 1992-02-13 | revogada | Altera o valor nominal unitário mínimo para emissão de notas promissórias previsto na Instrução 155/91. | [original](instrucoes/1992/cvm-instrucao-183-1992.md) |
 | 182 | Instrução CVM 182 | 1992-02-13 | revogada | Altera o valor nominal mínimo para emissão de debêntures com cláusula de variação cambial previsto na Resolução CMN 1.833/91. | [original](instrucoes/1992/cvm-instrucao-182-1992.md) |
 | 181 | Instrução CVM 181 | 1992-02-13 | revogada | Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 161/91. | [original](instrucoes/1992/cvm-instrucao-181-1992.md) |
 | 180 | Instrução CVM 180 | 1992-02-13 | revogada | Dispõe sobre limites de posições em aberto no mercado futuro de índices. | [original](instrucoes/1992/cvm-instrucao-180-1992.md) |
 | 179 | Instrução CVM 179 | 1992-02-13 | revogada | Dispõe sobre fluxo de informações para acompanhamento de mercado, consideradas relevantes. | [original](instrucoes/1992/cvm-instrucao-179-1992.md) |
 | 178 | Instrução CVM 178 | 1992-02-13 | revogada | Altera a Instrução 171/92 (fundos setoriais de investimento em ações do setor de mineração). | [original](instrucoes/1992/cvm-instrucao-178-1992.md) |
+| 177 | Instrução CVM 177 | 1992-02-06 | revogada | Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações - carteira livre. | [original](instrucoes/1992/cvm-instrucao-177-1992.md) |
 | 176 | Instrução CVM 176 | 1992-02-06 | revogada | Altera a Instrução 167/91, que estabelece critérios e orientações sobre procedimentos a serem adotados no registro da correção monetária prevista na Lei nº 8.200/91 e no Decreto nº 332/91. | [original](instrucoes/1992/cvm-instrucao-176-1992.md) |
 | 175 | Instrução CVM 175 | 1992-02-06 | revogada | Altera a Instrução 157/91, que dispõe sobre a constituição, administração e o funcionamento de fundos mútuos de privatização integralizada, com créditos e títulos representativos da dívida externa brasileira, admitidos no âmbito do programa nacional de desestatização. | [original](instrucoes/1992/cvm-instrucao-175-1992.md) |
 | 174 | Instrução CVM 174 | 1992-02-06 | revogada | Dispõe sobre a negociação em bolsas de valores de carteiras selecionadas de ações. | [original](instrucoes/1992/cvm-instrucao-174-1992.md) · [consolidado](instrucoes/1992/cvm-instrucao-174-1992.consolidada.md) |
@@ -666,6 +669,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 82 | Instrução CVM 82 | 1988-09-19 | revogada | Dispõe sobre a administração de carteira de valores mobiliários. Revoga a Instrução 43/85 no que se reporta à administração de carteira de valores mobiliários. | [original](instrucoes/1988/cvm-instrucao-82-1988.md) |
 | 81 | Instrução CVM 81 | 1988-08-09 | revogada | Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 75/88. | [original](instrucoes/1988/cvm-instrucao-81-1988.md) |
 | 80 | Instrução CVM 80 | 1988-06-22 | revogada | Estabelece procedimentos a serem observados pelos fundos mútuos de ações para aceitar integralização, em ações, de quotas de sua emissão. | [original](instrucoes/1988/cvm-instrucao-80-1988.md) |
+| 79 | Instrução CVM 79 | 1988-05-31 | revogada | ALTERA disposições da Instrução 56/86 e da Instrução 62/87, que dispõem sobre valor nominal mínimo e grupamento de ações emitidas por companhias abertas, bem como sobre a padronização de certificados de ações. | [original](instrucoes/1988/cvm-instrucao-79-1988.md) |
 | 78 | Instrução CVM 78 | 1988-05-11 | revogada | Dispõe sobre fundos de conversão de capital estrangeiro para investimento nas áreas incentivadas previstas no art. 2º da Resolução CMN 1.460/88. | [original](instrucoes/1988/cvm-instrucao-78-1988.md) |
 | 77 | Instrução CVM 77 | 1988-05-11 | revogada | Dispõe sobre os mercados futuros. Revoga o art. 8º da Instrução 36/84. | [original](instrucoes/1988/cvm-instrucao-77-1988.md) |
 | 76 | Instrução CVM 76 | 1988-04-20 | revogada | Dispõe sobre o prazo para adaptação do Regulamento dos fundos mútuos de ações às normas estabelecidas pelo Regulamento anexo à Resolução CMN 1.280/87 e sobre as condições e prazo para o pagamento e resgate de quotas. | [original](instrucoes/1988/cvm-instrucao-76-1988.md) |
