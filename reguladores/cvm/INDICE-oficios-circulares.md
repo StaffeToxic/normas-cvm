@@ -1,6 +1,6 @@
 # Índice: Ofícios Circulares
 
-[Todas as famílias](INDICE.md) · 409 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 413 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -87,6 +87,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 03 | Ofício Circular CVM/SEP 03/24 | 2024-02-28 | não comprovada | Alterações no Grupo 13 do Formulário de Referência (FRE). | [original](oficios-circulares/2024/cvm-oficio-circular-sep-03-2024.md) |
 | 01 | Ofício Circular CVM/SSE 01/24 | 2024-02-22 | não comprovada | Alterações na Lei nº 8.668, de 25 de junho de 1993, promovidas pela Lei nº 14.754, de 12 de dezembro de 2023. | [original](oficios-circulares/2024/cvm-oficio-circular-sse-01-2024.md) |
 | 02 | Ofício Circular CVM/SEP 02/24 | 2024-02-15 | não comprovada | Melhorias no Sistema Empresas.Net. | [original](oficios-circulares/2024/cvm-oficio-circular-sep-02-2024.md) |
+| 01 | Ofício Circular CVM/SEP 01/24 | 2024-01-08 | não comprovada | Criação de nova categoria no Sistema Empresas.NET - Relatório de Informações Financeiras Relacionadas à Sustentabilidade - Padrão ISSB \| Resolução CVM nº 193/23. | [original](oficios-circulares/2024/cvm-oficio-circular-sep-01-2024.md) |
 
 ## 2023
 
@@ -216,6 +217,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 07 | Ofício-Circular CVM/SIN 07/19 | 2019-06-19 | não comprovada | Implantação de novos campos no Informe Mensal de FIDC - Instrução CVM nº 576/16 | [original](oficios-circulares/2019/cvm-oficio-circular-sin-07-2019.md) |
 | 06 | Ofício-Circular CVM/SIN 06/19 | 2019-06-14 | não comprovada | Informações ou comunicações de cunho institucional e publicitário. | [original](oficios-circulares/2019/cvm-oficio-circular-sin-06-2019.md) |
 | 04 | Ofício Circular CVM/SEP 04/19 | 2019-05-17 | não comprovada | Atualização do Sistema Empresas.NET - versão 15. | [original](oficios-circulares/2019/cvm-oficio-circular-sep-04-2019.md) |
+| 02 | Ofício-Circular CVM/SIN/SNC 02/19 | 2019-05-17 | não comprovada | Demonstrações contábeis do patrimônio separado. | [original](oficios-circulares/2019/cvm-oficio-circular-sin-snc-02-2019.md) |
 | 01 | Ofício Circular Conjunto CVM/SEP/SRE 01/19 | 2019-04-30 | não comprovada | Errata da orientação sobre identificação do caráter reservado (Deliberação CVM 809). | [original](oficios-circulares/2019/cvm-oficio-circular-sep-sre-01-2019.md) |
 | 05 | Ofício-Circular CVM/SIN 05/19 | 2019-04-26 | não comprovada | Funcionalidade de Transformação de Fundos 555 em fundos estruturados e implantação de melhorias em determinados campos no sistema SGF | [original](oficios-circulares/2019/cvm-oficio-circular-sin-05-2019.md) |
 | 01 | Ofício-Circular CVM/SNC/GNA 01/19 | 2019-04-25 | não comprovada | Esclarecimentos relacionados à atuação do auditor contábil independente no âmbito do mercado de valores mobiliários. | [original](oficios-circulares/2019/cvm-oficio-circular-snc-gna-01-2019.md) |
@@ -298,6 +300,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | 02 | Ofício-Circular CVM/SIN 02/2016 | 2016-03-31 | não comprovada | Ofício-circular com orientação sobre procedimentos operacionais aplicáveis aos investidores não residentes não requalificados, nos termos da Resolução CMN nº 4373/14 e Instrução CVM 560/15. | [original](oficios-circulares/2016/cvm-oficio-circular-sin-02-2016.md) |
 | 01 | Ofício-Circular CVM/SNC/SEP 01/16 | 2016-02-18 | não comprovada | Orientação quanto a aspectos relevantes a serem observados na elaboração das Demonstrações Contábeis para o exercício social encerrado em 31/12/2015. | [original](oficios-circulares/2016/cvm-oficio-circular-snc-sep-01-2016.md) |
 | 01 | Ofício-Circular CVM/SEP 01/16 | 2016-02-05 | não comprovada | Atualização do Sistema Empresas.NET - Versão 9.0.0.1 | [original](oficios-circulares/2016/cvm-oficio-circular-sep-01-2016.md) |
+| 01 | Oficio Circular CVM SIN Nº 01 / 2016 | 2016-02-03 | não comprovada | Prorrogação de Prazo para Envio dos Documentos Mensais dos Fundos de Investimento – Posição de Janeiro de 2016 | [original](oficios-circulares/2016/cvm-oficio-circular-sin-01-2016.md) |
 | 01 | Ofício-Circular CVM/SNC/GNA 01/16 | 2016-01-21 | não comprovada | Esclarecimentos relacionados à atuação do auditor no âmbito do mercado de valores mobiliários. | [original](oficios-circulares/2016/cvm-oficio-circular-snc-gna-01-2016.md) |
 | 02 | Ofício-Circular CVM/SMI/SIN 02/16 | 2016-01-19 | não comprovada | Comunicações relativas aos arts. 7º e 7º-A da Instrução CVM nº 301/99. | [original](oficios-circulares/2016/cvm-oficio-circular-smi-sin-02-2016.md) |
 | 01 | Ofício-Circular CVM/SRE 01/16 | 2016-01-04 | não comprovada | — | [original](oficios-circulares/2016/cvm-oficio-circular-sre-01-2016.md) |
@@ -549,6 +552,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 735 | Ofício-Circular CVM/SRE 735/99 | 1999-08-16 | não comprovada | Fundo de Investimento Imobiliário. | [original](oficios-circulares/1999/cvm-oficio-circular-sre-735-1999.md) |
+| 02 | Ofício-Circular CVM/SIN 02/99 | 1999-06-10 | não comprovada | Instruções CVM nº 302 e nº 305, de 05 de Maio de 1999. | [original](oficios-circulares/1999/cvm-oficio-circular-sin-02-1999.md) |
 
 ## 1996
 

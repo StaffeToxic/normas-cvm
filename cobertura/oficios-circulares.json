@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-29T21:58:45.041461Z",
+  "gerado_em": "2026-12-30T03:37:44.545959Z",
   "coleta": {
-    "modo": "documento",
-    "requisicoes": 5,
+    "modo": "completa",
+    "requisicoes": 118,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Ofício Circular",
       "catalogo_total": 604,
       "catalogo_metodo": "enumeração",
-      "publicados": 409,
-      "pendentes": 194,
+      "publicados": 413,
+      "pendentes": 190,
       "indisponiveis": 0,
       "divergentes": 1,
       "fora_de_escopo": 0
@@ -367,16 +367,18 @@
     },
     {
       "id": "cvm-oficio-circular-sep-01-2024",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2024/cvm-oficio-circular-sep-01-2024.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0124.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0124.html": "6f691ac9059c589a4f31e1e82323911552cee1eb2e8ae0bf7b49afc565138acf",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0124.pdf": "39e04d47a8505b9c6a673cd9ea6068ce0b9a6df951a772f5ca102e080846587a"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-oficio-circular-sep-01-2025",
@@ -2138,16 +2140,18 @@
     },
     {
       "id": "cvm-oficio-circular-sin-01-2016",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2016/cvm-oficio-circular-sin-01-2016.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0116.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0116.html": "8699b477cfbec4ac291fbfc39c7acd5904c3f93242f22cb5343c476c451ab109",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0116.pdf": "e6a6b8cc13adacf01407ac526dc6a46367ed07dfe384ab61f12d4673faa56ed3"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-oficio-circular-sin-01-2017",
@@ -2279,16 +2283,18 @@
     },
     {
       "id": "cvm-oficio-circular-sin-02-1999",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/1999/cvm-oficio-circular-sin-02-1999.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0299.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0299.html": "0860bcecf445f1c87bad15405c55e427a7c3f0fd9d1878dfb60705084b40eb31",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0299.pdf": "fb5791a8ef3cbec891667646b81f2d31d5bc46c7e827b2a6557b4edd683abd9a"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-oficio-circular-sin-02-2004",
@@ -4576,16 +4582,18 @@
     },
     {
       "id": "cvm-oficio-circular-sin-snc-02-2019",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/oficios-circulares/2019/cvm-oficio-circular-sin-snc-02-2019.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0219.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0219.html": "c5d6d7dc48eeaff5a0d6f80724441ef36d854a6d6e7b9abb5af65d3b6f1c7d9b",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/occ-sin-snc-0219.pdf": "030a861a41f3d65d4d6de07cb0feb7841c73d0c6249d75e2575382b4cd501950"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-oficio-circular-sin-snc-03-2009",
@@ -8682,12 +8690,44 @@
   ],
   "divergencias": [
     {
+      "id": "cvm-oficio-circular-sin-01-2016",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin/oc-sin-0116.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin/anexos/oc-sin-0116.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2016-02-04'; o texto do ato declara '2016-02-03'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-oficio-circular-sin-snc-02-2019",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sin-snc/occ-sin-snc-0219.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sin-snc/anexos/occ-sin-snc-0219.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2019-05-16'; o texto do ato declara '2019-05-17'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/old-sse-sin-snc/anexos/oc-snc-sse-sin-0125.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2025-06-12'; o texto do ato declara '2025-01-23'; publicada a data do texto"
+    },
+    {
       "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
       "descricao": "date: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-06-12'; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara '2025-01-24'",
       "evidencias": [
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
         "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html"
       ]
+    },
+    {
+      "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sse-sin-snc/anexos/oc-snc-sse-sin-0125.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2025-01-24'; o texto do ato declara '2025-01-23'; publicada a data do texto"
     }
   ]
 }
