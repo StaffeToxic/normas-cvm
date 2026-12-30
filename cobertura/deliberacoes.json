@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-30T02:54:47.989638Z",
+  "gerado_em": "2026-12-30T02:56:42.895457Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 20,
+    "requisicoes": 72,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Deliberação",
       "catalogo_total": 910,
       "catalogo_metodo": "enumeração",
-      "publicados": 816,
-      "pendentes": 94,
+      "publicados": 821,
+      "pendentes": 89,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -5074,16 +5074,18 @@
     },
     {
       "id": "cvm-deliberacao-403-2001",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-403-2001.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli403.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli403.html": "ab6e970a88f82b530b8054c3d9482fd7588b274917885d97b3e4361aa0820f42",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli403.pdf": "393b53a8d91a84366e71ac9ee7623524489167e5782822046076f0edc66a4005"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-404-2001",
@@ -5269,16 +5271,18 @@
     },
     {
       "id": "cvm-deliberacao-415-2001",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2001/cvm-deliberacao-415-2001.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli415.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli415.html": "5393f8253893632906676cc2c34f7f6c5bb25e180db07a5655861601730a9e92",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli415.pdf": "20da40e578371f05f9affab2ee90f28526242d31508fa77b066287d63f5666ce"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-416-2001",
@@ -5713,16 +5717,18 @@
     },
     {
       "id": "cvm-deliberacao-442-2002",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2002/cvm-deliberacao-442-2002.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli442.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli442.html": "bc9f66904432edfd036d094df1f67b5b62bebaba5c30979a5c602a216f6e326d",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli442.pdf": "7ca48b4799b6bc0d2fa571bba0cb3bae311a7f7c1e664028d1c999ab51d3c213"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-443-2002",
@@ -6339,16 +6345,18 @@
     },
     {
       "id": "cvm-deliberacao-480-2005",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2005/cvm-deliberacao-480-2005.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html": "47f4ea1e01e5ba5a63a8d0c8ed8c100c699412e13f0876cbd5cfd66976a89c8f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli480.pdf": "db7e55180520a31e4e1f4d38360377d85171f8afcb04615d2375811b2890c62d"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-481-2005",
@@ -7731,7 +7739,7 @@
     {
       "id": "cvm-deliberacao-564-2008",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: heading-format, pdf-ordem-divergente, artifact-act-date",
+      "motivo": "portao-fidelidade: heading-format, pdf-ordem-divergente",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli564.html",
       "urls_alternativas": [],
@@ -7739,20 +7747,22 @@
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli564.html": "e581745ad210cc1eec4c9505a7477d5a4fbda3a630fa1751bea0013dcbfc977f",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli564.pdf": "ee67fb328e686aa4cef5ef52413e0513e457eaa077e953b5bbc08fe29e52a2f8"
       },
-      "verificado_em": "2026-12-28"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-565-2008",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2008/cvm-deliberacao-565-2008.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli565.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli565.html": "69353fc2a94deeefbef4619b5ce7d9e33f140b284ad8a1dc797efdebec81076c",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli565.pdf": "aa236c4a56eba50be61adcd65cf1760911fc9f77b28554c59ddfeb94f7922bec"
       },
-      "verificado_em": "2026-12-27"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-deliberacao-566-2008",
@@ -13575,6 +13585,30 @@
       "descricao": "data do ato: a página da CVM declara '1986-05-14'; o texto do ato declara '1986-06-03'; publicada a data do texto"
     },
     {
+      "id": "cvm-deliberacao-403-2001",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli403.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli403.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2001-09-04'; o texto do ato declara '2001-09-10'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-deliberacao-415-2001",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli415.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli415.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2001-11-28'; o texto do ato declara '2001-11-27'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-deliberacao-480-2005",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli480.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2005-02-25'; o texto do ato declara '2005-02-22'; publicada a data do texto"
+    },
+    {
       "id": "cvm-deliberacao-52-1987",
       "evidencias": [
         "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli052.html",
@@ -13589,6 +13623,14 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0001/deli053.pdf"
       ],
       "descricao": "data do ato: a página da CVM declara '1987-08-31'; o texto do ato declara '1987-08-11'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-deliberacao-565-2008",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli565.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli565.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2008-11-12'; o texto do ato declara '2008-12-17'; publicada a data do texto"
     }
   ]
 }
