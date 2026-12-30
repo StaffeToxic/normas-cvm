@@ -1,17 +1,17 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-29T21:56:19.807531Z. Schema 2.0.
+Gerado em 2026-12-30T02:50:59.757298Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
-| Decisão Conjunta | 34 | 29 | 5 | 0 | 0 | 0 |
+| Decisão Conjunta | 34 | 30 | 4 | 0 | 0 | 0 |
 
 | Identidade | Estado | Motivo | Página oficial | Arquivos aprovados |
 |---|---|---|---|---|
 | cvm-decisao-conjunta-ancine-1-2004 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcancvm01.html | reguladores/cvm/decisoes-conjuntas/2004/cvm-decisao-conjunta-ancine-1-2004.md |
 | cvm-decisao-conjunta-bacen-10-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm10.html | reguladores/cvm/decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-10-2002.md |
 | cvm-decisao-conjunta-bacen-11-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm11.html | reguladores/cvm/decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-11-2002.md |
-| cvm-decisao-conjunta-bacen-11-2024 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity, artifact-act-date | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm11.html |  |
+| cvm-decisao-conjunta-bacen-11-2024 | pendente | portao-fidelidade: pdf-inicio-inesperado, artifact-identity | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm11.html |  |
 | cvm-decisao-conjunta-bacen-12-2002 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm12.html | reguladores/cvm/decisoes-conjuntas/2002/cvm-decisao-conjunta-bacen-12-2002.md |
 | cvm-decisao-conjunta-bacen-13-2003 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm13.html | reguladores/cvm/decisoes-conjuntas/2003/cvm-decisao-conjunta-bacen-13-2003.md |
 | cvm-decisao-conjunta-bacen-13-2024 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm13.html | reguladores/cvm/decisoes-conjuntas/2024/cvm-decisao-conjunta-bacen-13-2024.md |
@@ -37,7 +37,7 @@ Gerado em 2026-12-29T21:56:19.807531Z. Schema 2.0.
 | cvm-decisao-conjunta-spc-3-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm03.html | reguladores/cvm/decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-3-1998.md |
 | cvm-decisao-conjunta-spc-4-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm04.html | reguladores/cvm/decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-4-1998.md |
 | cvm-decisao-conjunta-spc-5-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm05.html | reguladores/cvm/decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-5-1998.md |
-| cvm-decisao-conjunta-spc-6-1998 | pendente | portao-fidelidade: artifact-act-date | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html |  |
+| cvm-decisao-conjunta-spc-6-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html | reguladores/cvm/decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-6-1998.md |
 | cvm-decisao-conjunta-spc-7-1998 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm07.html | reguladores/cvm/decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-7-1998.md |
 | cvm-decisao-conjunta-spc-8-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm08.html | reguladores/cvm/decisoes-conjuntas/1999/cvm-decisao-conjunta-spc-8-1999.md |
 | cvm-decisao-conjunta-spc-9-1999 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm09.html | reguladores/cvm/decisoes-conjuntas/1999/cvm-decisao-conjunta-spc-9-1999.md |
@@ -45,11 +45,13 @@ Gerado em 2026-12-29T21:56:19.807531Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: documento. Requisições: 5. Falhas HTTP: 0.
+Modo: completa. Requisições: 11. Falhas HTTP: 0.
 
 ## Divergências
 
-Nenhuma divergência registrada neste relatório.
+| Identidade | Declarações / motivo | Evidências oficiais |
+|---|---|---|
+| cvm-decisao-conjunta-spc-6-1998 | data do ato: a página da CVM declara '1998-07-20'; o texto do ato declara '1998-06-20'; publicada a data do texto | https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html ; https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm06.pdf |
 
 ## Proveniência
 
@@ -58,7 +60,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-decisao-conjunta-ancine-1-2004 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcancvm01.pdf : 651b766a736c1f03157d4c856cebf2ca948e73a278de4fdb656187f5ab4272db ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcancvm01.html : 47692d666d7222456c20506338f43a53c38e8e4a25d59dc9889fa0e15890dbbc |
 | cvm-decisao-conjunta-bacen-10-2002 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm10.pdf : 6246a1a269fb268b1d9fc475e27722f12d864d49091e280a0aa8646635c4f16e ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm10.html : 268620097ef2056693fa926487444359b2abfe51665886aa7742b58d78378c2e |
 | cvm-decisao-conjunta-bacen-11-2002 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm11.pdf : 4d503385176d9e5e36082e5ce0bf93022208c6dcf4175a51dd5869dbd56c4679 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm11.html : 6db4b942a2dc37a0c58ed7c89bbdf2faec8342e88bd4e531ac56881a69ac54d3 |
-| cvm-decisao-conjunta-bacen-11-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/ResolucaoConjunta_2024_011_BACEN.pdf : 3073e89d336c331a08bc153efab10e089abb496bf3d2d4c0b2185abbd937e7ee ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm11.html : 732ebedfce1349ea12dbdab1ec6527b352b94b69591dea8bf7c61f2a3cb0abc1 |
+| cvm-decisao-conjunta-bacen-11-2024 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/ResolucaoConjunta_2024_011_BACEN.pdf : 3073e89d336c331a08bc153efab10e089abb496bf3d2d4c0b2185abbd937e7ee ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm11.html : 732ebedfce1349ea12dbdab1ec6527b352b94b69591dea8bf7c61f2a3cb0abc1 |
 | cvm-decisao-conjunta-bacen-12-2002 | 2026-12-29 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm12.pdf : eb8deeb600804da6dd1c55ce37ff41bd8b6df960917929e5ce3c729dd5bba8a9 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm12.html : 2533f7ba25fc1a6143453de37c0f9da003b6c3724e513ed11d3c634183208a44 |
 | cvm-decisao-conjunta-bacen-13-2003 | 2026-12-27 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcbccvm13.pdf : 8781fa42b2f005a52ed61748039053422bfd845a9f19e78358ee33d5edd8329f ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcbccvm13.html : bab71736b89d0a78d10cb09764598707cd19d8c291f7b75e76dd7b6a9e336aa9 |
 | cvm-decisao-conjunta-bacen-13-2024 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/ResolucaoConjunta_2024_013_BACEN.pdf : 57d0db3bf8e43df865b08cd5573d1e27b5817bfb23ba0a2987843602b1fe5170 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm13.html : 0d935344788305a6a6a51d0de5741c1e0cb9a3705703a4a85ed08b616b101418 |
@@ -84,7 +86,7 @@ Nenhuma divergência registrada neste relatório.
 | cvm-decisao-conjunta-spc-3-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm03.pdf : f3212dd8b3b2b63b02b790afb9c53de8b29bc4032e3e79b18ba1af4694c7ad73 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm03.html : 3b8f07dca257df730c7ee63508f8662b7c109ef8851282b0375f3c01d8935546 |
 | cvm-decisao-conjunta-spc-4-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm04.pdf : a2750f210bf035cf78b9990c67a2216be91f49787a65cc37734026e1bf12dede ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm04.html : 5aacee037edb72d4f3903f8d2179cd76a3a79af4b98b19d9a5346637ec9e0e0a |
 | cvm-decisao-conjunta-spc-5-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm05.pdf : 76c0ea6238c2dc80c7e6965c07b85d251fd074c2bbaa9c04291afb56793596cf ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm05.html : f9ae7d247e01b6181ae9e7f72aa5f9e57934d67b48d92ab387bd26a0d92372eb |
-| cvm-decisao-conjunta-spc-6-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm06.pdf : 9230334eba0e56d7b1fc086f4a2f624d054aeb3bb001a4e88ec3dea6dc939fa1 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html : 8523d04e0e972ab00a5aa1e4d8a5a83195b367067eaa0b1ea3d370c83028fd74 |
+| cvm-decisao-conjunta-spc-6-1998 | 2026-12-30 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm06.pdf : 9230334eba0e56d7b1fc086f4a2f624d054aeb3bb001a4e88ec3dea6dc939fa1 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html : 8523d04e0e972ab00a5aa1e4d8a5a83195b367067eaa0b1ea3d370c83028fd74 |
 | cvm-decisao-conjunta-spc-7-1998 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm07.pdf : 24de94eed5a6bb8cea8bf771d07d7bbcdd34f993e6eee687589abaa049bea844 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm07.html : eb18331f69123b8adb82757344183ac8522c1866c7402a16b7cd6af7dbf0a570 |
 | cvm-decisao-conjunta-spc-8-1999 | 2026-12-26 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm08.pdf : de5bbfc3400dd45e762302909f173d5949b18f163346e4ae703e63ef3bb3c278 ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm08.html : 0781329869eb6d30bf137b7e566b8cfdb428bb30922ce0f7fb650cc078b926ac |
 | cvm-decisao-conjunta-spc-9-1999 | 2026-12-28 |  | https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm09.pdf : 037ce1c2fff0d50108b9056fb6caeb05d84c45ac7c3c7ebd55324eee6c2fb5bb ; https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm09.html : 4bfc4f3d47b308308d17f93f797590f3b0f2d86c60552938c6afb74e24a90343 |

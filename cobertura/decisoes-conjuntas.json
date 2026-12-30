@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-29T21:56:19.807531Z",
+  "gerado_em": "2026-12-30T02:50:59.757298Z",
   "coleta": {
-    "modo": "documento",
-    "requisicoes": 5,
+    "modo": "completa",
+    "requisicoes": 11,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Decisão Conjunta",
       "catalogo_total": 34,
       "catalogo_metodo": "enumeração",
-      "publicados": 29,
-      "pendentes": 5,
+      "publicados": 30,
+      "pendentes": 4,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -67,7 +67,7 @@
     {
       "id": "cvm-decisao-conjunta-bacen-11-2024",
       "estado": "pendente",
-      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity, artifact-act-date",
+      "motivo": "portao-fidelidade: pdf-inicio-inesperado, artifact-identity",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm11.html",
       "urls_alternativas": [],
@@ -75,7 +75,7 @@
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/rcbccvm11.html": "732ebedfce1349ea12dbdab1ec6527b352b94b69591dea8bf7c61f2a3cb0abc1",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/ResolucaoConjunta_2024_011_BACEN.pdf": "3073e89d336c331a08bc153efab10e089abb496bf3d2d4c0b2185abbd937e7ee"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-decisao-conjunta-bacen-12-2002",
@@ -449,16 +449,18 @@
     },
     {
       "id": "cvm-decisao-conjunta-spc-6-1998",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-6-1998.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html": "8523d04e0e972ab00a5aa1e4d8a5a83195b367067eaa0b1ea3d370c83028fd74",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm06.pdf": "9230334eba0e56d7b1fc086f4a2f624d054aeb3bb001a4e88ec3dea6dc939fa1"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-decisao-conjunta-spc-7-1998",
@@ -518,5 +520,14 @@
       "verificado_em": "2026-12-26"
     }
   ],
-  "divergencias": []
+  "divergencias": [
+    {
+      "id": "cvm-decisao-conjunta-spc-6-1998",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/decisoesconjuntas/dcspcvm06.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/decisoesconjuntas/anexos/dcspcvm06.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1998-07-20'; o texto do ato declara '1998-06-20'; publicada a data do texto"
+    }
+  ]
 }
