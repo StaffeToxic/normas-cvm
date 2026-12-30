@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-30T03:11:19.914471Z",
+  "gerado_em": "2026-12-30T03:16:23.061924Z",
   "coleta": {
     "modo": "completa",
-    "requisicoes": 52,
+    "requisicoes": 77,
     "falhas_http": 0
   },
   "categorias": [
@@ -11,8 +11,8 @@
       "tipo": "Instrução",
       "catalogo_total": 627,
       "catalogo_metodo": "enumeração",
-      "publicados": 540,
-      "pendentes": 87,
+      "publicados": 544,
+      "pendentes": 83,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -3829,29 +3829,33 @@
     },
     {
       "id": "cvm-instrucao-323-2000",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2000/cvm-instrucao-323-2000.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst323.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst323.html": "44f223bdf24f419ec1951928e046fc4fe4f6b40f645e9066a916f15c56310086",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst323.pdf": "51a891239cf0b3b616a5fbac0b9d4fb69a1aabd40199a9bc6fb61b5b8f95e357"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-324-2000",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2000/cvm-instrucao-324-2000.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst324.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst324.html": "1607ac325529996abf168e22444042e1747ade34827e8bafaff558f62b1194d8",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst324.pdf": "cd32cca4a70768d11fec71774d273ebe7e66e9e561bfb45c92f2cb72c6744739"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-325-2000",
@@ -4509,16 +4513,18 @@
     },
     {
       "id": "cvm-instrucao-364-2002",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2002/cvm-instrucao-364-2002.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst364.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst364.html": "35730b2fa95f17cfb8113944979f5cdf495291f13ebfd48ce9a9bc9d04b05872",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst364.pdf": "e7fa9e0e59005e07cae7bb66f7acbdfc84d25026aac3a16531c01524a8e97e25"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-365-2002",
@@ -5037,16 +5043,18 @@
     },
     {
       "id": "cvm-instrucao-396-2003",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/instrucoes/2003/cvm-instrucao-396-2003.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst396.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst396.html": "29c93e11baa2ab5780f85058059cfc5d9c78652a608d4d697fd7f44f6efc0443",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst396.pdf": "58d4eb096c839518c4c0b153a82660ec9cb8eecfda7f9c43d27693fb80586ceb"
       },
-      "verificado_em": "2026-12-26"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-instrucao-397-2003",
@@ -9579,6 +9587,30 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst197.pdf"
       ],
       "descricao": "data do ato: a página da CVM declara '1993-01-18'; o texto do ato declara '1993-01-19'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-323-2000",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst323.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst323.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2000-01-14'; o texto do ato declara '2000-01-19'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-324-2000",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst324.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst324.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2000-01-14'; o texto do ato declara '2000-01-19'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-instrucao-396-2003",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst396.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst396.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '2003-10-08'; o texto do ato declara '2003-10-10'; publicada a data do texto"
     },
     {
       "id": "cvm-instrucao-79-1988",
