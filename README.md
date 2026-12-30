@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.237 atos publicados em 2.429 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 532 testes automatizados.
+> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.247 atos publicados em 2.439 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 532 testes automatizados.
 
 ---
 
@@ -27,7 +27,7 @@ Este repositório reúne essas informações a partir da fonte oficial da CVM, e
 
 ## Cobertura
 
-Situação da coleta em 28/12/2026:
+Situação da coleta em 29/12/2026:
 
 | Família | Catálogo CVM | Publicados | Pendentes | Fora do escopo | Publicados no escopo |
 |---|---:|---:|---:|---:|---:|
@@ -35,14 +35,14 @@ Situação da coleta em 28/12/2026:
 | **Instruções** | 627 | 536 | 91 | 0 | 85% |
 | **Deliberações** | 910 | 809 | 101 | 0 | 89% |
 | **Pareceres de Orientação** | 41 | 34 | 7 | 0 | 83% |
-| **Ofícios Circulares** | 604 | 407 | 197 | 0 | 67% |
+| **Ofícios Circulares** | 604 | 409 | 195 | 0 | 68% |
 | **Notas Explicativas** | 77 | 72 | 5 | 0 | 94% |
-| **Atos Conjuntos** | 34 | 27 | 7 | 0 | 79% |
+| **Atos Conjuntos** | 34 | 29 | 5 | 0 | 85% |
 | **Portarias** | 65 | 2 | 4 | 59 | 33% |
-| **Audiências e Consultas Públicas** | 345 | 156 | 189 | 0 | 45% |
+| **Audiências e Consultas Públicas** | 345 | 162 | 183 | 0 | 47% |
 | **Perguntas e Respostas** | 4 | 2 | 2 | 0 | 50% |
 | **Manuais e Guias** | 11 | 1 | 10 | 0 | 9% |
-| **Total** | **2.972** | **2.237** | **676** | **59** | **77%** |
+| **Total** | **2.972** | **2.247** | **666** | **59** | **77%** |
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
@@ -136,7 +136,7 @@ A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, ide
 
 ### Por que nem todos os atos estão aqui
 
-O acervo não cobre 100% do catálogo da CVM: em 28/12/2026 faltavam 676 atos, 23% do escopo. Um ato só é publicado quando o texto convertido pode ser conferido automaticamente com o arquivo oficial. Quando a conferência não é possível, ele fica **pendente**, em vez de sair com texto duvidoso. Os casos principais são:
+O acervo não cobre 100% do catálogo da CVM: em 29/12/2026 faltavam 666 atos, 23% do escopo. Um ato só é publicado quando o texto convertido pode ser conferido automaticamente com o arquivo oficial. Quando a conferência não é possível, ele fica **pendente**, em vez de sair com texto duvidoso. Os casos principais são:
 
 - **Páginas escaneadas**: o arquivo traz a foto da página, sem texto, e a leitura automática (OCR) pode trocar letras e números.
 - **Fluxogramas, fórmulas e imagens com conteúdo**: não há como passá-los para texto sem perder informação.
@@ -167,4 +167,4 @@ Encontrou uma norma faltando ou um erro de conversão? Abra uma [issue](https://
 
 ## English
 
-**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. 2,237 of the 2,913 acts in scope are published. The rest is pending because the text could not be checked safely: scanned pages, flowcharts, formulas, complex tables or data that differ from the CVM page. Each published text was checked automatically against the CVM file; a human comparison of samples has not been recorded yet. See the [coverage report](cobertura).
+**normas-cvm** versions the rules of the Brazilian securities regulator (CVM) as Markdown, one file per document, with YAML metadata, the source URL and the SHA-256 of the downloaded source. Original and consolidated texts are kept as separate files, and a rule is marked as revoked only with evidence from the official source. 2,247 of the 2,913 acts in scope are published. The rest is pending because the text could not be checked safely: scanned pages, flowcharts, formulas, complex tables or data that differ from the CVM page. Each published text was checked automatically against the CVM file; a human comparison of samples has not been recorded yet. See the [coverage report](cobertura).

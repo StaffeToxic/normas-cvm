@@ -13,4 +13,4 @@
 - [x] T045 Recusas falsas do portão: títulos de corrida, notas, índices e anexos (R-6).
 - [x] T047 Depois do merge: repetir os pendentes na nuvem e abrir o PR de dados. Resultado: 34 atos a mais.
 - [x] T052 Fase, título e unidade que a CVM escreve de outro jeito (R-7).
-- [ ] T053 Depois do merge: coletar de novo os atos da T052 e abrir o PR de dados. blockedBy=[merge]
+- [x] T053 Depois do merge: coletar de novo os atos da T052 e abrir o PR de dados. Resultado: 10 atos a mais.
