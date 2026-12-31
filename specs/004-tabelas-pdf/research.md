@@ -93,7 +93,7 @@ Nos textos que mudam, o título da minuta ou do edital sai do meio de um parágr
 
 - **Decision**: quando só a data difere, publicar a data impressa no ato e registrar as duas em `divergencias`. Decisão do mantenedor, que substitui a regra da spec 005.
 - **Rationale**: o texto do ato é a fonte primária da sua data; a página muitas vezes traz o dia da publicação ou da postagem.
-- **Condições**: a data vem logo depois do número do título ou, nos ofícios, do nome da cidade; existe no calendário; é do mesmo ano; não é posterior ao Diário Oficial; as versões do ato concordam. Fora disso, o ato continua pendente.
+- **Condições**: a data vem logo depois do número do título ou, nos ofícios, do nome da cidade; existe no calendário; é do mesmo ano; não é posterior ao Diário Oficial; as versões do ato concordam. Fora disso, o ato continua pendente. Duas páginas do mesmo ato são comparadas por essa data, e não pela de cada página.
 - **Alternatives**: aceitar qualquer data do texto. Descartado: na medição, a Deliberação 527/2007 e a Nota Explicativa 73/1987 sairiam com a data de um ato citado.
 - **Medição nos 66 atos recusados por data**: a data impressa resolve 47, e 7 não tinham conflito, só uma data citada mais adiante. Continuam pendentes, entre outros, a Deliberação 128/1991 ("31 de junho"), a Deliberação 86/1990 e a Instrução 21/1982 (data posterior ao Diário Oficial) e a Instrução 134/1990 (versões com datas diferentes).
 

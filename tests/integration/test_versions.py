@@ -221,6 +221,22 @@ class VersionTests(unittest.TestCase):
                 self.assertIn("'2026-10-08'", report["divergencias"][0]["descricao"])
                 self.assertEqual(report["divergencias"][0]["evidencias"], [entries[0].url, source])
 
+    def test_two_pages_with_other_dates_agree_when_the_act_prints_one(self):
+        for second, state in ((b"DE 8 DE OUTUBRO", "publicado"), (b"DE 9 DE OUTUBRO", "divergente")):
+            with self.subTest(second=second), TemporaryDirectory() as temporary:
+                root = Path(temporary)
+                client, first, alias = alias_client(root)
+                source = next(url for url in client.replies if url.endswith(".htm"))
+                other = source.replace("/anexos/", "/alias/anexos/")
+                text = client.replies[source]
+                client.replies[source] = text.replace(b"DE 13 DE OUTUBRO", b"DE 8 DE OUTUBRO")
+                client.replies[other] = text.replace(b"DE 13 DE OUTUBRO", second)
+                client.replies[alias] = client.replies[first].replace(b"Oct 13", b"Oct 14").replace(source.encode(), other.encode())
+                self.assertEqual(command(["collect", "--category", "resolucoes", "--output", str(root)], client)[0], 0)
+                report = json.loads((root / "cobertura/cobertura.json").read_bytes())
+                self.assertEqual(report["documentos"][0]["estado"], state)
+                self.assertEqual(sum("data do ato" in finding["descricao"] for finding in report["divergencias"]), 2)
+
     def test_versions_that_print_different_dates_leave_the_act_pending(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
