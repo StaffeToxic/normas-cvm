@@ -487,7 +487,9 @@ def _process(entry: CatalogEntry, client, stamp: str, fetched: dict[str, Artifac
     for date, sources in dates.items():
         if date != page["date"]:
             findings.append({"id": record["id"], "evidencias": [page_artifact.url, *sources],
-                             "descricao": f"data do ato: a página da CVM declara {page['date']!r}; o texto do ato declara {date!r}; publicada a data do texto"})
+                             "descricao": f"data do ato: a página da CVM declara {page['date']!r}; o texto do ato declara {date!r}; vale a data do texto"})
+            # Two pages of one act are compared by the date of the act.
+            views[entry.url] = {**page, "date": date}
     record["arquivos"] = sorted(files)
     if pending:
         record["motivo"] = "; ".join(version + ": " + reason for version, reason in pending) if files or len(versions) > 1 or uncertain else pending[0][1]
