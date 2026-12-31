@@ -142,7 +142,7 @@ O acervo não cobre 100% do catálogo da CVM: em 30/12/2026 faltavam 612 atos, 2
 - **Fluxogramas, fórmulas e imagens com conteúdo**: não há como passá-los para texto sem perder informação.
 - **Tabelas complexas**: sem bordas claras, ou com cabeçalhos empilhados, um valor poderia parar na coluna errada.
 - **Texto que não confere com o PDF**: ordem de leitura ambígua, texto riscado sem marcação clara ou fonte que perdeu letras.
-- **Dados que não batem na fonte**: a data ou o número dentro do arquivo difere do que a CVM informa na página.
+- **Dados que não batem na fonte**: o número dentro do arquivo não é o da página da CVM, ou a data impressa não pode ser confirmada, como "31 de junho".
 
 Parte dessas pendências deve cair com melhorias no conversor. Outra parte dependeria de transcrição e conferência por uma pessoa, o que ainda não é feito. Se a norma que você procura não está aqui, consulte o portal da CVM: o endereço e o motivo de cada pendência estão em [cobertura/](cobertura).
 
