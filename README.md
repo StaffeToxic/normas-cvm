@@ -7,7 +7,7 @@
 
 Resoluções, instruções, deliberações, pareceres de orientação, ofícios circulares, notas explicativas, atos conjuntos, portarias normativas e consultas públicas da CVM, um arquivo `.md` por documento, com metadados em YAML, texto original e texto consolidado separados, e histórico de alterações rastreável pelo Git.
 
-> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.247 atos publicados em 2.439 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 542 testes automatizados.
+> **Status: carga inicial publicada.** As onze famílias do catálogo da CVM foram visitadas: 2.301 atos publicados em 2.494 arquivos Markdown. Cada texto passou por conferência automática com o arquivo da CVM; a comparação humana de amostras ainda não foi registrada. O coletor tem 542 testes automatizados.
 
 ---
 
@@ -27,22 +27,22 @@ Este repositório reúne essas informações a partir da fonte oficial da CVM, e
 
 ## Cobertura
 
-Situação da coleta em 29/12/2026:
+Situação da coleta em 30/12/2026:
 
 | Família | Catálogo CVM | Publicados | Pendentes | Fora do escopo | Publicados no escopo |
 |---|---:|---:|---:|---:|---:|
 | **Resoluções** | 254 | 191 | 63 | 0 | 75% |
-| **Instruções** | 627 | 536 | 91 | 0 | 85% |
-| **Deliberações** | 910 | 809 | 101 | 0 | 89% |
-| **Pareceres de Orientação** | 41 | 34 | 7 | 0 | 83% |
-| **Ofícios Circulares** | 604 | 409 | 195 | 0 | 68% |
-| **Notas Explicativas** | 77 | 72 | 5 | 0 | 94% |
-| **Atos Conjuntos** | 34 | 29 | 5 | 0 | 85% |
+| **Instruções** | 627 | 547 | 80 | 0 | 87% |
+| **Deliberações** | 910 | 822 | 88 | 0 | 90% |
+| **Pareceres de Orientação** | 41 | 37 | 4 | 0 | 90% |
+| **Ofícios Circulares** | 604 | 434 | 170 | 0 | 72% |
+| **Notas Explicativas** | 77 | 73 | 4 | 0 | 95% |
+| **Atos Conjuntos** | 34 | 30 | 4 | 0 | 88% |
 | **Portarias** | 65 | 2 | 4 | 59 | 33% |
 | **Audiências e Consultas Públicas** | 345 | 162 | 183 | 0 | 47% |
 | **Perguntas e Respostas** | 4 | 2 | 2 | 0 | 50% |
 | **Manuais e Guias** | 11 | 1 | 10 | 0 | 9% |
-| **Total** | **2.972** | **2.247** | **666** | **59** | **77%** |
+| **Total** | **2.972** | **2.301** | **612** | **59** | **79%** |
 
 São contadores da busca oficial, não um censo deduplicado de normas vigentes. Um ato só conta como publicado quando todas as suas versões passam na conferência automática. Fora do escopo estão as portarias administrativas.
 
@@ -136,7 +136,7 @@ A coleta respeita o `robots.txt` de cada host, faz uma requisição por vez, ide
 
 ### Por que nem todos os atos estão aqui
 
-O acervo não cobre 100% do catálogo da CVM: em 29/12/2026 faltavam 666 atos, 23% do escopo. Um ato só é publicado quando o texto convertido pode ser conferido automaticamente com o arquivo oficial. Quando a conferência não é possível, ele fica **pendente**, em vez de sair com texto duvidoso. Os casos principais são:
+O acervo não cobre 100% do catálogo da CVM: em 30/12/2026 faltavam 612 atos, 21% do escopo. Um ato só é publicado quando o texto convertido pode ser conferido automaticamente com o arquivo oficial. Quando a conferência não é possível, ele fica **pendente**, em vez de sair com texto duvidoso. Os casos principais são:
 
 - **Páginas escaneadas**: o arquivo traz a foto da página, sem texto, e a leitura automática (OCR) pode trocar letras e números.
 - **Fluxogramas, fórmulas e imagens com conteúdo**: não há como passá-los para texto sem perder informação.
