@@ -15,4 +15,4 @@
 - [x] T052 Fase, título e unidade que a CVM escreve de outro jeito (R-7).
 - [x] T053 Depois do merge: coletar de novo os atos da T052 e abrir o PR de dados. Resultado: 10 atos a mais.
 - [x] T055 Data impressa no ato quando a página traz outra (R-8).
-- [ ] T056 Depois do merge: coletar de novo os atos da T055 e abrir o PR de dados. blockedBy=[merge]
+- [x] T056 Depois do merge: coletar de novo os atos da T055 e abrir o PR de dados. Resultado: 54 atos a mais.
