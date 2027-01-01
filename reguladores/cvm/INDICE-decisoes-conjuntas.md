@@ -1,6 +1,6 @@
 # Índice: Atos Conjuntos
 
-[Todas as famílias](INDICE.md) · 29 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 30 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -89,6 +89,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
 | 7 | Decisão Conjunta SPC/CVM 07/98 | 1998-07-23 | revogada | Dispõe sobre faculdade das entidades fechadas de previdência privada (EFPP) utilizarem companhias abertas, exclusivamente na qualidade de veículos de investimento. | [original](decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-7-1998.md) |
+| 6 | Decisão Conjunta SPC/CVM 06/98 | 1998-06-20 | revogada | Altera a Decisão-Conjunta SPC/CVM 05/98, que estabelece condições para investimento em fundos mútuos de investimento em ações – carteira livre, constituídos na forma de condomínio fechado, com prazos mínimos de duração determinada e compostos por ações de segunda linha ou de menor liquidez, por parte de entidades fechadas de previdência privada – EFPP. | [original](decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-6-1998.md) |
 | 5 | Decisão Conjunta SPC/CVM 05/98 | 1998-06-09 | revogada | Estabelece condições para investimento em fundos mútuos de investimento em ações - carteira livre, constituídos na forma de condomínio fechado, com prazo mínimo de duração determinado e compostos por ações de segunda linha ou de menor liquidez, por parte de entidades fechadas de previdência privada. | [original](decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-5-1998.md) |
 | 4 | Decisão Conjunta SPC/CVM 04/98 | 1998-06-09 | revogada | Autoriza as entidades fechadas de previdência privada a adquirirem valores mobiliários emitidos por companhias fechadas integrantes de programas de privatização estaduais ou municipais, nas condições que especifica. | [original](decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-4-1998.md) |
 | 3 | Decisão Conjunta SPC/CVM 03/98 | 1998-04-07 | revogada | Retifica o Inciso IV do art. 1º da Decisão-Conjunta SPC/CVM 02/98. | [original](decisoes-conjuntas/1998/cvm-decisao-conjunta-spc-3-1998.md) |

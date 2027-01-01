@@ -1,6 +1,6 @@
 # Índice: Notas Explicativas
 
-[Todas as famílias](INDICE.md) · 72 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 73 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -137,6 +137,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| Instrução 73 | Nota Explicativa à Instrução CVM 073 | 1987-12-22 | revogada | Referente à Instrução CVM 073/87, que altera dispositivos da Instrução CVM 060/87, que dispõe sobre o registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no Mercado de Balcão. | [original](notas-explicativas/1987/cvm-nota-explicativa-instrucao-73-1987.md) |
 | Instrução 72 | Nota Explicativa à Instrução CVM 072 | 1987-11-30 | revogada | Referente à Instrução CVM 072/87, que dispõe sobre atualização monetária de dividendos. | [original](notas-explicativas/1987/cvm-nota-explicativa-instrucao-72-1987.md) |
 | Instrução 64 | Nota Explicativa à Instrução CVM 064 | 1987-05-19 | revogada | Referente à Instrução CVM 064/87, que dispõe sobre as demonstrações contábeis complementares em moeda de capacidade aquisitiva constante. Obs.: Veja também exemplo anexo à Nota Explicativa | [original](notas-explicativas/1987/cvm-nota-explicativa-instrucao-64-1987.md) |
 | Instrução 60 | Nota Explicativa à Instrução CVM 060 | 1987-01-14 | revogada | Referente à Instrução CVM 060/87, que dispõe sobre o registro de companhia aberta (consolida as Instruções CVM 032/84, CVM 039/84 e CVM 041/85 e introduz alterações no Manual de Orientação para o registro de companhia aberta). | [original](notas-explicativas/1987/cvm-nota-explicativa-instrucao-60-1987.md) |

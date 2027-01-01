@@ -1,9 +1,9 @@
 {
   "schema_versao": "1.0",
-  "gerado_em": "2026-12-25T23:02:35.619325Z",
+  "gerado_em": "2027-01-01T15:56:27.307356Z",
   "metodo": "enumeracao",
-  "contador_divulgado": 910,
-  "total": 910,
+  "contador_divulgado": 911,
+  "total": 911,
   "registros": [
     {
       "url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli001.html",
@@ -6374,6 +6374,13 @@
       "category": "deliberacoes",
       "number": "910",
       "date": "2026-12-23"
+    },
+    {
+      "url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli911.html",
+      "title": "Deliberação CVM 911",
+      "category": "deliberacoes",
+      "number": "911",
+      "date": "2026-12-30"
     }
   ]
 }

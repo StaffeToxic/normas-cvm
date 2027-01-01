@@ -1,6 +1,6 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-28T21:39:51.619862Z",
+  "gerado_em": "2026-12-30T04:13:53.637679Z",
   "coleta": {
     "modo": "completa",
     "requisicoes": 16,
@@ -11,8 +11,8 @@
       "tipo": "Parecer de Orientação",
       "catalogo_total": 41,
       "catalogo_metodo": "enumeração",
-      "publicados": 34,
-      "pendentes": 7,
+      "publicados": 37,
+      "pendentes": 4,
       "indisponiveis": 0,
       "divergentes": 0,
       "fora_de_escopo": 0
@@ -242,16 +242,18 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-23-1991",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/1991/cvm-parecer-de-orientacao-23-1991.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare023.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare023.html": "3433722f53b0545b874e111c43829428ce1e7988bdb99821b0642d1bc7e7c899",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare023.pdf": "487841a762d1e1b2f1fda299fa30c73be4c4c2270ac5d7e00fa0fcb2a9367ea8"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-parecer-de-orientacao-24-1992",
@@ -270,16 +272,18 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-25-1992",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/1992/cvm-parecer-de-orientacao-25-1992.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare025.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare025.html": "b030a334eaab798e5f91b4f9edd1f822a5b70a23bbc8b2c0b34bdb740c16b1de",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare025.pdf": "ca1e370808cd37ea2aa2bdb935329c782819b0916d269ccbcd56f78bc23a612c"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-parecer-de-orientacao-26-1992",
@@ -358,16 +362,18 @@
     },
     {
       "id": "cvm-parecer-de-orientacao-30-1996",
-      "estado": "pendente",
-      "motivo": "portao-fidelidade: artifact-act-date",
-      "arquivos": [],
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/pareceres-orientacao/1996/cvm-parecer-de-orientacao-30-1996.md"
+      ],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare030.html",
       "urls_alternativas": [],
       "sha256_fontes": {
         "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare030.html": "f2fcb7536313ed94e5a3bb0941fa17558bdbad742487b3413b66c541abf03011",
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare030.pdf": "d66079f7eb6d5827e0e4e94dccd5268597f1073ad10dcd81456f2157ebda644d"
       },
-      "verificado_em": "2026-12-25"
+      "verificado_em": "2026-12-30"
     },
     {
       "id": "cvm-parecer-de-orientacao-31-1999",
@@ -620,5 +626,22 @@
       "verificado_em": "2026-12-25"
     }
   ],
-  "divergencias": []
+  "divergencias": [
+    {
+      "id": "cvm-parecer-de-orientacao-23-1991",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare023.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare023.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1991-08-31'; o texto do ato declara '1991-07-31'; publicada a data do texto"
+    },
+    {
+      "id": "cvm-parecer-de-orientacao-25-1992",
+      "evidencias": [
+        "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare025.html",
+        "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/pareceres-orientacao/anexos/pare025.pdf"
+      ],
+      "descricao": "data do ato: a página da CVM declara '1992-02-12'; o texto do ato declara '1992-03-12'; publicada a data do texto"
+    }
+  ]
 }
