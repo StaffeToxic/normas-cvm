@@ -1,6 +1,6 @@
 # Cobertura do acervo
 
-Gerado em 2026-12-31T02:02:36.037711Z. Schema 2.0.
+Gerado em 2027-01-01T16:26:32.182103Z. Schema 2.0.
 
 | Tipo | Catálogo | Publicados | Pendentes | Indisponíveis | Divergentes | Fora do escopo |
 |---|---:|---:|---:|---:|---:|---:|
@@ -511,7 +511,7 @@ Gerado em 2026-12-31T02:02:36.037711Z. Schema 2.0.
 | cvm-oficio-circular-snc-sep-03-2011 | publicado | não confirmado | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0311.html | reguladores/cvm/oficios-circulares/2011/cvm-oficio-circular-snc-sep-03-2011.md |
 | cvm-oficio-circular-snc-sep-03-2020 | pendente | portao-fidelidade: pdf-sobrescrito-isolado, pdf-sequencia | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0320.html |  |
 | cvm-oficio-circular-snc-sep-04-2020 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sep/oc-snc-sep-0420.html |  |
-| cvm-oficio-circular-snc-sse-sin-01-2025 | pendente | reconciliacao-de-metadados: metadados diferentes: titulo: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara "Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/25"; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara "Ofício Circular Conjunto CVM/SNC/SSE/SIN 01/25" / ementa: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara "Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM 175/22."; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara "Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM nº 175/22." | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html |  |
+| cvm-oficio-circular-snc-sse-sin-01-2025 | pendente | artefato https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html: reconciliacao-de-metadados: metadados diferentes: titulo: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara "Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/25"; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara "Ofício Circular Conjunto CVM/SNC/SSE/SIN 01/25" / ementa: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara "Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM 175/22."; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara "Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM nº 175/22." | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html |  |
 | cvm-oficio-circular-snc-sse-sin-01-2026 | pendente | tabela-nao-reproduzida | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0126.html |  |
 | cvm-oficio-circular-snc-sse-sin-02-2025 | pendente | ocr-pendente | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc-sse/oc-conjunto-snc-sse-sin-0225.html |  |
 | cvm-oficio-circular-soi-01-2013 | pendente | imagem-nao-verificada | https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-0113.html |  |
@@ -615,7 +615,7 @@ Gerado em 2026-12-31T02:02:36.037711Z. Schema 2.0.
 
 ## Coleta registrada
 
-Modo: documento. Requisições: 7. Falhas HTTP: 0.
+Modo: incremental. Requisições: 207. Falhas HTTP: 0.
 
 ## Divergências
 

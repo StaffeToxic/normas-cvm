@@ -21,7 +21,7 @@ fonte_cvm: "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/smi/oc-smi
 sha256_fonte: "db99de06709ffd31e88397166a0c77a68cc8afb62bf5fffbef961726ebdc7c45"
 formato_fonte: "pdf"
 ocr: false
-baixado_em: "2026-12-26"
+baixado_em: "2027-01-01"
 anexos: [{"rotulo": "ANEXO I", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0515.pdf", "sha256": "db99de06709ffd31e88397166a0c77a68cc8afb62bf5fffbef961726ebdc7c45", "formato": "pdf"}, {"rotulo": "ANEXO II", "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/smi/anexos/oc-smi-0515.pdf", "sha256": "db99de06709ffd31e88397166a0c77a68cc8afb62bf5fffbef961726ebdc7c45", "formato": "pdf"}]
 natureza: null
 ---
@@ -151,15 +151,15 @@ Relembramos que a declaração negativa deve ser efetivamente encaminhada ao COA
 
 Para a necessária habilitação e respectivo acesso ao Siscoaf (mantido disponível pelo COAF em seu website na rede mundial de computadores) que permita a realização das comunicações positivas e negativas, valem os seguintes esclarecimentos:
 
-i) Para obter orientações gerais sobre o uso do Siscoaf Acessar o portal do COAF na URL: http://www.coaf.fazenda.gov.br Opção: PESSOAS OBRIGADAS Perguntas frequentes.
+i) Para obter orientações gerais sobre o uso do Siscoaf Acessar o portal do COAF na URL: http://www.coaf.fazenda.gov.br Opção: PESSOAS OBRIGADAS → Perguntas frequentes.
 
-(ii) Para a habilitação no sistema Siscoaf Acessar o portal do COAF no endereço http://www.coaf.fazenda.gov.br, opção PESSOAS OBRIGADAS Acesso ao Siscoaf Clicar na opção “Primeiro Acesso”. Será visualizada a tela para seleção do Tipo de Pessoa Obrigada: Pessoa Jurídica ou Pessoa Física. Após a seleção de um dos Tipos de Pessoa Obrigada, ou seja, CNPJ (pessoa jurídica), ou o CPF da pessoa obrigada, caso seja pessoa natural. O sistema conduzirá para o preenchimento dos dados básicos da pessoa obrigada e definição do respectivo usuário responsável. Antes da conclusão da habilitação, o sistema possibilitará a definição/escolha da senha do usuário responsável para acesso ao Siscoaf. Para maiores informações utilizar o Manual de cadastro e habilitação do Siscoaf, disponível na opção PESSOAS OBRIGADAS Manuais do Siscoaf.
+(ii) Para a habilitação no sistema Siscoaf Acessar o portal do COAF no endereço http://www.coaf.fazenda.gov.br, opção PESSOAS OBRIGADAS → Acesso ao Siscoaf → Clicar na opção “Primeiro Acesso”. Será visualizada a tela para seleção do Tipo de Pessoa Obrigada: Pessoa Jurídica ou Pessoa Física. Após a seleção de um dos Tipos de Pessoa Obrigada, ou seja, CNPJ (pessoa jurídica), ou o CPF da pessoa obrigada, caso seja pessoa natural. O sistema conduzirá para o preenchimento dos dados básicos da pessoa obrigada e definição do respectivo usuário responsável. Antes da conclusão da habilitação, o sistema possibilitará a definição/escolha da senha do usuário responsável para acesso ao Siscoaf. Para maiores informações utilizar o Manual de cadastro e habilitação do Siscoaf, disponível na opção PESSOAS OBRIGADAS → Manuais do Siscoaf.
 
 (iii) Perfis de acesso – o Siscoaf disponibilizará para a Pessoa Obrigada dois perfis de acesso. Um dos perfis se refere ao usuário responsável que é habilitado no momento da habilitação da pessoa obrigada. O usuário responsável uma vez habilitado poderá incluir novos usuários no perfil usuário.
 
-(iv) Para efetuar comunicações relativas ao art. 7º ao COAF, Acessar o portal do COAF no endereço http://www.coaf.fazenda.gov.br, opção PESSOAS OBRIGADAS Acesso ao Siscoaf utilizar o CPF e Senha ou o Certificado Digital do usuário do tipo E-CPF. Após a validação de acesso, optar pelo segmento “CVM – Mercado de Valores Mobiliários”. Selecionar a opção Comunicar. O referido sistema dispõe de funcionalidades para administrar usuário, envio/consulta de comunicações, envio em lotes de comunicação, bem como acesso via webservice.
+(iv) Para efetuar comunicações relativas ao art. 7º ao COAF, Acessar o portal do COAF no endereço http://www.coaf.fazenda.gov.br, opção PESSOAS OBRIGADAS → Acesso ao Siscoaf → utilizar o CPF e Senha ou o Certificado Digital do usuário do tipo E-CPF. Após a validação de acesso, optar pelo segmento “CVM – Mercado de Valores Mobiliários”. Selecionar a opção Comunicar. O referido sistema dispõe de funcionalidades para administrar usuário, envio/consulta de comunicações, envio em lotes de comunicação, bem como acesso via webservice.
 
-(v) Para efetuar comunicações relativas ao art. 7º-A ao COAF, Acessar o portal do COAF no endereço http://www.coaf.fazenda.gov.br, opção PESSOAS OBRIGADAS Acesso ao Siscoaf utilizar o CPF e Senha ou o Certificado Digital do usuário do tipo E-CPF. Após a validação de acesso, optar pelo segmento “CVM – Mercado de Valores Mobiliários”. Além das funcionalidades acima, o referido sistema também dispõe da opção do envio da “declaração negativa”, Consulta Cadastro PEP.
+(v) Para efetuar comunicações relativas ao art. 7º-A ao COAF, Acessar o portal do COAF no endereço http://www.coaf.fazenda.gov.br, opção PESSOAS OBRIGADAS → Acesso ao Siscoaf → utilizar o CPF e Senha ou o Certificado Digital do usuário do tipo E-CPF. Após a validação de acesso, optar pelo segmento “CVM – Mercado de Valores Mobiliários”. Além das funcionalidades acima, o referido sistema também dispõe da opção do envio da “declaração negativa”, Consulta Cadastro PEP.
 
 (vi) Para acessar todas as funcionalidades do sistema, o usuário responsável deve utilizar certificado digital do tipo E-CPF. Se não for utilizada certificação digital, o sistema permitirá somente o envio de comunicações, cadastro de usuários (para o responsável pela instituição) e consulta a protocolo das comunicações enviadas.
 

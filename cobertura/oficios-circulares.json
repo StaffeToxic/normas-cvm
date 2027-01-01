@@ -1,9 +1,9 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-31T02:02:36.037711Z",
+  "gerado_em": "2027-01-01T16:26:32.182103Z",
   "coleta": {
-    "modo": "documento",
-    "requisicoes": 7,
+    "modo": "incremental",
+    "requisicoes": 207,
     "falhas_http": 0
   },
   "categorias": [
@@ -7296,7 +7296,7 @@
     {
       "id": "cvm-oficio-circular-snc-sse-sin-01-2025",
       "estado": "pendente",
-      "motivo": "reconciliacao-de-metadados: metadados diferentes: titulo: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/25\"; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Ofício Circular Conjunto CVM/SNC/SSE/SIN 01/25\" / ementa: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM 175/22.\"; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM nº 175/22.\"",
+      "motivo": "artefato https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html: reconciliacao-de-metadados: metadados diferentes: titulo: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/25\"; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Ofício Circular Conjunto CVM/SNC/SSE/SIN 01/25\" / ementa: https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM 175/22.\"; https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html declara \"Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM nº 175/22.\"",
       "arquivos": [],
       "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/old-sse-sin-snc/oc-snc-sse-sin-0125.html",
       "urls_alternativas": [
