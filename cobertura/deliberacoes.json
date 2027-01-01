@@ -1,17 +1,17 @@
 {
   "schema_versao": "2.0",
-  "gerado_em": "2026-12-30T03:03:03.488263Z",
+  "gerado_em": "2027-01-01T15:56:27.307356Z",
   "coleta": {
-    "modo": "completa",
-    "requisicoes": 80,
-    "falhas_http": 0
+    "modo": "incremental",
+    "requisicoes": 228,
+    "falhas_http": 1
   },
   "categorias": [
     {
       "tipo": "Deliberação",
-      "catalogo_total": 910,
+      "catalogo_total": 911,
       "catalogo_metodo": "enumeração",
-      "publicados": 822,
+      "publicados": 823,
       "pendentes": 88,
       "indisponiveis": 0,
       "divergentes": 0,
@@ -13423,6 +13423,21 @@
         "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0900/deli910.pdf": "9187d90313ff527634707fe341a6e172a21e5340510ee2ef31c304bfc3914176"
       },
       "verificado_em": "2026-12-26"
+    },
+    {
+      "id": "cvm-deliberacao-911-2026",
+      "estado": "publicado",
+      "motivo": null,
+      "arquivos": [
+        "reguladores/cvm/deliberacoes/2026/cvm-deliberacao-911-2026.md"
+      ],
+      "fonte_cvm": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli911.html",
+      "urls_alternativas": [],
+      "sha256_fontes": {
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli911.html": "6e275b1ea880d8c2c6351c2710b8fb64c7bb8a5a70d6e92fd6104ab5a5cf7e7a",
+        "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0900/deli911.htm": "b530a1459ef64d69fdce695cc4c3f1e09a24e221d30136c584bad9edc10506a6"
+      },
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "cvm-deliberacao-92-1990",

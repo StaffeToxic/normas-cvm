@@ -1,6 +1,6 @@
 # Índice: Deliberações
 
-[Todas as famílias](INDICE.md) · 828 atos, do mais recente ao mais antigo.
+[Todas as famílias](INDICE.md) · 829 atos, do mais recente ao mais antigo.
 
 Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabeçalhos. Não edite à mão.
 
@@ -8,6 +8,7 @@ Arquivo gerado por `python -m cvm_archive.cli index --root .` a partir dos cabe�
 
 | Número | Título | Data | Revogação | Ementa | Texto |
 |---:|---|---|---|---|---|
+| 911 | Deliberação CVM 911 | 2026-12-30 | não comprovada | Determina, em caráter cautelar, à administradora fiduciária e gestora do Growth Numeric Unlimited FIM IE que se abstenha da prática dos atos que especifica, nos termos do art. 9º, § 1º, da Lei nº 6.385, de 7 de dezembro de 1976. | [original](deliberacoes/2026/cvm-deliberacao-911-2026.md) |
 | 910 | Deliberação CVM 910 | 2026-12-23 | não comprovada | Dispensa requisitos normativos para a constituição, funcionamento e divulgação de informações de fundos de investimento constituídos no âmbito do Leilão Eco Invest Brasil nº 5/2026 – Fundos de Inovação Eco Invest, do Programa de Mobilização de Capital Privado Externo e Proteção Cambial – Programa Eco Invest Brasil, instituído pela Lei nº 14.995, de 10 de outubro de 2024. | [original](deliberacoes/2026/cvm-deliberacao-910-2026.md) |
 | 909 | Deliberação CVM 909 | 2026-12-04 | não comprovada | Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976. | [original](deliberacoes/2026/cvm-deliberacao-909-2026.md) |
 | 908 | Deliberação CVM 908 | 2026-10-27 | não comprovada | Altera a Deliberação CVM nº 498, de 24 de janeiro de 2006. | [original](deliberacoes/2026/cvm-deliberacao-908-2026.md) |
